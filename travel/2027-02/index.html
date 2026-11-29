@@ -6,6 +6,9 @@
 <meta name="color-scheme" content="light dark"/>
 <link rel="icon" href="data:,"/>
 <title>파리·바르셀로나 9일 여행 일정</title>
+<meta name="description" content="파리와 바르셀로나 9일 여행: 날짜별 동선 지도, 장소 사진, 관람 설명과 예약 안내."/>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet">
 <!-- Data & Base64 Fallback scripts (wedding/honeymoon pattern) -->
@@ -26,7 +29,7 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-text-size-adjust:100%}
 a{color:var(--accent);font-weight:700;text-underline-offset:3px}
-.wrap{max-width:880px;margin:0 auto;padding:0 16px 64px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 16px 64px}
 .hero{padding:34px 0 8px}
 .hero .route{font-family:"Fraunces",serif;font-size:15px;letter-spacing:.14em;color:var(--gold);text-transform:uppercase}
 h1{font-family:"Noto Serif KR",serif;font-size:34px;line-height:1.25;margin:8px 0 10px}
@@ -111,9 +114,80 @@ footer{color:var(--muted);font-size:13px;margin-top:36px;border-top:1px solid va
 .date-filters button{flex:none;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:inherit;font-size:14px;font-weight:700;padding:7px 12px;cursor:pointer}
 .date-filters button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 .ticket-links a:focus-visible,nav.tabs button:focus-visible,.date-filters button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.trip-layout{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:22px;align-items:start}
+.map-card{position:sticky;top:86px;padding:16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+.map-card h2{font-size:20px;margin:0 0 8px}
+#trip-map{height:380px;border-radius:12px;background:var(--surface2);z-index:0}
+.map-controls{display:flex;gap:8px;margin-top:12px}
+.map-controls button{flex:1;font:inherit;font-size:13px;cursor:pointer;border:1px solid var(--line);border-radius:8px;padding:9px 6px;background:var(--surface2);color:var(--ink)}
+.map-controls button:disabled{opacity:.45;cursor:default}
+.map-status,.map-caption{font-size:13px;color:var(--muted);margin:10px 0 0}
+.route-pin{display:grid;place-items:center;background:white;border:2.5px solid #326a94;border-radius:50%;font-size:16px;box-shadow:0 4px 12px #0f172a38}
+.route-pin.active{background:#fff7f4;border-color:#eb6440;box-shadow:0 4px 16px #eb644080}
+.pin-number{position:absolute;right:-5px;bottom:-5px;display:grid;place-items:center;min-width:19px;height:19px;padding:0 2px;border-radius:50%;border:1.5px solid white;background:#326a94;color:white;font-size:10px;font-weight:800}
+.route-pin.active .pin-number{background:#eb6440}
+.traveler-pin{display:grid;place-items:center;background:linear-gradient(135deg,#eb6440,#e11d48);border:2.5px solid white;border-radius:50%;font-size:20px;box-shadow:0 4px 16px #eb644080;pointer-events:none}
+.map-title{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.map-title span{font-size:13px;color:var(--accent);font-weight:800}
+.map-progress{height:7px;background:var(--surface2);border-radius:999px;overflow:hidden;margin:4px 0 12px}
+.map-progress div{height:100%;width:0;background:linear-gradient(90deg,#326a94,#eb6440);transition:width .35s ease}
+.map-styles,.mobile-views{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px}
+.map-styles button,.mobile-views button{font:inherit;font-size:12px;font-weight:700;padding:8px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer}
+.map-styles button[aria-pressed="true"],.mobile-views button[aria-pressed="true"]{background:#326a94;color:white;border-color:#326a94}
+.map-controls #map-auto{background:linear-gradient(135deg,#326a94,#b6502e);color:white;border:none}
+.map-controls button{border-radius:999px;min-height:42px}
+.map-fit-row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px}
+.map-fit-row button{font:inherit;font-size:12px;padding:6px 10px;cursor:pointer;background:var(--surface2);color:var(--ink);border:1px solid var(--line);border-radius:8px}
+.map-fit-row small{color:var(--muted);font-size:11px}
+#trip-map{height:480px;border-radius:18px}
+#trip-map.illustration{background-color:#f6f1e7;background-image:linear-gradient(#c6bda82e 1px,transparent 1px),linear-gradient(90deg,#c6bda82e 1px,transparent 1px);background-size:40px 40px}
+.place-label{border:1px solid #d9cbb5;border-radius:8px;color:#243f57;background:#fffdf8ed;font-family:inherit;font-size:11px;font-weight:700;box-shadow:0 2px 6px #0001}
+.mobile-views{display:none}
+.map-card{scroll-margin-top:130px}
+@media(max-width:960px){.mobile-views{display:flex}.trip-layout.map-only #itinerary-days{display:none}.trip-layout.list-only .map-card{display:none}.trip-layout.map-only #trip-map{height:65vh;min-height:360px}}
+.route-note{background:var(--surface2);padding:12px;border-radius:10px;font-size:14px;margin-bottom:12px}
+.spot-focus{font:inherit;cursor:pointer}
+.what{min-width:0}
+.place-detail{margin-top:10px;border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.place-detail summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--accent);padding:4px 0}
+.place-detail figure{margin:12px 0 4px}
+.place-detail img{width:100%;max-height:280px;object-fit:cover;border-radius:8px;display:block}
+.place-detail figcaption{font-size:12px;color:var(--muted)}
+.image-unavailable{font-size:13px;color:var(--warn)}
+.tl li.active-spot{background:var(--surface2);border-radius:8px;outline:2px solid var(--accent);outline-offset:3px}
+.tl li{scroll-margin-top:110px}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.skip-link{position:absolute;left:16px;top:-100px;z-index:100}
+.skip-link:focus{top:8px;background:var(--surface);padding:10px}
+/* 관광지 대표 사진 & 음식점 입구·대표 음식 포토 쇼케이스 */
+.spot-visual-box{margin:10px 0 6px}
+.rest-name-banner{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;color:var(--accent);background:var(--surface2);border:1px solid var(--line);padding:3px 10px;border-radius:999px;margin-bottom:8px}
+.rest-photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.attr-photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:9px;max-width:560px}
+.photo-tile{position:relative;margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface2);cursor:zoom-in;display:flex;flex-direction:column}
+.photo-tile img{width:100%;height:132px;object-fit:cover;display:block;transition:transform .22s ease}
+.attr-photo-grid .photo-tile img{height:158px}
+.photo-tile:hover img{transform:scale(1.03)}
+.photo-badge{position:absolute;top:7px;left:7px;z-index:2;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:800;color:#fff;background:rgba(34,64,92,.86);backdrop-filter:blur(4px)}
+.photo-badge.food{background:rgba(182,80,46,.9)}
+.photo-badge.spot{background:rgba(30,122,76,.86)}
+.photo-meta{padding:7px 9px;font-size:12px;line-height:1.4;background:var(--surface)}
+.photo-meta strong{display:block;font-size:12.5px;color:var(--ink);margin-bottom:1px}
+.photo-meta span{color:var(--muted);display:block;font-size:11.5px}
+.rest-card-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0}
+.rest-card-photos .photo-tile img{height:112px}
+.img-lightbox{position:fixed;inset:0;background:rgba(12,16,22,.9);z-index:9999;display:none;flex-direction:column;align-items:center;justify-content:center;padding:18px;cursor:zoom-out}
+.img-lightbox.open{display:flex}
+.img-lightbox img{max-width:95vw;max-height:82vh;object-fit:contain;border-radius:10px;box-shadow:0 16px 40px rgba(0,0,0,.5)}
+.img-lightbox p{color:#f8fafc;margin:10px 0 0;font-size:14px;font-weight:600;text-align:center;max-width:680px}
+@media(max-width:680px){.rest-photo-grid,.rest-card-photos{grid-template-columns:1fr 1fr}.rest-photo-grid .photo-tile:first-child,.rest-card-photos .photo-tile:first-child{grid-column:1 / -1}.rest-photo-grid .photo-tile:first-child img,.rest-card-photos .photo-tile:first-child img{height:146px}}
+@media(max-width:960px){.trip-layout{grid-template-columns:minmax(0,1fr)}.map-card{position:static;grid-row:1}#trip-map{height:280px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{nav.tabs,.date-filters,.map-card,.place-detail{display:none}.trip-layout{display:block}.day{box-shadow:none}}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#panel-itinerary">일정으로 바로가기</a>
 <div class="wrap">
 
 <header class="hero" id="app-hero">
@@ -129,7 +203,33 @@ footer{color:var(--muted);font-size:13px;margin-top:36px;border-top:1px solid va
 
 <!-- 일정표 -->
 <section class="panel on" id="panel-itinerary" role="tabpanel">
-  <!-- Rendered dynamically -->
+  <div id="itinerary-heading"></div>
+  <div class="mobile-views" role="group" aria-label="모바일 표시 방식">
+    <button type="button" data-view="both" aria-pressed="true">🔀 함께보기</button>
+    <button type="button" data-view="map" aria-pressed="false">🗺️ 지도 크게</button>
+    <button type="button" data-view="list" aria-pressed="false">📅 일정표만</button>
+  </div>
+  <div class="trip-layout">
+    <div id="itinerary-days"></div>
+    <aside class="map-card" aria-label="일정 동선 지도">
+      <div class="map-title"><h2>🧭 오늘의 동선</h2><span id="map-step">0 / 0</span></div>
+      <div class="map-progress" role="progressbar" aria-label="동선 진행" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="map-progress-fill"></div></div>
+      <div class="map-styles" role="group" aria-label="지도 스타일">
+        <button type="button" data-map-style="korean" aria-pressed="true">🇰🇷 한글 장소지도</button>
+        <button type="button" data-map-style="illustration" aria-pressed="false">🎨 일러스트 동선</button>
+        <button type="button" data-map-style="osm" aria-pressed="false">🌍 OSM</button>
+      </div>
+      <div id="trip-map" aria-label="장소 번호로 보는 여행 지도"></div>
+      <p id="map-status" class="map-status" role="status"></p>
+      <div class="map-controls">
+        <button type="button" id="map-prev">← 이전 장소</button>
+        <button type="button" id="map-auto" aria-pressed="false">▶ 자동투어</button>
+        <button type="button" id="map-next">다음 장소 →</button>
+      </div>
+      <div class="map-fit-row"><small id="map-style-note">OSM 배경 · 한글 장소명 표시</small><button type="button" id="map-fit">🎯 전체 동선</button></div>
+      <p class="map-caption">번호는 아래 일정 순서입니다. 점선은 방문 순서를 연결한 참고선이며 실제 도보·도로 경로가 아닙니다. 정확한 길찾기는 각 장소의 구글맵을 이용하세요.</p>
+    </aside>
+  </div>
 </section>
 
 <!-- 예약·준비 -->
@@ -152,10 +252,216 @@ footer{color:var(--muted);font-size:13px;margin-top:36px;border-top:1px solid va
 </footer>
 </div>
 
+<div id="img-lightbox" class="img-lightbox" role="dialog" aria-label="사진 크게 보기" onclick="closeImageLightbox()">
+  <img id="img-lightbox-target" src="" alt="" referrerpolicy="no-referrer"/>
+  <p id="img-lightbox-caption"></p>
+</div>
+
 <script>
 let travelData = null;
 let imageBase64Map = {};
 let selectedDate = "all";
+let tripMap = null;
+let mapLayer = null;
+let mapSpots = [];
+let mapMarkers = [];
+let activeSpot = -1;
+let mapStyle = "korean";
+let baseTiles = null;
+let doneLayer = null;
+let traveler = null;
+let autoTour = null;
+let travelAnimation = null;
+
+function stopAutoTour() {
+  clearInterval(autoTour);
+  autoTour = null;
+  document.getElementById("map-auto").textContent = "▶ 자동투어";
+  document.getElementById("map-auto").setAttribute("aria-pressed","false");
+}
+
+function setMobileView(view) {
+  document.querySelector(".trip-layout").classList.toggle("map-only",view === "map");
+  document.querySelector(".trip-layout").classList.toggle("list-only",view === "list");
+  document.querySelectorAll("[data-view]").forEach(button => button.setAttribute("aria-pressed",button.dataset.view === view));
+  if (view === "list") stopAutoTour();
+  else requestAnimationFrame(() => tripMap?.invalidateSize());
+}
+
+function setMapStyle(style) {
+  mapStyle = style;
+  document.querySelectorAll("[data-map-style]").forEach(button => button.setAttribute("aria-pressed",button.dataset.mapStyle === style));
+  document.getElementById("trip-map").classList.toggle("illustration",style === "illustration");
+  document.getElementById("map-style-note").textContent = style === "illustration"
+    ? "좌표 기반 동선도 · 실제 지형·도로 아님"
+    : style === "korean" ? "OSM 배경 · 한글 장소명 표시" : "OpenStreetMap · 현지 표기";
+  if (!tripMap) return;
+  if (style === "illustration") baseTiles.remove();
+  else if (!tripMap.hasLayer(baseTiles)) baseTiles.addTo(tripMap);
+  mapMarkers.forEach(marker => {
+    if (style === "osm") marker.closeTooltip();
+    else marker.openTooltip();
+  });
+}
+
+function drawProgress() {
+  const progress = mapSpots.length ? Math.max(0,activeSpot+1)/mapSpots.length*100 : 0;
+  document.getElementById("map-step").textContent = `${Math.max(0,activeSpot+1)} / ${mapSpots.length}`;
+  document.getElementById("map-progress-fill").style.width = progress+"%";
+  document.querySelector(".map-progress").setAttribute("aria-valuenow",Math.round(progress));
+  if (!tripMap) return;
+  doneLayer.clearLayers();
+  mapMarkers.forEach((marker,index) => {
+    marker.getElement()?.classList.toggle("active",index === activeSpot);
+    marker.setZIndexOffset(index === activeSpot ? 500 : 0);
+  });
+  for (let i=1;i<=activeSpot;i++) {
+    const prev = mapSpots[i-1], next = mapSpots[i];
+    if (prev.day === next.day && L.latLng(prev.item.lat,prev.item.lng).distanceTo(L.latLng(next.item.lat,next.item.lng)) < 60000) {
+      L.polyline([[prev.item.lat,prev.item.lng],[next.item.lat,next.item.lng]],{color:"#eb6440",weight:5}).addTo(doneLayer);
+    }
+  }
+}
+
+function moveTraveler(item) {
+  cancelAnimationFrame(travelAnimation);
+  const target = L.latLng(item.lat,item.lng);
+  if (!traveler) {
+    traveler = L.marker(target,{interactive:false,zIndexOffset:1000,icon:L.divIcon({className:"traveler-pin",html:"🧳",iconSize:[38,38],iconAnchor:[19,64]})}).addTo(tripMap);
+    return;
+  }
+  const start = traveler.getLatLng();
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches || start.distanceTo(target)>60000) {
+    traveler.setLatLng(target);
+    return;
+  }
+  const started = performance.now();
+  function frame(now) {
+    const t = Math.min((now-started)/600,1);
+    const eased = 1-Math.pow(1-t,3);
+    traveler.setLatLng([start.lat+(target.lat-start.lat)*eased,start.lng+(target.lng-start.lng)*eased]);
+    if (t<1) travelAnimation = requestAnimationFrame(frame);
+  }
+  travelAnimation = requestAnimationFrame(frame);
+}
+
+function spotIcon(title) {
+  if (/공항|출발|도착/.test(title)) return "✈️";
+  if (/호텔|조식|체크/.test(title)) return "🏨";
+  if (/점심|저녁|타파스|만찬|커피/.test(title)) return "🍽️";
+  if (/미술관|박물관/.test(title)) return "🎨";
+  if (/공원|정원|해변|강변/.test(title)) return "🌿";
+  if (/쇼핑|시장/.test(title)) return "🛍️";
+  return "🏛️";
+}
+
+function visibleDays() {
+  return travelData.itinerary.days.filter(day => selectedDate === "all" || day.dates.includes(selectedDate));
+}
+
+function visibleItems(day) {
+  return day.timeline.filter(item => selectedDate === "all" || (item.date || day.dates[0]) === selectedDate);
+}
+
+function fitMap() {
+  if (!tripMap || !mapSpots.length) return;
+  tripMap.closePopup();
+  tripMap.invalidateSize();
+  const overview = selectedDate === "all" ? mapSpots.filter(spot => spot.item.lat < 50 && spot.item.lng < 10) : mapSpots;
+  tripMap.fitBounds(L.latLngBounds((overview.length ? overview : mapSpots).map(spot => [spot.item.lat, spot.item.lng])), {padding:[55,55],maxZoom:14,animate:false});
+}
+
+function focusSpot(index, scroll = false, automatic = false) {
+  if (!mapSpots[index]) return;
+  if (!automatic) stopAutoTour();
+  activeSpot = index;
+  document.querySelectorAll(".active-spot").forEach(el => el.classList.remove("active-spot"));
+  const card = document.getElementById(mapSpots[index].item.id);
+  card?.classList.add("active-spot");
+  if (scroll && card) {
+    if (innerWidth<=960 && document.querySelector(".trip-layout").classList.contains("map-only")) setMobileView("both");
+    card.querySelector("details").open = true;
+    card.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",block:"center"});
+  }
+  if (tripMap) {
+    tripMap.setView([mapSpots[index].item.lat,mapSpots[index].item.lng],15);
+    mapMarkers[index].openPopup();
+    moveTraveler(mapSpots[index].item);
+  }
+  drawProgress();
+  document.getElementById("map-status").textContent = `${index + 1} / ${mapSpots.length} · ${mapSpots[index].item.title}${tripMap ? "" : " · 지도를 불러오지 못했습니다. 구글맵 링크를 이용하세요."}`;
+  document.getElementById("map-prev").disabled = index <= 0;
+  document.getElementById("map-next").disabled = index >= mapSpots.length - 1;
+  if (index >= mapSpots.length-1) stopAutoTour();
+}
+
+function updateMap() {
+  stopAutoTour();
+  cancelAnimationFrame(travelAnimation);
+  if (traveler) { traveler.remove(); traveler = null; }
+  mapSpots = visibleDays().flatMap(day => visibleItems(day).filter(item => Number.isFinite(item.lat) && Number.isFinite(item.lng)).map(item => ({day,item})));
+  activeSpot = -1;
+  mapMarkers = [];
+  if (!tripMap && window.L) {
+    tripMap = L.map("trip-map",{zoomControl:false});
+    L.control.zoom({position:"topright"}).addTo(tripMap);
+    L.control.scale({imperial:false}).addTo(tripMap);
+    baseTiles = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',maxZoom:19
+    }).on("tileerror", () => {
+      if (mapStyle === "illustration") return;
+      setMapStyle("illustration");
+      document.getElementById("map-status").textContent = "배경 지도를 불러오지 못해 일러스트 동선도로 전환했습니다. 실제 길찾기는 구글맵을 확인하세요.";
+    }).addTo(tripMap);
+    mapLayer = L.layerGroup().addTo(tripMap);
+    doneLayer = L.layerGroup().addTo(tripMap);
+  }
+  if (tripMap) {
+    mapLayer.clearLayers();
+    mapSpots.forEach((spot,index) => {
+      const duplicates = mapSpots.filter(other => other.item.lat === spot.item.lat && other.item.lng === spot.item.lng);
+      const angle = duplicates.indexOf(spot)/duplicates.length*Math.PI*2-Math.PI/2;
+      const offsetX = duplicates.length>1 ? Math.cos(angle)*24 : 0;
+      const offsetY = duplicates.length>1 ? Math.sin(angle)*24 : 0;
+      const popup = document.createElement("div");
+      const label = document.createElement("strong");
+      label.textContent = `${index + 1}. ${spot.item.title}`;
+      const time = document.createElement("p");
+      time.textContent = `${spot.item.date || spot.day.dates[0]} · ${spot.item.time}`;
+      const button = document.createElement("button");
+      button.textContent = "일정·사진 보기";
+      button.className = "mapbtn spot-focus";
+      button.addEventListener("click", () => focusSpot(index,true));
+      popup.append(label,time,button);
+      const tooltip = document.createElement("span");
+      tooltip.textContent = spot.item.photoLabel || spot.item.title;
+      mapMarkers.push(L.marker([spot.item.lat,spot.item.lng],{
+        title:`${index + 1}. ${spot.item.title}`,
+        icon:L.divIcon({className:"route-pin",html:`<span>${spotIcon(spot.item.title)}</span><span class="pin-number">${index+1}</span>`,iconSize:[36,36],iconAnchor:[18-offsetX,18-offsetY]})
+      }).bindTooltip(tooltip,{permanent:true,direction:"auto",offset:[20,0],className:"place-label"}).bindPopup(popup,{maxWidth:230}).on("click", () => focusSpot(index)).addTo(mapLayer));
+    });
+    visibleDays().forEach(day => {
+      const coords = mapSpots.filter(spot => spot.day === day).map(spot => [spot.item.lat,spot.item.lng]);
+      // Never connect flights or different cities as a ground route.
+      for (let i=1;i<coords.length;i++) {
+        if (L.latLng(coords[i-1]).distanceTo(L.latLng(coords[i])) < 60000) {
+          L.polyline([coords[i-1],coords[i]],{color:"#fff",weight:7,opacity:.85}).addTo(mapLayer);
+          L.polyline([coords[i-1],coords[i]],{color:"#475569",weight:3,dashArray:"7 6",opacity:.8}).addTo(mapLayer);
+        }
+      }
+    });
+    fitMap();
+    setMapStyle(mapStyle);
+  }
+  document.getElementById("map-status").textContent = tripMap
+    ? `${selectedDate === "all" ? "전체 여행 · 날짜를 선택하면 하루 동선을 확대합니다" : selectedDate} · ${mapSpots.length}개 장소`
+    : "지도를 불러오지 못했습니다. 인터넷 연결을 확인하거나 장소별 구글맵 링크를 이용하세요.";
+  document.getElementById("map-prev").disabled = true;
+  document.getElementById("map-next").disabled = !mapSpots.length;
+  document.getElementById("map-fit").disabled = !tripMap || !mapSpots.length;
+  document.getElementById("map-auto").disabled = !tripMap || mapSpots.length<2;
+  drawProgress();
+}
 
 // Register base64 images map (similar to wedding/honeymoon loadVouchers)
 function registerBase64Images(imgArray) {
@@ -176,6 +482,12 @@ function handleImageError(imgEl, originalFile) {
   const filename = originalFile.split("/").pop();
   if (imageBase64Map[filename]) {
     imgEl.src = "data:image/jpeg;base64," + imageBase64Map[filename];
+  } else {
+    imgEl.hidden = true;
+    const note = document.createElement("p");
+    note.className = "image-unavailable";
+    note.textContent = "사진을 불러오지 못했습니다. 사진 검색 또는 출처 링크에서 확인해 주세요.";
+    imgEl.after(note);
   }
 }
 
@@ -259,7 +571,7 @@ function renderFlightCard(flight) {
 }
 
 function renderItinerary(itinerary) {
-  const panel = document.getElementById("panel-itinerary");
+  const panel = document.getElementById("itinerary-days");
   if (!panel || !itinerary) return;
 
   const dates = [...new Set(itinerary.days.flatMap(day => day.dates))];
@@ -267,11 +579,13 @@ function renderItinerary(itinerary) {
     const label = date === "all" ? "전체 일정" : `${Number(date.slice(5, 7))}/${Number(date.slice(8, 10))} (${["일", "월", "화", "수", "목", "금", "토"][new Date(date + "T00:00:00Z").getUTCDay()]})`;
     return `<button type="button" data-date="${date}" aria-pressed="${selectedDate === date}">${label}</button>`;
   }).join("");
-  let html = `
+  document.getElementById("itinerary-heading").innerHTML = `
     <h2>${itinerary.title}</h2>
     <p class="sub">${itinerary.subtitle}</p>
     <div class="date-filters" role="group" aria-label="일정 날짜 선택">${filters}</div>
   `;
+  let html = "";
+  let spotNumber = 0;
 
   itinerary.days.filter(day => selectedDate === "all" || day.dates.includes(selectedDate)).forEach(day => {
     let timelineHtml = "";
@@ -281,6 +595,61 @@ function renderItinerary(itinerary) {
       !(flight && item.title.includes(flight.number))
     ).forEach(item => {
       const tagsHtml = (item.tags || []).map(t => `<span class="tag ${t.type}">${t.text}</span>`).join(" ");
+      const hasLocation = Number.isFinite(item.lat) && Number.isFinite(item.lng);
+      const number = hasLocation ? ++spotNumber : null;
+      const photoQuery = encodeURIComponent(item.photoQuery || item.title + " " + day.city);
+      const safeEsc = s => String(s || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+
+      let inlineVisualHtml = "";
+      let detailPhotoHtml = "";
+
+      if (item.isRestaurant && item.storeImage) {
+        const dishes = item.dishes || [];
+        inlineVisualHtml = `
+          <div class="spot-visual-box">
+            ${item.restaurantName ? `<div class="rest-name-banner">🍽️ ${item.restaurantName}</div>` : ""}
+            <div class="rest-photo-grid">
+              <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(item.storeImage)}', '${safeEsc(item.storeAlt || item.title + " 입구")}')">
+                <span class="photo-badge">🏪 음식점 입구</span>
+                <img src="${item.storeImage}" alt="${safeEsc(item.storeAlt || item.title + " 입구")}" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this, '${safeEsc(item.storeImage)}')"/>
+                <figcaption class="photo-meta"><strong>음식점 외관 · 입구</strong><span>${item.storeAlt || item.title}</span></figcaption>
+              </figure>
+              ${dishes.map(d => `
+                <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(d.image)}', '${safeEsc(d.name + (d.desc ? " — " + d.desc : ""))}')">
+                  <span class="photo-badge food">🍽️ 대표 음식</span>
+                  <img src="${d.image}" alt="${safeEsc(d.name)}" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this, '${safeEsc(d.image)}')"/>
+                  <figcaption class="photo-meta"><strong>${d.name}</strong><span>${d.desc || ""}</span></figcaption>
+                </figure>
+              `).join("")}
+            </div>
+          </div>
+        `;
+        detailPhotoHtml = `
+          <figure><img src="${item.storeImage}" alt="${safeEsc(item.storeAlt || item.title)}" referrerpolicy="no-referrer" loading="lazy" onclick="openImageLightbox('${safeEsc(item.storeImage)}', '${safeEsc(item.storeAlt || item.title)}')" style="cursor:zoom-in" onerror="handleImageError(this, '${safeEsc(item.storeImage)}')"/><figcaption>🏪 ${item.storeAlt || item.title}</figcaption></figure>
+        `;
+      } else if (item.image) {
+        const extras = item.extraImages || [];
+        inlineVisualHtml = `
+          <div class="spot-visual-box">
+            <div class="attr-photo-grid">
+              <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(item.image)}', '${safeEsc(item.imageAlt || item.title)}')">
+                <span class="photo-badge spot">📸 대표 사진</span>
+                <img src="${item.image}" alt="${safeEsc(item.imageAlt || item.title)}" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this, '${safeEsc(item.image)}')"/>
+                <figcaption class="photo-meta"><strong>${item.photoLabel || item.title}</strong><span>${item.imageAlt || ""}</span></figcaption>
+              </figure>
+              ${extras.map(ex => `
+                <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(ex.url)}', '${safeEsc(ex.caption || item.title)}')">
+                  <span class="photo-badge spot">📸 추가 사진</span>
+                  <img src="${ex.url}" alt="${safeEsc(ex.caption || item.title)}" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this, '${safeEsc(ex.url)}')"/>
+                  <figcaption class="photo-meta"><strong>${ex.caption || item.title}</strong></figcaption>
+                </figure>
+              `).join("")}
+            </div>
+          </div>
+        `;
+        detailPhotoHtml = `<figure><img src="${item.image}" alt="${safeEsc(item.imageAlt)}" referrerpolicy="no-referrer" loading="lazy" onclick="openImageLightbox('${safeEsc(item.image)}', '${safeEsc(item.imageAlt || item.title)}')" style="cursor:zoom-in" onerror="handleImageError(this, '${safeEsc(item.image)}')"/><figcaption>${item.imageCredit || item.imageAlt}${item.imageSource ? ` · <a href="${item.imageSource}" target="_blank" rel="noopener">사진 출처</a>` : ""}</figcaption></figure>`;
+      }
+
       const linksHtml = (item.links || []).length > 0 ? `
         <span class="place-links">
           ${item.links.map(l => `<a class="mapbtn" href="${l.url}" target="_blank" rel="noopener">${l.text}</a>`).join("")}
@@ -288,12 +657,20 @@ function renderItinerary(itinerary) {
       ` : "";
 
       timelineHtml += `
-        <li>
+        <li id="${item.id}">
           <span class="t">${item.time}</span>
           <span class="what">
             <b>${item.title}</b>${tagsHtml ? " " + tagsHtml : ""}
             ${item.desc ? `<small>${item.desc}</small>` : ""}
+            ${inlineVisualHtml}
             ${linksHtml}
+            ${hasLocation ? `<button class="mapbtn spot-focus" type="button" data-spot="${number - 1}">지도 ${number}번 보기</button>` : ""}
+            <details class="place-detail">
+              <summary>상세 안내 · 사진 크게 보기</summary>
+              ${detailPhotoHtml}
+              <p>${item.detail || "방문 전 장소 사진과 최신 현장 정보를 확인하세요. 표시 시각은 항공편을 제외하면 추천 일정이며 예약 확정 시 조정해야 합니다."}</p>
+              <a class="mapbtn" href="https://www.google.com/search?tbm=isch&amp;q=${photoQuery}" target="_blank" rel="noopener">📷 ${item.photoLabel || "장소"} 사진 더 찾아보기</a>
+            </details>
           </span>
         </li>
       `;
@@ -312,6 +689,7 @@ function renderItinerary(itinerary) {
           <span class="city">${day.city}</span>
         </div>
         ${flight ? renderFlightCard(flight) : ""}
+        ${day.route ? `<div class="route-note"><b>추천 동선</b><br>${day.route}</div>` : ""}
         <ul class="tl">
           ${timelineHtml}
         </ul>
@@ -321,6 +699,7 @@ function renderItinerary(itinerary) {
   });
 
   panel.innerHTML = html;
+  updateMap();
 }
 
 function renderBookings(bookings) {
@@ -367,14 +746,34 @@ function renderFoodAndBudget(fb) {
   const panel = document.getElementById("panel-food");
   if (!panel || !fb) return;
 
-  const restsHtml = (fb.restaurants || []).map(r => `
-    <div class="card rest">
-      <div class="area">${r.area}</div>
-      <h3>${r.name}</h3>
-      <p>${r.desc}</p>
-      <a href="${r.url}" target="_blank" rel="noopener">구글맵에서 보기 →</a>
-    </div>
-  `).join("");
+  const safeEsc = s => String(s || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  const restsHtml = (fb.restaurants || []).map(r => {
+    const restPhotos = r.storeImage ? `
+      <div class="rest-card-photos">
+        <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(r.storeImage)}', '${safeEsc(r.name + " 입구 외관")}')">
+          <span class="photo-badge">🏪 음식점 입구</span>
+          <img src="${r.storeImage}" alt="${safeEsc(r.name)} 입구 외관" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this, '${safeEsc(r.storeImage)}')"/>
+          <figcaption class="photo-meta"><strong>음식점 입구</strong></figcaption>
+        </figure>
+        ${(r.dishes || []).map(d => `
+          <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(d.image)}', '${safeEsc(r.name + " · " + d.name)}')">
+            <span class="photo-badge food">🍽️ 대표 음식</span>
+            <img src="${d.image}" alt="${safeEsc(d.name)}" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this, '${safeEsc(d.image)}')"/>
+            <figcaption class="photo-meta"><strong>${d.name}</strong></figcaption>
+          </figure>
+        `).join("")}
+      </div>
+    ` : "";
+    return `
+      <div class="card rest">
+        <div class="area">${r.area}</div>
+        <h3>${r.name}</h3>
+        ${restPhotos}
+        <p>${r.desc}</p>
+        <a href="${r.url}" target="_blank" rel="noopener">구글맵에서 보기 →</a>
+      </div>
+    `;
+  }).join("");
 
   // Confirmed Budget Table
   const conf = fb.confirmedBudget;
@@ -489,21 +888,68 @@ function initTabs() {
   }
   tabs.forEach(function(b) {
     b.addEventListener("click", function() {
+      stopAutoTour();
       tabs.forEach(function(x) { x.setAttribute("aria-selected", "false"); });
       b.setAttribute("aria-selected", "true");
       document.querySelectorAll("section.panel").forEach(function(p) { p.classList.remove("on"); });
       const targetPanel = document.getElementById("panel-" + b.getAttribute("data-tab"));
       if (targetPanel) targetPanel.classList.add("on");
+      if (b.dataset.tab === "itinerary") requestAnimationFrame(fitMap);
       window.scrollTo({top: 0, behavior: "smooth"});
     });
   });
 }
 
 document.getElementById("panel-itinerary").addEventListener("click", event => {
+  const style = event.target.closest("[data-map-style]");
+  if (style) { setMapStyle(style.dataset.mapStyle); return; }
+  const view = event.target.closest("[data-view]");
+  if (view) { setMobileView(view.dataset.view); return; }
+  const spot = event.target.closest("[data-spot]");
+  if (spot) {
+    focusSpot(Number(spot.dataset.spot));
+    if (innerWidth <= 960) {
+      setMobileView("both");
+      document.querySelector(".map-card").scrollIntoView({block:"start"});
+    }
+    return;
+  }
   const button = event.target.closest(".date-filters button");
   if (!button) return;
   selectedDate = button.dataset.date;
   renderItinerary(travelData.itinerary);
+});
+document.getElementById("map-prev").addEventListener("click", () => focusSpot(activeSpot-1));
+document.getElementById("map-next").addEventListener("click", () => focusSpot(activeSpot+1));
+document.getElementById("map-fit").addEventListener("click",() => { stopAutoTour(); fitMap(); });
+document.getElementById("map-auto").addEventListener("click",() => {
+  if (autoTour) { stopAutoTour(); return; }
+  focusSpot(activeSpot>=mapSpots.length-1 ? 0 : activeSpot+1,false,true);
+  if (activeSpot>=mapSpots.length-1) return;
+  document.getElementById("map-auto").textContent = "⏸ 일시정지";
+  document.getElementById("map-auto").setAttribute("aria-pressed","true");
+  autoTour = setInterval(() => focusSpot(activeSpot+1,false,true),2600);
+});
+document.addEventListener("visibilitychange",() => { if (document.hidden) stopAutoTour(); });
+
+function openImageLightbox(src, caption) {
+  if (!src) return;
+  const box = document.getElementById("img-lightbox");
+  const img = document.getElementById("img-lightbox-target");
+  const cap = document.getElementById("img-lightbox-caption");
+  img.src = src;
+  img.alt = caption || "";
+  cap.textContent = caption || "";
+  box.classList.add("open");
+}
+
+function closeImageLightbox() {
+  const box = document.getElementById("img-lightbox");
+  if (box) box.classList.remove("open");
+}
+
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") closeImageLightbox();
 });
 
 // Master Initialization on window load (wedding/honeymoon pattern)
