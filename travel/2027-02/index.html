@@ -347,8 +347,11 @@ function moveTraveler(item) {
 
 function spotIcon(title) {
   if (/공항|출발|도착/.test(title)) return "✈️";
-  if (/호텔|조식|체크/.test(title)) return "🏨";
-  if (/점심|저녁|타파스|만찬|커피/.test(title)) return "🍽️";
+  if (/호텔|체크인|체크아웃|복귀|휴식/.test(title)) return "🏨";
+  if (/빵집|베이커리/.test(title)) return "🥐";
+  if (/모닝 커피|Syra|Right Side/.test(title)) return "☕";
+  if (/올리브 쇼핑|La Chinata/.test(title)) return "🫒";
+  if (/점심|저녁|타파스|만찬|깔솟|커피/.test(title)) return "🍽️";
   if (/미술관|박물관/.test(title)) return "🎨";
   if (/공원|정원|해변|강변/.test(title)) return "🌿";
   if (/쇼핑|시장/.test(title)) return "🛍️";
@@ -840,10 +843,32 @@ function renderShopping(shopping) {
   const panel = document.getElementById("panel-shopping");
   if (!panel || !shopping) return;
 
+  const safeEsc = s => String(s || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   const parisItems = (shopping.paris.items || []).map(item => {
     const linkHtml = item.link ? ` <a class="mapbtn" href="${item.link.url}" target="_blank" rel="noopener">${item.link.text}</a>` : "";
     return `<li>${item.text}${linkHtml}</li>`;
   }).join("");
+
+  const bcnSpots = (shopping.barcelona.spots || []).map(sp => `
+    <div class="card rest">
+      <div class="area">${sp.area}</div>
+      <h3>${sp.name}</h3>
+      <div class="rest-card-photos" style="grid-template-columns:1fr 1fr">
+        <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(sp.storeImage)}', '${safeEsc(sp.name + " 매장 입구")}')">
+          <span class="photo-badge">🏪 매장 입구</span>
+          <img src="${sp.storeImage}" alt="${safeEsc(sp.name)} 매장 입구" referrerpolicy="no-referrer" loading="lazy"/>
+          <figcaption class="photo-meta"><strong>매장 외관 · 입구</strong></figcaption>
+        </figure>
+        <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(sp.itemImage)}', '${safeEsc(sp.itemName)}')">
+          <span class="photo-badge food">🛍️ 추천 상품</span>
+          <img src="${sp.itemImage}" alt="${safeEsc(sp.itemName)}" referrerpolicy="no-referrer" loading="lazy"/>
+          <figcaption class="photo-meta"><strong>${sp.itemName}</strong></figcaption>
+        </figure>
+      </div>
+      <p>${sp.desc}</p>
+      <a href="${sp.url}" target="_blank" rel="noopener">구글맵에서 보기 →</a>
+    </div>
+  `).join("");
 
   panel.innerHTML = `
     <h2>${shopping.paris.title}</h2>
@@ -853,9 +878,12 @@ function renderShopping(shopping) {
       <ul class="check">${parisItems}</ul>
       <div class="note">${shopping.paris.note}</div>
     </div>
+    <h2>${shopping.barcelona.title}</h2>
+    <p class="sub">${shopping.barcelona.desc}</p>
+    ${bcnSpots ? `<div class="grid">${bcnSpots}</div>` : ""}
     <div class="card">
-      <h3>${shopping.barcelona.title}</h3>
-      <p>${shopping.barcelona.desc}</p>
+      <h3>그라시아 거리 & 고딕 지구 부티크</h3>
+      <p>그라시아 거리(Passeig de Gràcia)에 주요 명품·SPA 브랜드가 몰려 있고, 고딕 지구·엘 보른엔 현지 디자이너 숍이 많습니다.</p>
       <a href="${shopping.barcelona.link.url}" target="_blank" rel="noopener">${shopping.barcelona.link.text}</a>
     </div>
   `;

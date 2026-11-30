@@ -184,7 +184,7 @@
             "lng": 126.4505,
             "photoQuery": "Incheon International Airport Terminal 2",
             "photoLabel": "인천공항 T2",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMDZfMjU5%2FMDAxNzkxMjYyMzM3MDQz.-lMDyURQIYibLn1nyuPnuJs7OQPbDBsdBHBDgLgGktQg.ydJEmW-wLGk9Bv7Q8hl9J5WAC5o_8vAUgDymhKv8KP4g.PNG%2Fnews_00_x.png&type=sc960_832",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAyMThfMjYx%2FMDAxNzM5ODYxNTgxMzYx.x_o0eR2MmxkkmoPj78JQ5WROnhTkrhKhCh7gjHYoYREg.nkRBX4Qt7LFm7jAHA2PjzBslO4hKPlLslXSKdPnL9EIg.JPEG%2FA_wide-angle_view_of_Incheon_International_Airport-1739861093726.jpg&type=sc960_832",
             "imageAlt": "인천국제공항 제2터미널 출국장 전경",
             "detail": "인천공항 T2 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
@@ -216,7 +216,7 @@
             "lng": 2.5479,
             "photoQuery": "Charles de Gaulle Airport Paris",
             "photoLabel": "샤를드골 공항",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MjhfMjIg%2FMDAxNzc5OTMwNzQ2MDEx.y-7ibRG4rQJNMcNPFKJHLEkQ6NHIzdzlLhD05CzwVLcg.0AmjxrqusVGCXxsESK_-zDCDxOAoA5XUve5YT9xH7pog.PNG%2F15.png&type=sc960_832",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA4MjNfMjUw%2FMDAxNTY2NTQyNDY5Mjgw.DVo6toM-tmKmdPqAEHkz-dGJ8-mvkUznp-sKbvQY9acg.2HrCNzr82Eer_Utbicdnld2_SqV-HO7YN5w5DV17cJYg.JPEG.1127qaz%2F20190729_071712.jpg&type=sc960_832",
             "imageAlt": "파리 샤를드골 국제공항 제2터미널",
             "detail": "샤를드골 공항 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
@@ -266,7 +266,7 @@
             "photoLabel": "호텔 인근 비스트로",
             "isRestaurant": true,
             "restaurantName": "Le Café du Commerce (호텔 도보권 100년 전통 비스트로 후보)",
-            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjNfMjA0%2FMDAxNzk1NDIzMTY4ODA1.ad_QQxwmocBWJUpK7EByBLe2EZCTwxa5qBTIM_rEnrcg.3f4QdqS6DTkaroiiBV4iR3dipJjcz0Qqhl2gt52x0pog.JPEG%2FR0004082.JPG&type=sc960_832",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20160310_176%2Feverafter21_14575938794683xmMc_JPEG%2FIMG_0873.JPG&type=sc960_832",
             "storeAlt": "Le Café du Commerce 비스트로 입구 외관",
             "dishes": [
               {
@@ -410,7 +410,7 @@
             "lng": 2.3376,
             "photoQuery": "Louvre Denon Wing Mona Lisa",
             "photoLabel": "루브르 드농관",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MjNfMzkg%2FMDAxNzc5NDc1ODEyODA1.kv06uQ0QAZMkAgmm7ZJ4v6mMgFKRh9wHQzos73OJ81cg.Kbo59ldotX4CcNXfzgUXrMAWhGFDn2oZk9eC88MLx5cg.JPEG%2F20260521%25A3%25DF115700.jpg&type=sc960_832",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzEyMTlfODgg%2FMDAxNTEzNjQ3ODQ2NDAx.tLpGa5lUSS5m7dA-6wXCDL-YwbYn4Ayyi11_-n8o0EUg.7GyiU4zEl2dKH5CBi4_UQwcb6FhbXX3d1STgQ65F7A4g.JPEG.cakemart%2FDSC_02220.jpg&type=sc960_832",
             "imageAlt": "루브르 박물관 드농관 사모트라케의 니케와 대표 걸작",
             "detail": "드농관 핵심 작품 관람 구간입니다. 모나리자 관람실은 입장 직후 가장 먼저 방문하는 것이 대기 시간을 줄여줍니다."
           },
@@ -466,7 +466,7 @@
               {
                 "name": "파리지앵 클럽 샌드위치 & 브런치",
                 "desc": "박물관 관람 중간 든든하게 즐기는 프렌치 샌드위치 플레이트",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20150210_187%2Fs_rosa_1423531581466gd2AH_JPEG%2F1%25C6%25C4%25B8%25AE%25BA%25EA%25B7%25B1%25C4%25A11.JPG&type=sc960_832"
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20150410_187%2Fjklovecos_14286776217579ht9G_JPEG%2F%25B0%25AD%25B3%25B2%25BF%25AA_%25BA%25EA%25B7%25B1%25C4%25A1_%25C4%25AB%25C6%25E4_%25B9%25AB%25B6%25F3%25B3%25EB_%25C1%25B6%25BE%25E0%25B5%25B9_%25BB%25EF%25B0%25E3%25BB%25EC_%25C7%25C3%25B7%25B9%25C0%25CC%25C6%25AE_%25C5%25AC%25B7%25B4_%25BB%25F7%25B5%25E5%25C0%25A7%25C4%25A1_%25C3%25BB%25C6%25F7%25B5%25B5%25C1%25D6%25BD%25BA_%25B0%25AD%25B3%25B2%25BF%25AA_%25BC%25D2%25B0%25B3%25C6%25C3_%252813%2529.jpg&type=sc960_832"
               },
               {
                 "name": "프렌치 밀푀유 & 에스프레소",
@@ -566,7 +566,7 @@
             "photoLabel": "몽마르트 식당",
             "isRestaurant": true,
             "restaurantName": "Bouillon Pigalle (몽마르트 입구 파리지앵 인기 브라세리 후보)",
-            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMDdfOTcg%2FMDAxNzkxMzI1NjQ0NzAw.mDY_SvL0AuD6BMbDLCs4xnmjyvMQYokvuLqzWVmSNoQg.7wCM9MudAjUEXJ--SDL0KTZzr_kblWgIKOJAuEpe6kEg.JPEG%2FIMG%25A3%25DF0537.jpg&type=sc960_832",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA4MDdfMjI0%2FMDAxNzIzMDA5NDU3Mjc3.iURsZ9_rPZ1QD_XniZNDYDQMJfErXkldeRbjpGTvqKIg.FF0AcMEqUkF_0vGQ3FZlhfc2qRKUokQBpTh9xXd_6skg.JPEG%2FIMG_7934.JPG&type=sc960_832",
             "storeAlt": "몽마르트 인근 Bouillon Pigalle 식당 입구 외관",
             "dishes": [
               {
@@ -577,7 +577,7 @@
               {
                 "name": "에스카르고 & 프렌치 스테이크",
                 "desc": "마늘 버터 달팽이 전채와 정통 프렌치 비스트로 스테이크",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMDdfMjMg%2FMDAxNzkxMzI1NjQwNzQw.TsFCK-oNuUN2lhqQ4neCSKlQnhaNNOwCFZnkUGyIH5Ug.ESZ_yhTX4quPP_I9cLktz7-b-xAVF4vMGbJlzTml9N0g.JPEG%2FIMG%25A3%25DF0546.jpg&type=sc960_832"
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA4MTNfMzgg%2FMDAxNTk3MzE2MjY0OTY2.L-nZQnk7WF4sjrNqCyT1T5J2pa8OwZSYCd2Pg3_JFs0g.spwgVTPWSgcfjrYypbgfxYS6A_-wKG-hYtoeZ9fNodYg.JPEG.obonparis%2FDSC02204.jpg&type=sc960_832"
               }
             ],
             "detail": "지도는 몽마르트 아베스·피갈역 주변 참고 위치입니다. Bouillon Pigalle은 온라인 예약이 가능해 대기 줄을 줄이기 좋습니다."
@@ -660,7 +660,7 @@
             "lng": 2.3499,
             "photoQuery": "Notre Dame Cathedral Paris",
             "photoLabel": "노트르담 대성당",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMzBfMjgg%2FMDAxNzkzMzMyNTc2NTIy.yoEkKQFsWAdxV5YMSs8p3d_I330ZqNxOnK8w5Esa-Q4g.tMg427JfTQL-bp9nPvGDvv0ap1680TVlA3vTdVEMiIAg.JPEG%2FIMG%25A3%25DF7439.jpg&type=sc960_832",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20140627_207%2Fjjhs0323_1403867212849uTPns_JPEG%2F1397991735332_20140408_141236.jpg&type=sc960_832",
             "imageAlt": "복원 재개장한 파리 노트르담 대성당 정면 파사드",
             "detail": "노트르담 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
@@ -844,18 +844,18 @@
             "photoLabel": "호텔 인근 크레페리",
             "isRestaurant": true,
             "restaurantName": "Breizh Café (브르타뉴 메밀 갈레트 & 크레페 전문점 후보)",
-            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzA1MTFfODUg%2FMDAxNDk0NDkxMTE3MjA2.PoSIY8oUtx7lHhyULTPOV20c_ChoHGi6yXn8mE_YdJ8g.su4-GJ0z8rJt_iax6O8UTqCzKqhaxRzsra8nymJXhcQg.JPEG.77wjddmstkd%2F10-%25B8%25DE%25B4%25BA%25C6%25C74.JPG&type=sc960_832",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEwMTVfMjY2%2FMDAxNzI4OTg2NjAxODI1.THzfLCx_IYIA1AKJFfJ8eScS1pfSzaHBjSlU2z8mtJkg.VE3TBEXBnS35lxGzOQlQwiLeTCCrhqYKw7Joh9IQ4H4g.JPEG%2FIMG_4222.JPG&type=sc960_832",
             "storeAlt": "Breizh Café 매장 입구 및 메뉴 보드",
             "dishes": [
               {
                 "name": "메밀 갈레트 콤플레트 (Galette Complète)",
                 "desc": "유기농 메밀 반죽에 달걀·햄·치즈를 넣어 구운 담백한 식사 갈레트",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA5MDhfNzMg%2FMDAxNzU3MzAwNDQxMDE0.WS8AHJeGZHHd-y1FzEttg9aGqEZvdI5naX_R9WQfbxsg.4J1mVvNzgnIR4mFCFXGZmDiPcImq5NxVVb7ubwbAZtIg.JPEG%2F20231017_124139.jpg&type=sc960_832"
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MDZfMjI0%2FMDAxNzg4NjYwMDU3NzQ3.aZTWNhrOAzTeekm-dHmFrL12p0C04PKUkpKRhSi3LuAg.m_R4TQuLYl56ZwFodIMQG8PWVZ9duJdpvRtExszJwfEg.PNG%2F4b1c5c9f-2441-4ae4-a7f1-0adf4c39f8d9.png&type=sc960_832"
               },
               {
                 "name": "버터 설탕 크레페 & 사과주 시드르",
                 "desc": "이즈니 발효버터 크레페와 브르타뉴 전통 스파클링 사과주",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAxMTVfMjY2%2FMDAxNzA1MzE0NTAzNDI2.UD4HdHvCOQxq8a0ai9vN2vItBTpID79zW8lHL5Hr3Y0g.DOqdC1PvBun8v12bkOHJ-8v7o7qQEUe2DHYc1Odc5GQg.JPEG.green_aunt%2F20231116_163516.jpg&type=sc960_832"
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20151228_291%2Fchez_sophie_1451270256588MFV4L_JPEG%2FIMG_9224.jpg&type=sc960_832"
               }
             ],
             "detail": "식당 탭 후보인 Breizh Café(파리 시내 지점 다수) 또는 호텔 주변 비스트로 저녁 식사 참고 사진입니다."
@@ -889,7 +889,7 @@
             "lng": 2.295,
             "photoQuery": "Versailles Louis XIV Statue Plaza",
             "photoLabel": "베르사유 출발",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNjEyMjFfMjY2%2FMDAxNDgyMjY3MTI3NjQx.fUyjPFfxqrD6APJTGmUtEUgS2lrbFpDoSaoeVtBe_KYg.rUwcdVd9sfG-YpmQrxWeq9kXKhMtWBiz3Ah47JOuQrYg.JPEG.icarusjm%2FDSC03696.JPG&type=sc960_832",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMDVfNjEg%2FMDAxNzkxMTQ2ODY2ODMx.ACJ_sZt5aY_OK9GDXJPTCPPzzLYdA-stN0ljT5lmPWgg.v-t3byz5EYbfKaugkM6WT9LvyNpu8_DObEjYBan710sg.PNG%2FDesigner_%252841%2529.png&type=sc960_832",
             "imageAlt": "베르사유 궁전 앞 광장과 루이 14세 기마상",
             "detail": "파리 시내에서 베르사유 궁전 입구 광장까지 이동하는 구간입니다."
           },
@@ -1007,7 +1007,7 @@
             "lng": 2.1156,
             "photoQuery": "Gardens of Versailles",
             "photoLabel": "베르사유 정원",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAyMDhfMTE2%2FMDAxNzM5MDA2MjM2ODY0.5uc-fcUyrx5w-B57UkoAgTBXcfd0XDiwi861ocYnOtsg.kvrS1shx0uCdkU-maGEHG1eXsqXOxdohS1ZshdRUlMAg.PNG%2F%25A4%25D0%25A4%25D0.png&type=sc960_832",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20140915_295%2Fb4728_1410756478930eOin4_JPEG%2FSAM_3840.jpg&type=sc960_832",
             "imageAlt": "베르사유 궁전 정원과 대운하 전경",
             "detail": "베르사유 정원 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
@@ -1039,12 +1039,12 @@
               {
                 "name": "그릴 연어 스테이크 & 가든 런치",
                 "desc": "대운하 풍경을 바라보며 여유롭게 즐기는 따뜻한 메인 플레이트",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA0MDRfMjEg%2FMDAxNTU0Mzg1NTE1ODI3._l4ME-ydzfYfRpMBrqttPHJ_9hnXvFhd2P2jxHGuS64g.Gh9-2bWVwqz4qzWhT4v3MJWXQG2dX0kiYhiDdx1r8PQg.JPEG.654321su%2FIMG_6851.JPG&type=sc960_832"
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20150103_23%2Fmd675222_1420265048673zYIxI_JPEG%2FIMG_8681.JPG&type=sc960_832"
               },
               {
                 "name": "프렌치 키슈 로렌 & 샐러드",
                 "desc": "부드러운 달걀·치즈 타르트 키슈와 신선한 제철 채소 샐러드",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA2MTJfMTQ2%2FMDAxNTkxODkxOTcxNzY0.DIcU-qQtDqN3nHCWIjE9nenKLjfvPsWo2nN4hHg7znwg.IwDWDN3njOnppDk9s9gbctR481FjVfe2i7xqhe77Bewg.JPEG.gkatndus99%2F1591891972140.jpg&type=sc960_832"
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA2MThfMTc5%2FMDAxNjg3MDk1NDAzMzQ0.UK2i8y90THg4866nbW675nFGjUtoaqrrngBei1mEGqog.lbjR9SjrfZX_6SaL0-ZkPFtDzEAINWeccEdyZ158oCog.JPEG.sumin_ju%2F1687095402680.jpg&type=sc960_832"
               }
             ],
             "detail": "베르사유 정원 대운하 입구에 위치한 레스토랑 La Flottille 외관 및 점심 메뉴 참고 사진입니다."
@@ -1125,7 +1125,7 @@
               {
                 "name": "화이트와인 홍합찜 (Moules Marinières)",
                 "desc": "화이트와인과 허브 육수로 쪄내 국물까지 시원한 홍합 스튜와 감자튀김",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20150614_98%2Fqkrtjdgn000_1434257669654z3PhR_JPEG%2F%25BA%25A7%25B1%25E2%25BF%25A1_048.JPG&type=sc960_832"
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDExMTRfNjYg%2FMDAxNjA1MzA5ODc0NTEw.2J3FVp2OfnKeV57EWNP5N7fZpN7u-K93EMiZBgyGz2wg.g2ZICEJvu7GECmskg4-0NT4pHVeCk9kNDWBOKbAlycog.JPEG.eldjwhs%2F1605309838468.jpg&type=sc960_832"
               },
               {
                 "name": "오리가슴살 스테이크 (Magret de Canard)",
@@ -1186,7 +1186,7 @@
             "lng": 2.359,
             "photoQuery": "Paris Orly Airport Terminal 1",
             "photoLabel": "오를리 공항",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20150405_129%2Fparisflower1_1428169377254y9oqj_JPEG%2FUntitled-6.jpg&type=sc960_832",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA2MTJfNjIg%2FMDAxNzgxMjU0Mjk3ODkx.-Q5O2UwcywYz1f3UPY50iYao5CQ-f-bDr91cLnaGZqgg.Ots6rdDwtaNzwLH-7ayAOch2JLfYOmiJOcS__njM1VEg.JPEG%2FEasyJet-and-TaxiBot-at-AMS-1.jpg&type=sc960_832",
             "imageAlt": "파리 오를리(ORY) 공항 제1터미널 출발장",
             "detail": "오를리 공항 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
@@ -1289,8 +1289,8 @@
           },
           {
             "time": "17:00",
-            "title": "비스베 다리 → 산 자우메 광장",
-            "desc": "대성당 옆 골목에서 비스베 다리를 보고 산 자우메 광장 방향으로 이어가세요. 사진을 찍으며 짧게 걷고, 골목에서 가방은 앞으로 메세요.",
+            "title": "비스베 다리 → 산 자우메 광장 · Right Side Coffee",
+            "desc": "대성당 옆 골목에서 비스베 다리를 보고 산 자우메 광장으로 이어갑니다. 커피가 당기면 광장 바로 옆 골목(도보 1분) 스페셜티 로스터리 Right Side Coffee Bar를 들러보세요(오후 마감 시각 확인).",
             "tags": [
               {
                 "type": "incl",
@@ -1301,64 +1301,68 @@
               {
                 "url": "https://www.google.com/maps/search/?api=1&query=Pont%20del%20Bisbe%20Barcelona",
                 "text": "📍 비스베 다리 구글맵"
+              },
+              {
+                "url": "https://maps.app.goo.gl/kukfBrDb5V8udsXW8",
+                "text": "☕ Right Side Coffee Bar"
               }
             ],
             "id": "day-5-stop-8",
             "lat": 41.3831,
             "lng": 2.1762,
             "photoQuery": "Pont del Bisbe Barcelona",
-            "photoLabel": "비스베 다리",
+            "photoLabel": "비스베 다리 · 고딕 커피",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA0MDZfMTk2%2FMDAxNzEyMzc1NjM4NDU5.I1a3EITGuMAhPZhmui6HXdg6vxXFzabrNRQlvaJqHhcg.A2os22xc5veeMwLX_HKwBJN-hgw6vDbWvce2Ib5fBNAg.JPEG%2FBisbebridge4.jpg&type=sc960_832",
             "imageAlt": "고딕 지구 골목 위를 가로지르는 비스베 다리(Pont del Bisbe)",
-            "detail": "비스베 다리 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "산 자우메 광장 바로 옆 골목에 Right Side Coffee Bar(Carrer de l'Arc de Sant Ramon del Call, 11)가 위치해 동선 이탈 없이 들르기 좋습니다."
           },
           {
-            "time": "18:00",
-            "title": "산 자우메 광장 주변 타파스",
-            "desc": "고딕 지구 역사 깊은 레스토랑(Els Quatre Gats 등)이나 광장 주변 타파스 바에서 저녁을 먹은 뒤 호텔로 돌아갑니다. 이동일이므로 고딕 지구 안에서 마무리하세요.",
+            "time": "18:15",
+            "title": "저녁 — 2월 제철 깔솟(대파구이) & 카탈루냐 화덕요리 (El Glop / Mussol Casp)",
+            "desc": "2월 바르셀로나에서만 맛볼 수 있는 겨울 제철 특미 '깔솟(Calçots·참숯 통대파구이+로메스코 소스)' 필수 코스! 숙소(Hotel Denit)에서 도보 3분 거리에 El Glop(카탈루냐광장점)과 현지인 화덕구이 맛집 Mussol Casp(★4.1·리뷰 1,940+)가 나란히 있어 첫날 저녁 동선으로 최적입니다.",
             "tags": [
               {
                 "type": "incl",
-                "text": "추천 일정"
+                "text": "2월 제철 필수 · 깔솟"
               }
             ],
             "links": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Els+Quatre+Gats+Barcelona",
-                "text": "📍 Els Quatre Gats 구글맵"
+                "url": "https://maps.app.goo.gl/usSqN1f8GxqXgufh9",
+                "text": "📍 El Glop (Plaça Catalunya)"
               },
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Placa%20Sant%20Jaume%20Barcelona",
-                "text": "📍 산 자우메 광장 구글맵"
+                "url": "https://www.google.com/maps/search/?api=1&query=Mussol+Casp+Barcelona",
+                "text": "📍 바로 옆 Mussol Casp (화덕 깔솟)"
               }
             ],
             "id": "day-5-stop-9",
-            "lat": 41.3857,
-            "lng": 2.1734,
-            "photoQuery": "Els Quatre Gats Barcelona",
-            "photoLabel": "고딕 지구 타파스",
+            "lat": 41.3895,
+            "lng": 2.1725,
+            "photoQuery": "El Glop Calcots Barcelona",
+            "photoLabel": "깔솟(대파구이) · El Glop",
             "isRestaurant": true,
-            "restaurantName": "Els Quatre Gats (고딕 지구 피카소 단골 레스토랑 · 타파스 후보)",
-            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMjdfMTIz%2FMDAxNzkzMDQ2MDUxMDY4.g7fZq7IMoq-zlAk84zrU5jS3irzl0obp-IpAbLgQXXQg.UgKA7vtx6ik5KymWRlNsYoOEw0r2GkODjIlJa0qCHz8g.JPEG%2FIMG%25A3%25DF3312.JPG&type=sc960_832",
-            "storeAlt": "고딕 지구 Els Quatre Gats(4Gats) 아르누보 양식 입구 외관",
+            "restaurantName": "El Glop (Plaça Catalunya점) & 바로 옆 Mussol Casp · 2월 제철 깔솟 전문",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEyMTJfMTc1%2FMDAxNzAyMzgzNjkyOTQ3.LaOoGbO2q70VjQfHTus-8MTiCj9eH1v9BjT_MBaFaS0g.3nhB3_S9_P-si0oh-SukRSdugWADmOkSmLGQ3Vd2aKQg.JPEG.pulitzerhotels%2F1212_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25BF%25A9%25C7%25E0_%25BC%25F7%25BC%25D2_%25C3%25DF%25C3%25B5___%25C5%25D7%25B6%25F3%25BD%25BA_%25C0%25D6%25B4%25C2_%25B0%25B4%25BD%25C7.jpg&type=sc960_832",
+            "storeAlt": "카탈루냐 광장·숙소 도보 3분 거리의 Braseria El Glop 입구 외관",
             "dishes": [
               {
-                "name": "이베리코 하몽 & 판 콘 토마테",
-                "desc": "바삭하게 구운 빵에 생토마토와 올리브오일을 문질러 하몽과 즐기는 대표 타파스",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEwMjRfOTUg%2FMDAxNzYxMjkxNjAzMTEw.zZCAwLFEFcShjZloC0sO-nZpY4Sqeb2Vp0D-WGQ1OAEg.FvLDMx77tN5iIi1xN9i_7XJ1a1EENxq48O31vNLw8lMg.JPEG%2FL1008464.jpg&type=sc960_832"
+                "name": "참숯 깔솟(Calçots · 대파구이) & 로메스코 소스",
+                "desc": "11~3월 제철 별미! 탄 겉껍질을 벗겨 달큰한 대파 속살을 견과류 로메스코 소스에 찍어 먹는 특미(앞치마·장갑 제공)",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzAzMDlfMjE3%2FMDAxNjc4MzYyMzcxMTQx.lqoD9wIVRmLSr8IccHnLXcsxCktWusWsdK4ESEJcmegg.je08fyvX_miF_iwgPqkVp3xoUmX_LKqeqRzjX6Dv4lgg.JPEG.ickyj0628%2FIMG_1190.jpg&type=sc960_832"
               },
               {
-                "name": "하몽 크로케타스 (Croquetas de Jamón)",
-                "desc": "고소한 크림 소스와 하몽을 넣어 바삭하게 튀겨낸 스페인식 크로켓",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MzFfMzUg%2FMDAxNzg4MTc4NjY2NzU4.3ezh3E6zbxsO9Jg7MLNlyw7t08vnGitmuAZU1GOPN9kg.IawB0XrNtQHJdK8PvDhSyPDWx5Zx1dJ3I_vcZ7PxFe8g.JPEG%2FIMG%25A3%25DF3743.JPG&type=sc960_832"
+                "name": "파타타스 브라바스 · 고추구이 · 꿀대구 · 맛조개",
+                "desc": "문어·감자 브라바스, 짭조름한 파드론 고추구이, 맛조개와 꿀대구까지 한 번에 맛보기 좋습니다",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjZfMjQz%2FMDAxNzkwMzkyMTI0OTI0.OH982fSXhnbgklasKo_tAqqv0q8VoPeWle78ruF-FoQg.VatJlJ5o-IPMGRZUOV42cQFtv0T9xjsbTCh-ezI5C08g.JPEG%2FGNOkKIjgo9ykZkavpttkuOomNynzUImlpKDLmgCwdd28t5N-sufq3nwAEuv6QcffXMpcToO2g2wF.jpg&type=sc960_832"
               }
             ],
-            "detail": "호텔에서 도보 3분 거리의 고딕 지구 대표 명소 식당 Els Quatre Gats 입구와 카탈루냐 타파스 참고 사진입니다."
+            "detail": "Txapela(핀초스 체인·평점 3.3)보다 정통 참숯 화덕구이 전문점인 El Glop(Casp 21)과 바로 옆집 Mussol Casp(Casp 19, ★4.1)에서 훨씬 제대로 된 기와장 숯불 깔솟타다(Calçotada)를 맛볼 수 있으며, 식사 후 숙소(Hotel Denit)까지 도보 3분이면 도착합니다."
           },
           {
-            "time": "19:30",
+            "time": "19:45",
             "title": "호텔 복귀 · 휴식",
-            "desc": "다음날 예약 입장 시간을 확인하고 쉬세요.",
+            "desc": "식당에서 도보 3분 거리인 호텔로 복귀해 다음날 가우디 투어 입장 시간을 확인하고 쉬세요.",
             "tags": [
               {
                 "type": "incl",
@@ -1381,8 +1385,8 @@
             "detail": "Hotel Denit 복귀 및 휴식 참고 사진입니다."
           }
         ],
-        "tip": "💡 이동일 팁: 11:45 부엘링 항공편이 확정되어 이날 오전 개선문·샹젤리제 쇼핑은 불가능합니다. 파리 쇼핑은 앞선 날로 조정하고 Tax Refund 서류는 최종 출국지인 바르셀로나에서 처리하세요.",
-        "route": "BCN 공항 → Hotel Denit → 대성당 → 비스베 다리 → 산 자우메 광장 → 호텔. 체크인 뒤 가까운 구시가지에만 머무는 가벼운 코스."
+        "tip": "💡 이동일 & 깔솟 팁: 2월은 바르셀로나 겨울 대파구이 '깔솟(Calçots)' 제철입니다! 숙소 도보 3분 거리의 El Glop / Mussol Casp에서 비닐장갑·앞치마 키트를 받아 로메스코 소스에 찍어 드셔보세요.",
+        "route": "BCN 공항 → Hotel Denit → 대성당 → 비스베 다리·Right Side Coffee → El Glop/Mussol Casp(깔솟 저녁) → 호텔."
       },
       {
         "dayNum": "DAY 6",
@@ -1415,7 +1419,7 @@
             "lng": 2.1732,
             "photoQuery": "Hotel Denit Barcelona Breakfast",
             "photoLabel": "Hotel Denit 조식",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTExMjBfMjYx%2FMDAxNTc0MjUyMzc4OTIz.A0GflOj-p3XTWOdSngaXmgrRhUhLC_Yq1bwJnJXcdnwg.uO2lC8R5Se8rZaCEsLX3iiUxOYVzKEmNwsn3X2_O1SEg.JPEG.barcelonaproject%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C1%25B6%25BD%25C4_%25C8%25A3%25C5%25DA_%25C3%25DF%25C3%25B5_%25B0%25A1%25BC%25BA%25BA%25F1_%25BC%25F7%25BC%25D2_hotel_denit_%25B5%25A5%25B4%25CF%25C6%25AE_%25BF%25A9%25C7%25E0_%25BD%25BA%25C6%25E4%25C0%25CE_%25BF%25B9%25BE%25E0_%25C7%25D2%25C0%25CE_%25C4%25DA%25B5%25E5_%25C7%25C1%25B7%25CE%25B8%25F0%25BC%25C7_%25B1%25EE%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5.jpg&type=sc960_832",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA5MTRfMTAz%2FMDAxNjk0Njc3MTQ3NTY1.luq50B8clohFF7w06kRHKWwrqa2uIlq8TcplQZ-H3lMg.rzO1DQ7_8jdAgFOGNlwhT_R2_H8WRUyTthKxTyo_CW4g.JPEG.cysbiue%2F20230914_143520.jpg&type=sc960_832",
             "imageAlt": "Hotel Denit 조식 라운지",
             "detail": "호텔 조식 후 사그라다 파밀리아 오전 입장 시간에 맞춰 출발합니다."
           },
@@ -1478,50 +1482,46 @@
             "detail": "산 파우 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
           {
-            "time": "12:00",
-            "title": "산 파우 주변 점심 · 구엘 이동",
-            "desc": "가우디 거리·사그라다 인근 해산물 식당(La Paradeta 등)에서 점심 뒤 택시로 구엘 공원 예약 입구에 맞춰 이동하는 것을 추천합니다.",
+            "time": "12:15",
+            "title": "에이샴플레 점심 — Mercader (★4.7 카탈루냐 현지 맛집)",
+            "desc": "관광객 위주 식당 대신 구글 평점 ★4.7로 호평받는 에이샴플레 정원 골목 레스토랑 Mercader(El Mercader de l'Eixample)에서 판 콘 토마테와 수제 크로켓으로 여유로운 점심을 즐긴 뒤 택시로 구엘 공원으로 이동합니다.",
             "tags": [
               {
                 "type": "incl",
-                "text": "추천 일정"
+                "text": "평점 ★4.7 맛집 반영"
               }
             ],
             "links": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=La+Paradeta+Sagrada+Familia+Barcelona",
-                "text": "📍 라 파라데타 구글맵"
-              },
-              {
-                "url": "https://www.google.com/maps/search/?api=1&query=Recinte%20Modernista%20Sant%20Pau%20Barcelona",
-                "text": "📍 산 파우 구글맵"
+                "url": "https://maps.app.goo.gl/Y5bZqhfgxqZpLvDM8",
+                "text": "📍 Mercader (Eixample) 구글맵"
               }
             ],
             "id": "day-6-stop-4",
-            "lat": 41.4055,
-            "lng": 2.1765,
-            "photoQuery": "La Paradeta Sagrada Familia Barcelona",
-            "photoLabel": "가우디 거리 해산물 점심",
+            "lat": 41.3929,
+            "lng": 2.1603,
+            "photoQuery": "El Mercader de l'Eixample Barcelona",
+            "photoLabel": "Mercader Eixample",
             "isRestaurant": true,
-            "restaurantName": "La Paradeta Sagrada Família (즉석 지중해 해산물 식당 후보)",
-            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fimage.nmv.naver.net%2Fblog_2020_12_06_2542%2Fd59843dd-3771-11eb-a0a2-48df379ccacc_01.jpg&type=sc960_832",
-            "storeAlt": "사그라다 파밀리아 인근 La Paradeta 해산물 레스토랑 입구 외관",
+            "restaurantName": "Mercader (El Mercader de l'Eixample · 평점 ★4.7 현지 카탈루냐 맛집)",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2FMjAxNzAzMTBfMTI1%2FMDAxNDg5MTM4MDcyMzUz.p9FiZh5qjQfgqC90rzd6cDGfwp8P5hyHwIeN5u55mq4g.Up0hqvBnNOx48yBwz58sX1NJiIjYNJ0fIwlU6BnkCgQg.JPEG.janbiol%2FWI1A2262A.JPG&type=sc960_832",
+            "storeAlt": "조용한 가로수 골목 Passatge de Mercader 17에 자리한 Mercader 테라스 입구",
             "dishes": [
               {
-                "name": "지중해 맛조개(Navajas) & 새우 철판구이",
-                "desc": "신선한 해산물을 직접 골라 마늘·올리브오일로 즉석 조리해 먹는 인기 메뉴",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA3MTBfMTA2%2FMDAxNTYyNzIzNjcyODA4.5vq8jvRFa4UAj8nKNG3GeLvUliqbAJOSVEzYvDn8Bsog.9apMvj6u4_fbGTtdXVDG-oPEorkh59Djwkp1hlTk04Ig.JPEG.signatureran%2F%25BD%25BA%25C6%25E4%25C0%25CE%25B6%25F3%25C6%25C4%25B6%25F3%25B5%25A5%25C5%25B83.JPG&type=sc960_832"
+                "name": "판 콘 토마테 (Pa amb Tomàquet)",
+                "desc": "갓 구운 크리스탈 브레드에 신선한 토마토와 향긋한 올리브오일을 바른 필수 메뉴",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEwMDZfMjA2%2FMDAxNjk2NTU0MjE3MzEz.RWrMOI4PwTISIBUOJccEufNgWC1PovU3tL2bdlndUOEg.ooJwEc59PtExSHb9ImRqqcpiOjnkzo7nBioWZREEu50g.JPEG.kies84%2FSnapseed.jpg&type=sc960_832"
               },
               {
-                "name": "갈리시아식 문어 요리 뿔뽀 (Pulpo)",
-                "desc": "야들야들하게 삶은 문어에 감자와 파프리카 오일을 곁들인 스페인 대표 요리",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAzMTdfMTE4%2FMDAxNzEwNjY4NTMwMzY5.5M5UFYDZopjgONZGctovJS5UJ-eJP3HtQ-gc-s9l0qsg.0bGz5f66qAKCorCisSedEJPedT2u3nXgpgSSwWePd7Ig.PNG%2Fimage.png&type=sc960_832"
+                "name": "수제 크로켓 (Croquetes Artesanes)",
+                "desc": "겉은 바삭하고 속은 진한 이베리코·로스트 풍미가 가득한 시그니처 크로켓",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzExMTJfMTE2%2FMDAxNjk5Nzk2NTk3NTQ5.9MTtqKbIDUR2nfguu9pL1RxXSkRCJOLg8JZK9fW1QmUg.NaE78696q9vUm7B6Xxxju8Lj1rDtI0yoMjIyecVA95gg.JPEG.food8760%2FIMG_7003.jpg&type=sc960_832"
               }
             ],
-            "detail": "사그라다·산 파우 인근 해산물 전문점 La Paradeta 입구 및 대표 요리 참고 사진입니다."
+            "detail": "Mercader는 느린 음식(Slow Food) 철학의 카탈루냐 정통 식당으로 판 콘 토마테와 크로켓 평이 매우 좋으며, 겨울 시즌에는 제철 깔솟 요리도 함께 선보입니다."
           },
           {
-            "time": "14:00",
+            "time": "14:15",
             "title": "구엘 공원",
             "desc": "모자이크 장식과 공원 건축, 전망을 감상하는 코스. 입구·공사·접근성 공지를 확인하고 계단이 부담되면 무리하지 말고 관람 구간을 줄이세요.",
             "tags": [
@@ -1553,16 +1553,16 @@
           },
           {
             "time": "16:30",
-            "title": "카사 밀라 외관",
-            "desc": "구엘에서 택시나 대중교통으로 내려온 뒤 그라시아 거리의 북쪽부터 남쪽으로 걷습니다. 카사 밀라는 외관 위주로 보며 이동 부담을 줄입니다.",
+            "title": "카사 밀라 외관 · Torrons Vicens (Diagonal) 투론 시식",
+            "desc": "구엘에서 내려와 그라시아 거리를 걷습니다. 카사 밀라 바로 건너편(도보 1분, Carrer de Provença 265)에 위치한 Torrons Vicens 매장에서 스페인 전통 견과류 누가 간식 '투론(Turrón)'을 시식하고 선물도 골라보세요.",
             "links": [
               {
                 "url": "https://www.google.com/maps/search/?api=1&query=Casa%20Mila%20La%20Pedrera%20Barcelona",
                 "text": "📍 카사 밀라 구글맵"
               },
               {
-                "url": "https://www.lapedrera.com/en",
-                "text": "공식 관람 안내"
+                "url": "https://maps.app.goo.gl/ehNb5zzzobvWGs4S8",
+                "text": "🍬 Torrons Vicens (Diagonal)"
               }
             ],
             "tags": [
@@ -1575,15 +1575,21 @@
             "lat": 41.3954,
             "lng": 2.1619,
             "photoQuery": "Casa Mila La Pedrera Barcelona",
-            "photoLabel": "카사 밀라",
+            "photoLabel": "카사 밀라 · 비센스 투론",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20160225_283%2Fnuseehjh_1456389897729JGmqI_JPEG%2FDSC06987_5_0828675044352.jpg&type=sc960_832",
             "imageAlt": "물결치는 석조 외벽이 특징인 가우디의 카사 밀라(La Pedrera)",
-            "detail": "카사 밀라 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "extraImages": [
+              {
+                "url": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA2MjBfNTAg%2FMDAxNzUwMzk1MDQwNjA1.QBaa_jVv7GVBLo_jTMtebfiuW3icq0Rpj34wN0h3cWYg.c5pxtAEC-XUKNuMBVKSwPsIrR9Xn6PuMkxbq8SOMOCkg.PNG%2Fimage.png&type=sc960_832",
+                "caption": "카사 밀라 맞은편 Torrons Vicens 매장 입구 & 투론 시식"
+              }
+            ],
+            "detail": "Torrons Vicens(Diagonal점)는 카사 밀라 바로 건너편 모퉁이에 있어 동선 낭비 없이 들르기 최고입니다."
           },
           {
             "time": "17:15",
-            "title": "카사 바트요 외관 · 선택 입장",
-            "desc": "카사 밀라에서 같은 거리를 따라 카탈루냐 광장 방향으로 이동합니다. 내부 관람은 예약이 있고 체력이 남을 때만 선택하세요. 외관만 보고 저녁을 일찍 먹어도 좋습니다.",
+            "title": "카사 바트요 외관 · Baluard 베이커리",
+            "desc": "그라시아 거리를 따라 카사 바트요로 내려옵니다. 출출하면 도보 4분 거리의 화덕 천연발효 빵집 Baluard(★4.5, Carrer de València 246)에서 현지인 극찬 바게트 샌드위치를 간식으로 곁들여보세요.",
             "tags": [
               {
                 "type": "book",
@@ -1596,66 +1602,102 @@
                 "text": "📍 카사 바트요 구글맵"
               },
               {
-                "url": "https://www.casabatllo.es/en/",
-                "text": "공식 관람 안내"
+                "url": "https://maps.app.goo.gl/R4WBe8WELY81H8TL9",
+                "text": "🥐 Baluard 샌드위치 맛집"
               }
             ],
             "id": "day-6-stop-7",
             "lat": 41.3916,
             "lng": 2.1649,
             "photoQuery": "Casa Batllo Barcelona",
-            "photoLabel": "카사 바트요",
+            "photoLabel": "카사 바트요 · Baluard",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA3MTZfMTAg%2FMDAxNTYzMjY1ODk1MzU1.aHkbrjjWJ1ws11SI8O_12ggne_qbLZePIB50u9KB00Ig.ZstGncez1KJOeHYgXc19O0ZKYGHkc-ue9J91NZ5Bd50g.JPEG.st_leo%2FLEO_2637.jpg&type=sc960_832",
             "imageAlt": "화려한 트렌카디스 모자이크 파사드가 빛나는 카사 바트요 외관",
-            "detail": "카사 바트요 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "extraImages": [
+              {
+                "url": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzEyMjNfMjYz%2FMDAxNTE0MDAyMzE5MzE5.x1KBhG4VzeC9_rnV6B6Mn5gjeHgIs-uEMSy23B6NFI4g.bJEF7NFJFL6b6V7QjjiczAkU0IAelHbqJ7MiLkemgxMg.JPEG.pureask%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25B9%25DF%25B7%25E7%25BE%25C6%25B8%25A3%25B5%25E5%2528Baluard%2529.jpg&type=sc960_832",
+                "caption": "인근 현지 샌드위치·화덕빵 맛집 Baluard 베이커리"
+              }
+            ],
+            "detail": "카사 바트요와 Baluard 베이커리(Praktik Bakery 호텔 1층)는 도보 4분 거리입니다."
           },
           {
-            "time": "19:00",
-            "title": "그라시아 거리 타파스 저녁",
-            "desc": "그라시아 거리 인기 타파스 맛집(Ciudad Condal · Vinitus 등)에서 꿀대구·감바스·소고기 안심 타파스 등 나누기 편한 메뉴로 저녁을 즐깁니다.",
+            "time": "18:05",
+            "title": "올리브 쇼핑 성지 — La Chinata (Eixample)",
+            "desc": "카사 바트요에서 저녁 식당(비니투스) 가는 길 도보 3분 거리! 1932년 전통 스페인 올리브 전문점 La Chinata에서 화이트 트러플 올리브오일, 올리브 핸드크림·립밤 등 가성비·품질 최고의 선물을 쇼핑합니다.",
             "tags": [
               {
                 "type": "incl",
-                "text": "추천 일정"
+                "text": "쇼핑 성지 반영"
               }
             ],
             "links": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Ciudad+Condal+Barcelona",
-                "text": "📍 시우다드 콘달 구글맵"
-              },
+                "url": "https://maps.app.goo.gl/nUidEqhBwSU4RTHz6",
+                "text": "🫒 La Chinata (Eixample) 구글맵"
+              }
+            ],
+            "id": "day-6-stop-7b",
+            "lat": 41.3887,
+            "lng": 2.1669,
+            "photoQuery": "La Chinata Barcelona Eixample",
+            "photoLabel": "La Chinata 올리브 쇼핑",
+            "isRestaurant": true,
+            "restaurantName": "La Chinata Eixample (스페인 올리브오일 · 올리브 코스메틱 쇼핑 성지)",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzA3MDZfMTM0%2FMDAxNDk5MjcxMDMwMjA3.tBmJlyDNsXbx_Zgsygm0zfDRp7FRZaB59QiRVyngO6sg.YJA180XWneTjhTejC94Rrx8CkYP4hOwzCTtgzeb_TN0g.PNG.hk5495%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA-%25BF%25C3%25B8%25AE%25BA%25EA-%25B6%25F3%25C4%25A1%25B3%25AA%25C5%25B8%2528LACHINATA%2529-%25C4%25DE%25B8%25B6%25C6%25AE%25B7%25A1%25BA%25ED-18.png&type=sc960_832",
+            "storeAlt": "La Chinata Eixample 매장 입구 외관 (Carrer de la Diputació, 262)",
+            "dishes": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Passeig%20de%20Gracia%20Barcelona",
-                "text": "📍 그라시아 거리 구글맵"
+                "name": "트러플·엑스트라버진 올리브오일 & 올리브 화장품",
+                "desc": "미니 오일 세트, 발사믹 식초, 올리브 립밤·핸드크림 등 가족·지인 선물 1순위",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA0MDZfMTQw%2FMDAxNzQzOTQ5MzI3MDcx.9L6qK5RI2UdTKaNJjjJJJwGxMVnMAVq4PgN0g7AoM_Ag.o3Asb9gOCMuPKbWiU_w9jbKgVt4FGJwAr1Hg4CnmgUcg.JPEG%2FIMG_1249.jpg&type=sc960_832"
+              }
+            ],
+            "detail": "유리병 오일류는 귀국 시 반드시 위탁 수하물에 완충 포장해 넣으세요. 비니투스까지 도보 3분입니다."
+          },
+          {
+            "time": "19:00",
+            "title": "에이샴플레 타파스 저녁 — Vinitus 비니투스 (★4.5)",
+            "desc": "카사 바트요·La Chinata에서 도보 3분! 인근 Txapela(★3.3)보다 리뷰 평점이 압도적으로 높은 비니투스(Vinitus · ★4.5, 리뷰 4,400+)에서 꿀대구, 맛조개 철판구이, 파타타스 브라바스, 고추구이를 즐깁니다.",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "평점 ★4.5 핵심 맛집"
+              }
+            ],
+            "links": [
+              {
+                "url": "https://maps.app.goo.gl/jwhKPprWG7ti44xM8",
+                "text": "📍 Vinitus 비니투스 구글맵"
               }
             ],
             "id": "day-6-stop-8",
-            "lat": 41.3889,
-            "lng": 2.1668,
-            "photoQuery": "Ciudad Condal Tapas Barcelona",
-            "photoLabel": "그라시아 타파스 맛집",
+            "lat": 41.3901,
+            "lng": 2.1645,
+            "photoQuery": "Vinitus Barcelona",
+            "photoLabel": "Vinitus 비니투스",
             "isRestaurant": true,
-            "restaurantName": "Ciudad Condal / Vinitus (그라시아 거리 한국인 1등 타파스 맛집)",
-            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEwMjJfMTI0%2FMDAxNjk3OTU3MDkzODU4.6rqEEraI8SKXuT133TlcOHWg-UkLHCtKho_7hgnXEFEg.r2CPU91S16d6_UnSs08u9Vu7D2SOHRMjjyYLNDMNtZQg.JPEG.ddoddozi330%2FIMG_3978.jpg&type=sc960_832",
-            "storeAlt": "그라시아 거리 인근 Ciudad Condal 타파스 레스토랑 입구 외관",
+            "restaurantName": "Vinitus 비니투스 (Eixample · 평점 ★4.5 타파스 명소)",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAxMDdfMTc0%2FMDAxNzA0NTY0Mzk5NzI3.eSUXzircwRqrliMIw94yLy4xi-V1-hQXCOwVKZ9GLkkg._CpgnwVimewmFHDFso1FemKfrh_RquIf8davJl_noPMg.JPEG.bla_blah%2FIMG_5031.jpg&type=sc960_832",
+            "storeAlt": "에이샴플레 Vinitus(비니투스) 매장 입구 외관",
             "dishes": [
               {
                 "name": "꿀대구 구이 (Bacalao con Alioli de Miel)",
-                "desc": "달콤하고 고소한 꿀 마늘 소스를 올려 구운 바르셀로나 필수 타파스",
+                "desc": "달콤고소한 꿀 마늘 알리올리 소스를 얹어 구워낸 비니투스 부동의 1위 메뉴",
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTAyMTlfMjg5%2FMDAxNTUwNTYzODM4NTY5.8CxmbwZPNwYzVuUhisEa1Lu3Bs6AXpieQXNRyLybdEog.7pTOIslCg3puQ6xYZiCghQEUOhALrvsjlNWnu_ac50Ig.JPEG.fromrei8%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C5%25B8%25C6%25C4%25BD%25BA_%25B8%25C0%25C1%25FD_%25BA%25F1%25B1%25B3_%25B2%25DC%25B4%25EB%25B1%25B8%25B7%25CE_%25C0%25AF%25B8%25ED%25C7%25D1_%25BA%25F1%25B4%25CF%25C5%25F5%25BD%25BA_%25BD%25C3%25BF%25EC%25B4%25D9%25B5%25E5%25C4%25DC%25B4%25DE_%25287%2529.JPG&type=sc960_832"
               },
               {
-                "name": "감바스 알 아히요 & 해산물 타파스",
-                "desc": "탱글한 새우 마늘 오일 감바스와 신선한 지중해 해산물 구이",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA3MjVfMTYg%2FMDAxNzg0OTMyNDI1OTg2.Hh-lwaqAKdEWerVR1DUBNVqgjx8GN3-HRn3qhz2X2csg.mHMDT3r7CyoLcLf821-pXhDZdSGpjwmllroqq869npUg.JPEG%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C7%25D8%25BB%25EA%25B9%25B0.JPG&type=sc960_832"
+                "name": "맛조개 구이 · 파타타스 브라바스 · 파드론 고추구이",
+                "desc": "신선한 맛조개 철판구이와 매콤고소한 브라바스, 짭조름한 고추구이 조합",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA2MDJfMjUz%2FMDAxNzQ4ODczODkwNTkz.KwuN9QpA_-VZR91UT10QeQ30HWQ7wm1uFyWWL5mgAlwg.iLkGyZ2KcalmPvWPz28iNguf00zvHwBGikjvNEJYp7Qg.JPEG%2F%25C6%25C4%25B5%25E5%25B7%25D0-14.jpg&type=sc960_832"
               }
             ],
-            "detail": "Ciudad Condal은 카탈루냐 광장·Hotel Denit에서도 도보 5분 거리라 저녁 식사 후 바로 복귀하기 매우 편리합니다."
+            "detail": "비니투스는 18:30~19:00경 일찍 방문하면 긴 웨이팅 없이 입장하기 수월하며, 식사 후 Hotel Denit까지 도보 10분입니다."
           },
           {
             "time": "20:30",
             "title": "호텔 복귀",
-            "desc": "다음날은 보케리아와 엘 보른을 중심으로 돌며, 가우디 코스와 겹치지 않게 구성했어요.",
+            "desc": "그라시아·카탈루냐 광장 야경을 보며 도보(약 10분) 또는 택시로 호텔에 복귀합니다.",
             "tags": [
               {
                 "type": "incl",
@@ -1678,8 +1720,8 @@
             "detail": "식사 후 도보로 Hotel Denit까지 복귀하는 구간입니다."
           }
         ],
-        "tip": "사그라다 09:00·구엘 14:00은 예약 전제의 추천 시각입니다. 둘 중 한 곳의 슬롯이 달라지면 점심과 이동을 조정하세요. 산 파우 내부와 카사 바트요 내부를 모두 추가하지 않는 편을 추천합니다.",
-        "route": "사그라다 → 가우디 거리·산 파우 → (택시 권장) 구엘 → 카사 밀라 → 카사 바트요 → Hotel Denit. 산 파우는 외관, 밀라·바트요는 남쪽으로 순서대로."
+        "tip": "카사 밀라(Torrons Vicens) → 카사 바트요(Baluard) → La Chinata(올리브 쇼핑) → Vinitus(타파스 저녁) → Hotel Denit이 북에서 남으로 완벽한 일직선 도보 코스로 이어집니다!",
+        "route": "사그라다 → 산 파우 → Mercader(점심) → 구엘 공원 → 카사 밀라·Vicens → 카사 바트요·Baluard → La Chinata → Vinitus → Hotel Denit."
       },
       {
         "dayNum": "DAY 7",
@@ -1693,28 +1735,37 @@
         "timeline": [
           {
             "time": "09:00",
-            "title": "조식 · 보케리아 시장으로 이동",
-            "desc": "호텔에서 람블라스 방향으로 출발합니다. 시장에서는 간식만 조금 먹고 엘 보른 점심을 남겨두세요.",
+            "title": "아침 빵집 — Forn Mistral (마요르카 엔사이마다)",
+            "desc": "호텔에서 도보 8분 거리인 1879년 전통 빵집 Forn Mistral(Sant Antoni)에 들러 마요르카 전통 페스트리 '엔사이마다(Ensaïmada)'와 미니 크루아상을 맛본 뒤 보케리아 시장으로 산책을 이어갑니다.",
             "tags": [
               {
                 "type": "incl",
-                "text": "추천 일정"
+                "text": "현지 베이커리 반영"
               }
             ],
             "links": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Hotel%20Denit%20Barcelona",
-                "text": "📍 Hotel Denit 구글맵"
+                "url": "https://maps.app.goo.gl/N9K3JReuGCv5ff376",
+                "text": "🥐 Forn Mistral 구글맵"
               }
             ],
             "id": "day-7-stop-1",
-            "lat": 41.3872,
-            "lng": 2.1732,
-            "photoQuery": "La Rambla Barcelona Morning",
-            "photoLabel": "람블라스 산책",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAxMjdfMTM2%2FMDAxNzY5NDk2MzMzNjMz.yPNHgv_QwlRa1E8iMn-1CmDZCbULvpkKXPCisacx6Jog.ZmMdamhkaz3uhfknrsAc74EQKLGysxgq4u0gJTnvnpwg.JPEG%2F%25BD%25BA%25C6%25E4%25C0%25CE%25C6%25F7%25B8%25A3%25C5%25F5%25B0%25A5%25B8%25F0%25B7%25CE%25C4%25DA12%25C0%25CF%25C0%25AF%25B7%25B4%25B0%25FA%25BE%25C6%25C7%25C1%25B8%25AE%25C4%25AB%25C0%25C7%25B8%25B8%25B3%25B2%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C0%25DA%25C0%25AF%25BD%25C3%25B0%25A3%25B9%25DF%25B7%25BB%25BD%25C3%25BE%25C6_%25B0%25FC%25B1%25A44%25BC%25BA%25C8%25A3%25C5%25DA3%25B9%25DAUP%25C0%25CE%25BC%25D6%25C0%25DA%25B5%25BF%25C7%25E05%25B4%25EB%25C6%25AF%25BD%25C4_18.jpg&type=sc960_832",
-            "imageAlt": "바르셀로나 람블라스 가로수길 오전 산책",
-            "detail": "호텔에서 람블라스 거리를 따라 보케리아 시장으로 이동합니다."
+            "lat": 41.3849,
+            "lng": 2.1649,
+            "photoQuery": "Forn Mistral Ensaimada Barcelona",
+            "photoLabel": "Forn Mistral 엔사이마다",
+            "isRestaurant": true,
+            "restaurantName": "Forn Mistral (1879년 전통 · 엔사이마다 빵 맛집)",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA0MjVfMjE3%2FMDAxNTU2MTQzNzcwNDM2.WLd1bYOwp5hZwYrLMq3oEjA2hOTfqfTvTrcJk-Hdf8cg.3vD0ulcULrp_YwF14KCn8dPpdBYktHCWBDVKVeCnDb8g.JPEG.sey3615%2F8.JPG&type=sc960_832",
+            "storeAlt": "1879년 개업한 Forn Mistral 베이커리 매장 입구 외관",
+            "dishes": [
+              {
+                "name": "마요르카 전통 빵 엔사이마다 (Ensaïmada)",
+                "desc": "겹겹이 결이 살아있고 입에서 눈처럼 사르르 녹는 달팽이 모양 슈가파우더 빵",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA2MTZfODYg%2FMDAxNTkyMzA1ODMzMTI5.P6IkVCDu5FMqDoMdipGmud0GONaI_fSyLyLPK7m5E7sg.me__m35StKx01RFCv2TQ40fBYMVZ48OFoIj-I7_ihQsg.JPEG.songyh0624%2F20200612_%25BD%25BA%25C6%25E4%25C0%25CE_%25B4%25DE%25C6%25D8%25C0%25CC%25BB%25A7__%25BF%25A3%25BB%25E7%25C0%25CC%25B8%25B6%25B4%25D9__Ensa%253Fmada_%2528ensaimada%2529__001.jpg&type=sc960_832"
+              }
+            ],
+            "detail": "Forn Mistral(Ronda de Sant Antoni, 96)에서 아침 빵을 테이크아웃해 람블라스·보케리아 시장으로 걸어가면 동선이 매끄럽습니다."
           },
           {
             "time": "09:45",
@@ -1780,7 +1831,7 @@
             "lng": 2.1809,
             "photoQuery": "Museu Picasso Barcelona Palau Aguilar",
             "photoLabel": "피카소 미술관",
-            "image": "https://museupicassobcn.cat/sites/default/files/2023-02/edificis/palau-aguilar.jpg",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAyMDlfMTE3%2FMDAxNzM5MTA1MzU5NzI0.ZhSljnSJzlSZH6fAwf0NnnIR77vlMdU_FkEPbXO4DQQg.ue5rZ9zPM9MJCA9mUX9M5nGZ8OirqXd2q97NOK2Mabgg.JPEG%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA17.jpg&type=sc960_832",
             "imageAlt": "피카소 미술관 팔라우 아길라르 중정",
             "imageSource": "https://museupicassobcn.cat/en/museum/buildings",
             "imageCredit": "사진: Museu Picasso Barcelona · Palau Aguilar",
@@ -1824,13 +1875,13 @@
               {
                 "name": "과일 상그리아 & 바삭한 칼라마리",
                 "desc": "빠에야와 함께 곁들이기 좋은 수제 레드 상그리아와 오징어링 튀김",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAyMjNfNTUg%2FMDAxNzcxODQ1MTQyNzg0.jyVGAM-9nElVP7zi8__q9r8B4d38xQjVrUNRdGYGJPEg.XDdjppSTnWUjHHWT6ew0L5bUIVHMtt4rDfzRPkaUt9Qg.JPEG%2FIMG%25A3%25DF5890.JPG&type=sc960_832"
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEwMTBfMjQ1%2FMDAxNzYwMDQwMjc4OTMz.d9_aaST2ZOmf3stoWWW31KKueyYeCA89JQ29o2Z5_eEg.vvS4gbbX3RDqu6tIN5Zx4tLc9pPGa5dor7FasQWq36cg.JPEG%2FIMG%25A3%25DF1749.JPG&type=sc960_832"
               }
             ],
             "detail": "엘 보른·포트 벨 경계의 전통 빠에야 전문점 7 Portes 입구 및 대표 요리 참고 사진입니다."
           },
           {
-            "time": "14:30",
+            "time": "14:20",
             "title": "산타 마리아 델 마르 · 보른 골목",
             "desc": "점심 뒤 성당 외관과 주변 골목을 둘러보세요. 내부 방문은 예배·입장 안내를 확인한 뒤 선택합니다.",
             "tags": [
@@ -1853,6 +1904,49 @@
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20151201_119%2Fnmii2000_1448937941818yxugI_JPEG%2F280.jpg&type=sc960_832",
             "imageAlt": "바다의 대성당이라 불리는 산타 마리아 델 마르 성당 외관",
             "detail": "산타 마리아 델 마르 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+          },
+          {
+            "time": "14:50",
+            "title": "엘 보른 디저트 & 커피 — 호프만 베이커리 (★4.6) & Nomad Coffee",
+            "desc": "성당에서 도보 2분! 스페인 최고 크루아상 상을 받은 호프만 베이커리(Hofmann Bakery)에서 마스카포네 크루아상을 사고, 엘 보른 대표 스페셜티 카페 Nomad Coffee Bar(★4.4) 커피를 곁들입니다.",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "평점 ★4.6 베이커리·카페"
+              }
+            ],
+            "links": [
+              {
+                "url": "https://maps.app.goo.gl/Ywwqqcx5J63qpE2J9",
+                "text": "🥐 호프만 베이커리 구글맵"
+              },
+              {
+                "url": "https://maps.app.goo.gl/aQ6S7VzqXQ4jUifh9",
+                "text": "☕ Nomad Coffee Bar"
+              }
+            ],
+            "id": "day-7-stop-5b",
+            "lat": 41.3853,
+            "lng": 2.1819,
+            "photoQuery": "Pastisseria Hofmann Barcelona",
+            "photoLabel": "호프만 베이커리 · 노마드 커피",
+            "isRestaurant": true,
+            "restaurantName": "Hofmann Bakery (★4.6) & Nomad Coffee Bar (El Born)",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA2MTZfNCAg%2FMDAxNzgxNTkyNTUyMTcy.iJopJVRq8zRgxvh5qqQimoMJkw2mScpSajVC-_UMNo0g.PGV7z-gLx0xQ3I6JdVQ9yaMqKi-YCD1LCzuUy-n2OqEg.JPEG%2FIMG%25A3%25DF6692.JPG&type=sc960_832",
+            "storeAlt": "엘 보른 골목 Pastisseria Hofmann(호프만 베이커리) 입구 외관",
+            "dishes": [
+              {
+                "name": "시그니처 마스카포네 크루아상",
+                "desc": "바삭한 페스트리 속에 달콤하고 진한 마스카포네 크림이 가득 찬 1위 메뉴",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA3MjRfMjg3%2FMDAxNzIxODA2Mjc3NDA1.k_tKJv01DThyTPVxOzsx09xF_EtD7ndRfXF70BrblkYg.QbxjmJ8Ljk7NLgT2RZjqdwcdFc7R8zd2YXNr8uhCEF8g.JPEG%2FIMG_0356.jpg&type=sc960_832"
+              },
+              {
+                "name": "Nomad Coffee 스페셜티 플랫화이트·라떼",
+                "desc": "바르셀로나 3대 스페셜티 로스터리로 꼽히는 노마드 커피의 고소한 라떼",
+                "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fpup-post-phinf.pstatic.net%2FMjAyNTA5MjhfMjcx%2FMDAxNzU4OTg1Mjg4OTM3.SOwiqKjIOixHBuWFmtVjv3NIKntImmcg9hUilHupVUcg.MdFMo9KqTxpHxu_3NhaH37SUm0kIIK5K_Tn8C8f-oE8g.JPEG%2F10CF4469-92DB-4CCD-9CF8-6D1ED6119C99.jpg&type=sc960_832"
+              }
+            ],
+            "detail": "호프만 베이커리(브레이크타임 주의: 통상 14:00~15:30 휴식 시간이 있을 수 있으므로 피카소 미술관 직후 13:00경 먼저 사두거나 15:30 재오픈 직후 픽업하면 더욱 확실합니다)."
           },
           {
             "time": "15:30",
@@ -1900,7 +1994,7 @@
             "lng": 2.182,
             "photoQuery": "Port Vell Barcelona",
             "photoLabel": "포트 벨 항구",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODEyMTJfMjQ5%2FMDAxNTQ0NjA0NTgwOTQ0.zxiOM_r9FtyZ84URkp_tdz28SJbe2jSxIYfJYqSCcykg.N9HyUKplhy7suZHWd-Y9Ee-DR6mtdu1nQfprP-dXfkYg.JPEG.05wangja%2F1-7.jpg&type=sc960_832",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20130614_266%2Fkjm6194_1371185219348jxPC3_JPEG%2FP9063938.jpg&type=sc960_832",
             "imageAlt": "하얀 요트들이 정박한 바르셀로나 포트 벨 항구",
             "detail": "포트 벨 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
@@ -1958,7 +2052,7 @@
               {
                 "name": "카탈루냐 전통 카넬로니 (Canelons)",
                 "desc": "다진 고기와 트러플·베샤멜 소스를 채워 구워낸 230년 전통 시그니처 요리",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2F20110929_289%2Fhellokne_1317306615837KSE6Q_jpg%2F%25BB%25E7%25C1%25F8_374_hellokne.jpg&type=sc960_832"
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEyMjZfMzUg%2FMDAxNzY2NzA0OTUxODI1.tFEvlf7o8b1fGfJmPtgAh-6T5tbyi7XjSachyp-skwYg.BEwBSLtP4cY-ViynMqJKg0PbOA8A5q1Q27vUZ_fdFzcg.JPEG%2F5K7A4850.JPG&type=sc960_832"
               },
               {
                 "name": "크레마 카탈라나 (Crema Catalana)",
@@ -2035,6 +2129,40 @@
             "detail": "체크아웃 후 호텔 프런트에 캐리어를 맡기고 가볍게 오전 산책을 나섭니다."
           },
           {
+            "time": "09:30",
+            "title": "음악당 옆 모닝 커피 — Syra Coffee (El Born · ★4.7)",
+            "desc": "호텔에서 카탈루냐 음악당 가는 길 바로 옆 골목(음악당에서 도보 1분, Carrer de Sant Pere Més Alt 32)! 평점 ★4.7의 스페셜티 카페 Syra Coffee에서 향긋한 모닝 라떼를 테이크아웃합니다.",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "평점 ★4.7 스페셜티 커피"
+              }
+            ],
+            "links": [
+              {
+                "url": "https://maps.app.goo.gl/mjLtczdfUBr6GpL16",
+                "text": "☕ Syra Coffee (El Born) 구글맵"
+              }
+            ],
+            "id": "day-8-stop-1b",
+            "lat": 41.3883,
+            "lng": 2.1764,
+            "photoQuery": "Syra Coffee Born Barcelona",
+            "photoLabel": "Syra Coffee",
+            "isRestaurant": true,
+            "restaurantName": "Syra Coffee - Born (카탈루냐 음악당 도보 1분 · 평점 ★4.7)",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEyMDVfNjkg%2FMDAxNzY0OTE0MDk5MDg1.qqGUUufhfZ-OkJRX7UHIs-jW3VcAFGzDXQ9NdYHtYlsg.H8j52criU3Z-s62_uHabP_FzPOhsRh2sylpC_MDl6HUg.JPEG%2FIMG%25A3%25DF1324.JPG&type=sc960_832",
+            "storeAlt": "엘 보른 골목의 감각적인 우드톤 Syra Coffee 매장 입구",
+            "dishes": [
+              {
+                "name": "싱글오리진 에스프레소 & 오트 라떼",
+                "desc": "산미와 밸런스가 뛰어난 원두로 내려주는 바르셀로나 로컬 인기 모닝 커피",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzA3MTNfMjYy%2FMDAxNDk5OTU3NzI1Mjcy._y5Kgj4daU645WWU6UVwC-OLfcR8gdGmwNN3_LBpp7Eg.7T2UNrZGWo36gxSM8jWpAqATAxwLTTCvbAPvYDouxjwg.JPEG.ceosgkim%2FSGK_5833R-2.JPG&type=sc960_832"
+              }
+            ],
+            "detail": "카탈루냐 음악당 바로 옆 골목에 있어 오전 투어 대기 전 커피 한 잔 즐기기에 동선이 완벽합니다."
+          },
+          {
             "time": "10:00",
             "title": "카탈루냐 음악당 선택 투어",
             "desc": "호텔 근처 음악당을 마지막 실내 관람 후보로 추천합니다. 오전 투어 슬롯을 확보한 경우에만 내부를 보고, 예약이 없으면 외관 산책으로 대체하세요.",
@@ -2084,7 +2212,7 @@
             "lng": 2.1806,
             "photoQuery": "Arc de Triomf Barcelona",
             "photoLabel": "바르셀로나 개선문",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2Fdata32%2F2008%2F3%2F17%2F80%2Fdsc_0495_ludlum.jpg&type=sc960_832",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20140604_141%2Fkirinoha_1401880682961NiueH_JPEG%2FP1016888.JPG&type=sc960_832",
             "imageAlt": "붉은 벽돌과 야자수 산책로가 아름다운 바르셀로나 개선문",
             "detail": "바르셀로나 개선문 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
@@ -2115,8 +2243,8 @@
           },
           {
             "time": "13:00",
-            "title": "엘 보른 점심 · 마지막 선물",
-            "desc": "공원에서 엘 보른 타파스 바와 전통 과자점(비센스 뚜론 등)으로 돌아와 점심을 먹고 선물만 구입합니다. 액체류는 위탁 수하물에 넣을 수 있도록 호텔에서 정리하세요.",
+            "title": "엘 보른 점심 · 마지막 선물 (타파스 · Baluard 샌드위치 · 투론)",
+            "desc": "공원에서 엘 보른으로 돌아와 가볍게 점심(엘 보른 타파스 바 또는 기내용 Baluard 바게트 샌드위치 포장)을 챙기고, 미처 못 산 비센스 뚜론·올리브 선물을 마무리합니다.",
             "tags": [
               {
                 "type": "incl",
@@ -2125,32 +2253,36 @@
             ],
             "links": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=El%20Born%20Barcelona",
-                "text": "📍 엘 보른 구글맵"
+                "url": "https://maps.app.goo.gl/R4WBe8WELY81H8TL9",
+                "text": "🥐 Baluard 샌드위치"
+              },
+              {
+                "url": "https://maps.app.goo.gl/aQ6S7VzqXQ4jUifh9",
+                "text": "☕ Nomad Coffee Bar"
               }
             ],
             "id": "day-8-stop-5",
             "lat": 41.384,
             "lng": 2.182,
             "photoQuery": "El Born Tapas Barcelona",
-            "photoLabel": "엘 보른 타파스 · 뚜론",
+            "photoLabel": "엘 보른 점심 · 선물",
             "isRestaurant": true,
-            "restaurantName": "El Born 타파스 바 & Torrons Vicens 디저트 선물",
-            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzExMTJfMjEy%2FMDAxNjk5Nzk5NTg5MjEw.p_aITQ7bt09PH68wb_MuscmdZewVze_PyPJ7oPnxoxQg.YQ97kMFcP_ND1CvQ4KHMhWavllv47sW27CdDvRxgIxEg.JPEG.sohyun_12%2FIMG_4916.jpg&type=sc960_832",
+            "restaurantName": "엘 보른 타파스 · Baluard 바게트 샌드위치 & 비센스 뚜론",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjAzMTVfMTI2%2FMDAxNjQ3MzMxNDc0NzEw.h4s6ZiK1j45X7hoA5B5KvQ1bz-PcLbvbXVq1RDQ5VcMg.FISRfCZPKPCue_UczHN0b9XyAy4Hisru_WWoK2O1qEMg.JPEG.parksoyang88%2F20211118_203101.jpg&type=sc960_832",
             "storeAlt": "엘 보른 골목의 전통 타파스 바 입구 외관",
             "dishes": [
               {
-                "name": "엘 보른 핀초스 & 몬타디토",
-                "desc": "바게트 위에 해산물·이베리코 재료를 올린 한입 스페인식 오픈 샌드위치",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA2MjhfMTc2%2FMDAxNjg3OTYwMTc4NDYw.I9qYm3LuzrP71xccqW7Crj-oS2nU90DZIvkAPOEBWZYg.9GRn7eyVlj1eiVbqzURbLLS2l_v59i0-ZS66gkbiKI0g.JPEG.hiu1214%2FIMG_7815.jpg&type=sc960_832"
+                "name": "하몽·치즈 바게트 샌드위치 & 핀초스",
+                "desc": "겉바속촉 천연발효 바게트에 이베리코 하몽을 채운 현지 인기 샌드위치와 타파스",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20150315_81%2Fsweetfever_14264278106055nplx_JPEG%2Fspain25_013.jpg&type=sc960_832"
               },
               {
                 "name": "비센스 뚜론 (Torrons Vicens)",
-                "desc": "시식 후 고를 수 있는 스페인 전통 아몬드·헤이즐넛 누가 선물 과자",
+                "desc": "엿 느낌의 고소한 견과류 누가 간식(투론) 선물 세트",
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA3MDZfMTM0%2FMDAxNjg4NjQ2ODc4Njk0.PBFC74kfXPvpshKECKX53SuWRd1mkWfxwr3l75wrrHIg.WCFJUxAuKcAV_IXdM5lDuBftYDnymD3onpES7NyHC5Eg.JPEG.vitaveler%2Fbatch_KakaoTalk_20230706_210959925_21.jpg&type=sc960_832"
               }
             ],
-            "detail": "엘 보른 점심 타파스와 귀국 선물(비센스 뚜론) 참고 사진입니다."
+            "detail": "액체·잼·올리브오일류는 15:00 호텔 짐 찾기 때 반드시 위탁 수하물 캐리어 안에 넣어 포장하세요."
           },
           {
             "time": "15:00",
@@ -2260,7 +2392,7 @@
             "lng": 126.4505,
             "photoQuery": "Incheon International Airport Terminal 2 Arrival",
             "photoLabel": "인천공항 도착",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTExMDZfODYg%2FMDAxNTczMDQ5MDg4ODg1._HW-CbsdLNQIWH2ZN4pTKqO0Vzma2KomzfG-sVtTeyAg.ZHu-7bLAFlWZJIuzfyl7PkDHo-7g4xwLvGar-g-zFy4g.PNG.mangugy%2Fimage.png&type=sc960_832",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2FMjAxODEwMDJfNDIg%2FMDAxNTM4NDY3MTUyODQy.Tk-zQ3AcN5Ng0XFzIoK9hRI8eSdIRsXusSnkHpKiOBAg.N9rp_pae-GJgB5raYfU0JwLUY-HVq9u3NwLFQvULxE4g.JPEG.0meechea%2FIE002272783_STD.jpg&type=sc960_832",
             "imageAlt": "인천국제공항 제2터미널 도착 로비",
             "detail": "인천공항 T2 입국 및 귀가 참고 사진입니다."
           }
@@ -2409,45 +2541,113 @@
     ]
   },
   "foodAndBudget": {
-    "restaurantsTitle": "식당 후보 (구글맵 연결)",
-    "restaurantsSubtitle": "동선 근처의 검증된 후보들이에요. 이름을 누르면 구글맵으로 열립니다. 예약 가능 여부는 출발 2~3주 전에 확인하세요.",
+    "restaurantsTitle": "파리 · 바르셀로나 엄선 맛집 & 베이커리 도감 (구글맵 연결)",
+    "restaurantsSubtitle": "일정 동선 일치도와 리뷰 평점을 비교해 엄선했습니다. 2월 제철 깔솟(대파구이)부터 판콘토마테·꿀대구·호프만 크루아상·엔사이마다까지 입구와 대표 메뉴를 한눈에 확인하세요.",
     "restaurants": [
       {
-        "area": "PARIS · 생제르맹",
-        "name": "Le Comptoir du Relais",
-        "desc": "2/8 생제르맹 점심 후보. 정통 프렌치 오리 콩피와 브런치가 유명하며 실제 영업시간과 예약 여부를 확인하세요.",
-        "url": "https://www.google.com/maps/search/?api=1&query=Le+Comptoir+du+Relais+Paris",
-        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNjEwMzFfNTEg%2FMDAxNDc3OTE2MTg2OTY2.CeOyHzlsYUq80BqFX4m-5v-peVd3LfRtuUsLrsEa9C0g.TBpbRk9pL75C9SizwC93ISCZiGPTrHt-BBYw2POkLhwg.JPEG.dotory_house%2F2016-10-15_10.35.36_1.jpg&type=sc960_832",
+        "area": "BARCELONA · 카탈루냐 광장 (2/10 저녁 · 도보 3분)",
+        "name": "El Glop (Plaça Catalunya) & Mussol Casp — 🔥2월 제철 깔솟 필수",
+        "desc": "11~3월 겨울 한정 별미인 참숯 대파구이 '깔솟(Calçots)+로메스코 소스' 전문점! 꿀대구·맛조개·파타타스 브라바스·고추구이까지 한 번에 즐기기 좋으며, 바로 옆집 Mussol Casp(★4.1)도 화덕 깔솟으로 유명합니다.",
+        "url": "https://maps.app.goo.gl/usSqN1f8GxqXgufh9",
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEyMTJfMTc1%2FMDAxNzAyMzgzNjkyOTQ3.LaOoGbO2q70VjQfHTus-8MTiCj9eH1v9BjT_MBaFaS0g.3nhB3_S9_P-si0oh-SukRSdugWADmOkSmLGQ3Vd2aKQg.JPEG.pulitzerhotels%2F1212_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25BF%25A9%25C7%25E0_%25BC%25F7%25BC%25D2_%25C3%25DF%25C3%25B5___%25C5%25D7%25B6%25F3%25BD%25BA_%25C0%25D6%25B4%25C2_%25B0%25B4%25BD%25C7.jpg&type=sc960_832",
         "dishes": [
           {
-            "name": "오리 콩피 (Confit de Canard)",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MjhfMjM3%2FMDAxNzc5OTMzODY1MTEy._MU0FlnIF8_kxgtnTt27zA5MZ0bJDNmS4X4WY5BV-8Eg.Po1N2qH0vyRzmCaUy32GDRwr3FFiUkkBZc9PtrDufLEg.JPEG%2FCA64E909-B50F-409B-BB75-FEBF64DE1AF5_4_5005_c.jpeg&type=sc960_832"
+            "name": "참숯 깔솟(대파구이) & 로메스코",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzAzMDlfMjE3%2FMDAxNjc4MzYyMzcxMTQx.lqoD9wIVRmLSr8IccHnLXcsxCktWusWsdK4ESEJcmegg.je08fyvX_miF_iwgPqkVp3xoUmX_LKqeqRzjX6Dv4lgg.JPEG.ickyj0628%2FIMG_1190.jpg&type=sc960_832"
           },
           {
-            "name": "크로크무슈 & 브런치",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20110625_259%2Fcoolcat1009_1308930157549U7zAj_JPEG%2F2.jpg&type=sc960_832"
+            "name": "파타타스 브라바스 & 고추구이",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjZfMjQz%2FMDAxNzkwMzkyMTI0OTI0.OH982fSXhnbgklasKo_tAqqv0q8VoPeWle78ruF-FoQg.VatJlJ5o-IPMGRZUOV42cQFtv0T9xjsbTCh-ezI5C08g.JPEG%2FGNOkKIjgo9ykZkavpttkuOomNynzUImlpKDLmgCwdd28t5N-sufq3nwAEuv6QcffXMpcToO2g2wF.jpg&type=sc960_832"
           }
         ]
       },
       {
-        "area": "PARIS · 레알 / 몽마르트",
-        "name": "Bouillon Chartier",
-        "desc": "1900년대 벨에포크 대중식당. 가격 부담 없이 뵈프 부르기뇽·에스카르고 정식을 맛볼 수 있어요. 대기 줄이 길어 이른 저녁 권장.",
-        "url": "https://www.google.com/maps/search/?api=1&query=Bouillon+Chartier+Paris",
-        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MjJfNzkg%2FMDAxNzg3NDA3MzU2ODAx.8iBHPTPHZ1VdMKE-CGyFfLeqnKKMZS1dmwoPtnFzqigg.2bn1tbz9KEU446QYwg08GMB5fdAaI0LfTPIGREdJKZ4g.PNG%2Fexec-22840ac5-69d0-4239-91e6-dda60b241d07.png&type=sc960_832",
+        "area": "BARCELONA · 에이샴플레 (2/11 점심 · ★4.7)",
+        "name": "Mercader (El Mercader de l'Eixample)",
+        "desc": "구글 평점 ★4.7의 한적한 가로수 골목 카탈루냐 맛집. 바삭한 판 콘 토마테와 수제 크로켓이 일품이며 가족 4인이 여유롭게 식사하기 좋습니다.",
+        "url": "https://maps.app.goo.gl/Y5bZqhfgxqZpLvDM8",
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2FMjAxNzAzMTBfMTI1%2FMDAxNDg5MTM4MDcyMzUz.p9FiZh5qjQfgqC90rzd6cDGfwp8P5hyHwIeN5u55mq4g.Up0hqvBnNOx48yBwz58sX1NJiIjYNJ0fIwlU6BnkCgQg.JPEG.janbiol%2FWI1A2262A.JPG&type=sc960_832",
         "dishes": [
           {
-            "name": "뵈프 부르기뇽",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MThfOTIg%2FMDAxNzc5MDgxNTQ2MzAy.JsZJUmLNfgizyRWxaAfnCt9VexzsyVM9Zst9qbmHpFEg.yUgGWT0JJyUl6nXXvFeP3USH9UsyqMNMtCLwNgfUmQYg.JPEG%2F2-7.jpg&type=sc960_832"
+            "name": "판 콘 토마테",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEwMDZfMjA2%2FMDAxNjk2NTU0MjE3MzEz.RWrMOI4PwTISIBUOJccEufNgWC1PovU3tL2bdlndUOEg.ooJwEc59PtExSHb9ImRqqcpiOjnkzo7nBioWZREEu50g.JPEG.kies84%2FSnapseed.jpg&type=sc960_832"
           },
           {
-            "name": "에스카르고 (달팽이 요리)",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAxMTlfMTA2%2FMDAxNzM3MjgwNDg1ODI2.wrY3qjVdGm1MjzNim-CdGQGUVqNzVVO8EAIH8qZ_D_wg.nxLhFSshngc1Wkt9GHRCbF5DJxGFpMBXcEOU9Pjmqz8g.JPEG%2Foutput_3268369998.jpg&type=sc960_832"
+            "name": "수제 하몽 크로켓",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzExMTJfMTE2%2FMDAxNjk5Nzk2NTk3NTQ5.9MTtqKbIDUR2nfguu9pL1RxXSkRCJOLg8JZK9fW1QmUg.NaE78696q9vUm7B6Xxxju8Lj1rDtI0yoMjIyecVA95gg.JPEG.food8760%2FIMG_7003.jpg&type=sc960_832"
           }
         ]
       },
       {
-        "area": "BARCELONA · 고딕 지구",
+        "area": "BARCELONA · 에이샴플레 (2/11 저녁 · ★4.5)",
+        "name": "Vinitus 비니투스",
+        "desc": "카사 바트요 도보 2분! 인근 Txapela(★3.3)보다 압도적으로 높은 평점(★4.5 · 리뷰 4,400+)의 타파스 명소. 꿀대구·맛조개·파타타스 브라바스·고추구이 필수 주문!",
+        "url": "https://maps.app.goo.gl/jwhKPprWG7ti44xM8",
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAxMDdfMTc0%2FMDAxNzA0NTY0Mzk5NzI3.eSUXzircwRqrliMIw94yLy4xi-V1-hQXCOwVKZ9GLkkg._CpgnwVimewmFHDFso1FemKfrh_RquIf8davJl_noPMg.JPEG.bla_blah%2FIMG_5031.jpg&type=sc960_832",
+        "dishes": [
+          {
+            "name": "꿀대구 구이 (Bacalao)",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTAyMTlfMjg5%2FMDAxNTUwNTYzODM4NTY5.8CxmbwZPNwYzVuUhisEa1Lu3Bs6AXpieQXNRyLybdEog.7pTOIslCg3puQ6xYZiCghQEUOhALrvsjlNWnu_ac50Ig.JPEG.fromrei8%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C5%25B8%25C6%25C4%25BD%25BA_%25B8%25C0%25C1%25FD_%25BA%25F1%25B1%25B3_%25B2%25DC%25B4%25EB%25B1%25B8%25B7%25CE_%25C0%25AF%25B8%25ED%25C7%25D1_%25BA%25F1%25B4%25CF%25C5%25F5%25BD%25BA_%25BD%25C3%25BF%25EC%25B4%25D9%25B5%25E5%25C4%25DC%25B4%25DE_%25287%2529.JPG&type=sc960_832"
+          },
+          {
+            "name": "맛조개 & 파드론 고추구이",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA2MDJfMjUz%2FMDAxNzQ4ODczODkwNTkz.KwuN9QpA_-VZR91UT10QeQ30HWQ7wm1uFyWWL5mgAlwg.iLkGyZ2KcalmPvWPz28iNguf00zvHwBGikjvNEJYp7Qg.JPEG%2F%25C6%25C4%25B5%25E5%25B7%25D0-14.jpg&type=sc960_832"
+          }
+        ]
+      },
+      {
+        "area": "BARCELONA · 포블레섹 (선택 후보 · ★4.5)",
+        "name": "Quimet & Quimet 끼멧 이 끼멧",
+        "desc": "연어·그릭요거트·트러플꿀 몬타디토(오픈 샌드위치)로 유명한 100년 타파스 바. ※ 토·일 주말 휴무이며 좌석 없는 스탠딩 바 형태라 금요일(2/12) 낮 가벼운 별미 후보로 추천합니다.",
+        "url": "https://maps.app.goo.gl/auPRZK5DGodxBKsz8",
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA5MTBfNyAg%2FMDAxNzU3NDgwNTI0MDY0.Fs07Ym0ySgfIvSpgOaKZJaFh1WqLnmrC3TeLKIHdPqgg.ZCG9IkMW-EXsYem3Aqxbw9If_77fg3DZm6XcodSKRJEg.JPEG%2FIMG%25A3%25DF4600.jpg&type=sc960_832",
+        "dishes": [
+          {
+            "name": "연어·요거트·트러플꿀 몬타디토",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODA4MjZfMTk1%2FMDAxNTM1Mjg4NTQ4MDc5.mJamAWtcXAS08DfcmW-_8tEXWevrnwnih6Z-kKaBbDwg.yeKM0IG4n7i2ArFqiFo-K2DXo5bgHhjrdTyT91RtUHAg.JPEG.musoi99%2F%25C8%25C6%25C1%25A6%25BF%25AC%25BE%25EE_%25C4%25AB%25B3%25AA%25C6%25E4_%25B7%25B9%25BD%25C7%25C7%25C7_%25289%2529.jpg&type=sc960_832"
+          },
+          {
+            "name": "타파스 핀초스 모둠",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA2MjhfMTc2%2FMDAxNjg3OTYwMTc4NDYw.I9qYm3LuzrP71xccqW7Crj-oS2nU90DZIvkAPOEBWZYg.9GRn7eyVlj1eiVbqzURbLLS2l_v59i0-ZS66gkbiKI0g.JPEG.hiu1214%2FIMG_7815.jpg&type=sc960_832"
+          }
+        ]
+      },
+      {
+        "area": "BARCELONA · 엘 보른 (2/12 디저트 · ★4.6)",
+        "name": "Hofmann Bakery 호프만 베이커리 & Nomad / Syra Coffee",
+        "desc": "피카소 미술관·산타 마리아 델 마르 도보 1~2분! 마스카포네 크루아상 1위 베이커리와 엘 보른 스페셜티 커피(Nomad · Syra Coffee ★4.7) 황금 조합.",
+        "url": "https://maps.app.goo.gl/Ywwqqcx5J63qpE2J9",
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA2MTZfNCAg%2FMDAxNzgxNTkyNTUyMTcy.iJopJVRq8zRgxvh5qqQimoMJkw2mScpSajVC-_UMNo0g.PGV7z-gLx0xQ3I6JdVQ9yaMqKi-YCD1LCzuUy-n2OqEg.JPEG%2FIMG%25A3%25DF6692.JPG&type=sc960_832",
+        "dishes": [
+          {
+            "name": "마스카포네 크루아상",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA3MjRfMjg3%2FMDAxNzIxODA2Mjc3NDA1.k_tKJv01DThyTPVxOzsx09xF_EtD7ndRfXF70BrblkYg.QbxjmJ8Ljk7NLgT2RZjqdwcdFc7R8zd2YXNr8uhCEF8g.JPEG%2FIMG_0356.jpg&type=sc960_832"
+          },
+          {
+            "name": "Nomad / Syra 스페셜티 커피",
+            "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fpup-post-phinf.pstatic.net%2FMjAyNTA5MjhfMjcx%2FMDAxNzU4OTg1Mjg4OTM3.SOwiqKjIOixHBuWFmtVjv3NIKntImmcg9hUilHupVUcg.MdFMo9KqTxpHxu_3NhaH37SUm0kIIK5K_Tn8C8f-oE8g.JPEG%2F10CF4469-92DB-4CCD-9CF8-6D1ED6119C99.jpg&type=sc960_832"
+          }
+        ]
+      },
+      {
+        "area": "BARCELONA · 산 안토니 / 에이샴플레 (빵집 투톱)",
+        "name": "Forn Mistral (엔사이마다) & Baluard (샌드위치 ★4.5)",
+        "desc": "2/12 아침 코스로 넣은 1879년 전통 Forn Mistral의 마요르카 엔사이마다 빵과, 카사 바트요 인근 Baluard 화덕 바게트 샌드위치 현지 맛집.",
+        "url": "https://maps.app.goo.gl/N9K3JReuGCv5ff376",
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA0MjVfMjE3%2FMDAxNTU2MTQzNzcwNDM2.WLd1bYOwp5hZwYrLMq3oEjA2hOTfqfTvTrcJk-Hdf8cg.3vD0ulcULrp_YwF14KCn8dPpdBYktHCWBDVKVeCnDb8g.JPEG.sey3615%2F8.JPG&type=sc960_832",
+        "dishes": [
+          {
+            "name": "Forn Mistral 엔사이마다",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA2MTZfODYg%2FMDAxNTkyMzA1ODMzMTI5.P6IkVCDu5FMqDoMdipGmud0GONaI_fSyLyLPK7m5E7sg.me__m35StKx01RFCv2TQ40fBYMVZ48OFoIj-I7_ihQsg.JPEG.songyh0624%2F20200612_%25BD%25BA%25C6%25E4%25C0%25CE_%25B4%25DE%25C6%25D8%25C0%25CC%25BB%25A7__%25BF%25A3%25BB%25E7%25C0%25CC%25B8%25B6%25B4%25D9__Ensa%253Fmada_%2528ensaimada%2529__001.jpg&type=sc960_832"
+          },
+          {
+            "name": "Baluard 바게트 샌드위치",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20150315_81%2Fsweetfever_14264278106055nplx_JPEG%2Fspain25_013.jpg&type=sc960_832"
+          }
+        ]
+      },
+      {
+        "area": "BARCELONA · 고딕 지구 (2/12 마지막 만찬)",
         "name": "Can Culleretes",
         "desc": "1786년 개업, 바르셀로나에서 가장 오래된 식당 중 하나. 카탈루냐 전통 카넬로니와 크레마 카탈라나가 대표 메뉴입니다.",
         "url": "https://www.google.com/maps/search/?api=1&query=Can+Culleretes+Barcelona",
@@ -2455,7 +2655,7 @@
         "dishes": [
           {
             "name": "카탈루냐 전통 카넬로니",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2F20110929_289%2Fhellokne_1317306615837KSE6Q_jpg%2F%25BB%25E7%25C1%25F8_374_hellokne.jpg&type=sc960_832"
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEyMjZfMzUg%2FMDAxNzY2NzA0OTUxODI1.tFEvlf7o8b1fGfJmPtgAh-6T5tbyi7XjSachyp-skwYg.BEwBSLtP4cY-ViynMqJKg0PbOA8A5q1Q27vUZ_fdFzcg.JPEG%2F5K7A4850.JPG&type=sc960_832"
           },
           {
             "name": "크레마 카탈라나",
@@ -2464,53 +2664,19 @@
         ]
       },
       {
-        "area": "BARCELONA · 고딕 지구",
-        "name": "Els Quatre Gats",
-        "desc": "피카소가 첫 개인전을 열고 드나들던 유서 깊은 카페·레스토랑. Hotel Denit에서 도보 3분 거리입니다.",
-        "url": "https://www.google.com/maps/search/?api=1&query=Els+Quatre+Gats+Barcelona",
-        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMjdfMTIz%2FMDAxNzkzMDQ2MDUxMDY4.g7fZq7IMoq-zlAk84zrU5jS3irzl0obp-IpAbLgQXXQg.UgKA7vtx6ik5KymWRlNsYoOEw0r2GkODjIlJa0qCHz8g.JPEG%2FIMG%25A3%25DF3312.JPG&type=sc960_832",
+        "area": "PARIS · 생제르맹 / 레알 / 마레",
+        "name": "Le Comptoir du Relais · Bouillon Chartier · Breizh Café",
+        "desc": "파리 일정의 핵심 맛집 3선 — 생제르맹 오리 콩피(Le Comptoir du Relais), 1900년대 벨에포크 정식(Bouillon Chartier), 브르타뉴 메밀 갈레트(Breizh Café).",
+        "url": "https://www.google.com/maps/search/?api=1&query=Le+Comptoir+du+Relais+Paris",
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNjEwMzFfNTEg%2FMDAxNDc3OTE2MTg2OTY2.CeOyHzlsYUq80BqFX4m-5v-peVd3LfRtuUsLrsEa9C0g.TBpbRk9pL75C9SizwC93ISCZiGPTrHt-BBYw2POkLhwg.JPEG.dotory_house%2F2016-10-15_10.35.36_1.jpg&type=sc960_832",
         "dishes": [
           {
-            "name": "이베리코 하몽 & 판 콘 토마테",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEwMjRfOTUg%2FMDAxNzYxMjkxNjAzMTEw.zZCAwLFEFcShjZloC0sO-nZpY4Sqeb2Vp0D-WGQ1OAEg.FvLDMx77tN5iIi1xN9i_7XJ1a1EENxq48O31vNLw8lMg.JPEG%2FL1008464.jpg&type=sc960_832"
+            "name": "오리 콩피 (Le Comptoir)",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MjhfMjM3%2FMDAxNzc5OTMzODY1MTEy._MU0FlnIF8_kxgtnTt27zA5MZ0bJDNmS4X4WY5BV-8Eg.Po1N2qH0vyRzmCaUy32GDRwr3FFiUkkBZc9PtrDufLEg.JPEG%2FCA64E909-B50F-409B-BB75-FEBF64DE1AF5_4_5005_c.jpeg&type=sc960_832"
           },
           {
-            "name": "하몽 크로케타스",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MzFfMzUg%2FMDAxNzg4MTc4NjY2NzU4.3ezh3E6zbxsO9Jg7MLNlyw7t08vnGitmuAZU1GOPN9kg.IawB0XrNtQHJdK8PvDhSyPDWx5Zx1dJ3I_vcZ7PxFe8g.JPEG%2FIMG%25A3%25DF3743.JPG&type=sc960_832"
-          }
-        ]
-      },
-      {
-        "area": "BARCELONA · 람블라스",
-        "name": "La Boqueria (보케리아 시장)",
-        "desc": "2/12 오전 시장 구경 + 하몽 콘·생과일주스·철판 해산물 타파스로 즐기는 활기찬 미식 코너.",
-        "url": "https://www.google.com/maps/search/?api=1&query=La+Boqueria+Barcelona",
-        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAzMTVfNDkg%2FMDAxNzczNTQwMjcyNzUx.5Q_xBhYAWjoNcID6Xe8Vkl1FApjdu3HNfBwNyImmjzcg.zh7r7YW8UNFN7g11LZ7LIstl9hWFhP3slI0RU5LR3xMg.JPEG%2F20260305_073211.jpg&type=sc960_832",
-        "dishes": [
-          {
-            "name": "하몽 콘 & 생과일 주스",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAxMDlfMTk5%2FMDAxNzA0NzQ3MTkyMDg1.wJVf-as7ynadDejH23T-1VzDimxUM9wctMMgZpZB3fwg.CxGWs2xl_CMuuqfcwLHc2A4kLyqy1vCypqXX6q953iMg.JPEG.jooyoung1248%2FIMG_6768.jpg&type=sc960_832"
-          },
-          {
-            "name": "즉석 철판 해산물 타파스",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzA3MDlfMTkz%2FMDAxNDk5NTcyMTc3NjM1.bmZAUZxOnmyNmhOqMHA2l0mIdVwBqlWdWPfEwSaqoP0g.0XwRttenl4AQat7uS04s8GiJLHAOb50hvQCekN8OPxUg.JPEG.cindysbb%2FIMG_7176.JPG&type=sc960_832"
-          }
-        ]
-      },
-      {
-        "area": "PARIS · 마레 / 시내 지점",
-        "name": "Breizh Café",
-        "desc": "브르타뉴산 유기농 메밀 갈레트와 이즈니 버터 크레페 전문점. 가벼운 저녁이나 점심 식사로 인기가 높습니다.",
-        "url": "https://www.google.com/maps/search/?api=1&query=Breizh+Cafe+Paris",
-        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzA1MTFfODUg%2FMDAxNDk0NDkxMTE3MjA2.PoSIY8oUtx7lHhyULTPOV20c_ChoHGi6yXn8mE_YdJ8g.su4-GJ0z8rJt_iax6O8UTqCzKqhaxRzsra8nymJXhcQg.JPEG.77wjddmstkd%2F10-%25B8%25DE%25B4%25BA%25C6%25C74.JPG&type=sc960_832",
-        "dishes": [
-          {
-            "name": "메밀 갈레트 콤플레트",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA5MDhfNzMg%2FMDAxNzU3MzAwNDQxMDE0.WS8AHJeGZHHd-y1FzEttg9aGqEZvdI5naX_R9WQfbxsg.4J1mVvNzgnIR4mFCFXGZmDiPcImq5NxVVb7ubwbAZtIg.JPEG%2F20231017_124139.jpg&type=sc960_832"
-          },
-          {
-            "name": "이즈니 버터 크레페 & 시드르",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAxMTVfMjY2%2FMDAxNzA1MzE0NTAzNDI2.UD4HdHvCOQxq8a0ai9vN2vItBTpID79zW8lHL5Hr3Y0g.DOqdC1PvBun8v12bkOHJ-8v7o7qQEUe2DHYc1Odc5GQg.JPEG.green_aunt%2F20231116_163516.jpg&type=sc960_832"
+            "name": "뵈프 부르기뇽 & 갈레트",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MThfOTIg%2FMDAxNzc5MDgxNTQ2MzAy.JsZJUmLNfgizyRWxaAfnCt9VexzsyVM9Zst9qbmHpFEg.yUgGWT0JJyUl6nXXvFeP3USH9UsyqMNMtCLwNgfUmQYg.JPEG%2F2-7.jpg&type=sc960_832"
           }
         ]
       }
@@ -2567,7 +2733,7 @@
     },
     "estimatedBudget": {
       "title": "현지 별도 예산 — 예상 (4인, 쇼핑 제외)",
-      "subtitle": "상품 가격·식비는 변동이 커서 범위로 잡았어요. 예약 직전 각 상품 페이지에서 4인 총액을 최종 확인하세요. 1유로 ≒ 1,650원 내외로 계산한 참고치입니다.",
+      "subtitle": "현재 환율 1유로(EUR) ≒ 1,465원(하나은행 매매기준율 1,465.34원) 기준으로 재산정했어요. 상품 가격·식비는 변동이 커서 범위로 잡았으니 예약 직전 각 상품 페이지에서 4인 총액을 최종 확인하세요.",
       "headers": [
         "항목",
         "메모",
@@ -2576,60 +2742,60 @@
       "rows": [
         {
           "item": "루브르 (2/7)",
-          "memo": "마이리얼트립 상품 3754126 (개별 입장은 1인 €22 내외)",
-          "amount": "약 12만~25만원",
+          "memo": "마이리얼트립 상품 3754126 (개별 입장은 1인 €22 · 4인 €88 ≒ 약 13만원)",
+          "amount": "약 13만~23만원",
           "isTotal": false
         },
         {
           "item": "베르사유 (2/9)",
-          "memo": "연계 투어 or 개별 입장",
-          "amount": "약 15만~35만원",
+          "memo": "본관·정원 패스포트(4인 €84~128) or 연계 차량 투어",
+          "amount": "약 13만~31만원",
           "isTotal": false
         },
         {
           "item": "사그라다 + 구엘 공원 (2/11)",
-          "memo": "공식 시간지정 입장",
-          "amount": "약 18만~28만원",
+          "memo": "공식 시간지정 입장 (4인 약 €150~180 기준)",
+          "amount": "약 22만~26만원",
           "isTotal": false
         },
         {
           "item": "<b>기존 핵심 관람 3종 소계</b>",
-          "memo": "루브르·베르사유·사그라다/구엘, 기존 예상 범위 유지",
-          "amount": "<b>약 45만~88만원</b>",
+          "memo": "루브르·베르사유·사그라다/구엘 (1유로 1,465원 환산)",
+          "amount": "<b>약 48만~80만원</b>",
           "isTotal": false
         },
         {
           "item": "추가 선택 관람 예산",
-          "memo": "생트샤펠·피카소·음악당·바트요 중 선택, 공식 요금 인용이 아닌 4인 편성 예산",
-          "amount": "약 30만~60만원",
+          "memo": "생트샤펠·피카소·음악당·바트요 중 선택 (4인 약 €180~360 편성)",
+          "amount": "약 26만~53만원",
           "isTotal": false
         },
         {
           "item": "식사 (8일)",
-          "memo": "조식 일부 포함 기준 · 1인 1식 €18~35, 만찬 1회 포함",
-          "amount": "약 180만~260만원",
+          "memo": "조식 일부 포함 · 1인 1식 €18~35 + 깔솟·만찬 포함 (4인 €1,090~1,575)",
+          "amount": "약 160만~231만원",
           "isTotal": false
         },
         {
           "item": "시내 교통 · 추가 입장",
-          "memo": "메트로/택시, 박물관 추가 입장 등",
-          "amount": "약 30만~50만원",
+          "memo": "메트로/택시, 박물관 오디오가이드 등 (4인 €180~300)",
+          "amount": "약 26만~44만원",
           "isTotal": false
         },
         {
           "item": "예비비",
-          "memo": "휴관·파업·일정 변경 대응 하루치",
-          "amount": "50만원",
+          "memo": "휴관·파업·일정 변경 대응 하루치 (약 €300)",
+          "amount": "44만원",
           "isTotal": false
         },
         {
           "item": "현지 별도 합계 (쇼핑 제외)",
-          "memo": "",
-          "amount": "약 335만~508만원",
+          "memo": "1유로 ≒ 1,465원 적용",
+          "amount": "약 304만~452만원",
           "isTotal": true
         }
       ],
-      "note": "<b>총 예상 경비 (쇼핑 제외): 약 2,115만~2,288만원</b> — 패키지 1,779.6만원 + 현지 335만~508만원. <b>1인 약 529만~572만원</b>. 기존 장거리 투어 예산을 빼고 선택 관람 편성 예산을 더한 계획치로, 2027년 확정 요금이 아닙니다. 실제 예약에 맞춰 재산정하세요."
+      "note": "<b>총 예상 경비 (쇼핑 제외): 약 2,084만~2,232만원</b> — 패키지 확정 1,779.6만원 + 현지 304만~452만원(현재 환율 1유로 ≒ 1,465원 반영, 기존 1,650원 기준 대비 약 31만~56만원 절감). <b>1인 약 521만~558만원</b>. 실제 출국 시점 환율과 예약 내역에 맞춰 최종 조정하세요."
     },
     "paymentTips": {
       "title": "💶 결제·환전 팁",
@@ -2698,12 +2864,32 @@
       "note": "특정 상품의 현지 가격·한국 가격 비교는 출국 직전 시점 가격으로 다시 확인하는 게 정확해요. 이 탭에는 가격을 고정해 적지 않았습니다."
     },
     "barcelona": {
-      "title": "바르셀로나 쇼핑",
-      "desc": "그라시아 거리(Passeig de Gràcia)에 주요 브랜드가 몰려 있고, 고딕 지구엔 현지 디자이너 숍이 많아요. 2/13(토) 오전 체크아웃 후 시간이 쇼핑 타이밍입니다.",
+      "title": "바르셀로나 쇼핑 성지 & 선물 리스트",
+      "desc": "2/11(목) 오후 카사 밀라 → 카사 바트요 → 비니투스 도보 동선에 위치한 핵심 쇼핑 성지 2곳과 그라시아 거리입니다. 오일·화장품 등 액체류는 반드시 귀국 위탁 수하물에 넣으세요.",
       "link": {
         "text": "그라시아 거리 구글맵 →",
         "url": "https://www.google.com/maps/search/?api=1&query=Passeig+de+Gracia+Barcelona"
-      }
+      },
+      "spots": [
+        {
+          "area": "EIXAMPLE · 카사 바트요 도보 3분",
+          "name": "🫒 La Chinata (라 치나타 · 올리브 쇼핑 성지)",
+          "desc": "품질 좋은 엑스트라버진·트러플 올리브오일, 올리브 핸드크림·립밤 등 가성비 최고의 스페인 대표 선물 성지 (2/11 18:05 일정 반영).",
+          "url": "https://maps.app.goo.gl/nUidEqhBwSU4RTHz6",
+          "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzA3MDZfMTM0%2FMDAxNDk5MjcxMDMwMjA3.tBmJlyDNsXbx_Zgsygm0zfDRp7FRZaB59QiRVyngO6sg.YJA180XWneTjhTejC94Rrx8CkYP4hOwzCTtgzeb_TN0g.PNG.hk5495%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA-%25BF%25C3%25B8%25AE%25BA%25EA-%25B6%25F3%25C4%25A1%25B3%25AA%25C5%25B8%2528LACHINATA%2529-%25C4%25DE%25B8%25B6%25C6%25AE%25B7%25A1%25BA%25ED-18.png&type=sc960_832",
+          "itemImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA0MDZfMTQw%2FMDAxNzQzOTQ5MzI3MDcx.9L6qK5RI2UdTKaNJjjJJJwGxMVnMAVq4PgN0g7AoM_Ag.o3Asb9gOCMuPKbWiU_w9jbKgVt4FGJwAr1Hg4CnmgUcg.JPEG%2FIMG_1249.jpg&type=sc960_832",
+          "itemName": "트러플 올리브오일 · 올리브 립밤 & 핸드크림"
+        },
+        {
+          "area": "DIAGONAL · 카사 밀라 바로 건너편",
+          "name": "🍬 Torrons Vicens (비센스 투론 · 전통 견과류 간식)",
+          "desc": "엿·누가 느낌의 고소한 스페인 전통 견과류 간식 '투론(Turrón)' 전문점. 시식이 자유로워 취향에 맞는 맛을 고르기 좋습니다 (2/11 16:30 일정 반영).",
+          "url": "https://maps.app.goo.gl/ehNb5zzzobvWGs4S8",
+          "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA2MjBfNTAg%2FMDAxNzUwMzk1MDQwNjA1.QBaa_jVv7GVBLo_jTMtebfiuW3icq0Rpj34wN0h3cWYg.c5pxtAEC-XUKNuMBVKSwPsIrR9Xn6PuMkxbq8SOMOCkg.PNG%2Fimage.png&type=sc960_832",
+          "itemImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA3MDZfMTM0%2FMDAxNjg4NjQ2ODc4Njk0.PBFC74kfXPvpshKECKX53SuWRd1mkWfxwr3l75wrrHIg.WCFJUxAuKcAV_IXdM5lDuBftYDnymD3onpES7NyHC5Eg.JPEG.vitaveler%2Fbatch_KakaoTalk_20230706_210959925_21.jpg&type=sc960_832",
+          "itemName": "아몬드·피스타치오 수제 투론 선물세트"
+        }
+      ]
     }
   }
 }
