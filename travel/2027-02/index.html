@@ -61,6 +61,9 @@ h2:first-child{margin-top:10px}
 ul.tl{list-style:none;margin:0;padding:0}
 ul.tl li{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
 ul.tl li:last-child{border-bottom:none}
+ul.tl li[data-map-spot]{cursor:pointer}
+.map-spot-title{padding:0;border:0;background:none;color:inherit;font:inherit;font-weight:700;text-align:left;cursor:pointer}
+.map-spot-title:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 ul.tl .t{flex:0 0 86px;font-weight:900;color:var(--navy);font-size:14.5px;padding-top:2px}
 ul.tl .what{flex:1}
 ul.tl .what small{display:block;color:var(--muted);font-size:13.5px;line-height:1.55;margin-top:2px}
@@ -588,8 +591,6 @@ function renderItinerary(itinerary) {
     <div class="date-filters" role="group" aria-label="일정 날짜 선택">${filters}</div>
   `;
   let html = "";
-  let spotNumber = 0;
-
   itinerary.days.filter(day => selectedDate === "all" || day.dates.includes(selectedDate)).forEach(day => {
     let timelineHtml = "";
     const flight = day.flight ? travelData.flights.find(f => f.number === day.flight) : null;
@@ -599,7 +600,6 @@ function renderItinerary(itinerary) {
     ).forEach(item => {
       const tagsHtml = (item.tags || []).map(t => `<span class="tag ${t.type}">${t.text}</span>`).join(" ");
       const hasLocation = Number.isFinite(item.lat) && Number.isFinite(item.lng);
-      const number = hasLocation ? ++spotNumber : null;
       const photoQuery = encodeURIComponent(item.photoQuery || item.title + " " + day.city);
       const safeEsc = s => String(s || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 
@@ -660,14 +660,13 @@ function renderItinerary(itinerary) {
       ` : "";
 
       timelineHtml += `
-        <li id="${item.id}">
+        <li id="${item.id}"${hasLocation ? " data-map-spot" : ""}>
           <span class="t">${item.time}</span>
           <span class="what">
-            <b>${item.title}</b>${tagsHtml ? " " + tagsHtml : ""}
+            ${hasLocation ? `<button class="map-spot-title" type="button" aria-label="${safeEsc(item.title)} 지도에서 보기">${item.title}</button>` : `<b>${item.title}</b>`}${tagsHtml ? " " + tagsHtml : ""}
             ${item.desc ? `<small>${item.desc}</small>` : ""}
             ${inlineVisualHtml}
             ${linksHtml}
-            ${hasLocation ? `<button class="mapbtn spot-focus" type="button" data-spot="${number - 1}">지도 ${number}번 보기</button>` : ""}
             <details class="place-detail">
               <summary>상세 안내 · 사진 크게 보기</summary>
               ${detailPhotoHtml}
@@ -933,9 +932,9 @@ document.getElementById("panel-itinerary").addEventListener("click", event => {
   if (style) { setMapStyle(style.dataset.mapStyle); return; }
   const view = event.target.closest("[data-view]");
   if (view) { setMobileView(view.dataset.view); return; }
-  const spot = event.target.closest("[data-spot]");
-  if (spot) {
-    focusSpot(Number(spot.dataset.spot));
+  const spot = event.target.closest("[data-map-spot]");
+  if (spot && !event.target.closest("a, summary, [onclick], button:not(.map-spot-title)")) {
+    focusSpot(mapSpots.findIndex(({item}) => item.id === spot.id));
     if (innerWidth <= 960) {
       setMobileView("both");
       document.querySelector(".map-card").scrollIntoView({block:"start"});
