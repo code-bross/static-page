@@ -1484,6 +1484,17 @@
             "photoLabel": "바르셀로나 대성당",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA0MDVfMTc4%2FMDAxNjgwNjgwNzkzNzY0.bUU0dqmyqexOGdZDjD300T9Gkjjmv51fhxuetYVcvh4g.FAXrN_B7j4zwFY9soCotrkEcz9Y1L4avWq9Pns8PVsMg.JPEG.lululala0221%2FIMG_2828.jpg&type=sc960_832",
             "imageAlt": "바르셀로나 고딕 대성당의 정교한 첨탑 파사드와 광장",
+            "entrance_fee": "광장·외관 무료 (관광 시간대 내부 입장 시 성인 €14)",
+            "docent_topic": "사그라다가 아닌 진짜 '주교좌 대성당', 13살 수호성인 에울랄리아와 13마리 흰 거위의 전설",
+            "docent_guide": "바르셀로나 고딕 지구의 중심 **성 십자가와 성녀 에울랄리아 대성당(Catedral de Barcelona)**입니다! 흔히 사그라다 파밀리아를 대성당이라 부르지만, 사그라다는 교황이 지정한 준대성전(바실리카)이고 바르셀로나 대주교의 의자(Cathedra)가 놓인 **유일한 정식 주교좌 대성당(Catedral)**은 바로 이곳입니다!\n\n### 🦢 왜 성당 회랑에 흰 거위 13마리를 키울까?\n서기 304년 로마 황제 디오클레티아누스의 기독교 박해 당시, 거위 치던 **13살 소녀 에울랄리아**는 신앙을 포기하라는 명령에 굴하지 않고 칼날 박힌 나무통에 굴려지는 등 **13가지 모진 고문** 끝에 순교했습니다. 바르셀로나 시민들은 그녀를 도시의 수호성인으로 모셨고, 그녀가 순교한 나이(13세)와 13가지 고문을 기억하기 위해 성당 안뜰 회랑 정원에서 지금도 **정확히 13마리의 흰 거위**를 기르고 있답니다!",
+            "masterpieces": [
+              {
+                "title": "바르셀로나 대성당 네오고딕 파사드 & 에울랄리아 회랑",
+                "artist": "1298 착공 · 호세 오리올 메스트레스 정면 완성 (19세기 말)",
+                "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA0MDVfMTc4%2FMDAxNjgwNjgwNzkzNzY0.bUU0dqmyqexOGdZDjD300T9Gkjjmv51fhxuetYVcvh4g.FAXrN_B7j4zwFY9soCotrkEcz9Y1L4avWq9Pns8PVsMg.JPEG.lululala0221%2FIMG_2828.jpg&type=sc960_832",
+                "desc": "프랑스 루앙 대성당에서 영감을 받아 레이스처럼 섬세하게 조각된 중앙 첨탑과 14세기 카탈루냐 고딕 본당의 조화."
+              }
+            ],
             "detail": "바르셀로나 대성당 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
           {
@@ -1513,6 +1524,17 @@
             "photoLabel": "비스베 다리 · 고딕 커피",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA0MDZfMTk2%2FMDAxNzEyMzc1NjM4NDU5.I1a3EITGuMAhPZhmui6HXdg6vxXFzabrNRQlvaJqHhcg.A2os22xc5veeMwLX_HKwBJN-hgw6vDbWvce2Ib5fBNAg.JPEG%2FBisbebridge4.jpg&type=sc960_832",
             "imageAlt": "고딕 지구 골목 위를 가로지르는 비스베 다리(Pont del Bisbe)",
+            "entrance_fee": "무료 (고딕 지구 골목)",
+            "docent_topic": "중세 유적인 줄 알았던 1928년 가우디 제자의 반전 작품과 '해골 단검' 소원 전설",
+            "docent_guide": "고딕 지구에서 가장 신비로운 포토스팟 **비스베 다리(Pont del Bisbe·주교의 다리)** 아래에 서 계십니다!\n\n### 💀 600년 전 중세 다리가 아니라고?\n이끼 낀 석조 장식 때문에 누구나 중세 시대 다리로 믿지만, 사실 **1929년 바르셀로나 만국박람회**를 앞두고 가우디의 수제자였던 건축가 **주안 루비오 이 벨베르**가 1928년에 지은 네오고딕 작품입니다! 당시 루비오는 고딕 지구 전체의 낡은 건물을 헐고 화려한 신고딕으로 재건축하자는 계획을 세웠다가 시의회에서 기각당하자, 항의의 표시인지 장난인지 **다리 밑바닥 정중앙에 단검이 꽂힌 해골 조각**을 몰래 새겨 넣었답니다.\n\n### ✨ 소원이 이루어지는 통과 법칙\n다리 바로 아래에서 고개를 들어 **단검 꽂힌 해골**을 바라보며 소원을 빈 뒤, **뒤를 돌아보지 않고 다리 밑을 걸어 통과하면** 소원이 이루어지고 바르셀로나에 다시 오게 된다는 전설이 전해집니다! 골목 끝으로 나오면 기원전 로마 식민도시 '바르시노' 시절부터 2,000년간 정치 중심지였던 **산 자우메 광장**(카탈루냐 주정부 청사와 바르셀로나 시청사가 정면 대치!)이 펼쳐집니다.",
+            "masterpieces": [
+              {
+                "title": "비스베 다리(Pont del Bisbe, 1928) & 해골 단검 조각",
+                "artist": "주안 루비오 이 벨베르 (Joan Rubió i Bellver)",
+                "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA0MDZfMTk2%2FMDAxNzEyMzc1NjM4NDU5.I1a3EITGuMAhPZhmui6HXdg6vxXFzabrNRQlvaJqHhcg.A2os22xc5veeMwLX_HKwBJN-hgw6vDbWvce2Ib5fBNAg.JPEG%2FBisbebridge4.jpg&type=sc960_832",
+                "desc": "카탈루냐 주청사와 대통령 관저를 공중으로 잇는 네오고딕 아치교로, 하단 정중앙의 해골 조각 찾기가 필수 재미입니다."
+              }
+            ],
             "detail": "산 자우메 광장 바로 옆 골목에 Right Side Coffee Bar(Carrer de l'Arc de Sant Ramon del Call, 11)가 위치해 동선 이탈 없이 들르기 좋습니다."
           },
           {
@@ -1649,6 +1671,23 @@
             "photoLabel": "사그라다 파밀리아",
             "image": "images/day6_sagrada_familia.jpg",
             "imageAlt": "사그라다 파밀리아 성당 전경",
+            "entrance_fee": "기본 입장권 성인 €26 · 공식 앱 한국어 오디오가이드 무료 포함",
+            "docent_topic": "안토니 가우디가 생의 마지막을 바쳐 돌과 빛으로 써 내려간 거대한 성경",
+            "docent_guide": "바르셀로나 여행의 존재 이유, **사그라다 파밀리아(성가족 대성당)**입니다! 1882년 착공 후 서른한 살의 무명 건축가 **안토니 가우디**가 2대 건축가로 부임해 1926년 전차 사고로 숨을 거둘 때까지 43년간 혼을 불어넣은 인류 건축사의 기적입니다.\n\n### ⛪ 대조적인 두 얼굴: 탄생의 파사드 vs 수난의 파사드\n- **동쪽 <탄생의 파사드>**: 해가 뜨는 동쪽 문으로 가우디가 생전 유일하게 직접 완성해 유네스코 세계유산에 등재된 구간입니다. 아기 예수의 탄생을 축복하는 천사들의 악기 연주, 나뭇잎과 거북이 기둥(바다거북과 육지거북!)이 옥수수처럼 생동감 있게 조각되어 있습니다.\n- **서쪽 <수난의 파사드>**: 해가 지는 서쪽 문으로 조각가 수비라치가 예수의 십자가 고난을 뼈만 남은 듯 직선적이고 차갑게 새겼습니다. 유다의 입맞춤 옆에 새겨진 **가로·세로·대각선 어디로 더해도 예수가 돌아가신 나이 '33'이 되는 숫자 마방진**을 꼭 찾아보세요!\n\n### 🌈 숲속에 들어선 듯한 스테인드글라스의 마법\n본당 내부에 들어서면 고딕 성당 특유의 외부 버트레스 없이 **거대한 플라타너스 나무가 가지를 뻗듯 갈라지는 기둥 숲**이 천장을 떠받치고 있습니다. 오전에는 동쪽 창을 통과한 **푸르고 초록빛 빛깔(탄생과 생명)**이, 오후에는 서쪽 창의 **주황·붉은빛(노을과 부활)**이 흰 돌기둥을 무지갯빛으로 물들이며 눈물이 핑 돌 만큼 황홀한 경건함을 선사합니다.",
+            "masterpieces": [
+              {
+                "title": "탄생의 파사드(Nativity Façade) & 18개 첨탑 마스터플랜",
+                "artist": "안토니 가우디 (Antoni Gaudí, 1852–1926)",
+                "img": "images/day6_sagrada_familia.jpg",
+                "desc": "12제자·4복음사가·성모 마리아·그리고 중앙 172.5m 예수 그리스도의 탑(가우디가 '신의 작품인 몬주익 언덕보다 1m 낮게 짓겠다'고 설계!)으로 완성되는 구조."
+              },
+              {
+                "title": "내부 수목형 백색 기둥 숲 & 무지개 스테인드글라스",
+                "artist": "안토니 가우디 구조 · 주안 빌라그라우(Joan Vila-Grau) 색유리",
+                "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA5MjBfMTI0%2FMDAxNzU4Mjk5Nzk2NDE3.F_aiZqoSj885efT0Z_DDlhwoIqaK4w3xcLMVHlX8Qvog.b7VntF1mDGIAM-_075E6qO0Oy46OrR4CsmqRFwFP_lkg.PNG%2FA%25BB%25E7%25B1%25D7%25B6%25F3%25B4%25D94-11-1.png&type=sc960_832",
+                "desc": "자연의 나무 구조역학을 응용해 부벽 없이 천장을 지지하며, 동·서 방향에 따라 한색과 난색 빛이 교차하는 환상적 채광."
+              }
+            ],
             "detail": "사그라다 파밀리아 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
           {
@@ -1678,6 +1717,17 @@
             "photoLabel": "산 파우 아르누보 단지",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA4MTRfMTIw%2FMDAxNTY1NzgyOTU1NjA4.uQSuotjGxyXv9zYjQHEwrdF-Go4HE6gkOrebT4zW5kgg.xRMS5M__VYS4wTds0XydqgLVgWXgUSfGfK1lTnU89Rcg.JPEG.saerorok%2FIMG_8760.JPG&type=sc960_832",
             "imageAlt": "유네스코 세계유산 산 파우 모데르니스타 건축 단지 외관",
+            "entrance_fee": "가우디 거리·정문 외관 무료 (내부 입장 시 성인 €17)",
+            "docent_topic": "'아름다운 건축과 햇빛이 환자를 치유한다' — 세계에서 가장 아름다운 아르누보 병원",
+            "docent_guide": "사그라다 파밀리아에서 대각선 가로수길(아빙구다 가우디)을 따라 걸어 올라오면 궁전처럼 화려한 붉은 벽돌 건물 **산 파우 모데르니스타 단지(Recinte Modernista de Sant Pau)**가 마주 보입니다!\n\n### 🏥 가우디의 스승이 지은 '치유의 정원 병원'\n이곳은 놀랍게도 왕궁이 아니라 2009년까지 실제 응급실과 병동이 운영되던 **시립 종합병원**이었습니다! 가우디의 스승이자 카탈루냐 아르누보의 또 다른 거장 **류이스 두메네크 이 문타네르**는 전염병이 돌던 중세식 음침한 병원을 허물고, *\"가난한 환자일수록 가장 아름다운 예술과 신선한 공기, 오렌지 나무 향기 속에서 치료받아야 빨리 낫는다\"*는 인본주의 철학으로 27개의 독립 정원 병동을 세웠습니다. 지상에서는 환자들이 꽃 정원만 보며 산책하고, 의료진과 물품 이동은 **병동 아래 1km 길이의 지하 터널**로 모두 분리한 100년 전 혁신 설계이자 유네스코 세계문화유산입니다.",
+            "masterpieces": [
+              {
+                "title": "산 파우 행정 본관 모자이크 돔 & 시계탑 파사드 (1902–1930)",
+                "artist": "류이스 두메네크 이 문타네르 (Lluís Domènech i Montaner)",
+                "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA4MTRfMTIw%2FMDAxNTY1NzgyOTU1NjA4.uQSuotjGxyXv9zYjQHEwrdF-Go4HE6gkOrebT4zW5kgg.xRMS5M__VYS4wTds0XydqgLVgWXgUSfGfK1lTnU89Rcg.JPEG.saerorok%2FIMG_8760.JPG&type=sc960_832",
+                "desc": "격자형 에이샴플레 거리와 달리 사그라다 파밀리아를 향해 정확히 45도 축을 틀어 영혼의 치유(성당)와 육체의 치유(병원)를 일직선으로 연결했습니다."
+              }
+            ],
             "detail": "산 파우 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
           {
@@ -1748,6 +1798,17 @@
             "imageAlt": "구엘 공원의 모자이크 테라스와 건축 풍경",
             "imageSource": "https://parkguell.barcelona/en",
             "imageCredit": "사진: Park Güell 공식 홈페이지",
+            "entrance_fee": "시간지정 입장권 성인 €18 (사전 온라인 예약 필수)",
+            "docent_topic": "단 2채만 팔린 미분양 전원주택 단지가 인류 최고의 동화 공원이 되기까지",
+            "docent_guide": "바르셀로나 시내와 지중해 바다가 한눈에 내려다보이는 **구엘 공원(Park Güell)**입니다!\n\n### 🏡 상업적 대실패가 낳은 최고의 선물\n이름이 영어식 'Park'로 표기된 이유가 있습니다. 가우디의 든든한 후원자 **에우세비 구엘 백작**이 영국식 친환경 정원도시(Garden City)를 모델로 부유층을 위한 **60가구 고급 전원주택 단지**를 분양하려 했던 부동산 개발 사업이었기 때문이죠! 하지만 당시엔 자동차도 드물던 시절 가파른 언덕 위 외곽까지 올라와 살려는 부자가 없어 **모델하우스 단 2채(가우디 본인이 산 집 1채 + 변호사 집 1채)**만 팔리고 분양에 실패했습니다. 결국 구엘 가문이 바르셀로나 시에 기증·매각하면서 시민 모두의 동화 같은 공원이 되었습니다.\n\n### 🦎 깨진 타일의 마법 '트렌카디스'와 숨은 과학\n정문 헨젤과 그레텔 과자집, 화려한 **도마뱀 분수(엘 드락)**, 그리고 세계 최장 **110m 물결 모자이크 벤치**는 버려진 도자기와 타일 조각을 깨뜨려 곡면에 붙이는 **'트렌카디스(Trencadís)'** 기법의 결정체입니다. 특히 인부에게 젖은 석고 위에 직접 앉아보게 하여 **사람의 허리가 가장 편한 인체공학적 곡선**으로 벤치를 빚었고, 광장 바닥의 빗물은 모래층으로 여과해 아래층 **86개 기둥(백주실)** 속 거대한 지하 저수조로 모여 도마뱀 입으로 뿜어져 나오는 친환경 순환 시스템까지 갖추고 있습니다!",
+            "masterpieces": [
+              {
+                "title": "자연 광장 110m 물결 모자이크 벤치 & 파도형 석조 회랑",
+                "artist": "안토니 가우디 · 주셉 마리아 주졸(Jujol) 타일 콜라주 (1900–1914)",
+                "img": "https://parkguell.barcelona/sites/default/files/2023-02/01_Benvinguts_al_Parc_Guell_v2_2.jpg",
+                "desc": "산 능선을 깎지 않고 현지 돌로 파도 모양 비스듬한 기둥 회랑(세탁부의 회랑)을 세워 자연과 건축을 하나로 녹여낸 걸작."
+              }
+            ],
             "detail": "구엘 공원 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
           {
@@ -1783,6 +1844,17 @@
                 "caption": "카사 밀라 맞은편 Torrons Vicens 매장 입구 & 투론 시식"
               }
             ],
+            "entrance_fee": "외관 감상 무료 (내부·옥상 관람 시 성인 €28)",
+            "docent_topic": "'채석장(La Pedrera)'이라 조롱받던 돌산 파도 아파트, 유네스코 세계유산이 되다",
+            "docent_guide": "그라시아 거리 모퉁이를 거대한 바위산이자 출렁이는 파도처럼 감싸 안은 **카사 밀라(Casa Milà, 1912)**는 가우디가 사그라다 파밀리아에 전념하기 직전 완성한 마지막 주택 작품입니다!\n\n### 🪨 왜 현지인들은 '라 페드레라(채석장)'라 불렀을까?\n완공 당시 직선이라곤 단 하나도 없이 거칠게 물결치는 회백색 석회암 외벽과 해초처럼 뒤틀린 철제 발코니를 본 바르셀로나 시민들은 *\"집이 아니라 깎다 만 돌산 채석장(La Pedrera) 같다!\"*며 신문 만평에서 신랄하게 비웃었습니다(심지어 비행기 격납고냐는 농담까지 돌았죠!).\n\n### 🏗️ 100년을 앞서간 현대 아파트의 원조\n그러나 건축학적으로 카사 밀라는 천재적 혁명이었습니다. 건물 무게를 외벽이 아닌 내부 돌·철제 기둥이 지탱하게 설계해 **층마다 방 구조를 마음대로 바꿀 수 있는 현대식 오픈 플랜**을 구현했고, 바르셀로나 최초로 **마차·자동차용 지하 주차장**을 넣었으며, 옥상의 투구 쓴 기사 모양 환기탑·굴뚝은 조지 루카스 감독의 영화 **『스타워즈』 다스베이더·스톰트루퍼 헬멧 디자인**에 영감을 준 것으로도 유명합니다!",
+            "masterpieces": [
+              {
+                "title": "카사 밀라 무주벽 물결 석회암 외관 & 주철 해초 발코니",
+                "artist": "안토니 가우디 (Antoni Gaudí, 1906–1912)",
+                "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20160225_283%2Fnuseehjh_1456389897729JGmqI_JPEG%2FDSC06987_5_0828675044352.jpg&type=sc960_832",
+                "desc": "1984년 20세기 건축물 중 최초로 유네스코 세계문화유산에 등재된 현대 건축의 기념비."
+              }
+            ],
             "detail": "Torrons Vicens(Diagonal점)는 카사 밀라 바로 건너편 모퉁이에 있어 동선 낭비 없이 들르기 최고입니다."
           },
           {
@@ -1816,6 +1888,17 @@
               {
                 "url": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzEyMjNfMjYz%2FMDAxNTE0MDAyMzE5MzE5.x1KBhG4VzeC9_rnV6B6Mn5gjeHgIs-uEMSy23B6NFI4g.bJEF7NFJFL6b6V7QjjiczAkU0IAelHbqJ7MiLkemgxMg.JPEG.pureask%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25B9%25DF%25B7%25E7%25BE%25C6%25B8%25A3%25B5%25E5%2528Baluard%2529.jpg&type=sc960_832",
                 "caption": "인근 현지 샌드위치·화덕빵 맛집 Baluard 베이커리"
+              }
+            ],
+            "entrance_fee": "외관 감상 무료 (선택 내부 입장 시 성인 €29~35)",
+            "docent_topic": "건물 전체에 새겨진 '용을 찌른 기사 성 조르디'의 암호와 지중해 빛의 향연",
+            "docent_guide": "그라시아 거리에서 가장 화려한 색채를 뽐내는 **카사 바트요(Casa Batlló, 1906)**는 새로 지은 건물이 아니라, 섬유 부호 주셉 바트요가 평범한 옛 아파트를 매입해 가우디에게 맡긴 **세기의 리모델링 걸작**입니다!\n\n### 🐉 건물 외벽에서 찾아보는 '성 조르디와 용' 전설\n아래에서 꼭대기 지붕까지 시선을 천천히 올려보세요. 카탈루냐의 수호성인 **성 조르디(Sant Jordi)가 공주를 구하기 위해 악룡을 무찌른 전설**이 그대로 숨어 있습니다:\n- **지붕 능선**: 초록·보라·푸른 비늘 모양 타일이 구불거리는 **거대한 용의 등줄기**입니다.\n- **왼편 하얀 십자가 탑**: 용의 등에 깊숙이 꽂힌 **성 조르디의 칼자루(창)**를 상징합니다.\n- **발코니와 1층 기둥**: 가면 같기도 하고 해골·정강이뼈를 닮은 발코니와 기둥은 **용에게 잡아먹힌 희생자들의 뼈**(현지 별명 '뼈의 집 Casa dels Ossos')를 뜻하며, 반짝이는 원형 유리 모자이크 외벽은 햇살에 윤슬이 일렁이는 지중해 바다와 모네의 <수련>을 닮았다고 평가받습니다!",
+            "masterpieces": [
+              {
+                "title": "카사 바트요 용의 비늘 지붕 & 해골 발코니 파사드 (1904–1906)",
+                "artist": "안토니 가우디 · 주셉 마리아 주졸 색채 디자인",
+                "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA3MTZfMTAg%2FMDAxNTYzMjY1ODk1MzU1.aHkbrjjWJ1ws11SI8O_12ggne_qbLZePIB50u9KB00Ig.ZstGncez1KJOeHYgXc19O0ZKYGHkc-ue9J91NZ5Bd50g.JPEG.st_leo%2FLEO_2637.jpg&type=sc960_832",
+                "desc": "옆 건물 카사 아마트예르·카사 예오 모레라와 나란히 서 있어 건축가 세 거장이 경쟁한 '불화의 블록(Illa de la Discòrdia)'이라 불립니다."
               }
             ],
             "detail": "카사 바트요와 Baluard 베이커리(Praktik Bakery 호텔 1층)는 도보 4분 거리입니다."
@@ -2034,6 +2117,23 @@
             "imageAlt": "피카소 미술관 팔라우 아길라르 중정",
             "imageSource": "https://museupicassobcn.cat/en/museum/buildings",
             "imageCredit": "사진: Museu Picasso Barcelona · Palau Aguilar",
+            "entrance_fee": "선택 관람 성인 €14 (사전 온라인 시간예약 권장)",
+            "docent_topic": "15살 천재 소년의 소름 돋는 사실주의 대작부터 벨라스케스 <시녀들> 58점 입체주의 변주까지",
+            "docent_guide": "흔히 피카소 하면 코와 눈이 뒤틀린 추상화만 떠올리며 *\"나도 저 정도는 그리겠다!\"*고 생각하기 쉬운데요, 이곳 **바르셀로나 피카소 미술관(Museu Picasso)**에 오시면 단 5분 만에 그 생각이 완전히 뒤집힙니다!\n\n### 🎨 15살 소년 피카소의 압도적 데생 실력\n미술관 초반 전시실에는 피카소가 바르셀로나 미술학교에 다니던 **14~15세 시절** 그린 대형 고전 회화 **<첫영성체(1896)>**와 **<과학과 자비(1897)>**가 걸려 있습니다(병든 환자의 맥을 짚는 의사 모델이 바로 피카소의 아버지입니다!). 이미 십 대 중반에 성인 대가들의 사실주의 기법을 완벽히 마스터했기에, 평생 **\"라파엘로처럼 그리는 데는 4년밖에 걸리지 않았지만, 어린아이처럼 그리는 데는 평생이 걸렸다\"**고 말하며 기존 회화를 해체할 수 있었음을 증명해 줍니다.\n\n### 👑 말년의 하이라이트: <시녀들(Las Meninas)> 58점 연작\n중세 귀족 저택 5채를 하나로 이은 아름다운 고딕 안뜰을 지나 후반부로 가면, 일흔여섯 노거장 피카소가 스페인 황금기 화가 벨라스케스의 국보 <시녀들>을 단 넉 달 만에 **58점의 입체주의 연작**으로 완전히 해체·재창조해 피카소 본인이 직접 이 미술관에 통째로 기증한 전설적인 방을 만날 수 있습니다.",
+            "masterpieces": [
+              {
+                "title": "과학과 자비 (Science and Charity, 1897)",
+                "artist": "파블로 피카소 (Pablo Picasso · 15세 작)",
+                "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEyMjRfMTE4%2FMDAxNzY2NTM0NDU0MzY4.Q18rzx9VD_YvbzdWvxUWGXr2woigqLmwec7DkM9OK2Yg.2t4ddl0pngKadL1FfklLwKJn7sa7vGw5H2oe2zSQBFwg.JPEG%2FScience_and_Charity_by_Picasso.jpg&type=sc960_832",
+                "desc": "열다섯 살 소년 피카소가 스페인 전국 미술전람회에서 입상하며 천재성을 세상에 알린 아카데미즘 걸작."
+              },
+              {
+                "title": "시녀들 연작 (Las Meninas, 1957 · 총 58점)",
+                "artist": "파블로 피카소 (Pablo Picasso)",
+                "img": "https://search.pstatic.net/common/?src=https%3A%2F%2Fpup-post-phinf.pstatic.net%2FMjAyNjEwMDhfNjUg%2FMDAxNzkxNDQyNzE5MTAw.reDD3zdgiBeSmAmZNMLEjCw0oGEKR1Ehz2aCbHrAhv8g.g57qX9ewaFI2vywK9HQE4d-EA6OEBo4K8CavIorIVNog.JPEG%2FPOST_IMAGE_ENC_20261008_155703_513.jpg&type=sc960_832",
+                "desc": "벨라스케스의 원작을 빛·구도·색채별로 58번 변주한 입체주의 마스터피스 시리즈로 오직 바르셀로나 피카소 미술관에만 완비되어 있습니다."
+              }
+            ],
             "detail": "피카소 미술관 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
           {
@@ -2102,6 +2202,17 @@
             "photoLabel": "산타 마리아 델 마르",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20151201_119%2Fnmii2000_1448937941818yxugI_JPEG%2F280.jpg&type=sc960_832",
             "imageAlt": "바다의 대성당이라 불리는 산타 마리아 델 마르 성당 외관",
+            "entrance_fee": "외관·예배 시간 무료 확인 (관광 관람 시간대 성인 €5~10)",
+            "docent_topic": "왕과 귀족이 아닌 항구 등짐꾼(바스타이쇼스)들이 돌을 지고 날라 54년 만에 세운 '바다의 성당'",
+            "docent_guide": "세계적인 베스트셀러 소설이자 넷플릭스 드라마 **『바다의 성당(La Catedral del Mar)』**의 실제 주인공, **산타 마리아 델 마르 성당**입니다!\n\n### ⚓ 시민과 등짐꾼의 땀방울로 지은 기적의 54년\n고딕 지구의 바르셀로나 대성당이 왕실과 귀족들의 성당으로 완공까지 수백 년이 걸린 반면, 이곳 엘 보른의 성당은 14세기 지중해 무역 황금기를 이끈 **선원, 상인, 그리고 항구 하역 노동자(바스타이쇼스 Bastaixos)**들이 십시일반 돈을 모으고 맨몸으로 지어 **단 54년(1329–1383)** 만에 완공했습니다! 특히 바스타이쇼스 일꾼들은 하루 일과가 끝난 뒤 몬주익 언덕 채석장에서 수십 kg짜리 거대한 돌덩이를 한 번에 하나씩 등에 지고 걸어 날라 기증했는데요, 정면 나무 출입문 청동판에 **돌을 짊어진 등짐꾼들의 모습**이 지금도 자랑스럽게 새겨져 있습니다.\n\n### ⚽ 숨은 이스터에그: FC 바르셀로나 스테인드글라스!\n내부는 가늘고 높은 팔각형 기둥들이 13m 간격으로 시야를 탁 트이게 해 사그라다 파밀리아 설계 당시 가우디에게도 큰 영감을 주었습니다. 1960년대 복원 과정에서 후원금을 낸 축구 구단 **FC 바르셀로나의 엠블럼이 새겨진 작은 스테인드글라스 창**도 숨어 있으니 찾아보세요!",
+            "masterpieces": [
+              {
+                "title": "산타 마리아 델 마르 정면 청동문 '바스타이쇼스' 부조 & 카탈루냐 고딕 본당",
+                "artist": "베렝게르 데 문타구트 (Berenguer de Montagut, 1329–1383)",
+                "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20151201_119%2Fnmii2000_1448937941818yxugI_JPEG%2F280.jpg&type=sc960_832",
+                "desc": "단일 건축가의 설계 아래 반세기 만에 완공되어 중세 유럽 고딕 성당 중 가장 순수하고 통일된 비례미를 자랑합니다."
+              }
+            ],
             "detail": "산타 마리아 델 마르 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
           {
@@ -2170,6 +2281,17 @@
             "photoLabel": "바르셀로네타 해변",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MjBfMTU4%2FMDAxNzc5MjM2OTc2MTU5.1dUc8Q5EMyefNGZ8sGy7ND7vBf-R9CwVML7oxFpbcGAg.j08wsgtwsNqsqSk3X8L37x3a5Xx2ZiALoZ0NX0VLoLYg.JPEG%2FIMG%25A3%25DF6299.jpg&type=sc960_832",
             "imageAlt": "푸른 지중해가 펼쳐진 바르셀로네타 해변과 야자수 산책로",
+            "entrance_fee": "무료",
+            "docent_topic": "1992년 바르셀로나 올림픽이 공업 지대 해안을 세계 최고의 도심 지중해 비치로 바꾸다",
+            "docent_guide": "야자수 산책로와 돛단배 모양의 W 호텔이 어우러진 **바르셀로네타 해변(Platja de la Barceloneta)**은 내셔널 지오그래픽이 선정한 세계 최고의 도심 해변 중 하나입니다!\n\n### 🌊 바다를 등졌던 도시에서 바다를 품은 도시로\n놀랍게도 **1992년 바르셀로나 올림픽(황영조 선수가 몬주익 언덕에서 금메달을 딴 바로 그 대회!)** 이전까지만 해도 이곳 해안가는 낡은 공장 창고와 철길에 가로막혀 시민들이 바다를 구경조차 하기 힘들던 낙후 지역이었습니다. 올림픽을 계기로 해안 공장과 철로를 과감히 철거·지하화하고 4.5km의 황금빛 백사장과 해변 산책로를 시민에게 돌려주면서 오늘날 전 세계 도시재생의 교과서인 **'바르셀로나 모델'**이 탄생했습니다.",
+            "masterpieces": [
+              {
+                "title": "바르셀로네타 해안 산책로 & 레베카 혼 <상처 입은 별(L'Estel Ferit)>",
+                "artist": "1992 올림픽 해안 재생 프로젝트 · 리카르도 보필(W 호텔)",
+                "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MjBfMTU4%2FMDAxNzc5MjM2OTc2MTU5.1dUc8Q5EMyefNGZ8sGy7ND7vBf-R9CwVML7oxFpbcGAg.j08wsgtwsNqsqSk3X8L37x3a5Xx2ZiALoZ0NX0VLoLYg.JPEG%2FIMG%25A3%25DF6299.jpg&type=sc960_832",
+                "desc": "18세기 어부들의 격자형 주거지였던 옛 바르셀로네타의 정취를 기리는 기울어진 큐브 조각상과 지중해 수평선이 명소입니다."
+              }
+            ],
             "detail": "바르셀로네타 해변 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
           {
@@ -2195,6 +2317,17 @@
             "photoLabel": "포트 벨 항구",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20130614_266%2Fkjm6194_1371185219348jxPC3_JPEG%2FP9063938.jpg&type=sc960_832",
             "imageAlt": "하얀 요트들이 정박한 바르셀로나 포트 벨 항구",
+            "entrance_fee": "무료",
+            "docent_topic": "콜럼버스가 신대륙 항해에서 귀환한 구항구(Port Vell)와 물결치는 나무 다리",
+            "docent_guide": "카탈루냐어로 **'오래된 항구'라는 뜻의 포트 벨(Port Vell)**은 2,000년 전 로마 시대부터 바르셀로나를 먹여 살린 해상 관문이자, **1493년 크리스토퍼 콜럼버스**가 아메리카 항해를 마치고 스페인 이사벨 여왕·페르난도 왕에게 보고하기 위해 닻을 내렸던 역사적 항구입니다. 항구 서쪽 끝에는 콜럼버스가 바다를 향해 손가락을 뻗고 있는 60m 높이의 **콜럼버스 기념탑**이 서 있고, 물 위로는 배가 지나갈 때마다 회전하며 열리는 물결 모양의 나무 보도교 **람블라 델 마르(Rambla de Mar)**가 낭만적인 산책길을 이어줍니다.",
+            "masterpieces": [
+              {
+                "title": "포트 벨 요트 마리나 & 람블라 델 마르 수상 보도교",
+                "artist": "헬리오 피뇽 · 알베르트 비아플라나 설계 (1994)",
+                "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20130614_266%2Fkjm6194_1371185219348jxPC3_JPEG%2FP9063938.jpg&type=sc960_832",
+                "desc": "람블라스 거리의 보행 축을 지중해 바다 한가운데까지 자연스럽게 연장한 바르셀로나 친수 공간의 백미."
+              }
+            ],
             "detail": "포트 벨 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
           {
@@ -2388,6 +2521,17 @@
             "photoLabel": "카탈루냐 음악당",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzExMjdfMTgz%2FMDAxNzAxMDk2MDQ5NDA2.3G3QlyP5sF3oL7-3V-muMUqrEXXnekBMEQSKAZvS-CIg.-DJfa2MbtqAWgBZB8v_Cdi7oIgTiy8JWHIkCoTVWSBsg.JPEG.ofjeyy%2FIMG_3297.jpg&type=sc960_832",
             "imageAlt": "카탈루냐 음악당의 찬란한 스테인드글라스 천장 돔",
+            "entrance_fee": "선택 관람(셀프·가이드 투어) 성인 €18~22",
+            "docent_topic": "거꾸로 매달린 황금 태양 스테인드글라스 아래 울려 퍼지는 카탈루냐 문화 부흥의 전당",
+            "docent_guide": "숙소(`Hotel Denit`)에서 걸어서 단 3분 거리에 숨어 있는 보석, **카탈루냐 음악당(Palau de la Música Catalana, 1908)**입니다! 산 파우 병원을 설계한 **류이스 두메네크 이 문타네르**의 대표작이자 유네스코 세계문화유산입니다.\n\n### ☀️ 천장에서 내려앉는 '유리 태양'과 18인의 뮤즈\n일반적인 공연장이 창문 없는 닫힌 상자인 것과 달리, 이곳은 **세계에서 유일하게 낮 동안 오직 자연 채광만으로 밝힐 수 있는 콘서트홀**입니다! 공연장 한가운데 천장에는 거대한 꿀방울이자 황금 태양처럼 아래로 불룩하게 내려앉은 **입체 역돔(Inverted Dome) 스테인드글라스**가 영롱한 빛을 뿜어내며, 주변의 파스텔톤 여성 얼굴 유리는 천상의 합창단을 묘사합니다. 무대 뒤편 벽면에는 하반신은 꽃 타일 모자이크(평면)로 벽에 박혀 있고 **상반신은 입체 조각으로 벽을 뚫고 나와** 전 세계 전통 악기를 연주하는 **18인의 뮤즈(여신)**와 바그너의 <발퀴레의 기행> 기마 조각이 어우러져 시각과 청각이 동시에 전율하는 아르누보의 극치를 보여줍니다.",
+            "masterpieces": [
+              {
+                "title": "태양의 역돔 스테인드글라스 천장 & 18인의 뮤즈 무대 조각",
+                "artist": "류이스 두메네크 이 문타네르 건축 · 안토니 리갈트 색유리 (1908)",
+                "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzExMjdfMTgz%2FMDAxNzAxMDk2MDQ5NDA2.3G3QlyP5sF3oL7-3V-muMUqrEXXnekBMEQSKAZvS-CIg.-DJfa2MbtqAWgBZB8v_Cdi7oIgTiy8JWHIkCoTVWSBsg.JPEG.ofjeyy%2FIMG_3297.jpg&type=sc960_832",
+                "desc": "프랑코 독재 시절 금지되었던 카탈루냐어 노래를 몰래 부르며 민족 정체성을 지켜낸 역사적 성지이기도 합니다."
+              }
+            ],
             "detail": "카탈루냐 음악당 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
           {
@@ -2413,6 +2557,17 @@
             "photoLabel": "바르셀로나 개선문",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20140604_141%2Fkirinoha_1401880682961NiueH_JPEG%2FP1016888.JPG&type=sc960_832",
             "imageAlt": "붉은 벽돌과 야자수 산책로가 아름다운 바르셀로나 개선문",
+            "entrance_fee": "무료",
+            "docent_topic": "군사 정복이 아닌 '과학·예술·평화의 환영문'으로 세운 붉은 벽돌 개선문",
+            "docent_guide": "앞선 파리 에투알 개선문이 나폴레옹의 전쟁 승리를 기리는 회색 석조 문이었다면, 이곳 **바르셀로나 개선문(Arc de Triomf, 1888)**은 태생부터 완전히 다릅니다!\n\n### 🤝 무기가 없는 평화와 산업의 개선문\n**1888년 바르셀로나 만국박람회**의 주 출입문으로 건축가 주셉 빌라세카가 설계한 이 문에는 군인이나 무기 조각이 단 하나도 없습니다. 대신 상단 정면에는 **<세계 여러 나라들을 두 팔 벌려 환영하는 바르셀로나>** 부조가, 뒷면에는 예술·과학·농업·상업의 발전을 기리는 조각과 스페인 49개 주의 문장이 새겨져 있습니다. 이베리아반도 특유의 이슬람 건축미를 재해석한 따뜻한 붉은 벽돌 **네오-무데하르(Neo-Mudéjar)** 양식과 야자수 보행자 광장이 어우러져 바르셀로나에서 가장 평화로운 기념사진 명소로 사랑받습니다.",
+            "masterpieces": [
+              {
+                "title": "네오-무데하르 붉은 벽돌 아치 & <국가들을 환영하는 바르셀로나> 부조",
+                "artist": "주셉 빌라세카 이 카사노바스 (Josep Vilaseca, 1888)",
+                "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20140604_141%2Fkirinoha_1401880682961NiueH_JPEG%2FP1016888.JPG&type=sc960_832",
+                "desc": "높이 30m의 붉은 벽돌 아치 꼭대기에 날개 달린 명예의 박쥐 조각(하우메 1세 왕의 상징)과 스페인 왕관 문장이 빛납니다."
+              }
+            ],
             "detail": "바르셀로나 개선문 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
           {
@@ -2438,6 +2593,17 @@
             "photoLabel": "시우타데야 공원",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA5MDdfMTQw%2FMDAxNTk5NDUyODIwMDQ2.q7kgvMg4Lbhk9dxbOrz1q0M2ulM1_0x0TjFAo8E9j9Ig.GtNbdz0TMA9hJVaCqe9nlh0oDtAnOuLbKeobZX7dDyAg.JPEG.2bo2bo%2F20180624_110233.jpg&type=sc960_832",
             "imageAlt": "시우타데야 공원 기념 분수(Cascada Monumental) 전경",
+            "entrance_fee": "무료",
+            "docent_topic": "시민을 감시하던 억압의 군사 요새를 허물어 만든 공원, 그리고 20대 학생 가우디의 데뷔작",
+            "docent_guide": "바르셀로나 도심의 푸른 허파 **시우타데야 공원(Parc de la Ciutadella)**은 '요새(Citadel)'라는 이름 속에 카탈루냐의 아픈 역사를 간직하고 있습니다.\n\n### 🏰 억압의 요새에서 자유의 공원으로\n1714년 스페인 왕위계승전쟁에서 바르셀로나를 함락한 부르봉 왕가 펠리페 5세는 반란을 막겠다며 엘 보른 주택 수천 채를 강제로 헐고 유럽 최대 규모의 별 모양 군사 요새(시우타데야)를 세워 시민들에게 대포를 겨누었습니다. 150년 넘게 증오의 대상이었던 이 요새는 1869년 혁명 후 시민들의 손으로 철거되었고, **1888년 만국박람회 주 무대 겸 바르셀로나 최초의 공공 녹지**로 거듭났습니다.\n\n### ⛲ 무명 건축학도 가우디의 숨은 손길\n공원 북쪽의 가장 화려한 포토스팟 **카스카다 모누멘탈(기념 폭포 분수)** 꼭대기에는 황금빛 새벽의 여신 아우로라의 사두마차(콰드리가)가 빛나는데요, 건축가 주셉 폰체레가 이 분수를 설계할 당시 **아직 대학생이던 20대 청년 안토니 가우디**가 조수로 참여해 분수 수력 탱크 계산과 벽면의 작은 청동 도마뱀 메달리온 디자인을 맡았다는 흥미로운 데뷔 비화가 숨어 있습니다!",
+            "masterpieces": [
+              {
+                "title": "카스카다 모누멘탈 분수 (Cascada Monumental, 1881–1888)",
+                "artist": "주셉 폰체레 설계 · 청년 안토니 가우디 수력·장식 조수 참여",
+                "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA5MDdfMTQw%2FMDAxNTk5NDUyODIwMDQ2.q7kgvMg4Lbhk9dxbOrz1q0M2ulM1_0x0TjFAo8E9j9Ig.GtNbdz0TMA9hJVaCqe9nlh0oDtAnOuLbKeobZX7dDyAg.JPEG.2bo2bo%2F20180624_110233.jpg&type=sc960_832",
+                "desc": "로마 트레비 분수를 모티브로 조개 위 비너스 탄생 조각과 황금 아우로라 마차가 장식된 바르셀로나 공원 조각의 백미."
+              }
+            ],
             "detail": "시우타데야 공원 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
           {
