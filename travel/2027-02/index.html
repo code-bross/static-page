@@ -183,6 +183,43 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var
 .img-lightbox.open{display:flex}
 .img-lightbox img{max-width:95vw;max-height:82vh;object-fit:contain;border-radius:10px;box-shadow:0 16px 40px rgba(0,0,0,.5)}
 .img-lightbox p{color:#f8fafc;margin:10px 0 0;font-size:14px;font-weight:600;text-align:center;max-width:680px}
+/* 도슨트 가이드 (honeymoon 패턴: 섹션 클릭 인라인 펼침 + 상세 모달 + 한국어 음성 TTS) */
+.tag.docent{background:var(--navy);color:#fff;cursor:pointer;transition:transform .15s ease}
+@media (prefers-color-scheme: dark){.tag.docent{background:#326a94;color:#fff}}
+ul.tl li[data-docent]{padding:10px 8px;margin:0 -8px;border-radius:12px;transition:background .2s ease}
+ul.tl li[data-docent]:hover{background:color-mix(in srgb,var(--surface2) 55%,transparent)}
+.docent-trigger-row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.guide-modal-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:8px 14px;background:linear-gradient(135deg,var(--accent) 0%,#22405c 100%);color:#fff;border:none;border-radius:9px;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(34,64,92,.18);transition:transform .18s ease,box-shadow .18s ease}
+.guide-modal-btn:hover{transform:translateY(-1px);box-shadow:0 5px 14px rgba(34,64,92,.28)}
+.guide-modal-btn.secondary{background:var(--surface2);color:var(--navy);border:1px solid var(--line);box-shadow:none}
+.docent-inline-panel{display:none;margin:12px 0 8px;padding:15px 16px;background:var(--surface2);border-left:4px solid var(--accent);border-radius:12px;animation:docentFade .25s ease}
+ul.tl li.docent-open .docent-inline-panel{display:block}
+@keyframes docentFade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:translateY(0)}}
+.modal-badge-fee{display:inline-block;background:#fff3dc;color:#9a5b00;border:1px solid #f3d999;padding:5px 11px;border-radius:8px;font-size:13px;font-weight:700;margin-bottom:10px}
+@media (prefers-color-scheme: dark){.modal-badge-fee{background:#3a2e18;color:#f6c768;border-color:#5c4822}}
+.docent-head-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.modal-section-title{font-family:"Noto Serif KR",serif;font-size:16.5px;font-weight:700;color:var(--ink);margin:0;display:flex;align-items:center;gap:6px}
+.modal-docent-topic{font-weight:800;color:var(--navy);margin:4px 0 10px;font-size:14.5px}
+.modal-docent-text{font-size:14.5px;line-height:1.72;color:var(--ink)}
+.modal-docent-text h4.docent-h3{font-family:"Noto Serif KR",serif;font-size:15.5px;color:var(--accent);margin:14px 0 5px;font-weight:700}
+.modal-docent-text .docent-bullet{font-size:14px;color:var(--ink);margin:4px 0;padding-left:4px}
+.tts-btn{display:inline-flex;align-items:center;gap:7px;background:linear-gradient(135deg,#059669 0%,#047857 100%);color:#fff;border:none;padding:7px 14px;border-radius:999px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(5,150,105,.24);transition:transform .18s ease}
+.tts-btn:hover{transform:translateY(-1px)}
+.tts-btn.playing{background:linear-gradient(135deg,#dc2626 0%,#b91c1c 100%);box-shadow:0 3px 10px rgba(220,38,38,.28)}
+.masterpiece-wrap{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}
+.masterpiece-grid{display:flex;flex-direction:column;gap:10px;margin-top:10px}
+.masterpiece-card{display:flex;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:11px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.masterpiece-img{width:128px;height:104px;object-fit:cover;border-radius:8px;flex-shrink:0;cursor:zoom-in}
+.masterpiece-info{display:flex;flex-direction:column;justify-content:center;min-width:0}
+.masterpiece-title{font-size:14.5px;font-weight:800;color:var(--ink);margin-bottom:2px}
+.masterpiece-artist{font-size:12.5px;color:var(--gold);font-weight:700;margin-bottom:5px}
+.masterpiece-desc{font-size:13.5px;color:var(--muted);line-height:1.5}
+.guide-modal-overlay{position:fixed;inset:0;background:rgba(15,23,42,.68);backdrop-filter:blur(5px);z-index:9998;display:none;align-items:center;justify-content:center;padding:16px}
+.guide-modal-overlay.active{display:flex}
+.guide-modal-content{background:var(--surface);color:var(--ink);width:100%;max-width:680px;max-height:86vh;overflow-y:auto;border:1px solid var(--line);border-radius:18px;padding:24px;position:relative;box-shadow:0 22px 48px rgba(0,0,0,.35);animation:docentFade .24s ease}
+.modal-close-btn{position:absolute;top:15px;right:16px;background:var(--surface2);border:1px solid var(--line);width:36px;height:36px;border-radius:50%;font-size:21px;line-height:1;color:var(--ink);cursor:pointer}
+.modal-header-title{font-family:"Noto Serif KR",serif;font-size:21px;font-weight:700;color:var(--accent);margin:0 0 10px;padding-right:42px}
+@media(max-width:580px){.masterpiece-card{flex-direction:column}.masterpiece-img{width:100%;height:176px}}
 @media(max-width:680px){.rest-photo-grid,.rest-card-photos{grid-template-columns:1fr 1fr}.rest-photo-grid .photo-tile:first-child,.rest-card-photos .photo-tile:first-child{grid-column:1 / -1}.rest-photo-grid .photo-tile:first-child img,.rest-card-photos .photo-tile:first-child img{height:146px}}
 @media(max-width:960px){.trip-layout{grid-template-columns:minmax(0,1fr)}.map-card{position:static;grid-row:1}#trip-map{height:280px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
@@ -255,6 +292,13 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var
 </footer>
 </div>
 
+<div id="guide-modal" class="guide-modal-overlay" role="dialog" aria-modal="true" aria-label="전문 도슨트 상세 해설" onclick="closeGuideModal(event)">
+  <div class="guide-modal-content">
+    <button type="button" class="modal-close-btn" aria-label="닫기" onclick="closeGuideModal()">×</button>
+    <div id="guide-modal-body"></div>
+  </div>
+</div>
+
 <div id="img-lightbox" class="img-lightbox" role="dialog" aria-label="사진 크게 보기" onclick="closeImageLightbox()">
   <img id="img-lightbox-target" src="" alt="" referrerpolicy="no-referrer"/>
   <p id="img-lightbox-caption"></p>
@@ -262,6 +306,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var
 
 <script>
 let travelData = null;
+let itemById = {};
 let imageBase64Map = {};
 let selectedDate = "all";
 let tripMap = null;
@@ -439,6 +484,14 @@ function updateMap() {
       button.className = "mapbtn spot-focus";
       button.addEventListener("click", () => focusSpot(index,true));
       popup.append(label,time,button);
+      if (spot.item.docent_guide) {
+        const docBtn = document.createElement("button");
+        docBtn.textContent = "🎧 도슨트 해설";
+        docBtn.className = "mapbtn spot-focus";
+        docBtn.style.marginLeft = "4px";
+        docBtn.addEventListener("click", () => openGuideModal(spot.item.id));
+        popup.append(docBtn);
+      }
       const tooltip = document.createElement("span");
       tooltip.textContent = spot.item.photoLabel || spot.item.title;
       mapMarkers.push(L.marker([spot.item.lat,spot.item.lng],{
@@ -659,13 +712,55 @@ function renderItinerary(itinerary) {
         </span>
       ` : "";
 
+      itemById[item.id] = { ...item, city: day.city };
+      const hasDocent = Boolean(item.docent_guide || (item.masterpieces && item.masterpieces.length > 0));
+      const docentBadgeHtml = hasDocent ? ` <span class="tag docent" title="클릭하면 전문 도슨트 해설이 펼쳐집니다">🎧 도슨트 해설</span>` : "";
+
+      const masterpiecesInlineHtml = hasDocent && item.masterpieces && item.masterpieces.length > 0 ? `
+        <div class="masterpiece-wrap">
+          <div class="modal-section-title" style="font-size:15px">🖼️ 주요 관람 명작 & 핵심 감상 포인트</div>
+          <div class="masterpiece-grid">
+            ${item.masterpieces.map(m => `
+              <div class="masterpiece-card">
+                <img src="${m.img}" class="masterpiece-img" alt="${safeEsc(m.title)}" referrerpolicy="no-referrer" loading="lazy" onclick="event.stopPropagation(); openImageLightbox('${safeEsc(m.img)}', '${safeEsc(m.title + " — " + m.artist)}')"/>
+                <div class="masterpiece-info">
+                  <div class="masterpiece-title">${m.title}</div>
+                  <div class="masterpiece-artist">${m.artist || ""}</div>
+                  <div class="masterpiece-desc">${m.desc || ""}</div>
+                </div>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      ` : "";
+
+      const docentInlineHtml = hasDocent ? `
+        <div class="docent-trigger-row">
+          <button type="button" class="guide-modal-btn secondary docent-toggle-btn" data-docent-toggle="${item.id}">🏛️ 도슨트 해설 여기서 펼치기</button>
+          <button type="button" class="guide-modal-btn" onclick="event.stopPropagation(); openGuideModal('${item.id}')">🔍 가이드 상세보기 (전문 도슨트 & 대표 명작)</button>
+        </div>
+        <div class="docent-inline-panel" id="docent-panel-${item.id}">
+          ${item.entrance_fee ? `<div class="modal-badge-fee">🎟️ 입장·관람: ${item.entrance_fee}</div>` : ""}
+          <div class="docent-head-row">
+            <div class="modal-section-title">🏛️ 전문 도슨트 상세 해설</div>
+            <button type="button" class="tts-btn" data-tts-item="${item.id}" onclick="event.stopPropagation(); toggleItemDocentTTS('${item.id}', this)">
+              <span class="tts-icon">🔊</span> <span class="tts-label">도슨트 음성으로 듣기</span>
+            </button>
+          </div>
+          ${item.docent_topic ? `<div class="modal-docent-topic">• 주제: ${item.docent_topic}</div>` : ""}
+          <div class="modal-docent-text">${formatDocentText(item.docent_guide)}</div>
+          ${masterpiecesInlineHtml}
+        </div>
+      ` : "";
+
       timelineHtml += `
-        <li id="${item.id}"${hasLocation ? " data-map-spot" : ""}>
+        <li id="${item.id}"${hasLocation ? " data-map-spot" : ""}${hasDocent ? ` data-docent="${item.id}"` : ""}>
           <span class="t">${item.time}</span>
           <span class="what">
-            ${hasLocation ? `<button class="map-spot-title" type="button" aria-label="${safeEsc(item.title)} 지도에서 보기">${item.title}</button>` : `<b>${item.title}</b>`}${tagsHtml ? " " + tagsHtml : ""}
+            ${hasLocation ? `<button class="map-spot-title" type="button" aria-label="${safeEsc(item.title)} 도슨트 및 지도 보기">${item.title}</button>` : `<b>${item.title}</b>`}${tagsHtml ? " " + tagsHtml : ""}${docentBadgeHtml}
             ${item.desc ? `<small>${item.desc}</small>` : ""}
             ${inlineVisualHtml}
+            ${docentInlineHtml}
             ${linksHtml}
             <details class="place-detail">
               <summary>상세 안내 · 사진 크게 보기</summary>
@@ -932,8 +1027,23 @@ document.getElementById("panel-itinerary").addEventListener("click", event => {
   if (style) { setMapStyle(style.dataset.mapStyle); return; }
   const view = event.target.closest("[data-view]");
   if (view) { setMobileView(view.dataset.view); return; }
+
+  const toggleBtn = event.target.closest("[data-docent-toggle]");
+  if (toggleBtn) {
+    toggleDocentPanel(toggleBtn.dataset.docentToggle);
+    return;
+  }
+
+  const docentLi = event.target.closest("li[data-docent]");
+  if (docentLi && !event.target.closest("a, summary, details, .docent-inline-panel, [onclick], button:not(.map-spot-title)")) {
+    toggleDocentPanel(docentLi.dataset.docent, true);
+    const spotIdx = mapSpots.findIndex(({item}) => item.id === docentLi.id);
+    if (spotIdx !== -1) focusSpot(spotIdx);
+    return;
+  }
+
   const spot = event.target.closest("[data-map-spot]");
-  if (spot && !event.target.closest("a, summary, [onclick], button:not(.map-spot-title)")) {
+  if (spot && !event.target.closest("a, summary, details, .docent-inline-panel, [onclick], button:not(.map-spot-title)")) {
     focusSpot(mapSpots.findIndex(({item}) => item.id === spot.id));
     if (innerWidth <= 960) {
       setMobileView("both");
@@ -943,6 +1053,7 @@ document.getElementById("panel-itinerary").addEventListener("click", event => {
   }
   const button = event.target.closest(".date-filters button");
   if (!button) return;
+  stopDocentTTS();
   selectedDate = button.dataset.date;
   renderItinerary(travelData.itinerary);
 });
@@ -958,6 +1069,139 @@ document.getElementById("map-auto").addEventListener("click",() => {
   autoTour = setInterval(() => focusSpot(activeSpot+1,false,true),2600);
 });
 document.addEventListener("visibilitychange",() => { if (document.hidden) stopAutoTour(); });
+
+function formatDocentText(text) {
+  if (!text) return "";
+  return String(text)
+    .replace(/### (.*)/g, '<h4 class="docent-h3">$1</h4>')
+    .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>")
+    .replace(/^-\s(.*)/gm, '<div class="docent-bullet">• $1</div>')
+    .replace(/\n/g, "<br>");
+}
+
+let activeTtsItemId = null;
+
+function resetAllTtsButtons() {
+  document.querySelectorAll(".tts-btn").forEach(btn => {
+    btn.classList.remove("playing");
+    const icon = btn.querySelector(".tts-icon");
+    const label = btn.querySelector(".tts-label");
+    if (icon) icon.textContent = "🔊";
+    if (label) label.textContent = "도슨트 음성으로 듣기";
+  });
+}
+
+function stopDocentTTS() {
+  if ("speechSynthesis" in window) {
+    window.speechSynthesis.cancel();
+  }
+  activeTtsItemId = null;
+  resetAllTtsButtons();
+}
+
+function toggleItemDocentTTS(itemId, btnEl) {
+  const item = itemById[itemId];
+  if (!item || !item.docent_guide) return;
+  if (!("speechSynthesis" in window)) {
+    alert("이 브라우저는 음성 읽기(TTS) 기능을 지원하지 않습니다.");
+    return;
+  }
+  if (window.speechSynthesis.speaking && activeTtsItemId === itemId) {
+    stopDocentTTS();
+    return;
+  }
+  stopDocentTTS();
+  const cleanGuide = String(item.docent_guide)
+    .replace(/###\s*/g, "")
+    .replace(/\*\*/g, "")
+    .replace(/^-\s*/gm, "");
+  const textToRead = `${item.title}. ${item.docent_topic ? "주제: " + item.docent_topic + ". " : ""}${cleanGuide}`;
+  const utterance = new SpeechSynthesisUtterance(textToRead);
+  utterance.lang = "ko-KR";
+  utterance.rate = 0.94;
+  utterance.pitch = 1.0;
+
+  utterance.onstart = () => {
+    activeTtsItemId = itemId;
+    if (btnEl) {
+      btnEl.classList.add("playing");
+      const icon = btnEl.querySelector(".tts-icon");
+      const label = btnEl.querySelector(".tts-label");
+      if (icon) icon.textContent = "⏸️";
+      if (label) label.textContent = "음성 재생 중 (클릭 시 정지)";
+    }
+  };
+  utterance.onend = () => stopDocentTTS();
+  utterance.onerror = () => stopDocentTTS();
+  window.speechSynthesis.speak(utterance);
+}
+
+function toggleDocentPanel(itemId) {
+  const li = document.getElementById(itemId);
+  if (!li) return;
+  const isOpen = li.classList.toggle("docent-open");
+  const btn = li.querySelector("[data-docent-toggle]");
+  if (btn) {
+    btn.textContent = isOpen ? "🏛️ 도슨트 해설 접기 ▲" : "🏛️ 도슨트 해설 여기서 펼치기";
+  }
+  if (!isOpen && activeTtsItemId === itemId) {
+    stopDocentTTS();
+  }
+}
+
+function openGuideModal(itemId) {
+  const item = itemById[itemId];
+  if (!item) return;
+  stopDocentTTS();
+  const safeEsc = s => String(s || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  const modalBody = document.getElementById("guide-modal-body");
+
+  const masterpiecesHtml = item.masterpieces && item.masterpieces.length > 0 ? `
+    <div class="masterpiece-wrap">
+      <div class="modal-section-title">🖼️ 주요 관람 명작 & 도슨트 가이드</div>
+      <div class="masterpiece-grid">
+        ${item.masterpieces.map(m => `
+          <div class="masterpiece-card">
+            <img src="${m.img}" class="masterpiece-img" alt="${safeEsc(m.title)}" referrerpolicy="no-referrer" loading="lazy" onclick="openImageLightbox('${safeEsc(m.img)}', '${safeEsc(m.title + " — " + (m.artist || ""))}')"/>
+            <div class="masterpiece-info">
+              <div class="masterpiece-title">${m.title}</div>
+              <div class="masterpiece-artist">${m.artist || ""}</div>
+              <div class="masterpiece-desc">${m.desc || ""}</div>
+            </div>
+          </div>
+        `).join("")}
+      </div>
+    </div>
+  ` : "";
+
+  modalBody.innerHTML = `
+    <h3 class="modal-header-title">${spotIcon(item.title)} ${item.title}</h3>
+    ${item.entrance_fee ? `<div class="modal-badge-fee">🎟️ 입장·관람: ${item.entrance_fee}</div>` : ""}
+    ${item.docent_guide ? `
+      <div class="docent-inline-panel" style="display:block;margin-top:4px">
+        <div class="docent-head-row">
+          <div class="modal-section-title">🏛️ 전문 도슨트 상세 해설</div>
+          <button type="button" class="tts-btn" onclick="toggleItemDocentTTS('${item.id}', this)">
+            <span class="tts-icon">🔊</span> <span class="tts-label">도슨트 음성으로 듣기</span>
+          </button>
+        </div>
+        ${item.docent_topic ? `<div class="modal-docent-topic">• 주제: ${item.docent_topic}</div>` : ""}
+        <div class="modal-docent-text">${formatDocentText(item.docent_guide)}</div>
+      </div>
+    ` : ""}
+    ${masterpiecesHtml}
+  `;
+
+  document.getElementById("guide-modal").classList.add("active");
+  document.body.style.overflow = "hidden";
+}
+
+function closeGuideModal(e) {
+  if (e && e.target && e.target.id !== "guide-modal" && !e.target.classList.contains("modal-close-btn")) return;
+  stopDocentTTS();
+  document.getElementById("guide-modal")?.classList.remove("active");
+  document.body.style.overflow = "";
+}
 
 function openImageLightbox(src, caption) {
   if (!src) return;
@@ -976,7 +1220,13 @@ function closeImageLightbox() {
 }
 
 document.addEventListener("keydown", e => {
-  if (e.key === "Escape") closeImageLightbox();
+  if (e.key === "Escape") {
+    if (document.getElementById("img-lightbox")?.classList.contains("open")) {
+      closeImageLightbox();
+    } else {
+      closeGuideModal();
+    }
+  }
 });
 
 // Master Initialization on window load (wedding/honeymoon pattern)
