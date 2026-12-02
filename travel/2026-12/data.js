@@ -136,6 +136,64 @@ window.QINGDAO_TRIP_DATA = {
         "appliedTo": "1일차 루위 & 5·4광장 야경, 3일차 운상해천 노을 전망대 & 구적족도 마사지 반영 (맥주박물관은 휴무 제외)"
       }
     ],
+    "instagramSources": [
+      {
+        "badge": "🎄 인스타 크리스마스 특집",
+        "author": "@sunmi_tour",
+        "title": "12월 칭다오 크리스마스 스팟 3선 (눈 내리는 믹스몰 트리 · 윈터 재즈 타운 · 기적의 우체국)",
+        "summary": "완샹청 1번 게이트 정각 15분 눈 내림 트리(무료), 팔대관 옛 벨기에 영사관 우체국 마켓(12/24~27 운영), 요트센터 재즈 라이브",
+        "appliedTo": "1일차 19:00 완샹청 눈 내리는 트리 & 3일차 10:45 기적의 우체국 마켓·요트센터 정식 편성",
+        "url": "https://www.instagram.com/p/DgPdQzEkr0-/"
+      },
+      {
+        "badge": "📝 네이버 블로그 총정리",
+        "author": "지누나 (ji_noonna)",
+        "title": "칭다오 실크로드 천고정 로맨스파크 가는법 · 공연시간(14:00/18:30) · 트립닷컴 예매 총정리",
+        "summary": "2026년 6월 오픈 신상 테마파크! 반투명 캐노피 동화거리·아랍 풍정거리(실제 낙타)·18:30 메인 대작 공연 & 안내데스크 짐보관 팁",
+        "appliedTo": "2일차 16:30 실크로드 천고정 로맨스파크 탐방 + 18:30 메인 공연 관람 정식 편성",
+        "url": "https://m.blog.naver.com/ji_noonna/224357815334"
+      },
+      {
+        "badge": "📱 인스타 릴스 신상",
+        "author": "@lyn6264",
+        "title": "칭다오 신상 실크로드 로맨스 파크 좌석 & 동선 꿀팁",
+        "summary": "무대 따라 객석이 통째로 이동하는 연출! 지정석 예매 필수 및 '앞쪽 왼쪽·중앙 통로 가까운 자리' 명당 추천",
+        "appliedTo": "2일차 실크로드 천고정 관람 좌석 선택 가이드 반영",
+        "url": "https://www.instagram.com/reel/Df4F9GlShlh/"
+      },
+      {
+        "badge": "📱 인스타 17장 가이드",
+        "author": "@doitdhae",
+        "title": "칭다오 알짜배기 감성 스팟 (상제리 전망대 · 대학로 지옌위반 & 1/4 PHOTO · 제3해수욕장 · 옌얼다오 · 웨하이 딤섬)",
+        "summary": "성 미카엘 성당 무료 루프탑 상제리 전망대, 대학로 소품샵·포토부스, 5·4광장보다 잘 나오는 제3해수욕장 야경 명당",
+        "appliedTo": "2일차 상제리·대학로 소품샵 코스 & 3일차 17:55 제3해수욕장 야경 포토존 정식 반영",
+        "url": "https://www.instagram.com/p/DgZytdbklxt/"
+      },
+      {
+        "badge": "📱 인스타 간식 2.2천♥",
+        "author": "@pf0515",
+        "title": "중국 여행 안 먹으면 후회하는 '나이피즈 우유껍질 요거트 (奶皮子酸奶)'",
+        "summary": "크림치즈처럼 꾸덕한 노란 우유막이 올라간 대유행 요거트 (완샹청 올레마트·따룬파·편의점 구매)",
+        "appliedTo": "1일차 완샹청 픽업 & 3일차 따룬파 마트 필수 간식 반영",
+        "url": "https://www.instagram.com/reel/DVS8NIcE7AP/"
+      },
+      {
+        "badge": "📱 인스타 릴스 맛집",
+        "author": "@traveler_rabby & @magu.suwon",
+        "title": "1937 청도노미도(개불덮밥·마늘쫑볶음+꽃빵) & 대홍문 양꼬치 · 먀오위 고양이카페",
+        "summary": "향신료 못 먹는 한국인도 극찬한 1937 청도노미도와 대학로 고양이 정원 카페, 민장루 로컬 양꼬치 대홍문",
+        "appliedTo": "2일차 1937 청도노미도 점심 & 대학로 먀오위 카페, 민장루 대홍문 맛집 도감 반영",
+        "url": "https://www.instagram.com/reel/DaE4w7XymP3/"
+      },
+      {
+        "badge": "📱 인스타 코스 & 쇼핑",
+        "author": "@h.w.g_official & @haeoni_h",
+        "title": "칭다오 마트 쇼핑리스트 (강소백 복숭아 고량주 · 해바라기씨 · 레이즈 오이맛 · 와이포지아)",
+        "summary": "MZ 선물 1위 강소백 과일 고량주, 차차 해바라기씨, 해산물 건어물, 한정판 오레오·레이즈 감자칩 총정리",
+        "appliedTo": "3일차 따룬파 마트 & 🛍️ 쇼핑 탭 체크리스트 전면 반영",
+        "url": "https://www.instagram.com/p/DYir2QAE6mC/"
+      }
+    ],
     "footer": "칭다오 크리스마스 부부 여행 가이드 (2026.12.24 – 12.27 · 3박 4일) · 중국 현지 이동 시 고덕지도(Amap) 한자 복사 버튼과 알리페이 DiDi 택시를 활용하세요."
   },
   "daysMeta": [
@@ -143,35 +201,35 @@ window.QINGDAO_TRIP_DATA = {
       "date": "12.24",
       "isoDate": "2026-12-24",
       "dayNum": "DAY 1",
-      "title": "12/24 (목) 크리스마스 이브 — 칭다오 도착 · 루위 카오위 · 완샹청 에그타르트 · 5·4광장 야경",
+      "title": "12/24 (목) 크리스마스 이브 — 도착 · 루위 · 에그타르트 · 눈 내리는 트리 · 5·4광장 야경",
       "city": "인천 → 칭다오 신도심",
       "flight": "MU 5022",
       "banner": "./assets/mayfourth.webp",
       "bannerAlt": "칭다오 5·4광장 오월의 바람과 마천루 야경",
-      "route": "인천공항(14:20) → 자오둥공항(15:05) → 하이 인터내셔널 체크인 → 완샹청 루위(L5층 저녁) → 에그타르트 맛집 픽업(LG·L2·L1층) → 5·4광장 라이트쇼 → 스위트룸 이브 파티",
-      "tip": "💡 크리스마스 이브 팁: 완샹청 5층 루위는 브레이크타임 직후인 17:00~17:30에 들어가면 대기 없이 먹을 수 있고, 식후 19:15경 해안 산책로로 내려오면 5·4광장 동절기 라이트쇼(18:40~20:00) 시간과 정확히 맞물립니다!"
+      "route": "인천공항(14:20) → 자오둥공항(15:05) → 숙소 체크인 → 완샹청 루위(저녁) → 에그타르트·나이피즈 요거트 픽업 → 19:00 완샹청 눈 내리는 트리 → 5·4광장 라이트쇼 → 스위트룸 파티",
+      "tip": "💡 크리스마스 이브 골든타임: 완샹청 에그타르트 포장 후 19:00 정각에 '1번 게이트 동남광장'으로 나가면 15분간 눈이 펑펑 내리는 대형 크리스마스 트리를 무료로 본 뒤 바로 5·4광장 라이트쇼(~20:00)로 이어갈 수 있습니다!"
     },
     {
       "date": "12.25",
       "isoDate": "2026-12-25",
       "dayNum": "DAY 2",
-      "title": "12/25 (금) 크리스마스 — 구도심 유럽 거리 · 은어항 · 소어산 노을 · 양꼬치 · 명월산해간 불야성",
-      "city": "구도심 · 민장루 · 청양 불야성",
+      "title": "12/25 (금) 크리스마스 — 구도심 유럽 거리 · 은어항·대학로 · 실크로드 천고정 · 불야성 · 양꼬치",
+      "city": "구도심 → 실크로드 천고정·불야성 → 민장루",
       "banner": "./assets/zhanqiao.webp",
       "bannerAlt": "칭다오 잔교 회란각과 겨울 바다 갈매기",
-      "route": "선가어수교(브런치) → 잔교 갈매기 해안 → 성 미카엘 대성당 → 메이다얼(점심) → 은어항거리 → 소어산 일몰 → 타이동 야시장 → 무예슬거(양꼬치 저녁) → 명월산해간 불야성(나이트쇼·야경)",
-      "tip": "💡 크리스마스 당일 팁: 이른 저녁으로 무예슬거 양꼬치를 든든히 먹은 뒤 디디(DiDi) 택시로 명월산해간 불야성에 가면 인어공주 수조쇼·퍼레이드·강강수월래 댄스타임 피크 시간대를 무료로 만끽할 수 있습니다! (화장실은 반드시 성곽 외곽 화장실 이용)"
+      "route": "선가어수교 → 잔교 → 성 미카엘 대성당·상제리 전망대 → 메이다얼/1937청도노미도(점심) → 은어항 → 대학로 홍벽·소품샵·소어산 → 실크로드 천고정(테마존+18:30 공연) → 명월산해간 불야성 → 무예슬거 양꼬치",
+      "tip": "💡 크리스마스 핵심 동선: 북서쪽 '실크로드 천고정(18:30 공연)'과 '명월산해간 불야성'은 같은 방면(차로 22분)이라 한 번에 묶어 돌고 시내로 복귀해 민장루 양꼬치로 마무리하면 이동시간과 택시비를 절반으로 아낄 수 있습니다!"
     },
     {
       "date": "12.26",
       "isoDate": "2026-12-26",
       "dayNum": "DAY 3",
-      "title": "12/26 (토) 팔대관 · 요트경기장 · 33호대원 동파육 · 따룬파 쇼핑 · 81층 노을 · 카이하이 만찬",
-      "city": "팔대관 · 푸산만 해안",
+      "title": "12/26 (토) 팔대관·기적의 우체국 마켓 · 요트장 · 33호대원 동파육 · 따룬파 · 81층 노을 · 제3해수욕장 · 카이하이",
+      "city": "팔대관 · 푸산만 해안 · 타이동",
       "banner": "./assets/badaguan.webp",
       "bannerAlt": "팔대관 유럽식 별장 숲길과 해안",
-      "route": "팔대관·화석루 산책 → 올림픽 요트경기장 → 33호대원 5·4광장점(동파육 점심 · 또는 희가훠궈) → 따룬파 마트 & 완샹청 쇼핑 → 운상해천 81층 전망대(일몰) → 카이하이(해산물 만찬) → 구적족도 마사지",
-      "tip": "💡 마지막 밤 패킹 팁: 따룬파 마트에서 산 칭다오 원장맥주(1L 알루미늄 보틀)·고량주·소스류는 귀국 전날 밤 지퍼백과 옷으로 감싸 100% 위탁수하물 캐리어에 넣으세요!"
+      "route": "팔대관·화석루 → 기적의 우체국 마켓(12/24~27 한정) → 요트경기장 → 33호대원 동파육(점심) → 따룬파 & 완샹청 쇼핑 → 운상해천 81층 일몰 → 제3해수욕장 야경 → 카이하이 만찬 → 타이동 야시장 → 마사지",
+      "tip": "💡 3일차 야경 포인트: 운상해천 81층 전망대에서 내려와 카이하이로 걸어가는 해변이 바로 인스타 야경 1위 '제3해수욕장'입니다! 5·4광장보다 마천루 라이트쇼 전체가 훨씬 넓게 한 프레임에 담깁니다."
     },
     {
       "date": "12.27",
@@ -362,10 +420,35 @@ window.QINGDAO_TRIP_DATA = {
       ]
     },
     {
+      "id": "d1-snowtree",
+      "date": "12.24",
+      "dayLabel": "1일차 · 크리스마스 이브",
+      "time": "19:00",
+      "place": "완샹청 1번 게이트 '눈 내리는 크리스마스 트리' 포토존",
+      "cnName": "青岛万象城1号门东南广场",
+      "country_flag": "🇨🇳",
+      "emoji": "🎄",
+      "category": "관광",
+      "tags": [{ "type": "incl", "text": "무료 · 19:00 정각 15분 눈 내림!" }],
+      "ytBadge": "📱 @sunmi_tour 크리스마스 1위 스팟",
+      "blogUrl": "https://www.instagram.com/p/DgPdQzEkr0-/",
+      "desc": "11.20~12.31 한정! 매 정각(18·19·20시) 15분 동안 대형 트리 앞에 하얀 눈이 펑펑 내리는 로맨틱 포토존",
+      "entrance_fee": "무료 (평일 18:00·19:00·20:00 / 주말 17:00·18:00·19:00·20:00 정각마다 15분씩 눈 내림)",
+      "imgs": [
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAzMjhfMjkw%2FMDAxNzc0NjU3NjQ1ODkx.QBzi614XFUH59FfpooyUmGw8bdT1nZ4-xRuAAFLbapQg.v8r6ivbGtPnvyOaDTkZ2PKYlN0g0aseLRXgmpfCGjRkg.JPEG%2FIMG%25EF%25BC%25BF2674.jpg&type=sc960_832"
+      ],
+      "details": "에그타르트와 나이피즈 우유껍질 요거트를 포장한 뒤 19:00 정각에 맞춰 완샹청 1번 게이트(동남광장) 밖으로 나오면 대형 트리와 유럽풍 부스 위로 15분간 하얀 눈이 펑펑 쏟아집니다! 칭다오 현지에서 크리스마스 이브 무드를 가장 예쁘게 남길 수 있는 무료 스팟입니다.",
+      "guide": "19:00~19:15 눈 내리는 트리 앞에서 커플 스냅 촬영 후 바로 남쪽 5·4광장 해안(도보 8분)으로 이동!",
+      "amapQuery": "青岛万象城1号门",
+      "gmapQuery": "The MixC Qingdao, 6 Shandong Rd, Shinan District, Qingdao",
+      "lat": 36.0686,
+      "lng": 120.3762
+    },
+    {
       "id": "d1-mayfourth",
       "date": "12.24",
       "dayLabel": "1일차 · 크리스마스 이브",
-      "time": "19:15",
+      "time": "19:25",
       "place": "5·4광장 & 푸산만 동절기 라이트쇼",
       "cnName": "五四广场",
       "country_flag": "🇨🇳",
@@ -478,7 +561,7 @@ window.QINGDAO_TRIP_DATA = {
       "id": "d2-zhanqiao",
       "date": "12.25",
       "dayLabel": "2일차 · 크리스마스",
-      "time": "11:00",
+      "time": "10:45",
       "place": "잔교 (栈桥) & 겨울 갈매기 해안",
       "cnName": "栈桥",
       "country_flag": "🇨🇳",
@@ -491,8 +574,8 @@ window.QINGDAO_TRIP_DATA = {
         "./assets/zhanqiao.webp",
         "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTAzMjdfMjUg%2FMDAxNTUzNjE1MTQzNjI2.ZWk768dJGa-7GYrDcqh3KgYwTyN0pGoW65u5leS6qkkg.3eM4MegUiN_bhsGOZ5AtdeEMy8Ztnkc6W2ocZUYkQIYg.JPEG.travelami%2FSE-a3250043-ab41-453c-8507-30eb408843dc.jpg&type=sc960_832"
       ],
-      "details": "칭다오 맥주 라벨 정중앙에 그려진 팔각정 '회란각(回澜阁)'까지 바다 위로 440m 뻗어 나간 해상 다리입니다. 겨울에만 만날 수 있는 수천 마리 시베리아 갈매기떼가 환상적입니다. ⚠️ 주의: 회란각은 2026년 10월 13일 22시부터 보호修缮 공사로 폐쇄 중입니다(12월 중순 준공 예정이나 재개장 날짜는 아직 미공지). 잔교 다리 자체는 걸을 수 있고 갈매기는 그대로 볼 수 있지만, 회란각 내부 관람과 근접 촬영은 안 됩니다. 출발 직전 현장 공지를 확인하세요.",
-      "guide": "잔교 해변 오른쪽 방파제 계단에서 찍으면 인파 없이 회란각과 갈매기를 배경으로 부부 사진을 건질 수 있습니다! 이후 중산로 따라 대성당까지 도보 12분 공사 중이라 회란각 주변에 가림막이 있을 수 있으니, 근접 샷보다는 해변 방파제에서 갈매기와 함께 담는 게 좋습니다.",
+      "details": "칭다오 맥주 라벨 정중앙에 그려진 팔각정 '회란각(回澜阁)'까지 바다 위로 440m 뻗어 나간 해상 다리입니다. 겨울에만 만날 수 있는 수천 마리 시베리아 갈매기떼가 환상적입니다.",
+      "guide": "잔교 해변 오른쪽 방파제 계단에서 찍으면 인파 없이 회란각과 갈매기를 배경으로 부부 사진을 건질 수 있습니다! 이후 중산로 따라 대성당까지 도보 12분",
       "amapQuery": "栈桥",
       "gmapQuery": "Zhanqiao Pier, Qingdao",
       "lat": 36.0598,
@@ -512,8 +595,8 @@ window.QINGDAO_TRIP_DATA = {
       "id": "d2-cathedral",
       "date": "12.25",
       "dayLabel": "2일차 · 크리스마스",
-      "time": "12:00",
-      "place": "성 미카엘 대성당 (천주교당) & 중산로",
+      "time": "11:35",
+      "place": "성 미카엘 대성당 & 상제리 무료 루프탑 전망대 (上街里)",
       "cnName": "圣弥厄尔大教堂",
       "country_flag": "🇨🇳",
       "emoji": "⛪",
@@ -546,8 +629,8 @@ window.QINGDAO_TRIP_DATA = {
       "id": "d2-meidaer",
       "date": "12.25",
       "dayLabel": "2일차 · 크리스마스",
-      "time": "13:00",
-      "place": "메이다얼 중산로점 (美达尔 · 점심)",
+      "time": "12:30",
+      "place": "메이다얼 중산로점 (美达尔 · 점심 옵션 A)",
       "cnName": "美达尔烧烤海鲜家常菜(中山路店)",
       "country_flag": "🇨🇳",
       "emoji": "🍆",
@@ -590,10 +673,59 @@ window.QINGDAO_TRIP_DATA = {
       ]
     },
     {
+      "id": "d2-laoweidao",
+      "date": "12.25",
+      "dayLabel": "2일차 · 크리스마스",
+      "time": "12:35 (선택)",
+      "place": "1937 청도노미도 중산로점 (1937青岛老味道 · 점심 옵션 B)",
+      "cnName": "1937青岛老味道·海肠捞饭(中山路店)",
+      "country_flag": "🇨🇳",
+      "emoji": "🥢",
+      "category": "맛집",
+      "tags": [{ "type": "incl", "text": "메이다얼 도보 3분 · 점심 택1" }],
+      "ytBadge": "📱 인스타 릴스 2관왕 맛집",
+      "blogUrl": "https://www.instagram.com/reel/DaE4w7XymP3/",
+      "desc": "향신료·마라·고수 못 먹는 한국인도 극찬! '고기해산물 마늘쫑볶음+꽃빵(69위안)' & 칭다오 명물 '개불덮밥'",
+      "isRestaurant": true,
+      "reservation": {
+        "status": "walkin",
+        "badge": "🚶 예약 불필요 · 깔끔한 실내",
+        "when": "메이다얼 대기가 길거나 좀 더 세련된 실내 좌석·개불덮밥을 원할 때 바로 선택 (5·4광장 인근 지점도 보유)",
+        "tip": "한글 번역 메뉴판에서 '해물이 가득한 작은만두(69위안)'가 바로 고기해산물 마늘쫑볶음+꽃빵 세트입니다!"
+      },
+      "koreanReviewsNote": "인스타 릴스(@traveler_rabby · @magu.suwon)에서 '칭다오 여행 중 제일 맛있었던 집'으로 꼽힌 전통 칭다오 해산물 요리점! 마늘쫑 해물볶음을 따끈한 빵에 채워 먹는 메뉴와 꼬들꼬들한 개불덮밥이 일품입니다.",
+      "orderTipCn": "海肠捞饭一份，海鲜肉末炒蒜苔配小饼(69元)一份，风味茄子一份。(개불덮밥 1개, 해물고기 마늘쫑볶음+빵 세트 1개, 가지튀김 1개 주세요)",
+      "storeImg": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA3MDJfMTcz%2FMDAxNzgyOTYyMTMwOTQ4.E4TNgt9-n_cwa9h5-NbwgfMFBj52s-17hPJ4DCr_AUog.aFBliheZFEPPFrI4XcYoR_VWGcQafviHQjaZqNj1Czog.JPEG%2F900_20260628_113715.jpg&type=sc960_832",
+      "storeAlt": "중산로 백예리 건물 1937 청도노미도(1937青岛老味道) 외관 간판",
+      "imgs": [
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA3MDJfMTcz%2FMDAxNzgyOTYyMTMwOTQ4.E4TNgt9-n_cwa9h5-NbwgfMFBj52s-17hPJ4DCr_AUog.aFBliheZFEPPFrI4XcYoR_VWGcQafviHQjaZqNj1Czog.JPEG%2F900_20260628_113715.jpg&type=sc960_832"
+      ],
+      "details": "성 미카엘 대성당·메이다얼에서 도보 3분(高密路76号) 거리에 위치한 칭다오 로컬 요리 전문점입니다. 노포 분위기인 메이다얼보다 홀이 깔끔하고, 향신료 부담 없는 단짠 감칠맛 요리들이 가득합니다.",
+      "guide": "점심 식사 후 은어항거리까지 도보 6분 이동!",
+      "amapQuery": "1937青岛老味道(中山路店)",
+      "gmapQuery": "76 Gaomi Rd, Shibei District, Qingdao",
+      "lat": 36.0702,
+      "lng": 120.3198,
+      "menus": [
+        {
+          "name": "칭다오 명물 개불덮밥 (海肠捞饭)",
+          "price": "약 78~88 CNY (약 16,000원)",
+          "desc": "꼬들꼬들한 활개불과 부추·특제 간장 소스를 밥 위에 듬뿍 얹어 비벼 먹는 칭다오 별미",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTRfNjIg%2FMDAxNzk0NTg3MTI2ODkz.ai38TId9DB1U4_ewNbjTJ1QwyCrdCmPsXOPCTA4Q32Eg.inBImRaYI5rjdqrD36QvWbTSdu1rw_yUj3wb3A3ilKgg.JPEG%2FDSC07538.JPG&type=sc960_832"
+        },
+        {
+          "name": "고기해산물 마늘쫑볶음+꽃빵 세트 & 가지튀김",
+          "price": "69 CNY (약 13,500원)",
+          "desc": "한국인 입맛 저격! 짭조름한 마늘쫑 해물고기볶음을 따끈한 빵 사이에 듬뿍 넣어 먹는 시그니처",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTRfMjY1%2FMDAxNzk0NTg3MTI1NDYx.Ci95TYLMm_75esrv_EL_8saSgrrK-PauLWVHbmBT2D4g.680L5ckrBZznPNG7U3zrjL8RZ6ln8OOebeVd0CY0F0Ig.JPEG%2FDSC07534.JPG&type=sc960_832"
+        }
+      ]
+    },
+    {
       "id": "d2-yinyuxiang",
       "date": "12.25",
       "dayLabel": "2일차 · 크리스마스",
-      "time": "14:30",
+      "time": "13:45",
       "place": "은어항거리 (银鱼巷 · Silver Fish St)",
       "cnName": "银鱼巷",
       "country_flag": "🇨🇳",
@@ -639,68 +771,141 @@ window.QINGDAO_TRIP_DATA = {
       ]
     },
     {
+      "id": "d2-daxuelu",
+      "date": "12.25",
+      "dayLabel": "2일차 · 크리스마스",
+      "time": "14:45",
+      "place": "대학로 홍벽(网红墙) · 소품샵 지옌위반 · 1/4 PHOTO · 먀오위 고양이카페",
+      "cnName": "大学路网红墙 · 羁言与伴 · 喵屿咖啡馆",
+      "country_flag": "🇨🇳",
+      "emoji": "🧱",
+      "category": "쇼핑",
+      "ytBadge": "📱 @doitdhae & @magu.suwon 감성 코스",
+      "blogUrl": "https://www.instagram.com/p/DgZytdbklxt/",
+      "desc": "소어산 아랫길! 붉은 기와 담벼락 커플 포토존 → 빈티지 소품샵 '지옌위반' → '1/4 PHOTO' 즉석사진 → 고양이 정원 카페",
+      "isShopping": true,
+      "entrance_fee": "무료 (카페·소품 개별 구매)",
+      "imgs": [
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTExMThfMTIg%2FMDAxNzYzNDE0NjY5NjUw.Vu0JDecC-wXrpTaxNnvuIBtRg3v62TsxricBgWYxJhUg.hukXaTqlOkiDecVak5FM9XGdztEB05cig7Ytu0yGooEg.JPEG%2F20251108%25A3%25DF204658%25A3%25DF204.jpg&type=sc960_832",
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjJfMTkz%2FMDAxNzkwMDQzMjQ3MjIy.v0B8p0hzCZ-JOwnioVfYgre-fsbfLfJS_3NnSiM3US8g.JhhbJp63trKEw999Fyh2ko_PaUHSA25xprv3SfFIYxwg.JPEG%2FIMG%25A3%25DF9921.jpg&type=sc960_832"
+      ],
+      "details": "대학로(大学路)와 어산로(鱼山路)가 만나는 붉은 담벼락 모퉁이는 칭다오 최고 인기 거리 포토스팟입니다. 골목을 따라 아기자기한 캐릭터·빈티지 굿즈샵 '지옌위반(羁言与伴)', 레트로 감성 즉석 포토부스 '1/4 PHOTO', 고양이들과 쉬어가는 '먀오위 커피(喵屿咖啡馆 · 龙山路41号)'가 소어산 입구까지 이어집니다.",
+      "guide": "산책하며 바로 위 소어산공원 입구(도보 4분)로 연결됩니다!",
+      "amapQuery": "大学路网红墙",
+      "gmapQuery": "Daxue Rd, Shinan District, Qingdao",
+      "lat": 36.0612,
+      "lng": 120.3312,
+      "recommendations": [
+        {
+          "name": "지옌위반(羁言与伴) 캐릭터·빈티지 소품 & 1/4 PHOTO 네컷사진",
+          "price": "네컷사진 약 25~35 CNY · 소품 15~50 CNY",
+          "desc": "산리오·토이스토리·레트로 소품 구경과 칭다오 여행 기념 흑백/빈티지 즉석사진",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjJfMTkz%2FMDAxNzkwMDQzMjQ3MjIy.v0B8p0hzCZ-JOwnioVfYgre-fsbfLfJS_3NnSiM3US8g.JhhbJp63trKEw999Fyh2ko_PaUHSA25xprv3SfFIYxwg.JPEG%2FIMG%25A3%25DF9921.jpg&type=sc960_832"
+        }
+      ]
+    },
+    {
       "id": "d2-xiaoyushan",
       "date": "12.25",
       "dayLabel": "2일차 · 크리스마스",
-      "time": "16:30",
-      "place": "소어산공원 (小鱼山公园 · 크리스마스 일몰)",
+      "time": "15:25",
+      "place": "소어산공원 (小鱼山公园 · 붉은 지붕 파노라마)",
       "cnName": "小鱼山公园",
       "country_flag": "🇨🇳",
       "emoji": "⛰️",
       "category": "관광",
-      "desc": "오르막 단 5분! 주황빛 독일식 지붕과 에메랄드빛 바다가 물드는 16:50 노을 파노라마",
-      "entrance_fee": "무료 (실물 여권 지참 권장 · 12월 일몰 약 16:50경)",
+      "desc": "오르막 단 5분! 주황빛 독일식 기와지붕과 에메랄드빛 제1해수욕장이 360도로 펼쳐지는 전망 정자",
+      "entrance_fee": "무료 (실물 여권 지참 권장)",
       "imgs": [
         "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNjEyMDFfMjk1%2FMDAxNDgwNTc1OTk4OTU3.QbshHVAAbVz_2I1ALCkjMgjvr7qnmfbwc9JqKZvn8A4g.m3l-H7QslpDFIc7WKEjZSALDPi20mFZ9FkYYL7v7XBsg.JPEG.balbalbalbal%2FDSC02298.JPG&type=sc960_832",
         "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20151119_182%2Fyou_0604_1447941405519aGrcm_JPEG%2FC360_2015-11-07-14-39-10-155.jpg&type=sc960_832"
       ],
-      "details": "해발 60m의 아담한 언덕 공원으로, 계단을 5분만 오르면 3층 팔각 정자 '람조각(览潮阁)'에서 잔교·제1해수욕장·독일식 붉은 지붕 마을이 360도로 펼쳐집니다.",
-      "guide": "일몰 감상 후 아래쪽 '대학로 홍벽(大学路 网红墙)' 인증샷 → 대학로 빈티지 소품샵 '지옌위반(羁言与伴)' & 즉석사진 '1/4 PHOTO' → 고양이 정원 카페 '먀오위 커피(喵屿咖啡馆 · 龙山路41号)' 구경 후 타이동으로 이동!",
+      "details": "해발 60m의 아담한 언덕 공원으로, 계단을 5분만 오르면 3층 팔각 정자 '람조각(览潮阁)'에서 잔교·제1해수욕장·독일식 붉은 지붕 마을이 한눈에 펼쳐집니다.",
+      "guide": "조망 감상 후 15:45경 알리페이 DiDi 택시를 호출해 자오저우만 대교를 건너 '실크로드 천고정 로맨스파크'로 출발합니다 (약 50분 소요 · 18:30 공연 전 테마거리 낮 구경을 위해 일찍 출발!)",
       "amapQuery": "小鱼山公园",
       "gmapQuery": "Xiaoyushan Park, Qingdao",
       "lat": 36.0583,
       "lng": 120.3338,
       "docent_topic": "캉유웨이의 찬사 '홍와녹수 벽해람천'과 120년 스카이라인 고도제한의 기적",
-      "docent_guide": "입구에서 불과 5분 걸어 올랐을 뿐인데 눈앞에 유럽 해안 마을 같은 풍경이 펼쳐지는 **소어산공원(小鱼山 · 해발 60m)**입니다! 원래 산 아래 어부들이 작은 물고기를 말리던 언덕이라 하여 '소어산'이라 불렸습니다.\n\n### 🎨 '홍와녹수 벽해람천(红瓦绿树, 碧海蓝天)'이 탄생한 자리\n청나라 말기 개혁 사상가이자 대문호 **캉유웨이(康有为)**는 말년에 소어산 바로 아래 저택에 머물며 칭다오의 풍경을 **\"붉은 기와와 푸른 나무, 쪽빛 바다와 파란 하늘\"**이라는 여덟 글자로 찬미했습니다. 구도심 전체의 지붕 색깔이 이토록 조화로운 이유는 1900년경 독일 도시계획가들이 해안 구릉의 스카이라인을 해치지 않도록 **건물 고도를 엄격히 제한하고 모든 지붕에 붉은 점토 기와를 얹도록 법제화**했으며, 칭다오 시가 오늘날까지도 이 구도심 보호 구역에 고층 빌딩 신축을 금지해 100년 전 풍경을 지켜냈기 때문입니다!\n\n### 🌅 람조각(览潮阁) 좌·우 감상 포인트\n초록 유리기와를 얹은 18m 높이의 3층 팔각정 **람조각** 난간에 서서 오른쪽(서쪽)을 보면 황금빛 노을 속 **잔교와 소청도 등대**가, 정면(남쪽)을 보면 초승달처럼 휘어진 **제1해수욕장 백사장과 팔대관 숲**이 한눈에 들어옵니다.",
+      "docent_guide": "입구에서 불과 5분 걸어 올랐을 뿐인데 눈앞에 유럽 해안 마을 같은 풍경이 펼쳐지는 **소어산공원(小鱼山 · 해발 60m)**입니다! 원래 산 아래 어부들이 작은 물고기를 말리던 언덕이라 하여 '소어산'이라 불렸습니다.\n\n### 🎨 '홍와녹수 벽해람천(红瓦绿树, 碧海蓝天)'이 탄생한 자리\n청나라 말기 개혁 사상가이자 대문호 **캉유웨이(康有为)**는 말년에 소어산 바로 아래 저택에 머물며 칭다오의 풍경을 **\"붉은 기와와 푸른 나무, 쪽빛 바다와 파란 하늘\"**이라는 여덟 글자로 찬미했습니다. 구도심 전체의 지붕 색깔이 이토록 조화로운 이유는 1900년경 독일 도시계획가들이 해안 구릉의 스카이라인을 해치지 않도록 **건물 고도를 엄격히 제한하고 모든 지붕에 붉은 점토 기와를 얹도록 법제화**했으며, 칭다오 시가 오늘날까지도 이 구도심 보호 구역에 고층 빌딩 신축을 금지해 100년 전 풍경을 지켜냈기 때문입니다!\n\n### 🌅 람조각(览潮阁) 좌·우 감상 포인트\n초록 유리기와를 얹은 18m 높이의 3층 팔각정 **람조각** 난간에 서서 오른쪽(서쪽)을 보면 **잔교와 소청도 등대**가, 정면(남쪽)을 보면 초승달처럼 휘어진 **제1해수욕장 백사장과 팔대관 숲**이 한눈에 들어옵니다.",
       "masterpieces": [
         {
           "title": "람조각 (览潮阁, 1985) & 제1해수욕장·구도심 360° 파노라마",
           "artist": "중국 고전 원림 건축가 설계 · 바다 테마 채색 벽화",
           "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNjEyMDFfMjk1%2FMDAxNDgwNTc1OTk4OTU3.QbshHVAAbVz_2I1ALCkjMgjvr7qnmfbwc9JqKZvn8A4g.m3l-H7QslpDFIc7WKEjZSALDPi20mFZ9FkYYL7v7XBsg.JPEG.balbalbalbal%2FDSC02298.JPG&type=sc960_832",
-          "desc": "신호산보다 바다와 훨씬 가까워 붉은 기와지붕의 결까지 생생하게 내려다보이는 칭다오 제1의 일몰 전망대."
+          "desc": "신호산보다 바다와 훨씬 가까워 붉은 기와지붕의 결까지 생생하게 내려다보이는 구도심 대표 전망대."
         }
       ]
     },
     {
-      "id": "d2-taidong",
+      "id": "d2-silu",
       "date": "12.25",
       "dayLabel": "2일차 · 크리스마스",
-      "time": "17:10",
-      "place": "타이동 보행거리 & 야시장 (台东夜市)",
-      "cnName": "台东步行街",
+      "time": "16:35",
+      "place": "칭다오 실크로드 천고정 로맨스파크 (青岛丝路千古情景区 · 18:30 대작 공연)",
+      "cnName": "青岛丝路千古情景区",
       "country_flag": "🇨🇳",
-      "emoji": "🏮",
-      "category": "쇼핑",
-      "ytBadge": "🎥 프로미스나인 & 봄비 야시장 픽",
-      "desc": "화려한 네온사인 아래 생과일 찹쌀떡·탕후루 길거리 간식 & 미니소 플래그십 구경",
-      "isShopping": true,
-      "entrance_fee": "무료",
+      "emoji": "🎭",
+      "category": "관광",
+      "tags": [{ "type": "book", "text": "트립닷컴 예매 · 약 158 CNY" }],
+      "ytBadge": "📝 지누나 블로그 & @lyn6264 신상 강추",
+      "blogUrl": "https://m.blog.naver.com/ji_noonna/224357815334",
+      "desc": "2026년 6월 오픈 대륙 스케일 신상 파크! 반투명 지붕 동화마을·아랍 풍정거리(실제 낙타) 탐방 후 18:30 《실크로드 천고정》 블록버스터 관람",
+      "entrance_fee": "공연 포함 성인 1인 약 158 CNY / 약 32,700원 (트립닷컴 한국어 사전예매 · 운영 10:00~20:00)",
       "imgs": [
-        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAxMjRfMjA1%2FMDAxNzM3NjUzNjU3MDIz.xjUKMqxup-kGaGS2m3akzVxMaRvuPtQ9ocQJjcwaLFog.M3_Ju49UC_9e5kOXLlXvxdRPlGdBIs8rdtzq-0wmdpgg.JPEG%2F900%25A3%25DF20241230%25A3%25DF194544.jpg&type=sc960_832",
-        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA1MTJfOTAg%2FMDAxNzQ3MDE0NDg2OTk0.fJqXF3MQeUklufWShwIFBazU3NTZj0c39mziB0mpsnIg.i4CMxFck-hOtQY0Mt1XX-2nH7LE-txrEKQfEaQaG4ZIg.JPEG%2F900%25A3%25DF20250419%25A3%25DF215239%25A3%25A80%25A3%25A9.jpg&type=sc960_832"
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA3MjNfMTY5%2FMDAxNzg0NzgwNzU3Nzkz.zHQVpcQjDJWKvIEDOjLoFpDPvcBSkHT9_-610BbBiNEg.1e-oV5-cnz3Uoua8OZsku6wYBMCed-rY1xU9GYs96JEg.JPEG%2FIMG%25EF%25BC%25BF3762.jpg&type=sc960_832",
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA3MjNfMTA2%2FMDAxNzg0NzgwNzM4MDE4.3dEQNHOs6JA-VWCfs0DW9r9Ej_BbeIBAzXL7yt-LRaYg.MwJrbeOBDjWrkmBN7ksmCJ2wxlc_xp3W1QkpH1eTqYkg.JPEG%2FIMG%25EF%25BC%25BF3777.jpg&type=sc960_832"
       ],
-      "details": "칭다오 최대 보행자 야시장 거리입니다. 곧 저녁 메인으로 인생 양꼬치를 먹어야 하니 달콤한 생과일 찹쌀떡이나 탕후루 정도만 가볍게 맛보며 활기찬 야시장 분위기를 즐기세요.",
-      "guide": "대형 미니소(MINISO)·KKV 매장도 구경하기 좋습니다 / 약 45분 산책 후 디디 택시로 무예슬거 이동!",
-      "amapQuery": "台东三路步行街",
-      "gmapQuery": "Taidong Pedestrian Street, Shibei District, Qingdao",
-      "lat": 36.0858,
-      "lng": 120.3542,
-      "recommendations": [
+      "details": "유니버설 스튜디오 부럽지 않은 몰입형 실내외 테마존과 중국 최고 공연 그룹 송성(宋城)의 최신작 《실크로드 천고정》을 만나는 크리스마스 하이라이트 코스입니다!\n\n• 🏰 [16:35~18:20 테마존 사전 탐방 필수!]: 18:30 공연(약 1시간)이 끝나면 폐장(20:00)이 가까우므로 반드시 공연 전 일찍 도착해 ① 반투명 지붕 캐노피가 덮여 겨울 바람 없이 쾌적한 '유럽 동화마을 & 올드 칭다오 거리', ② 실제 낙타가 거니는 몽환적인 '아랍 풍정거리(风情街)', ③ 리얼 사운드 '귀신의집'과 거리 퍼포먼스를 꼼꼼히 즐기세요!\n• 💺 [18:30 메인 공연 좌석 치트키]: 무대 연출에 따라 객석 의자 블록이 통째로 좌우·전후로 움직입니다! '앞쪽 왼쪽 또는 중앙 통로 인근 지정석'이 몰입감 최고이며, 좌석번호는 50 옆이 51이 아닌 52(짝수 배열)로 붙어 있으니 놀라지 마세요.\n• 🧳 [교통 & 짐보관]: 대중교통은 2시간 넘게 걸리므로 무조건 디디(DiDi) 택시 이용(편도 약 90~100위안 + 대교 톨비 약 20위안). 안내데스크에서 캐리어 보관도 가능합니다.",
+      "guide": "트립닷컴에서 'Qingdao Silu Romance Park'로 12/25 날짜의 저녁 공연(통상 18:30, 날짜별 14:00/18:30 변동 가능하니 예매창 시간표 확인 필수!) 지정석 패키지를 예매하세요. 관람 후 시내 복귀 길목에 있는 '명월산해간 불야성(차로 22분)'을 바로 경유합니다!",
+      "amapQuery": "青岛丝路千古情景区",
+      "gmapQuery": "Shaohai North Rd, Jiaozhou, Qingdao",
+      "lat": 36.2650,
+      "lng": 120.0680,
+      "docent_topic": "항저우 '송성천고정' 신화를 잇는 해양 실크로드 대서사시, 무대째 움직이는 4D 극장",
+      "docent_guide": "입구의 거대한 사면(四面) 실크로드 여신상을 지나 **칭다오 실크로드 천고정 로맨스파크(青岛丝路千古情景区)**에 들어서셨습니다!\n\n### 🌊 왜 칭다오에 '실크로드 천고정'이 세워졌을까?\n중국에서 '평생 꼭 한 번 봐야 할 공연'으로 불리는 항저우 《송성천고정》 제작사 송성연예(宋城演艺)가 2026년 6월 산둥성 최초로 선보인 초대형 역작입니다! 흔히 실크로드 하면 사막의 낙타길만 떠올리기 쉽지만, 고대 산둥반도 자오저우만(옛 판차오진 항구)은 한나라·당나라·송나라 시대에 고려·일본·동남아·아라비아 상선들이 드나들던 **북방 '해상 실크로드'의 핵심 기점**이었습니다.\n\n### 🐪 눈보라 치는 사막에서 심해의 빛나는 해파리 바다까지\n1시간 동안 쉼 없이 펼쳐지는 메인 공연 **《실크로드 천고정》**은 수백 명의 무용수와 아크로바틱 배우, 객석 머리 위를 유영하는 심해 발광 해파리 연출, 실제 무대 위로 쏟아지는 수천 톤의 폭포수와 눈보라, 그리고 **관객이 앉아 있는 수천 석의 객석 자체가 무대 전환에 맞춰 통째로 갈라지고 이동하는 초대형 유압 스테이지**로 압도적인 전율을 선사합니다.",
+      "masterpieces": [
         {
-          "name": "생과일 찹쌀떡 & 산사/딸기 탕후루",
-          "price": "10~18 CNY (약 2,000~3,600원)",
-          "desc": "쫀득한 찹쌀피 안에 딸기·망고가 통째로 들어간 야시장 인기 1위 디저트",
-          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA1MTJfOTAg%2FMDAxNzQ3MDE0NDg2OTk0.fJqXF3MQeUklufWShwIFBazU3NTZj0c39mziB0mpsnIg.i4CMxFck-hOtQY0Mt1XX-2nH7LE-txrEKQfEaQaG4ZIg.JPEG%2F900%25A3%25DF20250419%25A3%25DF215239%25A3%25A80%25A3%25A9.jpg&type=sc960_832"
+          "title": "대형 무빙 스테이지 뮤지컬 《실크로드 천고정 (丝路千古情)》",
+          "artist": "송성연예(宋城演艺) 제작 · 2026년 6월 그랜드 오픈",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA3MjNfNjgg%2FMDAxNzg0NzgwOTk5MTA4.g8L_ziX14Ww8i9GLx567qUpPpR_8_lQIXb3kFWRn3MMg.oQUpCp9EkaGOFNvgimmIkqHJTrp3WkN-eDRUud_s_psg.JPEG%2FIMG%25EF%25BC%25BF0327.JPG&type=sc960_832",
+          "desc": "사막 눈보라 속 낙타 대상부터 심해 공중 발레와 해상 실크로드 항해까지 4D 무대 기술로 구현한 60분 블록버스터."
+        }
+      ]
+    },
+    {
+      "id": "d2-buyecheng",
+      "date": "12.25",
+      "dayLabel": "2일차 · 크리스마스",
+      "time": "19:55",
+      "place": "명월산해간 불야성 (明月·山海间不夜城 · 시내 복귀 길목 야경&쇼)",
+      "cnName": "明月·山海间不夜城",
+      "country_flag": "🇨🇳",
+      "emoji": "🎆",
+      "category": "관광",
+      "tags": [{ "type": "incl", "text": "입장 무료 · 천고정에서 차로 22분!" }],
+      "ytBadge": "📝 네이버 블로그 & 봄비 극찬 야경",
+      "blogUrl": "https://m.blog.naver.com/ziyoda1/224240140187",
+      "desc": "실크로드 천고정에서 시내 돌아오는 길목! 원통 수조 '인어공주 쇼' · 전 직원 퍼레이드 · 산해경 황금 누각 야경",
+      "entrance_fee": "입장료 완전 무료 (피곤할 경우 패스하고 바로 시내 양꼬치로 직행도 가능!)",
+      "imgs": [
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA0MDRfMjE5%2FMDAxNzc1MjMwNTI2MDY3.HDhhcdKR0dF155XBaaJuS5-EEwxC-u3RkjDUEScl0jEg.EjMeQ0_QZr6NH9ceM8EM9Glg7y69OH6ushQuOvgpzDcg.JPEG%2FSE-c2eb89ca-2f6e-11f1-b35a-7f57dc923c5a.jpg&type=sc960_832",
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA0MDRfMTE2%2FMDAxNzc1MjMwNTE5NDcw.0hURiV5HBc-GWA4xZNe3WScVfa6KoRT3D2qifyzUSTIg.hAlxZ1SRSGQ7p5ZqWvZ6yNcWam6r4zBH6ask08wA2Zsg.JPEG%2FSE-c2e4d308-2f6e-11f1-b35a-17d128dc5bb8.jpg&type=sc960_832"
+      ],
+      "details": "실크로드 천고정(자오저우)에서 시내(5·4광장)로 돌아오는 고속화도로 중간 지점(청양구 홍다오역 옆 · 차로 약 22분)에 위치해 한 번에 묶어 보기 최고의 동선입니다!\n\n• 🧜‍♀️ [핵심 관람 포인트]: 거대 수직 원통형 수조 안 '인어공주 수중 쇼'와 전 직원 뮤직 퍼레이드, 참여형 강강수월래 댄스타임!\n• 🚻 [화장실 필수 꿀팁]: 복잡한 중앙 화장실 대신 반드시 '불야성 메인 성곽 바깥쪽 외곽 화장실'을 이용하세요(한산하고 깨끗함!).",
+      "guide": "약 50분~1시간 핵심 야경·공연 감상 후 20:50경 DiDi 택시를 불러 시내 민장루 양꼬치 거리로 복귀합니다(약 35분)",
+      "amapQuery": "青岛明月山海间不夜城",
+      "gmapQuery": "Hongdao Railway Station, Chengyang District, Qingdao",
+      "lat": 36.2082,
+      "lng": 120.2455,
+      "docent_topic": "고대 동양 판타지 백과사전 《산해경(山海经)》이 밤하늘 아래 현실로 깨어난 곳",
+      "docent_guide": "칠흑 같은 밤하늘 아래 홀로 거대한 황금빛 신기루처럼 솟아오른 **명월산해간 불야성(明月·山海间不夜城)**에 오신 것을 환영합니다!\n\n### 📜 중국 최초의 《산해경(山海经)》 신화 테마 불야성\n시안의 '대당불야성'이 당나라 장안의 거리를 재현했다면, 이곳 칭다오 명월산해간 불야성은 지금으로부터 2,000여 년 전 쓰인 동양 최고(最古)의 신화·지리서 **《산해경》 속 신비한 바다와 산의 영수(靈獸) 세계**를 모티프로 설계되었습니다! 거리 곳곳의 거대한 황금 아치와 푸른 연꽃 등롱 탑 위를 자세히 올려다보시면 **구미호(청구호), 바다의 인어 교인(鲛人), 신룡, 봉황, 현무** 등 《산해경》에 기록된 환상 속 동물들이 살아 움직이듯 조각되어 있습니다.\n\n### 🧜‍♀️ 왜 바닷가 불야성의 메인 공연이 '인어공주 쇼'일까?\n《산해경·해내남경》에는 동해 바다에 사는 신비한 인어 종족 **'교인(鲛人)'**의 전설이 등장합니다. 물속에서 베를 짜고 눈물을 흘리면 진주가 된다는 교인 설화를 현대적으로 재해석한 것이 바로 이곳 최고 인기 코너인 **대형 원통 수조 인어 쇼**입니다!\n\n### 💃 현지인과 하나 되는 피날레 퍼레이드\n동서남북 4대 무대에서 오뚝이 미녀 '불도옹(不倒翁)' 공연과 전통 무용이 릴레이로 이어진 뒤, 밤이 무르익으면 전 직원이 거리로 나와 화려한 퍼레이드와 함께 여행객 모두와 원을 그리며 춤추는 **대동단결 군무 타임**이 펼쳐져 크리스마스 밤 잊지 못할 추억을 선물합니다.",
+      "masterpieces": [
+        {
+          "title": "산해경 신화 누각 조명 거리 & 원통 수조 인어(교인) 쇼",
+          "artist": "2023 개장 · 중국 최초 《산해경》 테마 야간 문화거리",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA0MDRfMTM4%2FMDAxNzc1MjMwNTI5ODM0.YMnadr1xnp6TDiyWHtL4ZrMxe5GJ9f_8okcaND1f_jAg.BlnexjodzWgolVTc5ERJZyjbgxMbotzg28TLubHq7Sgg.JPEG%2FSE-c2f2dccd-2f6e-11f1-b35a-81e8bdfdb53f.jpg&type=sc960_832",
+          "desc": "푸른 연꽃 등롱 탑과 황금 전각, 수직 원통 수조 인어공주 공연과 참여형 퍼레이드가 어우러진 대륙 스케일 무료 야경 명소."
         }
       ]
     },
@@ -708,20 +913,20 @@ window.QINGDAO_TRIP_DATA = {
       "id": "d2-muye",
       "date": "12.25",
       "dayLabel": "2일차 · 크리스마스",
-      "time": "18:00",
-      "place": "무예슬거 양로우촨 (牧野石歌 · 인생 양꼬치)",
+      "time": "21:20",
+      "place": "무예슬거 양로우촨 (牧野石歌 · 크리스마스 밤 양꼬치&생맥주)",
       "cnName": "牧野石歌羊肉串(闽江路店)",
       "country_flag": "🇨🇳",
       "emoji": "🍢",
       "category": "맛집",
       "ytBadge": "🎥 한여름 '인생 1등 양꼬치'",
-      "desc": "불야성 출발 전 든든한 크리스마스 디너! 직원이 참숯에 구워주는 어린양꼬치 & 칭다오 순생 생맥주",
+      "desc": "숙소 근처 민장루 복귀! 심야까지 문 여는 참숯 후룬베이얼 어린양꼬치 & 칭다오 순생 생맥주로 크리스마스 축배",
       "isRestaurant": true,
       "reservation": {
         "status": "walkin",
-        "badge": "🚶 현장 대기 · 18시 입장 추천",
-        "when": "사전 온라인 예약 불필요 (18:00 전후 방문 시 저녁 피크 대기를 피해 빠르게 착석 가능!)",
-        "tip": "200위안 초과 시 알리페이 3% 수수료가 붙으니 부부가 두 번으로 나눠 결제('分开付·펀카이 푸')하면 수수료 0원!"
+        "badge": "🚶 심야 웨이팅 없음 · 숙소 도보 10분",
+        "when": "사전 예약 불필요 (민장루 양꼬치 거리는 밤늦게까지 영업하며 21시 이후엔 저녁 웨이팅 없이 쾌적하게 착석!)",
+        "tip": "만약 더 진한 현지 노포 감성 양꼬치를 원하면 바로 같은 길(闽江路118号甲) 인스타 추천 맛집 '대홍문 지난샤오카오(大红门济南烧烤)'도 선택 가능!"
       },
       "koreanReviewsNote": "2025~2026 한국인 칭다오 여행객 압도적 후기 1위 양꼬치 전문점! 잡내 제로 어린양고기를 직원이 가장 맛있는 굽기로 직접 구워줍니다.",
       "orderTipCn": "呼伦贝尔羔羊肉串10串，五花肉串6串，金针菇2串，烤面包片一份，青岛纯生扎啤两杯。(어린양꼬치 10개, 삼겹살꼬치 6개, 팽이버섯 2개, 연유식빵구이 1개, 순생 생맥주 2잔 주세요)",
@@ -730,8 +935,8 @@ window.QINGDAO_TRIP_DATA = {
       "imgs": [
         "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMjVfMjk3%2FMDAxNzkyOTA1MzM0MTIx._nyf-hPmtNrH6yKE6favhNVccFt5TCt6cI2LkVfNvMgg.2IcYxhdIDzncP-WnHL8uxpQRFndOQ2npXGN1N09zGIQg.JPEG%2FIMG%25A3%25DF1620.jpg&type=sc960_832"
       ],
-      "details": "내몽골 후룬베이얼 초원 어린 양고기만 사용해 입안에서 육즙이 터집니다. 든든히 식사 후 19:05경 알리페이 DiDi 택시를 호출해 크리스마스 밤 하이라이트인 명월산해간 불야성으로 출발합니다(고속화도로 약 38~40분 소요).",
-      "guide": "식사 마치고 나오기 3분 전 DiDi에서 '明月山海间不夜城'을 목적지로 호출하세요!",
+      "details": "5·4광장 숙소에서 도보 10분(디디 기본요금 3분) 거리인 민장루 미식거리에 위치해 심야 맥주 한잔 후 숙소 복귀가 가장 안전하고 편합니다.",
+      "guide": "200위안 초과 시 부부가 나눠 결제('分开付')하면 알리페이 3% 수수료 면제! 식후 숙소로 복귀",
       "amapQuery": "牧野石歌羊肉串(闽江路店)",
       "gmapQuery": "Minjiang Rd, Shinan District, Qingdao",
       "lat": 36.0708,
@@ -752,66 +957,10 @@ window.QINGDAO_TRIP_DATA = {
       ]
     },
     {
-      "id": "d2-buyecheng",
-      "date": "12.25",
-      "dayLabel": "2일차 · 크리스마스",
-      "time": "19:45",
-      "place": "명월산해간 불야성 (明月·山海间不夜城 · 대륙 스케일 야경&쇼)",
-      "cnName": "明月·山海间不夜城",
-      "country_flag": "🇨🇳",
-      "emoji": "🎆",
-      "category": "관광",
-      "tags": [{ "type": "incl", "text": "입장 무료 · 크리스마스 피날레" }],
-      "ytBadge": "📝 네이버 블로그 & 봄비 극찬 야경",
-      "blogUrl": "https://m.blog.naver.com/ziyoda1/224240140187",
-      "desc": "어둠 속 압도적 대륙 스케일 전통 누각 조명! 원통 수조 '인어공주 쇼' · 전 직원 퍼레이드 · 참여형 강강수월래 댄스타임",
-      "entrance_fee": "입장료 완전 무료 (내부 놀이기구·먹거리만 개별 결제)",
-      "imgs": [
-        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA0MDRfMjE5%2FMDAxNzc1MjMwNTI2MDY3.HDhhcdKR0dF155XBaaJuS5-EEwxC-u3RkjDUEScl0jEg.EjMeQ0_QZr6NH9ceM8EM9Glg7y69OH6ushQuOvgpzDcg.JPEG%2FSE-c2eb89ca-2f6e-11f1-b35a-7f57dc923c5a.jpg&type=sc960_832",
-        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA0MDRfMTE2%2FMDAxNzc1MjMwNTE5NDcw.0hURiV5HBc-GWA4xZNe3WScVfa6KoRT3D2qifyzUSTIg.hAlxZ1SRSGQ7p5ZqWvZ6yNcWam6r4zBH6ask08wA2Zsg.JPEG%2FSE-c2e4d308-2f6e-11f1-b35a-17d128dc5bb8.jpg&type=sc960_832"
-      ],
-      "details": "도심에서는 절대 볼 수 없는 압도적 대륙 스케일의 고전 신화 테마 야간 불야성입니다(청양구 허해로·홍다오기차역 인근). 중앙 놀이공원을 중심으로 사방에 화려한 누각 조명과 동서남북 상설 공연장이 둘러싸고 있어 걸음마다 무료 공연이 이어집니다.\n\n• 🧜‍♀️ [놓치면 안 될 메인 공연]: 거대 수직 원통형 수조 안에서 펼쳐지는 '인어공주 수중 쇼'와 전 직원이 총출동하는 뮤직 퍼레이드, 관객들이 함께 손잡고 도는 강강수월래 스타일 댄스타임!\n• 🚕 [교통 꿀팁]: 지하철 8호선은 역에서 밤길 도보 15분이 걸리므로 무조건 '디디(DiDi) 택시' 왕복 이용이 정답입니다(편도 약 40분). 너무 심야가 되기 전인 21:00~21:15경 복귀 택시를 호출하면 대기 없이 빠르게 잡힙니다.\n• 🚻 [화장실 필수 꿀팁]: 인파가 몰리는 중앙 화장실 대신 반드시 '불야성 메인 성곽 바깥쪽 외곽 화장실'을 이용하세요(훨씬 깨끗하고 한산함!).",
-      "guide": "각 공연장 옆 QR코드를 위챗으로 스캔하면 당일 시간대별 공연 시간표를 바로 확인할 수 있습니다 / 21:10경 디디 호출해 숙소 복귀",
-      "amapQuery": "青岛明月山海间不夜城",
-      "gmapQuery": "Hongdao Railway Station, Chengyang District, Qingdao",
-      "lat": 36.2082,
-      "lng": 120.2455,
-      "docent_topic": "고대 동양 판타지 백과사전 《산해경(山海经)》이 밤하늘 아래 현실로 깨어난 곳",
-      "docent_guide": "칠흑 같은 밤하늘 아래 홀로 거대한 황금빛 신기루처럼 솟아오른 **명월산해간 불야성(明月·山海间不夜城)**에 오신 것을 환영합니다!\n\n### 📜 중국 최초의 《산해경(山海经)》 신화 테마 불야성\n시안의 '대당불야성'이 당나라 장안의 거리를 재현했다면, 이곳 칭다오 명월산해간 불야성은 지금으로부터 2,000여 년 전 쓰인 동양 최고(最古)의 신화·지리서 **《산해경》 속 신비한 바다와 산의 영수(靈獸) 세계**를 모티프로 설계되었습니다! 거리 곳곳의 거대한 황금 아치와 푸른 연꽃 등롱 탑 위를 자세히 올려다보시면 **구미호(청구호), 바다의 인어 교인(鲛人), 신룡, 봉황, 현무** 등 《산해경》에 기록된 환상 속 동물들이 살아 움직이듯 조각되어 있습니다.\n\n### 🧜‍♀️ 왜 바닷가 불야성의 메인 공연이 '인어공주 쇼'일까?\n《산해경·해내남경》에는 동해 바다에 사는 신비한 인어 종족 **'교인(鲛人)'**의 전설이 등장합니다. 물속에서 베를 짜고 눈물을 흘리면 진주가 된다는 교인 설화를 현대적으로 재해석한 것이 바로 이곳 최고 인기 코너인 **대형 원통 수조 인어 쇼**입니다!\n\n### 💃 현지인과 하나 되는 피날레 퍼레이드\n동서남북 4대 무대에서 오뚝이 미녀 '불도옹(不倒翁)' 공연과 전통 무용이 릴레이로 이어진 뒤, 밤이 무르익으면 전 직원이 거리로 나와 화려한 퍼레이드와 함께 여행객 모두와 원을 그리며 춤추는 **대동단결 군무 타임**이 펼쳐져 크리스마스 밤 잊지 못할 추억을 선물합니다.",
-      "masterpieces": [
-        {
-          "title": "산해경 신화 누각 조명 거리 & 원통 수조 인어(교인) 쇼",
-          "artist": "2023 개장 · 중국 최초 《산해경》 테마 야간 문화거리",
-          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA0MDRfMTM4%2FMDAxNzc1MjMwNTI5ODM0.YMnadr1xnp6TDiyWHtL4ZrMxe5GJ9f_8okcaND1f_jAg.BlnexjodzWgolVTc5ERJZyjbgxMbotzg28TLubHq7Sgg.JPEG%2FSE-c2f2dccd-2f6e-11f1-b35a-81e8bdfdb53f.jpg&type=sc960_832",
-          "desc": "푸른 연꽃 등롱 탑과 황금 전각, 수직 원통 수조 인어공주 공연과 참여형 퍼레이드가 어우러진 대륙 스케일 무료 야경 명소."
-        }
-      ]
-    },
-    {
-      "id": "d3-laoshan",
-      "date": "12.26",
-      "dayLabel": "3일차 · 해안·쇼핑·미쉐린",
-      "time": "08:00",
-      "place": "라오산 양커우 (崂山 仰口) — 선택 코스",
-      "cnName": "崂山仰口游览区",
-      "country_flag": "🇨🇳",
-      "emoji": "⛰️",
-      "category": "관광",
-      "tags": [{ "type": "book", "text": "선택 코스 · 3일차 오전 대안" }],
-      "desc": "겨울 바다와 기암괴석이 만나는 라오산 북부 코스. 양커우 케이블카로 미천동까지 올라 천원 전망",
-      "entrance_fee": "양커우 입장+관람차 약 90~130 CNY (당일 공지 기준, 케이블카 별도)",
-      "details": "3일차 오전 대안 코스입니다. 선택하면 팔대관·요트경기장 오전 일정 대신 라오산 양커우 반나절(08:00 출발·13:00 복귀)로 교체됩니다. 양커우 케이블카는 정상 운행 중이며, 미천동·천원·사자봉을 거쳐 겨울 황해를 내려다봅니다. 거봉 케이블카는 11/30~12/14 정기 점검으로 운휴 중(12/15 재개 예정이나 미확정), 태청 케이블카는 2026년 4월부터 운휴 중(재개일 미정)이라 이번 일정에서는 양커우만 갑니다.",
-      "guide": "숙소에서 디디로 약 1시간. 겨울 운영 07:30~17:00, 매표는 15:00 마감이라 오전 출발이 필수입니다. 케이블카는 날씨에 따라 당일 운휴할 수 있으니 출발 전 라오산 공식 웨이보 공지를 확인하세요. 바람이 세니 방한을 든든히 하고, 하산은 케이블카 또는 도보 중 선택.",
-      "amapQuery": "崂山仰口游览区",
-      "gmapQuery": "Laoshan Yangko Scenic Area, Qingdao",
-      "lat": 36.1840,
-      "lng": 120.6260
-    },
-    {
       "id": "d3-badaguan",
       "date": "12.26",
       "dayLabel": "3일차 · 해안·쇼핑·미쉐린",
-      "time": "10:00",
+      "time": "09:45",
       "place": "팔대관 풍경구 & 화석루 (八大关)",
       "cnName": "八大关风景区 · 花石楼",
       "country_flag": "🇨🇳",
@@ -838,6 +987,40 @@ window.QINGDAO_TRIP_DATA = {
           "artist": "백계 러시아 건축가 라리코프(Г. П. Лазарев) 설계",
           "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA5MjZfMjM3%2FMDAxNTY5NDg2OTgzNDY1.wjd8tAlrg3PyKHToP3zlMlvZ-gr6u7v511oTSYuIO3Mg.0QLLimhF6h4rIwX1fMdqpZ7BFXQdWmNJqPKtPiskoXog.JPEG.grace5427%2F1569486794094.jpg&type=sc960_832",
           "desc": "고딕 아치창과 로마네스크 원형 망루, 바닷가 조약돌 모자이크가 결합된 팔대관 최고 인기 해안 별장."
+        }
+      ]
+    },
+    {
+      "id": "d3-postmarket",
+      "date": "12.26",
+      "dayLabel": "3일차 · 해안·쇼핑·미쉐린",
+      "time": "10:45",
+      "place": "기적의 우체국 크리스마스 마켓 (옛 벨기에 영사관 · 12/24~27 한정)",
+      "cnName": "比利时领事馆旧址 · 青岛遇见米兰",
+      "country_flag": "🇨🇳",
+      "emoji": "💌",
+      "category": "쇼핑",
+      "tags": [{ "type": "incl", "text": "12/24~27 한정 오픈!" }],
+      "ytBadge": "📱 @sunmi_tour 크리스마스 마켓",
+      "blogUrl": "https://www.instagram.com/p/DgPdQzEkr0-/",
+      "desc": "화석루 옆 태평각 유럽풍 별장에서 딱 4일간 열리는 우체국 테마 마켓 (여권지도·엽서·빨간 가방 세트 12.9 CNY)",
+      "isShopping": true,
+      "entrance_fee": "기념품 패스포트 세트 약 12.9 CNY",
+      "imgs": [
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEwMTRfMjAz%2FMDAxNzYwNDI1NjM0MTI0.u3C1jWwoTbsS9NdK3VBjntgyEx2fz3YK-CvOiwuV6fIg.J7wmQZv1xbpTvzx_2zmB7rkcygJPled-m8hVktLHKs4g.JPEG%2FIMG%25A3%25DF3364.jpg&type=sc960_832"
+      ],
+      "details": "팔대관 화석루에서 해안 산책로를 따라 조금만 걸어가면 나오는 옛 벨기에 영사관(太平角一路21号 · Meet Milano) 정원에서 12월 24일~27일 금~일 주말 한정으로 열리는 우체국 콘셉트 크리스마스 마켓입니다. 귀여운 빨간 우체국 가방과 여권 모양 스탬프 지도·엽서 세트를 기념품으로 남기기 좋습니다.",
+      "guide": "가볍게 구경 후 디디 택시로 올림픽 요트경기장(약 10분)으로 이동!",
+      "amapQuery": "青岛遇见米兰(比利时领事馆旧址)",
+      "gmapQuery": "21 Taipingjiao 1st Rd, Shinan District, Qingdao",
+      "lat": 36.0489,
+      "lng": 120.3625,
+      "recommendations": [
+        {
+          "name": "기적의 우체국 크리스마스 엽서 · 여권지도 · 빨간 가방 세트",
+          "price": "12.9 CNY (약 2,500원)",
+          "desc": "12/24~27 크리스마스 주간에만 만날 수 있는 한정판 기념 굿즈 패키지",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjJfMTkz%2FMDAxNzkwMDQzMjQ3MjIy.v0B8p0hzCZ-JOwnioVfYgre-fsbfLfJS_3NnSiM3US8g.JhhbJp63trKEw999Fyh2ko_PaUHSA25xprv3SfFIYxwg.JPEG%2FIMG%25A3%25DF9921.jpg&type=sc960_832"
         }
       ]
     },
@@ -1083,6 +1266,30 @@ window.QINGDAO_TRIP_DATA = {
       ]
     },
     {
+      "id": "d3-beach3",
+      "date": "12.26",
+      "dayLabel": "3일차 · 해안·쇼핑·미쉐린",
+      "time": "17:55",
+      "place": "제3해수욕장 마천루 라이트쇼 인생샷 명당 (第三海水浴场)",
+      "cnName": "第三海水浴场",
+      "country_flag": "🇨🇳",
+      "emoji": "🌌",
+      "category": "관광",
+      "ytBadge": "📱 @doitdhae 야경 인생샷 1위",
+      "blogUrl": "https://www.instagram.com/p/DgZytdbklxt/",
+      "desc": "운상해천에서 카이하이 걸어가는 해변! 5·4광장보다 푸산만 마천루 라이트쇼가 한 프레임에 훨씬 넓고 선명하게 담기는 스팟",
+      "entrance_fee": "무료 (동절기 라이트쇼 18:40~20:00 · 초저녁 빌딩 점등 야경도 절경)",
+      "imgs": [
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fimage.nmv.naver.net%2Fblog_2024_06_30_2001%2FjWCyVNN2q3_01.jpg&type=sc960_832"
+      ],
+      "details": "운상해천 전망대(하이톈 센터)에서 내려와 서쪽 해변으로 5분만 걸으면 제3해수욕장 모래사장입니다. 바다 건너편으로 5·4광장 초고층 빌딩 숲 전체가 한눈에 들어와 인물+마천루 야경 구도가 5·4광장 정면보다 훨씬 예쁘게 나옵니다!",
+      "guide": "해변에서 커플 야경 스냅 촬영 후 바로 위쪽 골목 카이하이 신잔루 본점(도보 6분)으로 입장!",
+      "amapQuery": "青岛第三海水浴场",
+      "gmapQuery": "No. 3 Bathing Beach, Shinan District, Qingdao",
+      "lat": 36.0518,
+      "lng": 120.3658
+    },
+    {
       "id": "d3-kaihai",
       "date": "12.26",
       "dayLabel": "3일차 · 해안·쇼핑·미쉐린",
@@ -1133,7 +1340,40 @@ window.QINGDAO_TRIP_DATA = {
       "id": "d3-massage",
       "date": "12.26",
       "dayLabel": "3일차 · 해안·쇼핑·미쉐린",
-      "time": "20:30",
+      "time": "20:00",
+      "place": "타이동 보행거리 & 야시장 (台东夜市 · 디저트 산책)",
+      "cnName": "台东步行街",
+      "country_flag": "🇨🇳",
+      "emoji": "🏮",
+      "category": "쇼핑",
+      "ytBadge": "🎥 프로미스나인 & 봄비 야시장 픽",
+      "desc": "만찬 후 소화 겸 산책! 화려한 네온사인 아래 생과일 찹쌀떡·탕후루 디저트 & 미니소 플래그십 구경",
+      "isShopping": true,
+      "entrance_fee": "무료",
+      "imgs": [
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAxMjRfMjA1%2FMDAxNzM3NjUzNjU3MDIz.xjUKMqxup-kGaGS2m3akzVxMaRvuPtQ9ocQJjcwaLFog.M3_Ju49UC_9e5kOXLlXvxdRPlGdBIs8rdtzq-0wmdpgg.JPEG%2F900%25A3%25DF20241230%25A3%25DF194544.jpg&type=sc960_832",
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA1MTJfOTAg%2FMDAxNzQ3MDE0NDg2OTk0.fJqXF3MQeUklufWShwIFBazU3NTZj0c39mziB0mpsnIg.i4CMxFck-hOtQY0Mt1XX-2nH7LE-txrEKQfEaQaG4ZIg.JPEG%2F900%25A3%25DF20250419%25A3%25DF215239%25A3%25A80%25A3%25A9.jpg&type=sc960_832"
+      ],
+      "details": "카이하이 만찬 후 디디 택시(약 12분)로 이동해 활기찬 야시장 밤공기와 달콤한 생과일 찹쌀떡·탕후루, 대형 미니소(MINISO) 쇼핑을 즐깁니다.",
+      "guide": "약 45분 구경 후 5·4광장 숙소 인근 마사지샵으로 이동!",
+      "amapQuery": "台东三路步行街",
+      "gmapQuery": "Taidong Pedestrian Street, Shibei District, Qingdao",
+      "lat": 36.0858,
+      "lng": 120.3542,
+      "recommendations": [
+        {
+          "name": "생과일 찹쌀떡 & 산사/딸기 탕후루",
+          "price": "10~18 CNY (약 2,000~3,600원)",
+          "desc": "쫀득한 찹쌀피 안에 딸기·망고가 통째로 들어간 야시장 인기 1위 디저트",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA1MTJfOTAg%2FMDAxNzQ3MDE0NDg2OTk0.fJqXF3MQeUklufWShwIFBazU3NTZj0c39mziB0mpsnIg.i4CMxFck-hOtQY0Mt1XX-2nH7LE-txrEKQfEaQaG4ZIg.JPEG%2F900%25A3%25DF20250419%25A3%25DF215239%25A3%25A80%25A3%25A9.jpg&type=sc960_832"
+        }
+      ]
+    },
+    {
+      "id": "d3-massage-final",
+      "date": "12.26",
+      "dayLabel": "3일차 · 해안·쇼핑·미쉐린",
+      "time": "21:00",
       "place": "구적족도 프리미엄 발·어깨 마사지 (九赤足道)",
       "cnName": "九赤足道(五四广场店)",
       "country_flag": "🇨🇳",
@@ -1280,65 +1520,6 @@ window.QINGDAO_TRIP_DATA = {
       "lng": 120.4315
     },
     {
-      "id": "opt-laoweidao",
-      "time": "인스타 화제 맛집 후보",
-      "place": "1937 청도노미도 (1937青岛老味道 · 개불덮밥 & 마늘쫑볶음+꽃빵)",
-      "cnName": "1937青岛老味道·海肠捞饭(中山路店)",
-      "emoji": "🥢",
-      "category": "맛집",
-      "isRestaurant": true,
-      "ytBadge": "📱 인스타 릴스 2관왕 맛집",
-      "desc": "향신료·고수 못 먹는 한국인도 극찬! '고기해산물 마늘쫑볶음+꽃빵' & 칭다오 명물 '개불덮밥' (중산로·5.4광장 체인)",
-      "reservation": {
-        "status": "walkin",
-        "badge": "🚶 예약 불필요 · 중산로/5.4광장 체인",
-        "when": "2일차 점심 메이다얼 대기가 길거나 3일차 저녁 대안으로 언제든 워크인 가능",
-        "tip": "이 외에도 숙소 근처 민장루 로컬 양꼬치 노포 '대홍문(大红门济南烧烤)', 완샹청 가성비 중식 '와이포지아(外婆家)', 시뷰가든호텔 광둥식 딤섬 '웨하이 레스토랑(粤海餐厅)'도 인스타 추천 후보!"
-      },
-      "koreanReviewsNote": "인스타 릴스 다수에서 '칭다오 여행 중 제일 맛있었던 집'으로 꼽힌 칭다오 전통 해산물 요리 체인! 한글 메뉴판 기준 '해물이 가득한 작은만두(고기해산물 마늘쫑볶음+빵 · 69위안)'와 탱글한 '개불덮밥(海肠捞饭)'이 시그니처입니다.",
-      "orderTipCn": "海肠捞饭一份，海鲜肉末炒蒜苔配小饼(69元)一份，风味茄子一份。(개불덮밥 1개, 해물고기 마늘쫑볶음+빵 세트 1개, 가지튀김 1개 주세요)",
-      "storeImg": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTRfMjQx%2FMDAxNzk0NTg3MTA1ODYw.rfbFQn4EwzHP2BdlNMMxtFZynw4tWUI2wNYz4oCV15Ug.N8_6b8Hb5x8-LEdqDC4ec1ZhEKek8hcRKpzd84cO_aMg.JPEG%2FDSC07560.JPG&type=sc960_832",
-      "storeAlt": "1937 청도노미도(1937青岛老味道) 한국어·중국어 대표 메뉴 안내",
-      "imgs": [
-        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTRfNjIg%2FMDAxNzk0NTg3MTI2ODkz.ai38TId9DB1U4_ewNbjTJ1QwyCrdCmPsXOPCTA4Q32Eg.inBImRaYI5rjdqrD36QvWbTSdu1rw_yUj3wb3A3ilKgg.JPEG%2FDSC07538.JPG&type=sc960_832"
-      ],
-      "menus": [
-        {
-          "name": "칭다오 명물 개불덮밥 (海肠捞饭)",
-          "price": "약 78~88 CNY (약 16,000원)",
-          "desc": "꼬들꼬들한 활개불과 부추·감칠맛 소스를 따끈한 밥 위에 듬뿍 얹어 비벼 먹는 칭다오 대표 별미",
-          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTRfNjIg%2FMDAxNzk0NTg3MTI2ODkz.ai38TId9DB1U4_ewNbjTJ1QwyCrdCmPsXOPCTA4Q32Eg.inBImRaYI5rjdqrD36QvWbTSdu1rw_yUj3wb3A3ilKgg.JPEG%2FDSC07538.JPG&type=sc960_832"
-        },
-        {
-          "name": "고기해산물 마늘쫑볶음+빵 & 가지튀김",
-          "price": "69 CNY (약 13,500원)",
-          "desc": "향신료 거부감 제로! 매콤짭조름한 마늘쫑 해물볶음을 따끈한 빵 사이에 넣어 먹는 인기 1위 메뉴",
-          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTRfMjY1%2FMDAxNzk0NTg3MTI1NDYx.Ci95TYLMm_75esrv_EL_8saSgrrK-PauLWVHbmBT2D4g.680L5ckrBZznPNG7U3zrjL8RZ6ln8OOebeVd0CY0F0Ig.JPEG%2FDSC07534.JPG&type=sc960_832"
-        }
-      ],
-      "amapQuery": "1937青岛老味道(中山路店)",
-      "gmapQuery": "76 Gaomi Rd, Shibei District, Qingdao",
-      "lat": 36.0702,
-      "lng": 120.3198
-    },
-    {
-      "id": "opt-beach3",
-      "time": "선택 야경 스팟",
-      "place": "제3해수욕장 야경 포토스팟 (第三海水浴场)",
-      "cnName": "第三海水浴场",
-      "emoji": "🌌",
-      "category": "관광",
-      "desc": "팔대관 바로 동쪽 해변! 5·4광장 정면보다 푸산만 마천루 라이트쇼 스카이라인 전체가 한 프레임에 훨씬 넓고 선명하게 담기는 인스타 야경 명당",
-      "entrance_fee": "무료 (라이트쇼 동절기 18:40~20:00 · 월요일 휴무)",
-      "imgs": [
-        "https://search.pstatic.net/common/?src=http%3A%2F%2Fimage.nmv.naver.net%2Fblog_2024_06_30_2001%2FjWCyVNN2q3_01.jpg&type=sc960_832"
-      ],
-      "amapQuery": "青岛第三海水浴场",
-      "gmapQuery": "No. 3 Bathing Beach, Shinan District, Qingdao",
-      "lat": 36.0518,
-      "lng": 120.3658
-    },
-    {
       "id": "opt-yanerdao",
       "time": "선택 해안 산책",
       "place": "옌얼다오 해안공원 (燕儿岛山公园)",
@@ -1356,34 +1537,60 @@ window.QINGDAO_TRIP_DATA = {
       "lng": 120.4135
     },
     {
-      "id": "opt-silu",
-      "time": "신상 공연 테마파크 후보",
-      "place": "칭다오 실크로드 로맨스 파크 · 사루천고정 (丝路千古情景区)",
-      "cnName": "青岛丝路千古情景区",
-      "emoji": "🎭",
-      "category": "관광",
-      "desc": "공항 인근 신상 초대형 테마파크! 무대를 따라 객석 의자가 통째로 움직이고 실제 낙타가 등장하는 대륙 스케일 블록버스터 뮤지컬 쇼 (입장+지정석 예약 권장 · 앞쪽 왼쪽/중앙 명당)",
-      "entrance_fee": "성인 공연패키지 약 198~260 CNY (출국/입국일 공항 연계 또는 우천·한파 시 실내 코스로 추천)",
+      "id": "opt-dahongmen",
+      "time": "선택 맛집 후보 (민장루)",
+      "place": "대홍문 지난샤오카오 (大红门济南烧烤 · 로컬 양꼬치 노포)",
+      "cnName": "大红门济南烧烤(闽江路店)",
+      "emoji": "🍖",
+      "category": "맛집",
+      "isRestaurant": true,
+      "ytBadge": "📱 @magu.suwon 추천 로컬 양꼬치",
+      "blogUrl": "https://www.instagram.com/p/Db8VRqXFHeS/",
+      "desc": "숙소 인근 민장루 위치! 육향 진한 현지식 숯불 양꼬치와 마늘굴구이를 즐길 수 있는 로컬 노포 (무예슬거 대안)",
+      "reservation": {
+        "status": "walkin",
+        "badge": "🚶 예약 불필요 · 심야 영업",
+        "when": "2일차·3일차 밤 무예슬거 대기가 길거나 현지 노포 분위기를 원할 때 방문",
+        "tip": "이 외에도 완샹청 내 가성비 항저우 중식 '와이포지아(外婆家)', 시뷰가든호텔 광둥식 딤섬 '웨하이 레스토랑(粤海餐厅)'도 인스타 인기 후보!"
+      },
+      "koreanReviewsNote": "민장루 미식거리에서 현지인과 한국인 모두에게 사랑받는 지난식 바비큐 전문점! 숯불 양꼬치·마늘굴구이·바지락볶음 안주가 훌륭합니다.",
+      "orderTipCn": "羊肉串10串，蒜蓉烤生蚝4只，青岛纯生两杯。(양꼬치 10꼬치, 마늘굴구이 4개, 칭다오 순생 2잔 주세요)",
+      "storeImg": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA3MTNfMTkz%2FMDAxNzUyMzk0MzUxMzE3.G9K6v9PzUxQsKeFUBqBOJLKTJkXZataLRLIYFhXBOccg.f9Bz__BkR-XFQR6Vtxgnrz5uAy9sFipsX65j6BfJlhMg.JPEG%2F900%25A3%25DF1752384907977.jpg&type=sc960_832",
+      "storeAlt": "민장루 대홍문(大红门) 붉은 네온 간판 외관",
       "imgs": [
-        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA3MTBfODMg%2FMDAxNzgzNjY2ODAyODI2.J_KG_ddTRWFC0J3gBrMV3Z8uOgI5ONXRehnIvdgON2Ig.PS9YYgJS2Rg0-Ey2eKUR5qYI_h6N5Zilvtrb8QJRkUgg.JPEG%2F%25DA%25B0%25E3%25E1%253F%25F8%25B8_20260710145856_592_1190.jpg&type=sc960_832"
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA3MTNfMTkz%2FMDAxNzUyMzk0MzUxMzE3.G9K6v9PzUxQsKeFUBqBOJLKTJkXZataLRLIYFhXBOccg.f9Bz__BkR-XFQR6Vtxgnrz5uAy9sFipsX65j6BfJlhMg.JPEG%2F900%25A3%25DF1752384907977.jpg&type=sc960_832"
       ],
-      "amapQuery": "青岛丝路千古情景区",
-      "gmapQuery": "Hongdao, Chengyang District, Qingdao",
-      "lat": 36.2155,
-      "lng": 120.2685
+      "menus": [
+        {
+          "name": "현지식 숯불 양꼬치 (招牌羊肉串)",
+          "price": "꼬치당 약 4~5 CNY (약 900원)",
+          "desc": "육향이 진하고 즈란 풍미가 살아있는 정통 산둥식 숯불 양꼬치",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAyMTdfMjI3%2FMDAxNzM5Nzk5NTYzMzI4.wU3CkGIwj-X-P5PHgpFemWAiK1l9M3CJ7qB75jkENIYg.KLgdEahcaxV7Zh2az4L08EfK3dFop4LFegNSPwxZnQwg.JPEG%2F900%25A3%25DF20250202%25A3%25DF222118.jpg&type=sc960_832"
+        },
+        {
+          "name": "마늘당면 굴구이 (蒜蓉烤生蚝)",
+          "price": "4미 약 36~48 CNY (약 8,000원)",
+          "desc": "칭다오 겨울 제철 통통한 굴 위에 마늘 소스를 듬뿍 올려 구운 맥주 안주",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAyMTdfMTgx%2FMDAxNzM5Nzk5NjI3MTcy.KbFGcWHrjnGGIShRVyShelJrWNdPWXowpaeWfoBGksMg.9aDixHzGP-gyEspT9GaNw5MiBrrthpuEH4w9G0dP8Mcg.JPEG%2F900%25A3%25DF1739799616992.jpg&type=sc960_832"
+        }
+      ],
+      "amapQuery": "大红门济南烧烤(闽江路店)",
+      "gmapQuery": "118 Minjiang Rd, Shinan District, Qingdao",
+      "lat": 36.0709,
+      "lng": 120.3895
     }
   ],
   "budgetDefaults": {
     "exchangeRate": 195,
-    "flightKrw": 693339,
-    "hotelKrw": 277586,
+    "flightKrw": 520000,
+    "hotelKrw": 390000,
     "categories": [
       {
         "id": "food",
         "icon": "🍽️",
-        "name": "식도락 · 카페 · 야식 (2인 3박4일)",
-        "cny": 1360,
-        "detail": "루위(190) · 선가어수교(145) · 메이다얼(135) · 무예슬거(220) · 33호대원 동파육/희가훠궈(135) · 카이하이(320) · 에그타르트·카페·밀크티·야식(215)"
+        "name": "식도락 · 에그타르트 · 카페 · 야식 (2인)",
+        "cny": 1380,
+        "detail": "루위(190) · 선가어수교(145) · 메이다얼/1937노미도(145) · 무예슬거(220) · 33호대원 동파육(135) · 카이하이(320) · 에그타르트·요거트·카페(225)"
       },
       {
         "id": "airport_taxi",
@@ -1395,23 +1602,23 @@ window.QINGDAO_TRIP_DATA = {
       {
         "id": "city_taxi",
         "icon": "🚗",
-        "name": "시내 & 명월산해간 불야성 왕복 디디(DiDi)",
-        "cny": 350,
-        "detail": "시내 기본 이동(170) + 2일차 밤 명월산해간 불야성 왕복 디디택시(편도 약 90위안 × 2회 · 입장료는 무료!)"
+        "name": "시내 & 실크로드천고정·불야성 디디(DiDi)",
+        "cny": 430,
+        "detail": "시내 이동(180) + 2일차 구도심→실크로드천고정(110)→명월산해간불야성(45)→시내복귀(95) 삼각 연계 택시(톨비 포함)"
       },
       {
         "id": "massage_ticket",
-        "icon": "💆",
-        "name": "운상해천 전망대 & 커플 마사지",
-        "cny": 580,
-        "detail": "운상해천 81층 전망대 2인(220) + 구적족도 발·어깨 마사지 2인(360)"
+        "icon": "🎭",
+        "name": "실크로드 천고정 공연 · 운상해천 · 마사지 (2인)",
+        "cny": 896,
+        "detail": "실크로드 천고정 입장+공연 2인(316) + 운상해천 81층 전망대 2인(220) + 구적족도 마사지 2인(360)"
       },
       {
         "id": "shopping",
         "icon": "🛍️",
-        "name": "따룬파 마트 · 완샹청 · 은어항 쇼핑",
-        "cny": 500,
-        "detail": "원장맥주 1L 보틀, 홀리랜드·바오스푸, 중국 한정 오레오·프란지 쿠키, 은어항 마그넷, 팝마트"
+        "name": "따룬파 · 완샹청 · 은어항·대학로·우체국마켓 쇼핑",
+        "cny": 550,
+        "detail": "원장맥주 1L, 강소백 복숭아 고량주, 나이피즈 요거트, 한정 오레오·해바라기씨, 기적의우체국·대학로 소품, 팝마트"
       },
       {
         "id": "buffer",

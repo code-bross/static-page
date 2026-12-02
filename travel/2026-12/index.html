@@ -897,11 +897,21 @@ function renderBookings() {
 
   const ytHtml = (travelData.meta.youtubeSources || []).map(yt => `
     <div class="card">
-      <div style="font-size:12.5px;color:var(--gold);font-weight:800">🎥 참고 채널 · ${yt.channel}</div>
+      <div style="font-size:12.5px;color:var(--gold);font-weight:800">🎥 참고 유튜브 · ${yt.channel}</div>
       <h3 style="margin-top:4px">${yt.title}</h3>
       <p style="font-size:13.5px;color:var(--muted)">핵심 키워드: ${(yt.highlights || []).join(" · ")}</p>
       <div class="note" style="margin:8px 0"><b>일정 반영:</b> ${yt.appliedTo}</div>
       <a class="btn ghost" href="${yt.url}" target="_blank" rel="noopener">▶ 유튜브 원본 영상 보기</a>
+    </div>
+  `).join("");
+
+  const igHtml = (travelData.meta.instagramSources || []).map(ig => `
+    <div class="card">
+      <div style="font-size:12.5px;color:var(--accent);font-weight:800">${ig.badge || "📱 참고 인스타 · 블로그"} · ${ig.author}</div>
+      <h3 style="margin-top:4px">${ig.title}</h3>
+      <p style="font-size:13.5px;color:var(--muted)">${ig.summary}</p>
+      <div class="note" style="margin:8px 0"><b>일정 반영:</b> ${ig.appliedTo}</div>
+      <a class="btn ghost" href="${ig.url}" target="_blank" rel="noopener">🔗 원본 게시물 열기</a>
     </div>
   `).join("");
 
@@ -914,8 +924,34 @@ function renderBookings() {
     <p class="sub">5·4광장 도보권 하이 인터내셔널 아파트먼트의 실제 외부 건물과 스위트룸 내부 사진입니다. 사진을 누르면 확대됩니다.</p>
     ${hotelCardHtml}
 
+    <h2>🎟️ 사전 예매 추천 티켓 2선 (트립닷컴 한국어 예매)</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="rest-head-row">
+          <span class="tag resv-req" style="margin-left:0">📅 출발 2~5일 전 예매 추천</span>
+        </div>
+        <h3>🎭 칭다오 실크로드 천고정 로맨스파크 (12/25 금 · 18:30 공연)</h3>
+        <p style="font-size:14.5px">2026년 6월 오픈한 신상 초대형 실내외 테마파크 & 블록버스터 공연입니다. <b>입장권 + 《실크로드 천고정》 지정석 공연 패키지</b>가 성인 1인 약 158 CNY(약 32,700원)이며, 트립닷컴에서 원하는 날짜의 공연 회차(통상 14:00 / 18:30)를 선택해 한국어로 간편하게 예매할 수 있습니다.</p>
+        <div class="note" style="margin:8px 0"><b>💡 좌석 & 관람 꿀팁:</b> 무대 연출에 맞춰 객석이 통째로 이동하는 구간이 있어 <b>앞쪽 왼쪽 또는 중앙 통로 인근 좌석</b> 몰입감이 최고입니다! (좌석번호는 50 옆이 52처럼 짝수로만 배열됨 · 안내데스크 무료 짐보관 가능)</div>
+        <div class="btnrow">
+          <a class="btn" href="https://kr.trip.com/travel-guide/search/?keyword=Qingdao%20Silu%20Romance%20Park" target="_blank" rel="noopener">🎟️ 트립닷컴 예매 검색</a>
+          <a class="btn ghost" href="https://m.blog.naver.com/ji_noonna/224357815334" target="_blank" rel="noopener">📝 상세 후기 블로그</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="rest-head-row">
+          <span class="tag resv-walkin" style="margin-left:0">🌤️ 전날 날씨 보고 예매</span>
+        </div>
+        <h3>🌇 운상해천 81층 도시전망대 (12/26 토 · 16:30 일몰)</h3>
+        <p style="font-size:14.5px">해발 369m 81층 유리 전망대(다이아몬드 코너 포토존)입니다. 바다 안개 여부에 따라 조망 차이가 크므로 <b>방문 전날 일기예보가 맑을 때 트립닷컴에서 예매</b>(성인 약 100~120 CNY · 실물 여권 지참)하세요.</p>
+        <div class="btnrow">
+          <a class="btn ghost" href="https://kr.trip.com/travel-guide/search/?keyword=%EC%9A%B4%EC%83%81%ED%95%B4%EC%B2%9C" target="_blank" rel="noopener">🎟️ 트립닷컴 검색</a>
+        </div>
+      </div>
+    </div>
+
     <h2>🧭 여유 시간 선택 추가 후보 스팟 (도슨트 포함)</h2>
-    <p class="sub">현지 날씨·컨디션에 따라 2일차 구도심 또는 3일차 해안 코스에 유연하게 추가·교체할 수 있는 예비 명소입니다.</p>
+    <p class="sub">현지 날씨·컨디션에 따라 구도심 또는 해안 코스에 유연하게 추가·교체할 수 있는 예비 명소와 인스타 추천 맛집입니다.</p>
     <div class="grid">${extraCardsHtml}</div>
 
     <h2>✅ 출발 준비 체크리스트 (클릭 시 완료 저장)</h2>
@@ -925,6 +961,8 @@ function renderBookings() {
 
     <h2>🎥 일정 설계에 반영된 칭다오 유튜브 4편 요약</h2>
     <div class="grid">${ytHtml}</div>
+
+    ${igHtml ? `<h2 style="margin-top:28px">📱 일정에 반영된 인스타그램 릴스·피드 & 네이버 블로그 모음</h2><div class="grid">${igHtml}</div>` : ""}
   `;
 }
 
@@ -1034,7 +1072,7 @@ function renderFoodAndBudget() {
   }).join("");
 
   panel.innerHTML = `
-    <h2>🍽️ 한국인 리뷰 & 인스타 릴스 검증! 칭다오 9대 맛집 · 디저트 도감</h2>
+    <h2>🍽️ 한국인 리뷰 & 인스타 릴스 검증! 칭다오 ${restaurants.length}대 맛집 · 디저트 도감</h2>
     <p class="sub">매장 입구 외관과 대표 요리 실물 사진, 웨이팅 골든타임 및 중국어 주문 문장 복사 기능을 한곳에 모았습니다.</p>
 
     <div class="card" style="margin-bottom:16px">
