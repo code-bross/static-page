@@ -1355,8 +1355,8 @@ window.QINGDAO_TRIP_DATA = {
   ],
   "budgetDefaults": {
     "exchangeRate": 195,
-    "flightKrw": 520000,
-    "hotelKrw": 390000,
+    "flightKrw": 693339,
+    "hotelKrw": 277586,
     "categories": [
       {
         "id": "food",
