@@ -242,8 +242,8 @@ body {
 }
 
 .tab-btn.active {
-  background: linear-gradient(135deg, rgba(229, 169, 60, 0.2), rgba(224, 90, 71, 0.2));
-  color: var(--accent-gold);
+  background: var(--accent-gold-glow);
+  color: var(--text-primary);
   border: 1px solid var(--border-glow);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
@@ -861,7 +861,7 @@ body {
 }
 
 .day-pill-btn.active {
-  background: linear-gradient(135deg, rgba(229, 169, 60, 0.25), rgba(224, 90, 71, 0.15));
+  background: var(--accent-gold-glow);
   border-color: var(--accent-gold);
   color: var(--text-primary);
   box-shadow: var(--shadow-sm);
@@ -1680,4 +1680,3 @@ body {
 .act-map-link .map-icon {
   font-size: 0.95rem;
 }
-

@@ -70,7 +70,23 @@ ul.tl .what small{display:block;color:var(--muted);font-size:13.5px;line-height:
 .tag{display:inline-block;font-size:12px;font-weight:800;border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:2px}
 .tag.book{background:#fde8e2;color:var(--warn)}
 .tag.incl{background:#e2f2e7;color:var(--ok)}
-@media (prefers-color-scheme: dark){.tag.book{background:#4a2a24}.tag.incl{background:#1f3a2a}}
+.tag.resv-req{background:#dc2626;color:#fff;box-shadow:0 2px 6px rgba(220,38,38,.25)}
+.tag.resv-walkin{background:#fff3dc;color:#9a5b00;border:1px solid #f3d999}
+.tag.resv-none{background:var(--chip);color:var(--muted)}
+@media (prefers-color-scheme: dark){.tag.book{background:#4a2a24}.tag.incl{background:#1f3a2a}.tag.resv-req{background:#ef4444;color:#fff}.tag.resv-walkin{background:#3a2e18;color:#f6c768;border-color:#5c4822}}
+.resv-guide-box{margin:8px 0;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);font-size:13.5px;line-height:1.55}
+.resv-guide-box.required{background:#fff5f3;border-color:#f8b4a6;border-left:4px solid #dc2626}
+.resv-guide-box.walkin{background:#fffaf0;border-color:#f3d999;border-left:4px solid #d97706}
+@media (prefers-color-scheme: dark){.resv-guide-box.required{background:#2d1c1c;border-color:#6b2c2c;border-left-color:#ef4444}.resv-guide-box.walkin{background:#2a2316;border-color:#5c4822;border-left-color:#f59e0b}}
+.resv-guide-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:3px}
+.resv-when{font-weight:800;color:var(--ink)}
+.resv-guide-box.required .resv-when{color:#b91c1c}
+@media (prefers-color-scheme: dark){.resv-guide-box.required .resv-when{color:#fca5a5}}
+.resv-tip{color:var(--muted);font-size:13px}
+.rest-head-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.rest-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px}
+.resv-link-btn{display:inline-flex;align-items:center;gap:4px;background:#dc2626;color:#fff!important;text-decoration:none;font-size:13px;font-weight:800;padding:6px 12px;border-radius:8px}
+.resv-link-btn:hover{opacity:.92}
 .note{background:var(--surface2);border-radius:12px;padding:12px 15px;font-size:14.5px;margin:12px 0}
 .note b{color:var(--accent)}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
@@ -96,7 +112,8 @@ footer{color:var(--muted);font-size:13px;margin-top:36px;border-top:1px solid va
 .btn{display:inline-block;background:var(--accent);color:var(--accent-ink)!important;text-decoration:none;padding:9px 15px;border-radius:10px;font-size:14.5px}
 .btn.ghost{background:transparent;border:1.5px solid var(--accent);color:var(--accent)!important}
 .mapbtn{display:inline-flex;align-items:center;gap:4px;margin-top:6px;background:var(--surface2);border:1px solid var(--line);color:var(--navy)!important;text-decoration:none;font-size:13px;font-weight:700;padding:5px 10px;border-radius:999px}
-.mapbtn:hover{background:var(--chip)}
+.mapbtn:hover,.map-controls button:enabled:hover{background:var(--chip)}
+button.mapbtn{font-family:inherit;line-height:inherit;text-align:left;cursor:pointer}
 .place-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .daytip{font-size:13.5px;color:var(--muted);background:var(--surface2);border-radius:10px;padding:9px 12px;margin-top:10px}
 .flight-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
@@ -137,7 +154,7 @@ footer{color:var(--muted);font-size:13px;margin-top:36px;border-top:1px solid va
 .map-styles,.mobile-views{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px}
 .map-styles button,.mobile-views button{font:inherit;font-size:12px;font-weight:700;padding:8px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer}
 .map-styles button[aria-pressed="true"],.mobile-views button[aria-pressed="true"]{background:#326a94;color:white;border-color:#326a94}
-.map-controls #map-auto{background:linear-gradient(135deg,#326a94,#b6502e);color:white;border:none}
+.map-controls button[aria-pressed="true"],.mapbtn.playing{background:var(--chip);border-color:var(--accent)}
 .map-controls button{border-radius:999px;min-height:42px}
 .map-fit-row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px}
 .map-fit-row button{font:inherit;font-size:12px;padding:6px 10px;cursor:pointer;background:var(--surface2);color:var(--ink);border:1px solid var(--line);border-radius:8px}
@@ -189,9 +206,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var
 ul.tl li[data-docent]{padding:10px 8px;margin:0 -8px;border-radius:12px;transition:background .2s ease}
 ul.tl li[data-docent]:hover{background:color-mix(in srgb,var(--surface2) 55%,transparent)}
 .docent-trigger-row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
-.guide-modal-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:8px 14px;background:linear-gradient(135deg,var(--accent) 0%,#22405c 100%);color:#fff;border:none;border-radius:9px;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(34,64,92,.18);transition:transform .18s ease,box-shadow .18s ease}
-.guide-modal-btn:hover{transform:translateY(-1px);box-shadow:0 5px 14px rgba(34,64,92,.28)}
-.guide-modal-btn.secondary{background:var(--surface2);color:var(--navy);border:1px solid var(--line);box-shadow:none}
+.docent-trigger-row .mapbtn,.docent-head-row .mapbtn{margin-top:0}
 .docent-inline-panel{display:none;margin:12px 0 8px;padding:15px 16px;background:var(--surface2);border-left:4px solid var(--accent);border-radius:12px;animation:docentFade .25s ease}
 ul.tl li.docent-open .docent-inline-panel{display:block}
 @keyframes docentFade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:translateY(0)}}
@@ -203,9 +218,6 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
 .modal-docent-text{font-size:14.5px;line-height:1.72;color:var(--ink)}
 .modal-docent-text h4.docent-h3{font-family:"Noto Serif KR",serif;font-size:15.5px;color:var(--accent);margin:14px 0 5px;font-weight:700}
 .modal-docent-text .docent-bullet{font-size:14px;color:var(--ink);margin:4px 0;padding-left:4px}
-.tts-btn{display:inline-flex;align-items:center;gap:7px;background:linear-gradient(135deg,#059669 0%,#047857 100%);color:#fff;border:none;padding:7px 14px;border-radius:999px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(5,150,105,.24);transition:transform .18s ease}
-.tts-btn:hover{transform:translateY(-1px)}
-.tts-btn.playing{background:linear-gradient(135deg,#dc2626 0%,#b91c1c 100%);box-shadow:0 3px 10px rgba(220,38,38,.28)}
 .masterpiece-wrap{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}
 .masterpiece-grid{display:flex;flex-direction:column;gap:10px;margin-top:10px}
 .masterpiece-card{display:flex;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:11px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
@@ -659,11 +671,31 @@ function renderItinerary(itinerary) {
       let inlineVisualHtml = "";
       let detailPhotoHtml = "";
 
+      const resv = item.reservation || null;
+      const resvTitleBadgeHtml = resv
+        ? resv.status === "required"
+          ? ` <span class="tag resv-req">${resv.badge || "📅 예약 필요"}</span>`
+          : resv.status === "walkin"
+            ? ` <span class="tag resv-walkin">${resv.badge || "🚶 예약 불가 · 워크인"}</span>`
+            : ` <span class="tag resv-none">${resv.badge || "예약 불필요"}</span>`
+        : "";
+      const resvBoxHtml = resv ? `
+        <div class="resv-guide-box ${resv.status || ""}">
+          <div class="resv-guide-top">
+            <span class="tag ${resv.status === "required" ? "resv-req" : resv.status === "walkin" ? "resv-walkin" : "resv-none"}" style="margin-left:0">${resv.badge || (resv.status === "required" ? "📅 예약 필요" : "안내")}</span>
+            <span class="resv-when">⏰ 권장 예약 시기: ${resv.when}</span>
+            ${resv.url ? `<a class="resv-link-btn" href="${resv.url}" target="_blank" rel="noopener">${resv.urlLabel || "🗓️ 예약 페이지"}</a>` : ""}
+          </div>
+          ${resv.tip ? `<div class="resv-tip">• ${resv.tip}</div>` : ""}
+        </div>
+      ` : "";
+
       if (item.isRestaurant && item.storeImage) {
         const dishes = item.dishes || [];
         inlineVisualHtml = `
           <div class="spot-visual-box">
             ${item.restaurantName ? `<div class="rest-name-banner">🍽️ ${item.restaurantName}</div>` : ""}
+            ${resvBoxHtml}
             <div class="rest-photo-grid">
               <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(item.storeImage)}', '${safeEsc(item.storeAlt || item.title + " 입구")}')">
                 <span class="photo-badge">🏪 음식점 입구</span>
@@ -736,14 +768,14 @@ function renderItinerary(itinerary) {
 
       const docentInlineHtml = hasDocent ? `
         <div class="docent-trigger-row">
-          <button type="button" class="guide-modal-btn secondary docent-toggle-btn" data-docent-toggle="${item.id}">🏛️ 도슨트 해설 여기서 펼치기</button>
-          <button type="button" class="guide-modal-btn" onclick="event.stopPropagation(); openGuideModal('${item.id}')">🔍 가이드 상세보기 (전문 도슨트 & 대표 명작)</button>
+          <button type="button" class="mapbtn docent-toggle-btn" data-docent-toggle="${item.id}">🏛️ 도슨트 해설 여기서 펼치기</button>
+          <button type="button" class="mapbtn" onclick="event.stopPropagation(); openGuideModal('${item.id}')">🔍 가이드 상세보기 (전문 도슨트 & 대표 명작)</button>
         </div>
         <div class="docent-inline-panel" id="docent-panel-${item.id}">
           ${item.entrance_fee ? `<div class="modal-badge-fee">🎟️ 입장·관람: ${item.entrance_fee}</div>` : ""}
           <div class="docent-head-row">
             <div class="modal-section-title">🏛️ 전문 도슨트 상세 해설</div>
-            <button type="button" class="tts-btn" data-tts-item="${item.id}" onclick="event.stopPropagation(); toggleItemDocentTTS('${item.id}', this)">
+            <button type="button" class="mapbtn tts-btn" data-tts-item="${item.id}" onclick="event.stopPropagation(); toggleItemDocentTTS('${item.id}', this)">
               <span class="tts-icon">🔊</span> <span class="tts-label">도슨트 음성으로 듣기</span>
             </button>
           </div>
@@ -757,7 +789,7 @@ function renderItinerary(itinerary) {
         <li id="${item.id}"${hasLocation ? " data-map-spot" : ""}${hasDocent ? ` data-docent="${item.id}"` : ""}>
           <span class="t">${item.time}</span>
           <span class="what">
-            ${hasLocation ? `<button class="map-spot-title" type="button" aria-label="${safeEsc(item.title)} 도슨트 및 지도 보기">${item.title}</button>` : `<b>${item.title}</b>`}${tagsHtml ? " " + tagsHtml : ""}${docentBadgeHtml}
+            ${hasLocation ? `<button class="map-spot-title" type="button" aria-label="${safeEsc(item.title)} 도슨트 및 지도 보기">${item.title}</button>` : `<b>${item.title}</b>`}${resvTitleBadgeHtml}${tagsHtml ? " " + tagsHtml : ""}${docentBadgeHtml}
             ${item.desc ? `<small>${item.desc}</small>` : ""}
             ${inlineVisualHtml}
             ${docentInlineHtml}
@@ -845,6 +877,18 @@ function renderFoodAndBudget(fb) {
 
   const safeEsc = s => String(s || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   const restsHtml = (fb.restaurants || []).map(r => {
+    const resv = r.reservation || null;
+    const resvBadge = resv
+      ? `<span class="tag ${resv.status === "required" ? "resv-req" : resv.status === "walkin" ? "resv-walkin" : "resv-none"}" style="margin-left:0">${resv.badge || (resv.status === "required" ? "📅 예약 필요" : "안내")}</span>`
+      : "";
+    const resvCardBox = resv ? `
+      <div class="resv-guide-box ${resv.status || ""}">
+        <div class="resv-guide-top">
+          <span class="resv-when">⏰ ${resv.status === "required" ? "권장 예약 시기:" : "이용 방법:"} ${resv.when}</span>
+        </div>
+        ${resv.tip ? `<div class="resv-tip">• ${resv.tip}</div>` : ""}
+      </div>
+    ` : "";
     const restPhotos = r.storeImage ? `
       <div class="rest-card-photos">
         <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(r.storeImage)}', '${safeEsc(r.name + " 입구 외관")}')">
@@ -863,14 +907,39 @@ function renderFoodAndBudget(fb) {
     ` : "";
     return `
       <div class="card rest">
-        <div class="area">${r.area}</div>
+        <div class="rest-head-row">
+          <div class="area">${r.area}</div>
+          ${resvBadge}
+        </div>
         <h3>${r.name}</h3>
+        ${resvCardBox}
         ${restPhotos}
         <p>${r.desc}</p>
-        <a href="${r.url}" target="_blank" rel="noopener">구글맵에서 보기 →</a>
+        <div class="rest-actions">
+          <a href="${r.url}" target="_blank" rel="noopener">📍 구글맵에서 보기 →</a>
+          ${resv && resv.url ? `<a class="resv-link-btn" href="${resv.url}" target="_blank" rel="noopener">${resv.urlLabel || "🗓️ 공식 예약하기 →"}</a>` : ""}
+        </div>
       </div>
     `;
   }).join("");
+
+  const resvSummaryHtml = fb.reservationTimeline ? `
+    <div class="card" style="margin-bottom:16px">
+      <h3>${fb.reservationTimeline.title}</h3>
+      <p style="color:var(--muted);font-size:14.5px;margin-top:2px">${fb.reservationTimeline.subtitle}</p>
+      <table>
+        <tr><th>방문 일시</th><th>식당명</th><th>예약 구분</th><th>권장 예약 시기</th></tr>
+        ${fb.reservationTimeline.rows.map(row => `
+          <tr>
+            <td style="white-space:nowrap"><b>${row.date}</b></td>
+            <td><b>${row.name}</b></td>
+            <td style="white-space:nowrap"><span class="tag ${row.status === "required" ? "resv-req" : "resv-walkin"}" style="margin-left:0">${row.badge}</span></td>
+            <td>${row.when}</td>
+          </tr>
+        `).join("")}
+      </table>
+    </div>
+  ` : "";
 
   // Confirmed Budget Table
   const conf = fb.confirmedBudget;
@@ -898,6 +967,7 @@ function renderFoodAndBudget(fb) {
   panel.innerHTML = `
     <h2>${fb.restaurantsTitle}</h2>
     <p class="sub">${fb.restaurantsSubtitle}</p>
+    ${resvSummaryHtml}
     <div class="grid">${restsHtml}</div>
 
     <h2>예산 정리 (4인)</h2>
@@ -1181,7 +1251,7 @@ function openGuideModal(itemId) {
       <div class="docent-inline-panel" style="display:block;margin-top:4px">
         <div class="docent-head-row">
           <div class="modal-section-title">🏛️ 전문 도슨트 상세 해설</div>
-          <button type="button" class="tts-btn" onclick="toggleItemDocentTTS('${item.id}', this)">
+          <button type="button" class="mapbtn tts-btn" onclick="toggleItemDocentTTS('${item.id}', this)">
             <span class="tts-icon">🔊</span> <span class="tts-label">도슨트 음성으로 듣기</span>
           </button>
         </div>

@@ -266,6 +266,14 @@
             "photoLabel": "호텔 인근 비스트로",
             "isRestaurant": true,
             "restaurantName": "Le Café du Commerce (호텔 도보권 100년 전통 비스트로 후보)",
+            "reservation": {
+              "status": "required",
+              "badge": "📅 예약 필요",
+              "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
+              "tip": "토요일 저녁이라 현지인 손님이 많습니다. 장거리 비행 직후 추위에 줄 서지 않도록 공식 웹 예약 권장 (항공 도착 여유 고려 19:15~19:30 슬롯 추천)",
+              "url": "https://www.lecafeducommerce.com/en/",
+              "urlLabel": "🗓️ 공식 예약 페이지"
+            },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20160310_176%2Feverafter21_14575938794683xmMc_JPEG%2FIMG_0873.JPG&type=sc960_832",
             "storeAlt": "Le Café du Commerce 비스트로 입구 외관",
             "dishes": [
@@ -463,7 +471,7 @@
             "time": "11:30",
             "title": "쉴리(Sully)·리슐리외(Richelieu)관 가볍게",
             "tags": [],
-            "desc": "나폴레옹 3세 아파트, 프랑스 조각·회화 위주로 속도를 조절. 체력 안배를 위해 12시 전에는 한 번 카페에서 쉬어가기.",
+            "desc": "나폴레옹 3세 아파트, 프랑스 조각·회화 위주로 속도를 조절. 체력 안배를 위해 관람 중간 벤치에서 잠시 쉬어가세요.",
             "links": [
               {
                 "url": "https://www.google.com/maps/search/?api=1&query=Louvre%20Museum%20Paris",
@@ -496,41 +504,66 @@
           },
           {
             "time": "12:30",
-            "title": "박물관 내 카페 점심 · 기념품숍",
-            "tags": [],
-            "desc": "루브르 내부 카페(Café Marly·Café Mollien 등)에서 샌드위치·수프·디저트로 휴식. 피라미드 아래 기념품숍에서 엽서·마그넷 구입.",
+            "title": "루브르 밖 도보 4분 점심 — Le Mesturet (★4.4) / Bistrot Richelieu (★4.4)",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "평점 ★4.4 맛집 교체"
+              }
+            ],
+            "desc": "박물관 내부 카페 대신 루브르 리슐리외관·팔레 루아얄 출구로 나와 도보 3~6분 거리의 검증된 프렌치 식당에서 식사합니다! €34 코스와 생선요리·파리브레스트 디저트가 일품인 Le Mesturet(예약 가능) 또는 홈메이드 에스카르고·양파수프 맛집 Bistrot Richelieu를 추천하며, 빠른 식사는 Café de la Régence·Le Musset, 뜨끈한 국물이 당기면 도보 4분 Pho 14(쌀국수)도 바로 옆입니다.",
             "links": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Cafe+Marly+Louvre+Paris",
-                "text": "📍 카페 마를리 구글맵"
+                "url": "https://maps.app.goo.gl/okBCsfCztDs3gnYq6",
+                "text": "📍 Le Mesturet (코스·파리브레스트)"
               },
               {
-                "url": "https://www.louvre.fr/en",
-                "text": "공식 관람 안내"
+                "url": "https://maps.app.goo.gl/iFEMexBwfvC3qRwo6",
+                "text": "📍 Bistrot Richelieu"
+              },
+              {
+                "url": "https://maps.app.goo.gl/wqRUGf8MtGRFMcJ48",
+                "text": "📍 Le Musset (친절)"
+              },
+              {
+                "url": "https://maps.app.goo.gl/byi47Dsci1GyJBHk6",
+                "text": "📍 Café de la Régence (빠른제공)"
+              },
+              {
+                "url": "https://maps.app.goo.gl/bwTq4KLrow29zQNG8",
+                "text": "🍜 Pho 14 (베트남 쌀국수)"
               }
             ],
             "id": "day-2-stop-5",
-            "lat": 48.8614,
-            "lng": 2.3368,
-            "photoQuery": "Cafe Marly Louvre Paris",
-            "photoLabel": "루브르 카페",
+            "lat": 48.8682,
+            "lng": 2.3385,
+            "photoQuery": "Bistrot Richelieu Le Mesturet Paris",
+            "photoLabel": "루브르 인근 프렌치 점심",
             "isRestaurant": true,
-            "restaurantName": "Café Marly / 루브르 박물관 내 카페",
-            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MjJfOTAg%2FMDAxNzg3MzgyMTMxNjY4.CYm_HjdP2QeNGh2MexNEd-HEnuDyFa42e-mMbBQGPTkg.ulyCrUBF3Jd77TGeOWiZ9DpatbqUQ17EE2OXRDSDSiog.JPEG%2FIMG_4438.jpg&type=sc960_832",
-            "storeAlt": "루브르 박물관 피라미드 아케이드 Café Marly 입구 테라스",
+            "restaurantName": "Le Mesturet (★4.4 코스·파리브레스트) & Bistrot Richelieu (★4.4 에스카르고)",
+            "reservation": {
+              "status": "required",
+              "badge": "📅 예약 필요 (Le Mesturet)",
+              "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
+              "tip": "Le Mesturet(연중무휴 12:00 오픈)는 온라인 예약 시 4인 대기 없이 착석 가능하며, 작은 가게인 Bistrot Richelieu는 예약 없이 갈 경우 12:00경 일찍 방문해야 줄을 피합니다",
+              "url": "https://www.lemesturet.com/en/",
+              "urlLabel": "🗓️ Le Mesturet 예약"
+            },
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEyMjlfMjA3%2FMDAxNzM1NDgxNjI0NTU3.IXz_f1FICm3MMUoOIQzF7KKbyMf3t6Vt9mquDj6ODwog.mlAFNsCnE2aMFWKM49hFjIBHSISisBWYwibpZxdxUwgg.JPEG%2F20230919_174147.jpg&type=sc960_832",
+            "storeAlt": "루브르 인근 Bistrot Richelieu / Le Mesturet 프렌치 비스트로 입구 외관",
             "dishes": [
               {
-                "name": "파리지앵 클럽 샌드위치 & 브런치",
-                "desc": "박물관 관람 중간 든든하게 즐기는 프렌치 샌드위치 플레이트",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20150410_187%2Fjklovecos_14286776217579ht9G_JPEG%2F%25B0%25AD%25B3%25B2%25BF%25AA_%25BA%25EA%25B7%25B1%25C4%25A1_%25C4%25AB%25C6%25E4_%25B9%25AB%25B6%25F3%25B3%25EB_%25C1%25B6%25BE%25E0%25B5%25B9_%25BB%25EF%25B0%25E3%25BB%25EC_%25C7%25C3%25B7%25B9%25C0%25CC%25C6%25AE_%25C5%25AC%25B7%25B4_%25BB%25F7%25B5%25E5%25C0%25A7%25C4%25A1_%25C3%25BB%25C6%25F7%25B5%25B5%25C1%25D6%25BD%25BA_%25B0%25AD%25B3%25B2%25BF%25AA_%25BC%25D2%25B0%25B3%25C6%25C3_%252813%2529.jpg&type=sc960_832"
+                "name": "파리브레스트 디저트 & €34 정통 코스 (Le Mesturet)",
+                "desc": "깔끔한 생선구이 메인과 고소한 프랄린 슈크림 디저트 '파리브레스트' 강추 코스",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODA0MjZfMjM4%2FMDAxNTI0NzQyNjI2NDE2.SClQtRGBf98tYvO_uuekZ86qrwhV45Fh-aRjpMvFYY0g.xSpbJoNOxTHnF42ZUrHtbv9o7z86nFxFRO7a-dHAPG8g.JPEG.coucoufrance%2F2616965108237a8826475d08733db7da--paris-brest-french-patisserie.jpg&type=sc960_832"
               },
               {
-                "name": "프렌치 밀푀유 & 에스프레소",
-                "desc": "겹겹이 바삭한 페이스트리와 바닐라 크림 디저트",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjA1MTBfMjYg%2FMDAxNjUyMTY3MjQ3MTUz.K5atXRMSLZIsxLUoZVENA1zNymDWlkY_92I8Ed8TBhMg.dkbJWqhMab8v9j3McsY_E8TMPyty8AHxUMh7k7HnhpIg.JPEG.clement0514%2FIMG_E8996.JPG&type=sc960_832"
+                "name": "홈메이드 양파수프 · 에스카르고 (Bistrot Richelieu)",
+                "desc": "깊고 진한 홈메이드 양파수프와 달팽이 요리, 달콤바삭한 크림브륄레",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fshop1.phinf.naver.net%2F20231211_165%2F1702290243815IQOQa_JPEG%2F103426023460406417_485292209.JPG&type=sc960_832"
               }
             ],
-            "detail": "루브르 박물관 아케이드 및 내부 카페 입구·대표 메뉴 참고 사진입니다."
+            "detail": "박물관 내부 카페를 제외하고 루브르 밖 도보권에서 평점과 가성비가 검증된 식당들로 구성했습니다."
           },
           {
             "time": "14:00",
@@ -635,17 +668,17 @@
           },
           {
             "time": "19:00",
-            "title": "몽마르트 근처 저녁 식사",
+            "title": "몽마르트 저녁 — Bouillon Pigalle / Pink Mamma (★4.7)",
             "tags": [],
-            "desc": "몽마르트 언덕 아래(Bouillon Pigalle 등)에서 저녁을 먹습니다. 생제르맹 식당까지 다시 이동하지 않고 근처 후보를 고르세요.",
+            "desc": "몽마르트 언덕 아래 피갈(Pigalle) 구역 인기 투톱! 저렴하고 든든한 프렌치 가정식(비프 부르기뇽)을 원하면 Bouillon Pigalle, 초록 온실 인테리어 사진과 진한 트러플 파스타를 모두 잡고 싶다면 도보 4분 거리의 Pink Mamma를 선택하세요.",
             "links": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Bouillon+Pigalle+Paris",
-                "text": "📍 부용 피갈 구글맵"
+                "url": "https://maps.google.com?q=Bouillon%20Pigalle,%2022%20Bd%20de%20Clichy,%2075018%20Paris&ftid=0x47e66e45c7d2be55:0x6c3d2c3b62dc00e6",
+                "text": "📍 Bouillon Pigalle 구글맵"
               },
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=restaurants+Montmartre+Paris",
-                "text": "📍 몽마르트 식당 구글맵"
+                "url": "https://maps.google.com?ftid=0x47e66e4f52148269:0xc26d9bf3451087c",
+                "text": "🍝 Pink Mamma (트러플 파스타)"
               }
             ],
             "id": "day-2-stop-9",
@@ -654,7 +687,15 @@
             "photoQuery": "Bouillon Pigalle Montmartre Paris",
             "photoLabel": "몽마르트 식당",
             "isRestaurant": true,
-            "restaurantName": "Bouillon Pigalle (몽마르트 입구 파리지앵 인기 브라세리 후보)",
+            "restaurantName": "Bouillon Pigalle (프렌치 가정식) & Pink Mamma (★4.7 트러플 파스타)",
+            "reservation": {
+              "status": "required",
+              "badge": "📅 예약 필요 (또는 오픈 15분 전 대기)",
+              "when": "출발 2~4주 전 (2027년 1월 중순 슬롯 오픈 시)",
+              "tip": "20:30 세느강 유람선 일정이 이어지므로 Bouillon Pigalle 온라인 사전 예약 필수! (Pink Mamma를 워크인으로 갈 경우 저녁 오픈 15~20분 전 대기가 가장 빠릅니다)",
+              "url": "https://bouillonlesite.com/en/bouillon-pigalle-en",
+              "urlLabel": "🗓️ Bouillon 예약"
+            },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA4MDdfMjI0%2FMDAxNzIzMDA5NDU3Mjc3.iURsZ9_rPZ1QD_XniZNDYDQMJfErXkldeRbjpGTvqKIg.FF0AcMEqUkF_0vGQ3FZlhfc2qRKUokQBpTh9xXd_6skg.JPEG%2FIMG_7934.JPG&type=sc960_832",
             "storeAlt": "몽마르트 인근 Bouillon Pigalle 식당 입구 외관",
             "dishes": [
@@ -793,6 +834,10 @@
               {
                 "url": "https://www.sainte-chapelle.fr/en",
                 "text": "공식 관람 안내"
+              },
+              {
+                "url": "https://maps.app.goo.gl/RmqRZ9M7tvWbmp4B7",
+                "text": "☕ TRAM 서점카페 (크로크무슈 ★4.7)"
               }
             ],
             "id": "day-3-stop-3",
@@ -817,46 +862,58 @@
           },
           {
             "time": "12:30",
-            "title": "생제르맹 점심 · 카페",
-            "desc": "시테섬에서 강을 건너 생제르맹 데 프레(Le Comptoir du Relais 등)에서 점심을 먹고 휴식합니다. 오후 쇼핑을 위해 긴 박물관 관람 대신 식사·카페 시간을 넉넉히 둡니다.",
+            "title": "오르세 · 생제르맹 점심 — Les Antiquaires (★4.6) / CINQ-MARS (★4.4)",
+            "desc": "기존 점심 예약 불가 식당 대신, 시테섬에서 콩코르드 광장으로 가는 길목(오르세·생제르맹 경계)의 고평점 예약 가능 맛집으로 상향했습니다! 부르고뉴 출신 프랑스인도 인정한 비프 부르기뇽 맛집 Les Antiquaires(★4.6 · 리뷰 1.3만+) 또는 후추소스 스테이크·씨배스(농어구이)가 일품인 Restaurant CINQ-MARS(★4.4) 중 선택하세요.",
             "tags": [
               {
                 "type": "incl",
-                "text": "추천 일정"
+                "text": "평점 ★4.6 상향 반영"
               }
             ],
             "links": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Le+Comptoir+du+Relais+Paris",
-                "text": "📍 Le Comptoir du Relais 구글맵"
+                "url": "https://maps.app.goo.gl/EexsrGFdVg28ww3n9",
+                "text": "📍 Les Antiquaires (★4.6 부르기뇽)"
               },
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Saint%20Germain%20des%20Pres%20Paris",
-                "text": "📍 생제르맹 구글맵"
+                "url": "https://maps.app.goo.gl/hEg8Ngua1foWUhjJ9",
+                "text": "📍 Restaurant CINQ-MARS (후추스테이크)"
+              },
+              {
+                "url": "https://maps.app.goo.gl/RmqRZ9M7tvWbmp4B7",
+                "text": "☕ TRAM 서점카페 (인생 크로크무슈)"
               }
             ],
             "id": "day-3-stop-4",
-            "lat": 48.8524,
-            "lng": 2.3388,
-            "photoQuery": "Le Comptoir du Relais Saint Germain Paris",
-            "photoLabel": "생제르맹 비스트로",
+            "lat": 48.8576,
+            "lng": 2.3278,
+            "photoQuery": "Les Antiquaires Rue du Bac Paris",
+            "photoLabel": "Les Antiquaires · Cinq-Mars",
             "isRestaurant": true,
-            "restaurantName": "Le Comptoir du Relais (생제르맹 대표 브라세리 · 식당 탭 후보)",
-            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNjEwMzFfNTEg%2FMDAxNDc3OTE2MTg2OTY2.CeOyHzlsYUq80BqFX4m-5v-peVd3LfRtuUsLrsEa9C0g.TBpbRk9pL75C9SizwC93ISCZiGPTrHt-BBYw2POkLhwg.JPEG.dotory_house%2F2016-10-15_10.35.36_1.jpg&type=sc960_832",
-            "storeAlt": "생제르맹 데 프레 비스트로 노천 테라스 입구",
+            "restaurantName": "Les Antiquaires (★4.6 · 리뷰 1.3만+) & Restaurant CINQ-MARS (★4.4)",
+            "reservation": {
+              "status": "required",
+              "badge": "📅 예약 필요",
+              "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
+              "tip": "두 곳 모두 워크인 시 풀북으로 돌아가는 경우가 잦으므로 4인 가족 점심 테이블을 안전하게 사전 예약하세요!",
+              "url": "https://lesantiquaires.net/?lang=en",
+              "urlLabel": "🗓️ Les Antiquaires 예약"
+            },
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA5MTJfMTQx%2FMDAxNjk0NTI5NTAwNDMz.ntBIJkZcM1aHUSJXzYoO1PKlGDBG1C8S5qZumnHa-D8g.IJqcJNYsUVdb41LVpIgwx81RsUrAbV-o5rGe3SD-m3Ug.JPEG.von23626%2FIMG_9346.jpg&type=sc960_832",
+            "storeAlt": "오르세·생제르맹 인근 Les Antiquaires 브라세리 입구 외관",
             "dishes": [
               {
-                "name": "오리 콩피 (Confit de Canard)",
-                "desc": "바삭한 껍질과 부드러운 속살이 일품인 생제르맹 대표 프렌치 요리",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MjhfMjM3%2FMDAxNzc5OTMzODY1MTEy._MU0FlnIF8_kxgtnTt27zA5MZ0bJDNmS4X4WY5BV-8Eg.Po1N2qH0vyRzmCaUy32GDRwr3FFiUkkBZc9PtrDufLEg.JPEG%2FCA64E909-B50F-409B-BB75-FEBF64DE1AF5_4_5005_c.jpeg&type=sc960_832"
+                "name": "후추소스 스테이크 & 씨배스 생선구이 (CINQ-MARS)",
+                "desc": "한국인 입맛에도 직관적으로 감칠맛 나는 후추크림 스테이크와 농어 구이",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F469%2F2019%2F01%2F25%2F0000359936_003_20190809185839573.jpg&type=sc960_832"
               },
               {
-                "name": "크로크무슈 & 카페 크렘",
-                "desc": "생제르맹 카페 문화의 정수를 맛보는 치즈 구이 샌드위치",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20110625_259%2Fcoolcat1009_1308930157549U7zAj_JPEG%2F2.jpg&type=sc960_832"
+                "name": "오리 콩피 & 정통 뵈프 부르기뇽 (Les Antiquaires)",
+                "desc": "프랑스 현지인도 인정한 깊은 와인 풍미의 부르기뇽과 바삭한 오리 콩피",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MjhfMjM3%2FMDAxNzc5OTMzODY1MTEy._MU0FlnIF8_kxgtnTt27zA5MZ0bJDNmS4X4WY5BV-8Eg.Po1N2qH0vyRzmCaUy32GDRwr3FFiUkkBZc9PtrDufLEg.JPEG%2FCA64E909-B50F-409B-BB75-FEBF64DE1AF5_4_5005_c.jpeg&type=sc960_832"
               }
             ],
-            "detail": "생제르맹 데 프레 점심 후보 Le Comptoir du Relais 및 주변 카페 참고 사진입니다."
+            "detail": "식사 후 세느강 로얄 다리(Pont Royal)만 건너면 바로 오후 코스 시작점인 콩코르드 광장(14:30)이라 동선이 훨씬 짧아집니다!"
           },
           {
             "time": "14:30",
@@ -999,6 +1056,14 @@
             "photoLabel": "호텔 인근 크레페리",
             "isRestaurant": true,
             "restaurantName": "Breizh Café (브르타뉴 메밀 갈레트 & 크레페 전문점 후보)",
+            "reservation": {
+              "status": "required",
+              "badge": "📅 예약 필요",
+              "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
+              "tip": "매장 좌석이 아담해 저녁 시간 4인 테이블은 방문 지점(오데옹·마레 등) 확정 후 온라인 사전 예약 필수",
+              "url": "https://www.breizhcafe.com/en",
+              "urlLabel": "🗓️ 지점별 예약 페이지"
+            },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEwMTVfMjY2%2FMDAxNzI4OTg2NjAxODI1.THzfLCx_IYIA1AKJFfJ8eScS1pfSzaHBjSlU2z8mtJkg.VE3TBEXBnS35lxGzOQlQwiLeTCCrhqYKw7Joh9IQ4H4g.JPEG%2FIMG_4222.JPG&type=sc960_832",
             "storeAlt": "Breizh Café 매장 입구 및 메뉴 보드",
             "dishes": [
@@ -1119,45 +1184,7 @@
             "detail": "베르사유 궁전 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
           {
-            "time": "11:00",
-            "title": "궁전 내 카페 휴식 · 기념품숍",
-            "tags": [],
-            "desc": "본관 관람 후 궁전 내 살롱 드 테 안젤리나(Angelina)에서 잠시 쉬면서 정원 지도를 확인. 몽블랑과 핫초코가 유명합니다.",
-            "links": [
-              {
-                "url": "https://www.google.com/maps/search/?api=1&query=Angelina+Versailles",
-                "text": "📍 안젤리나 베르사유 구글맵"
-              },
-              {
-                "url": "https://en.chateauversailles.fr/",
-                "text": "공식 관람 안내"
-              }
-            ],
-            "id": "day-4-stop-4",
-            "lat": 48.8049,
-            "lng": 2.1204,
-            "photoQuery": "Angelina Versailles",
-            "photoLabel": "안젤리나 베르사유",
-            "isRestaurant": true,
-            "restaurantName": "Angelina Versailles (베르사유 궁전 내 살롱 드 테)",
-            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTExMTdfMjAg%2FMDAxNTczOTY1ODUyNzk1.0yMUFiNbShrQzREv0U0BDUS0ji4INkX3x1gxfDu8wGQg.UNeO5UPc3nVsKjR85pud0p2_OeQeiy1_IPHyVF57nBMg.JPEG.1991eun%2F1573965856890.jpg&type=sc960_832",
-            "storeAlt": "베르사유 궁전 내부 Angelina 카페 입구",
-            "dishes": [
-              {
-                "name": "시그니처 몽블랑 (Mont-Blanc)",
-                "desc": "달콤한 밤 페이스트와 바삭한 머랭, 무가당 생크림의 대표 디저트",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F011%2F2018%2F09%2F22%2F0003401635_004_20180922110119389.jpg&type=sc960_832"
-              },
-              {
-                "name": "쇼콜라 쇼 (Chocolat Chaud L'Africain)",
-                "desc": "진한 다크 초콜릿에 휘핑크림을 곁들여 마시는 전통 핫초코",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAzMDZfMjAz%2FMDAxNzA5NzEwNjU4MjIy.U_Yb34YQIAYrwA5baVqGsQxeaxPwCpukdyqz1maDrSAg.r2kexJ5M_xrVoA1V2aUNzsCr6CeHEl51XN2tpG9pT8Mg.JPEG%2F20240228%25A3%25DF214754.jpg&type=sc960_832"
-              }
-            ],
-            "detail": "베르사유 본관 및 트리아농 구역 내 안젤리나 카페 입구·대표 디저트 사진입니다."
-          },
-          {
-            "time": "11:30",
+            "time": "11:15",
             "title": "베르사유 정원(Jardins) 산책",
             "tags": [],
             "desc": "라토나 분수 → 아폴론 분수 → 대운하(Grand Canal)까지 이어지는 축을 따라 산책. 2월이라 분수 가동은 제한적이지만 정원 자체의 규모를 느끼기 충분합니다. 체력이 되면 골프카트 대여도 가능.",
@@ -1221,6 +1248,14 @@
             "photoLabel": "베르사유 정원 식당",
             "isRestaurant": true,
             "restaurantName": "La Flottille (베르사유 대운하 정원 레스토랑 후보)",
+            "reservation": {
+              "status": "required",
+              "badge": "📅 예약 필요 (실내 홀)",
+              "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
+              "tip": "2월 추위를 피해 따뜻한 실내 레스토랑 홀에 앉으려면 사전 예약 권장 (연계 투어 이용 시 자유점심 시간 먼저 확인 · 야외 테이크아웃은 예약 불필요)",
+              "url": "https://www.laflottille.fr/en/",
+              "urlLabel": "🗓️ 공식 예약 페이지"
+            },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA3MjBfMTQ5%2FMDAxNjg5ODYxMjUxMjc4.FZqJV3GPRLLvutDYUAC6O0SmFGV8FCl1Klg4FHWxrOMg.fCJS78aHVPwZNuZPh_MTqPFpe9oNf1FKNSdUz7rzmAQg.JPEG.sunj91%2FIMG_6933.jpg&type=sc960_832",
             "storeAlt": "베르사유 대운하 앞 La Flottille 레스토랑 입구 외관",
             "dishes": [
@@ -1301,38 +1336,67 @@
             "detail": "베르사유 궁전 관람을 마치고 파리 시내로 복귀하는 구간입니다."
           },
           {
-            "time": "18:30",
-            "title": "호텔 근처 저녁 · 휴식",
-            "tags": [],
-            "desc": "다음날 국가 간 이동(파리→바르셀로나)이 있어 호텔 인근 프렌치 브라세리에서 저녁 식사 후 짐 정리를 미리 해두는 날. 캐리어는 이날 밤에 90% 싸두는 것이 좋습니다.",
+            "time": "18:45",
+            "title": "파리 마지막 밤 저녁 — JJ Beaumarchais (★4.8 파인다이닝) 또는 뜨끈한 아시안 국물",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "평점 ★4.8 가이드 추천"
+              }
+            ],
+            "desc": "파리에서의 마지막 만찬! 현지 가이드도 극찬하는 가성비 프렌치 파인다이닝 JJ Beaumarchais(★4.8 · 마레 지구)에서 분위기 있게 마무리하거나, 4일 차라 프렌치가 물리고 따뜻한 국물이 간절하다면 베트남 쌀국수(Song Heng · Pho 14) / 태국 맛집(Villa Papillon) / 무한 훠궈(Han Shi Fang) 중 선택하세요.",
             "links": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=restaurants+near+Citadines+Tour+Eiffel+Paris",
-                "text": "📍 호텔 근처 식당"
+                "url": "https://maps.app.goo.gl/uonX6ZtHZvrvwSx6A",
+                "text": "📍 JJ Beaumarchais (★4.8 파인다이닝)"
+              },
+              {
+                "url": "https://maps.app.goo.gl/WRyyxMgaHeVVDMhL8",
+                "text": "🍷 Bonnard (채식·와인 ★4.7)"
+              },
+              {
+                "url": "https://maps.app.goo.gl/vkLbZPZTi95yzWp36",
+                "text": "🍜 Song Heng (오픈런 쌀국수)"
+              },
+              {
+                "url": "https://maps.app.goo.gl/ykcvzetv83ta4NGq9",
+                "text": "🇹🇭 Villa Papillon (태국요리)"
+              },
+              {
+                "url": "https://maps.app.goo.gl/F9RrhE1VTgnUKoLW8",
+                "text": "🍲 Han Shi Fang (훠궈)"
               }
             ],
             "id": "day-4-stop-9",
-            "lat": 48.849,
-            "lng": 2.295,
-            "photoQuery": "French Brasserie near Tour Eiffel Paris",
-            "photoLabel": "파리 마지막 밤 식사",
+            "lat": 48.8608,
+            "lng": 2.3676,
+            "photoQuery": "JJ Beaumarchais Paris",
+            "photoLabel": "JJ Beaumarchais · 아시안 대안",
             "isRestaurant": true,
-            "restaurantName": "파리 15구 에펠탑 인근 프렌치 브라세리",
-            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAxMDlfMjQ3%2FMDAxNzM2Mzk0NzY1Nzg1.V7lFoNq4jw4ETmxfK6bg_f7mlih77O49jL6mRJfzQK4g.xWfbsPqT5g997yPXZh2_dABanhcsirJW2J92sPU2zzMg.JPEG%2F900%25A3%25DF20240308%25A3%25DF114459.jpg&type=sc960_832",
-            "storeAlt": "파리 에펠탑 인근 프렌치 브라세리 외관",
+            "restaurantName": "JJ Beaumarchais (★4.8 가성비 파인다이닝) & 아시안 국물 대안(Song Heng·훠궈)",
+            "reservation": {
+              "status": "required",
+              "badge": "📅 예약 필요 (JJ Beaumarchais)",
+              "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
+              "tip": "JJ Beaumarchais(화요일 18:45 디너 오픈)와 Bonnard는 식사 피크 시간대 예약 필수! 반면 Villa Papillon·Han Shi Fang·Pho 14는 예약 없이 바로 방문 가능합니다",
+              "url": "https://www.jjbeaumarchais.com/",
+              "urlLabel": "🗓️ JJ Beaumarchais 예약"
+            },
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODA2MjdfNTMg%2FMDAxNTMwMDUxNTY5MzQw.rM8sPUDCn_vRb8XjF4JHLJnZ50QAwkPz9WsF3sLiLXcg._luuycmQl9SqKXkiDrysF9LNEETV_l33igZYkcZSoB8g.JPEG.merci_snap1%2Fjaja_%25BD%25E6%25B3%25D7%25C0%25CF.jpg&type=sc960_832",
+            "storeAlt": "마레 지구 감각적인 프렌치 레스토랑 입구 외관",
             "dishes": [
               {
-                "name": "화이트와인 홍합찜 (Moules Marinières)",
-                "desc": "화이트와인과 허브 육수로 쪄내 국물까지 시원한 홍합 스튜와 감자튀김",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDExMTRfNjYg%2FMDAxNjA1MzA5ODc0NTEw.2J3FVp2OfnKeV57EWNP5N7fZpN7u-K93EMiZBgyGz2wg.g2ZICEJvu7GECmskg4-0NT4pHVeCk9kNDWBOKbAlycog.JPEG.eldjwhs%2F1605309838468.jpg&type=sc960_832"
+                "name": "프렌치 파인다이닝 제철 생선·오리 요리 (JJ Beaumarchais)",
+                "desc": "가격 대비 놀라운 플레이팅과 풍미를 자랑하는 모던 프렌치 디너",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAxMDhfNDYg%2FMDAxNzA0NzE2Mzc0NzIy.8XZDXGg-m808RtPXMXdrbEytCKg9Lfsl_wuUnNUsmJMg.JM70YexshDIfMiOXkpUxsiVvigQmGbI7ZQTBGQQ4I7sg.JPEG.farniente21%2FIMG_7841.jpg&type=sc960_832"
               },
               {
-                "name": "오리가슴살 스테이크 (Magret de Canard)",
-                "desc": "파리의 마지막 밤을 장식하기 좋은 고소한 프렌치 오리가슴살 구이",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA0MDJfMTQ4%2FMDAxNjgwNDI5NDM4NTY4.aGQtuYuihJn99mecRDovGL9_Uiz5agzsS9zlCsu0V3Mg.5Nd-YnGtJ8WVFcsKFYOromz7rpvROKLYE6TyqvGpJ7Ag.JPEG.yundoha%2FIMG_7714.jpg&type=sc960_832"
+                "name": "진한 소고기 베트남 쌀국수 (Pho 14 / Song Heng)",
+                "desc": "베르사유 야외 일정 후 언 몸을 녹여주는 영혼의 쌀국수·훠궈 대안",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20131220_221%2Fkshrx7_1387526812825JQ1wU_JPEG%2FPho_14_%25286%2529.jpg&type=sc960_832"
               }
             ],
-            "detail": "파리 마지막 저녁 식사 참고 사진입니다. 식사 후 다음날 오를리 공항 이동을 위해 캐리어를 미리 정리하세요."
+            "detail": "식사 후 가볍게 와인 한 잔 더 하고 싶다면 마레 중심 테라스 와인바 Le Barav(https://maps.app.goo.gl/FCL5jNETEGo6i7kJ8)도 가까이 있습니다. 귀가 후에는 다음날 바르셀로나 이동을 위해 캐리어를 90% 싸두세요."
           }
         ],
         "tip": null,
@@ -1564,6 +1628,14 @@
             "photoLabel": "깔솟(대파구이) · El Glop",
             "isRestaurant": true,
             "restaurantName": "El Glop (Plaça Catalunya점) & 바로 옆 Mussol Casp · 2월 제철 깔솟 전문",
+            "reservation": {
+              "status": "required",
+              "badge": "📅 예약 필요",
+              "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
+              "tip": "2월은 겨울 대파구이 '깔솟(Calçots)' 제철 성수기이므로 구글맵 예약(El Glop) 또는 공식 웹(Mussol Casp)으로 4인석 사전 예약 필수!",
+              "url": "https://www.mussolrestaurant.cat/en",
+              "urlLabel": "🗓️ Mussol 공식 예약"
+            },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEyMTJfMTc1%2FMDAxNzAyMzgzNjkyOTQ3.LaOoGbO2q70VjQfHTus-8MTiCj9eH1v9BjT_MBaFaS0g.3nhB3_S9_P-si0oh-SukRSdugWADmOkSmLGQ3Vd2aKQg.JPEG.pulitzerhotels%2F1212_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25BF%25A9%25C7%25E0_%25BC%25F7%25BC%25D2_%25C3%25DF%25C3%25B5___%25C5%25D7%25B6%25F3%25BD%25BA_%25C0%25D6%25B4%25C2_%25B0%25B4%25BD%25C7.jpg&type=sc960_832",
             "storeAlt": "카탈루냐 광장·숙소 도보 3분 거리의 Braseria El Glop 입구 외관",
             "dishes": [
@@ -1753,6 +1825,14 @@
             "photoLabel": "Mercader Eixample",
             "isRestaurant": true,
             "restaurantName": "Mercader (El Mercader de l'Eixample · 평점 ★4.7 현지 카탈루냐 맛집)",
+            "reservation": {
+              "status": "required",
+              "badge": "📅 예약 필요",
+              "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
+              "tip": "오후 구엘 공원 시간지정 입장에 늦지 않도록 점심 오픈 첫 타임(통상 13:00 오픈 여부 확인)으로 사전 예약 필수!",
+              "url": "https://elmercaderdeleixample.com/",
+              "urlLabel": "🗓️ 공식 예약 페이지"
+            },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2FMjAxNzAzMTBfMTI1%2FMDAxNDg5MTM4MDcyMzUz.p9FiZh5qjQfgqC90rzd6cDGfwp8P5hyHwIeN5u55mq4g.Up0hqvBnNOx48yBwz58sX1NJiIjYNJ0fIwlU6BnkCgQg.JPEG.janbiol%2FWI1A2262A.JPG&type=sc960_832",
             "storeAlt": "조용한 가로수 골목 Passatge de Mercader 17에 자리한 Mercader 테라스 입구",
             "dishes": [
@@ -1960,6 +2040,12 @@
             "photoLabel": "Vinitus 비니투스",
             "isRestaurant": true,
             "restaurantName": "Vinitus 비니투스 (Eixample · 평점 ★4.5 타파스 명소)",
+            "reservation": {
+              "status": "walkin",
+              "badge": "🚶 예약 불가 · 워크인",
+              "when": "사전 예약 불가 (전 좌석 현장 선착순 입장)",
+              "tip": "예약을 받지 않는 타파스 바입니다. 스페인 현지인 저녁 피크(20:30~) 전인 18:30~19:00경 방문하면 4인 대기를 최소화할 수 있습니다"
+            },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAxMDdfMTc0%2FMDAxNzA0NTY0Mzk5NzI3.eSUXzircwRqrliMIw94yLy4xi-V1-hQXCOwVKZ9GLkkg._CpgnwVimewmFHDFso1FemKfrh_RquIf8davJl_noPMg.JPEG.bla_blah%2FIMG_5031.jpg&type=sc960_832",
             "storeAlt": "에이샴플레 Vinitus(비니투스) 매장 입구 외관",
             "dishes": [
@@ -2163,6 +2249,14 @@
             "photoLabel": "엘 보른 빠에야 점심",
             "isRestaurant": true,
             "restaurantName": "7 Portes (엘 보른·포트 벨 인접 1836년 전통 빠에야 명가 후보)",
+            "reservation": {
+              "status": "required",
+              "badge": "📅 예약 필요",
+              "when": "출발 3~4주 전 (2027년 1월 초~중순)",
+              "tip": "1836년 개업 전통 명가로 금요일 점심은 현지인과 여행객 모두 몰리므로 4인 테이블 온라인 사전 예약 필수!",
+              "url": "https://7portes.com/en/",
+              "urlLabel": "🗓️ 공식 예약 페이지"
+            },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20130222_218%2Fcaridad_lon_1361476588361sLjbr_JPEG%2FDSC09481.JPG&type=sc960_832",
             "storeAlt": "바르셀로나 7 Portes 레스토랑 아케이드 입구 외관",
             "dishes": [
@@ -2378,6 +2472,14 @@
             "photoLabel": "Can Culleretes",
             "isRestaurant": true,
             "restaurantName": "Can Culleretes (1786년 개업 바르셀로나 최고령 카탈루냐 전통 식당)",
+            "reservation": {
+              "status": "required",
+              "badge": "📅 예약 필요 (1순위!)",
+              "when": "출발 3~4주 전 (2027년 1월 초~중순 · 가장 먼저 예약!)",
+              "tip": "금요일 저녁 타임은 조기 만석되어 워크인이 거의 불가합니다. 식당 중 1순위로 예약하세요 (저녁 오픈 시각 20:00 전후 확인)",
+              "url": "https://culleretes.com/en/bookings/",
+              "urlLabel": "🗓️ 공식 예약 페이지"
+            },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2F20110929_112%2Fhellokne_1317305918467IJS49_jpg%2F%25BB%25E7%25C1%25F8_384_hellokne.jpg&type=sc960_832",
             "storeAlt": "고딕 지구 골목의 Can Culleretes 고풍스러운 나무 간판 입구",
             "dishes": [
@@ -2884,6 +2986,10 @@
         "done": false
       },
       {
+        "text": "<b>식당 사전 예약 (출발 2~4주 전 · 2027년 1월 초~하순)</b> — Can Culleretes(2/12 만찬)·7 Portes(3~4주 전) → JJ Beaumarchais(★4.8)·Les Antiquaires(★4.6)·Le Mesturet·Bouillon Pigalle·El Glop(깔솟)·Mercader·Breizh Café(2~3주 전)",
+        "done": false
+      },
+      {
         "text": "여권 유효기간 확인 (2027년 8월 이후 만료여야 안전)",
         "done": false
       },
@@ -2906,12 +3012,96 @@
     ]
   },
   "foodAndBudget": {
-    "restaurantsTitle": "파리 · 바르셀로나 엄선 맛집 & 베이커리 도감 (구글맵 연결)",
-    "restaurantsSubtitle": "일정 동선 일치도와 리뷰 평점을 비교해 엄선했습니다. 2월 제철 깔솟(대파구이)부터 판콘토마테·꿀대구·호프만 크루아상·엔사이마다까지 입구와 대표 메뉴를 한눈에 확인하세요.",
+    "restaurantsTitle": "파리 · 바르셀로나 엄선 맛집 & 베이커리 도감 (예약 시기 & 구글맵 연결)",
+    "restaurantsSubtitle": "4인 가족 기준 예약이 꼭 필요한 식당에는 '📅 예약 필요' 배지와 최적 예약 시기를 표시했습니다. 예약 불가(워크인 전용) 맛집은 대기 없는 방문 골든타임을 함께 확인하세요.",
+    "reservationTimeline": {
+      "title": "📅 추천 식당 사전 예약 타임라인 요약 (2027년 1월 중 예약 권장)",
+      "subtitle": "출발 3~4주 전(1월 초~중순)부터 인기 식당 순으로 예약창이 열립니다. 잔금 납부(1/15) 전후에 한 번에 예약해 두면 현지에서 어머니와 추위에 줄 설 일이 없습니다.",
+      "rows": [
+        {
+          "date": "2/12 (금) 저녁",
+          "name": "🇪🇸 Can Culleretes (1786년 만찬)",
+          "status": "required",
+          "badge": "📅 예약 필요 (1순위)",
+          "when": "출발 3~4주 전 (1월 초~중순) · 금요일 저녁 조기 마감 주의 (20:00 오픈 확인)"
+        },
+        {
+          "date": "2/12 (금) 점심",
+          "name": "🇪🇸 7 Portes (전통 빠에야)",
+          "status": "required",
+          "badge": "📅 예약 필요",
+          "when": "출발 3~4주 전 (1월 초~중순) · 금요일 점심 4인석 온라인 예약 필수"
+        },
+        {
+          "date": "2/9 (화) 저녁",
+          "name": "🇫🇷 JJ Beaumarchais (★4.8 파인다이닝) / Bonnard",
+          "status": "required",
+          "badge": "📅 예약 필요",
+          "when": "출발 2~3주 전 (1월 중순~하순) · 가이드 극찬 ★4.8 마레 프렌치 (국물 원할 시 아시안 워크인)"
+        },
+        {
+          "date": "2/8 (월) 점심",
+          "name": "🇫🇷 Les Antiquaires (★4.6) / CINQ-MARS (★4.4)",
+          "status": "required",
+          "badge": "📅 예약 필요",
+          "when": "출발 2~3주 전 (1월 중순~하순) · 오르세·생제르맹 인기 맛집 풀북 방지"
+        },
+        {
+          "date": "2/7 (일) 점심",
+          "name": "🇫🇷 Le Mesturet (★4.4) / Bistrot Richelieu",
+          "status": "required",
+          "badge": "📅 예약 필요 (Mesturet)",
+          "when": "출발 2~3주 전 (1월 중순~하순) · 루브르 밖 도보 4분 (Richelieu는 12:00 워크인)"
+        },
+        {
+          "date": "2/7 (일) 저녁",
+          "name": "🇫🇷 Bouillon Pigalle / Pink Mamma (몽마르트)",
+          "status": "required",
+          "badge": "📅 예약 필요",
+          "when": "출발 2~4주 전 (1월 중순) · 20:30 유람선 전 대기 방지 (Pink Mamma는 오픈 15분 전 대기)"
+        },
+        {
+          "date": "2/10 (수) 저녁",
+          "name": "🇪🇸 El Glop / Mussol Casp (🔥깔솟)",
+          "status": "required",
+          "badge": "📅 예약 필요",
+          "when": "출발 2~3주 전 (1월 중순~하순) · 2월 깔솟(대파구이) 제철 성수기 4인석 확보"
+        },
+        {
+          "date": "2/11 (목) 점심",
+          "name": "🇪🇸 Mercader (★4.7 카탈루냐)",
+          "status": "required",
+          "badge": "📅 예약 필요",
+          "when": "출발 2~3주 전 (1월 중순~하순) · 오후 구엘 공원 입장 전 첫 타임(13:00 확인) 예약"
+        },
+        {
+          "date": "2/6 (토) · 2/8 (월) 저녁",
+          "name": "🇫🇷 Le Café du Commerce · Breizh Café",
+          "status": "required",
+          "badge": "📅 예약 필요",
+          "when": "출발 2~3주 전 (1월 중순~하순) · 4인 가족 저녁 테이블 사전 예약 권장"
+        },
+        {
+          "date": "2/11 저녁 · 한식/국물 대안",
+          "name": "Vinitus(바르셀로나) · Pho 14 / Song Heng / 훠궈(파리)",
+          "status": "walkin",
+          "badge": "🚶 예약 불가 · 워크인",
+          "when": "사전 예약 미운영 · Vinitus 18:30~19:00 방문, Song Heng 오픈런, Pho 14·태국·훠궈 상시 워크인"
+        }
+      ]
+    },
     "restaurants": [
       {
         "area": "BARCELONA · 카탈루냐 광장 (2/10 저녁 · 도보 3분)",
         "name": "El Glop (Plaça Catalunya) & Mussol Casp — 🔥2월 제철 깔솟 필수",
+        "reservation": {
+          "status": "required",
+          "badge": "📅 예약 필요",
+          "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
+          "tip": "2월은 겨울 깔솟타다(대파구이) 제철이라 저녁 4인석은 구글맵(El Glop) 또는 공식 웹(Mussol Casp) 사전 예약 필수",
+          "url": "https://www.mussolrestaurant.cat/en",
+          "urlLabel": "🗓️ Mussol 공식 예약 →"
+        },
         "desc": "11~3월 겨울 한정 별미인 참숯 대파구이 '깔솟(Calçots)+로메스코 소스' 전문점! 꿀대구·맛조개·파타타스 브라바스·고추구이까지 한 번에 즐기기 좋으며, 바로 옆집 Mussol Casp(★4.1)도 화덕 깔솟으로 유명합니다.",
         "url": "https://maps.app.goo.gl/usSqN1f8GxqXgufh9",
         "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEyMTJfMTc1%2FMDAxNzAyMzgzNjkyOTQ3.LaOoGbO2q70VjQfHTus-8MTiCj9eH1v9BjT_MBaFaS0g.3nhB3_S9_P-si0oh-SukRSdugWADmOkSmLGQ3Vd2aKQg.JPEG.pulitzerhotels%2F1212_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25BF%25A9%25C7%25E0_%25BC%25F7%25BC%25D2_%25C3%25DF%25C3%25B5___%25C5%25D7%25B6%25F3%25BD%25BA_%25C0%25D6%25B4%25C2_%25B0%25B4%25BD%25C7.jpg&type=sc960_832",
@@ -2929,6 +3119,14 @@
       {
         "area": "BARCELONA · 에이샴플레 (2/11 점심 · ★4.7)",
         "name": "Mercader (El Mercader de l'Eixample)",
+        "reservation": {
+          "status": "required",
+          "badge": "📅 예약 필요",
+          "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
+          "tip": "오후 구엘 공원 예약 시간에 늦지 않도록 점심 오픈 첫 타임(통상 13:00 오픈 확인) 사전 예약 필수",
+          "url": "https://elmercaderdeleixample.com/",
+          "urlLabel": "🗓️ 공식 예약하기 →"
+        },
         "desc": "구글 평점 ★4.7의 한적한 가로수 골목 카탈루냐 맛집. 바삭한 판 콘 토마테와 수제 크로켓이 일품이며 가족 4인이 여유롭게 식사하기 좋습니다.",
         "url": "https://maps.app.goo.gl/Y5bZqhfgxqZpLvDM8",
         "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2FMjAxNzAzMTBfMTI1%2FMDAxNDg5MTM4MDcyMzUz.p9FiZh5qjQfgqC90rzd6cDGfwp8P5hyHwIeN5u55mq4g.Up0hqvBnNOx48yBwz58sX1NJiIjYNJ0fIwlU6BnkCgQg.JPEG.janbiol%2FWI1A2262A.JPG&type=sc960_832",
@@ -2946,6 +3144,12 @@
       {
         "area": "BARCELONA · 에이샴플레 (2/11 저녁 · ★4.5)",
         "name": "Vinitus 비니투스",
+        "reservation": {
+          "status": "walkin",
+          "badge": "🚶 예약 불가 · 워크인",
+          "when": "사전 예약 미운영 (전 좌석 현장 선착순)",
+          "tip": "예약을 받지 않는 식당입니다. 현지 저녁 피크 전인 18:30~19:00경 방문하면 긴 줄 없이 입장 가능!"
+        },
         "desc": "카사 바트요 도보 2분! 인근 Txapela(★3.3)보다 압도적으로 높은 평점(★4.5 · 리뷰 4,400+)의 타파스 명소. 꿀대구·맛조개·파타타스 브라바스·고추구이 필수 주문!",
         "url": "https://maps.app.goo.gl/jwhKPprWG7ti44xM8",
         "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAxMDdfMTc0%2FMDAxNzA0NTY0Mzk5NzI3.eSUXzircwRqrliMIw94yLy4xi-V1-hQXCOwVKZ9GLkkg._CpgnwVimewmFHDFso1FemKfrh_RquIf8davJl_noPMg.JPEG.bla_blah%2FIMG_5031.jpg&type=sc960_832",
@@ -2961,59 +3165,41 @@
         ]
       },
       {
-        "area": "BARCELONA · 포블레섹 (선택 후보 · ★4.5)",
-        "name": "Quimet & Quimet 끼멧 이 끼멧",
-        "desc": "연어·그릭요거트·트러플꿀 몬타디토(오픈 샌드위치)로 유명한 100년 타파스 바. ※ 토·일 주말 휴무이며 좌석 없는 스탠딩 바 형태라 금요일(2/12) 낮 가벼운 별미 후보로 추천합니다.",
-        "url": "https://maps.app.goo.gl/auPRZK5DGodxBKsz8",
-        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA5MTBfNyAg%2FMDAxNzU3NDgwNTI0MDY0.Fs07Ym0ySgfIvSpgOaKZJaFh1WqLnmrC3TeLKIHdPqgg.ZCG9IkMW-EXsYem3Aqxbw9If_77fg3DZm6XcodSKRJEg.JPEG%2FIMG%25A3%25DF4600.jpg&type=sc960_832",
+        "area": "BARCELONA · 엘 보른 / 포트 벨 (2/12 점심 · 전통 빠에야)",
+        "name": "7 Portes (시체 포르테스 · 1836년 개업)",
+        "reservation": {
+          "status": "required",
+          "badge": "📅 예약 필요",
+          "when": "출발 3~4주 전 (2027년 1월 초~중순)",
+          "tip": "피카소·달리도 찾던 190년 전통 빠에야 명가로 금요일 점심 4인 테이블은 온라인 사전 예약 필수!",
+          "url": "https://7portes.com/en/",
+          "urlLabel": "🗓️ 공식 예약하기 →"
+        },
+        "desc": "피카소 미술관 관람 직후 들르는 1836년 개업 전통 빠에야 명가. 진한 해산물 빠에야와 먹물 빠에야를 클래식한 실내 홀에서 편안히 즐길 수 있습니다.",
+        "url": "https://www.google.com/maps/search/?api=1&query=7+Portes+Barcelona",
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20130222_218%2Fcaridad_lon_1361476588361sLjbr_JPEG%2FDSC09481.JPG&type=sc960_832",
         "dishes": [
           {
-            "name": "연어·요거트·트러플꿀 몬타디토",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODA4MjZfMTk1%2FMDAxNTM1Mjg4NTQ4MDc5.mJamAWtcXAS08DfcmW-_8tEXWevrnwnih6Z-kKaBbDwg.yeKM0IG4n7i2ArFqiFo-K2DXo5bgHhjrdTyT91RtUHAg.JPEG.musoi99%2F%25C8%25C6%25C1%25A6%25BF%25AC%25BE%25EE_%25C4%25AB%25B3%25AA%25C6%25E4_%25B7%25B9%25BD%25C7%25C7%25C7_%25289%2529.jpg&type=sc960_832"
+            "name": "해산물 & 먹물 빠에야",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAxMjJfMTEg%2FMDAxNzY5MDE3MTA3NzA0.hgHf9Ymx6k-ZntS2zv2WQ1Wn7UfWbUPipOecfpWrJTYg.oIRCGvFVUoJGcMnE4sGpEeFFzk8b2t4XoMJc98Pm0jcg.JPEG%2Foutput%25A3%25DF144623228.jpg&type=sc960_832"
           },
           {
-            "name": "타파스 핀초스 모둠",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA2MjhfMTc2%2FMDAxNjg3OTYwMTc4NDYw.I9qYm3LuzrP71xccqW7Crj-oS2nU90DZIvkAPOEBWZYg.9GRn7eyVlj1eiVbqzURbLLS2l_v59i0-ZS66gkbiKI0g.JPEG.hiu1214%2FIMG_7815.jpg&type=sc960_832"
-          }
-        ]
-      },
-      {
-        "area": "BARCELONA · 엘 보른 (2/12 디저트 · ★4.6)",
-        "name": "Hofmann Bakery 호프만 베이커리 & Nomad / Syra Coffee",
-        "desc": "피카소 미술관·산타 마리아 델 마르 도보 1~2분! 마스카포네 크루아상 1위 베이커리와 엘 보른 스페셜티 커피(Nomad · Syra Coffee ★4.7) 황금 조합.",
-        "url": "https://maps.app.goo.gl/Ywwqqcx5J63qpE2J9",
-        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA2MTZfNCAg%2FMDAxNzgxNTkyNTUyMTcy.iJopJVRq8zRgxvh5qqQimoMJkw2mScpSajVC-_UMNo0g.PGV7z-gLx0xQ3I6JdVQ9yaMqKi-YCD1LCzuUy-n2OqEg.JPEG%2FIMG%25A3%25DF6692.JPG&type=sc960_832",
-        "dishes": [
-          {
-            "name": "마스카포네 크루아상",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA3MjRfMjg3%2FMDAxNzIxODA2Mjc3NDA1.k_tKJv01DThyTPVxOzsx09xF_EtD7ndRfXF70BrblkYg.QbxjmJ8Ljk7NLgT2RZjqdwcdFc7R8zd2YXNr8uhCEF8g.JPEG%2FIMG_0356.jpg&type=sc960_832"
-          },
-          {
-            "name": "Nomad / Syra 스페셜티 커피",
-            "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fpup-post-phinf.pstatic.net%2FMjAyNTA5MjhfMjcx%2FMDAxNzU4OTg1Mjg4OTM3.SOwiqKjIOixHBuWFmtVjv3NIKntImmcg9hUilHupVUcg.MdFMo9KqTxpHxu_3NhaH37SUm0kIIK5K_Tn8C8f-oE8g.JPEG%2F10CF4469-92DB-4CCD-9CF8-6D1ED6119C99.jpg&type=sc960_832"
-          }
-        ]
-      },
-      {
-        "area": "BARCELONA · 산 안토니 / 에이샴플레 (빵집 투톱)",
-        "name": "Forn Mistral (엔사이마다) & Baluard (샌드위치 ★4.5)",
-        "desc": "2/12 아침 코스로 넣은 1879년 전통 Forn Mistral의 마요르카 엔사이마다 빵과, 카사 바트요 인근 Baluard 화덕 바게트 샌드위치 현지 맛집.",
-        "url": "https://maps.app.goo.gl/N9K3JReuGCv5ff376",
-        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA0MjVfMjE3%2FMDAxNTU2MTQzNzcwNDM2.WLd1bYOwp5hZwYrLMq3oEjA2hOTfqfTvTrcJk-Hdf8cg.3vD0ulcULrp_YwF14KCn8dPpdBYktHCWBDVKVeCnDb8g.JPEG.sey3615%2F8.JPG&type=sc960_832",
-        "dishes": [
-          {
-            "name": "Forn Mistral 엔사이마다",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA2MTZfODYg%2FMDAxNTkyMzA1ODMzMTI5.P6IkVCDu5FMqDoMdipGmud0GONaI_fSyLyLPK7m5E7sg.me__m35StKx01RFCv2TQ40fBYMVZ48OFoIj-I7_ihQsg.JPEG.songyh0624%2F20200612_%25BD%25BA%25C6%25E4%25C0%25CE_%25B4%25DE%25C6%25D8%25C0%25CC%25BB%25A7__%25BF%25A3%25BB%25E7%25C0%25CC%25B8%25B6%25B4%25D9__Ensa%253Fmada_%2528ensaimada%2529__001.jpg&type=sc960_832"
-          },
-          {
-            "name": "Baluard 바게트 샌드위치",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20150315_81%2Fsweetfever_14264278106055nplx_JPEG%2Fspain25_013.jpg&type=sc960_832"
+            "name": "바삭한 칼라마리 & 상그리아",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEwMTBfMjQ1%2FMDAxNzYwMDQwMjc4OTMz.d9_aaST2ZOmf3stoWWW31KKueyYeCA89JQ29o2Z5_eEg.vvS4gbbX3RDqu6tIN5Zx4tLc9pPGa5dor7FasQWq36cg.JPEG%2FIMG%25A3%25DF1749.JPG&type=sc960_832"
           }
         ]
       },
       {
         "area": "BARCELONA · 고딕 지구 (2/12 마지막 만찬)",
-        "name": "Can Culleretes",
+        "name": "Can Culleretes (칸 쿠예레테스 · 1786년 최고령)",
+        "reservation": {
+          "status": "required",
+          "badge": "📅 예약 필요 (1순위!)",
+          "when": "출발 3~4주 전 (2027년 1월 초~중순 · 가장 먼저 예약!)",
+          "tip": "금요일 저녁 만찬 타임은 현지인 예약으로 가장 빨리 마감됩니다. 전 일정 식당 중 1순위로 예약하세요!",
+          "url": "https://culleretes.com/en/bookings/",
+          "urlLabel": "🗓️ 공식 예약하기 →"
+        },
         "desc": "1786년 개업, 바르셀로나에서 가장 오래된 식당 중 하나. 카탈루냐 전통 카넬로니와 크레마 카탈라나가 대표 메뉴입니다.",
         "url": "https://www.google.com/maps/search/?api=1&query=Can+Culleretes+Barcelona",
         "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2F20110929_112%2Fhellokne_1317305918467IJS49_jpg%2F%25BB%25E7%25C1%25F8_384_hellokne.jpg&type=sc960_832",
@@ -3029,19 +3215,196 @@
         ]
       },
       {
-        "area": "PARIS · 생제르맹 / 레알 / 마레",
-        "name": "Le Comptoir du Relais · Bouillon Chartier · Breizh Café",
-        "desc": "파리 일정의 핵심 맛집 3선 — 생제르맹 오리 콩피(Le Comptoir du Relais), 1900년대 벨에포크 정식(Bouillon Chartier), 브르타뉴 메밀 갈레트(Breizh Café).",
-        "url": "https://www.google.com/maps/search/?api=1&query=Le+Comptoir+du+Relais+Paris",
-        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNjEwMzFfNTEg%2FMDAxNDc3OTE2MTg2OTY2.CeOyHzlsYUq80BqFX4m-5v-peVd3LfRtuUsLrsEa9C0g.TBpbRk9pL75C9SizwC93ISCZiGPTrHt-BBYw2POkLhwg.JPEG.dotory_house%2F2016-10-15_10.35.36_1.jpg&type=sc960_832",
+        "area": "BARCELONA · 포블레섹 (선택 후보 · ★4.5)",
+        "name": "Quimet & Quimet 끼멧 이 끼멧",
+        "reservation": {
+          "status": "walkin",
+          "badge": "🚶 예약 불가 · 스탠딩 워크인",
+          "when": "사전 예약 미운영 · 토/일 휴무 주의",
+          "tip": "좌석 없는 스탠딩 바 형태이므로 평일(2/12 금) 낮 시간대 가볍게 들르는 선택 후보로 추천합니다"
+        },
+        "desc": "연어·그릭요거트·트러플꿀 몬타디토(오픈 샌드위치)로 유명한 100년 타파스 바. ※ 토·일 주말 휴무이며 좌석 없는 스탠딩 바 형태라 금요일(2/12) 낮 가벼운 별미 후보로 추천합니다.",
+        "url": "https://maps.app.goo.gl/auPRZK5DGodxBKsz8",
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA5MTBfNyAg%2FMDAxNzU3NDgwNTI0MDY0.Fs07Ym0ySgfIvSpgOaKZJaFh1WqLnmrC3TeLKIHdPqgg.ZCG9IkMW-EXsYem3Aqxbw9If_77fg3DZm6XcodSKRJEg.JPEG%2FIMG%25A3%25DF4600.jpg&type=sc960_832",
         "dishes": [
           {
-            "name": "오리 콩피 (Le Comptoir)",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MjhfMjM3%2FMDAxNzc5OTMzODY1MTEy._MU0FlnIF8_kxgtnTt27zA5MZ0bJDNmS4X4WY5BV-8Eg.Po1N2qH0vyRzmCaUy32GDRwr3FFiUkkBZc9PtrDufLEg.JPEG%2FCA64E909-B50F-409B-BB75-FEBF64DE1AF5_4_5005_c.jpeg&type=sc960_832"
+            "name": "연어·요거트·트러플꿀 몬타디토",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODA4MjZfMTk1%2FMDAxNTM1Mjg4NTQ4MDc5.mJamAWtcXAS08DfcmW-_8tEXWevrnwnih6Z-kKaBbDwg.yeKM0IG4n7i2ArFqiFo-K2DXo5bgHhjrdTyT91RtUHAg.JPEG.musoi99%2F%25C8%25C6%25C1%25A6%25BF%25AC%25BE%25EE_%25C4%25AB%25B3%25AA%25C6%25E4_%25B7%25B9%25BD%25C7%25C7%25C7_%25289%2529.jpg&type=sc960_832"
           },
           {
-            "name": "뵈프 부르기뇽 & 갈레트",
+            "name": "타파스 핀초스 모둠",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA2MjhfMTc2%2FMDAxNjg3OTYwMTc4NDYw.I9qYm3LuzrP71xccqW7Crj-oS2nU90DZIvkAPOEBWZYg.9GRn7eyVlj1eiVbqzURbLLS2l_v59i0-ZS66gkbiKI0g.JPEG.hiu1214%2FIMG_7815.jpg&type=sc960_832"
+          }
+        ]
+      },
+      {
+        "area": "BARCELONA · 엘 보른 & 산 안토니 (베이커리·카페)",
+        "name": "Hofmann Bakery · Forn Mistral · Baluard · Nomad / Syra",
+        "reservation": {
+          "status": "none",
+          "badge": "🥐 예약 불필요 · 테이크아웃",
+          "when": "상시 워크인 구매 가능",
+          "tip": "호프만 베이커리만 오후 브레이크타임(통상 14:00~15:30경)을 피해서 방문하세요"
+        },
+        "desc": "스페인 최고 크루아상 상을 받은 호프만(마스카포네 크루아상), 1879년 전통 Forn Mistral(엔사이마다), 화덕빵 Baluard 샌드위치와 엘 보른 스페셜티 커피 라인업.",
+        "url": "https://maps.app.goo.gl/Ywwqqcx5J63qpE2J9",
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA2MTZfNCAg%2FMDAxNzgxNTkyNTUyMTcy.iJopJVRq8zRgxvh5qqQimoMJkw2mScpSajVC-_UMNo0g.PGV7z-gLx0xQ3I6JdVQ9yaMqKi-YCD1LCzuUy-n2OqEg.JPEG%2FIMG%25A3%25DF6692.JPG&type=sc960_832",
+        "dishes": [
+          {
+            "name": "호프만 마스카포네 크루아상",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA3MjRfMjg3%2FMDAxNzIxODA2Mjc3NDA1.k_tKJv01DThyTPVxOzsx09xF_EtD7ndRfXF70BrblkYg.QbxjmJ8Ljk7NLgT2RZjqdwcdFc7R8zd2YXNr8uhCEF8g.JPEG%2FIMG_0356.jpg&type=sc960_832"
+          },
+          {
+            "name": "Forn Mistral 엔사이마다",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA2MTZfODYg%2FMDAxNTkyMzA1ODMzMTI5.P6IkVCDu5FMqDoMdipGmud0GONaI_fSyLyLPK7m5E7sg.me__m35StKx01RFCv2TQ40fBYMVZ48OFoIj-I7_ihQsg.JPEG.songyh0624%2F20200612_%25BD%25BA%25C6%25E4%25C0%25CE_%25B4%25DE%25C6%25D8%25C0%25CC%25BB%25A7__%25BF%25A3%25BB%25E7%25C0%25CC%25B8%25B6%25B4%25D9__Ensa%253Fmada_%2528ensaimada%2529__001.jpg&type=sc960_832"
+          }
+        ]
+      },
+      {
+        "area": "PARIS · 마레 지구 (2/9 저녁 · 가이드 극찬 ★4.8)",
+        "name": "JJ Beaumarchais (가성비 파인다이닝) & Bonnard (채식·와인 ★4.7)",
+        "reservation": {
+          "status": "required",
+          "badge": "📅 예약 필요",
+          "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
+          "tip": "두 곳 모두 늦은 시간엔 워크인이 될 때도 있으나 피크 타임 만석이 잦아 사전 예약이 안전합니다 (평일/주말 런치·디너 코스 가격 상이)",
+          "url": "https://www.jjbeaumarchais.com/",
+          "urlLabel": "🗓️ JJ Beaumarchais 예약 →"
+        },
+        "desc": "현지 가이드가 지인이 오면 무조건 데려간다는 가성비 프렌치 파인다이닝 JJ Beaumarchais(★4.8)와 와인 리스트가 훌륭한 비스트로 Bonnard(★4.7). 테라스 와인바 Le Barav도 마레 인근입니다.",
+        "url": "https://maps.app.goo.gl/uonX6ZtHZvrvwSx6A",
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODA2MjdfNTMg%2FMDAxNTMwMDUxNTY5MzQw.rM8sPUDCn_vRb8XjF4JHLJnZ50QAwkPz9WsF3sLiLXcg._luuycmQl9SqKXkiDrysF9LNEETV_l33igZYkcZSoB8g.JPEG.merci_snap1%2Fjaja_%25BD%25E6%25B3%25D7%25C0%25CF.jpg&type=sc960_832",
+        "dishes": [
+          {
+            "name": "모던 프렌치 제철 코스 요리",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAxMDhfNDYg%2FMDAxNzA0NzE2Mzc0NzIy.8XZDXGg-m808RtPXMXdrbEytCKg9Lfsl_wuUnNUsmJMg.JM70YexshDIfMiOXkpUxsiVvigQmGbI7ZQTBGQQ4I7sg.JPEG.farniente21%2FIMG_7841.jpg&type=sc960_832"
+          },
+          {
+            "name": "오리·로스트 파인다이닝 플레이트",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA1MjFfMTg3%2FMDAxNTkwMDcyMzMyOTIw.E6rLGTqQ-_If4EQoQT69KBTXZkI-_joUU5mZ16KzNssg.likv5XKzdz8lEDd77REXll2fGq6S2X-1jmEYV87Xcy4g.JPEG.onlyonej%2F20200521_142253.jpg&type=sc960_832"
+          }
+        ]
+      },
+      {
+        "area": "PARIS · 오르세 / 생제르맹 (2/8 점심 · ★4.6)",
+        "name": "Les Antiquaires (★4.6) & Restaurant CINQ-MARS (★4.4)",
+        "reservation": {
+          "status": "required",
+          "badge": "📅 예약 필요",
+          "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
+          "tip": "CINQ-MARS는 풀북으로 워크인 실패 사례가 많고 Les Antiquaires도 식사시간 웨이팅이 있어 사전 예약을 추천합니다",
+          "url": "https://lesantiquaires.net/?lang=en",
+          "urlLabel": "🗓️ Les Antiquaires 예약 →"
+        },
+        "desc": "부르고뉴 출신 프랑스인도 인정한 비프 부르기뇽 맛집 Les Antiquaires(리뷰 1.3만+)와 후추소스 스테이크·씨배스 생선구이로 유명한 프랑스 입문자 맞춤 맛집 CINQ-MARS.",
+        "url": "https://maps.app.goo.gl/EexsrGFdVg28ww3n9",
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA5MTJfMTQx%2FMDAxNjk0NTI5NTAwNDMz.ntBIJkZcM1aHUSJXzYoO1PKlGDBG1C8S5qZumnHa-D8g.IJqcJNYsUVdb41LVpIgwx81RsUrAbV-o5rGe3SD-m3Ug.JPEG.von23626%2FIMG_9346.jpg&type=sc960_832",
+        "dishes": [
+          {
+            "name": "후추소스 스테이크 (CINQ-MARS)",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F469%2F2019%2F01%2F25%2F0000359936_003_20190809185839573.jpg&type=sc960_832"
+          },
+          {
+            "name": "오리 콩피 & 부르기뇽 (Antiquaires)",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MjhfMjM3%2FMDAxNzc5OTMzODY1MTEy._MU0FlnIF8_kxgtnTt27zA5MZ0bJDNmS4X4WY5BV-8Eg.Po1N2qH0vyRzmCaUy32GDRwr3FFiUkkBZc9PtrDufLEg.JPEG%2FCA64E909-B50F-409B-BB75-FEBF64DE1AF5_4_5005_c.jpeg&type=sc960_832"
+          }
+        ]
+      },
+      {
+        "area": "PARIS · 루브르 밖 도보 3~6분 (2/7 일 점심)",
+        "name": "Le Mesturet (★4.4 코스) · Bistrot Richelieu (★4.4) · Le Musset",
+        "reservation": {
+          "status": "required",
+          "badge": "📅 예약 필요 (Le Mesturet)",
+          "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
+          "tip": "Le Mesturet는 €34 코스와 파리브레스트 디저트로 유명하며 온라인 예약 가능! Bistrot Richelieu·Café de la Régence·Le Musset는 12시 전후 빠른 워크인 추천",
+          "url": "https://www.lemesturet.com/en/",
+          "urlLabel": "🗓️ Le Mesturet 예약 →"
+        },
+        "desc": "박물관 내부 카페 대신 루브르 밖으로 나와 제대로 즐기는 점심 후보군. 파리브레스트 디저트 강추 Le Mesturet, 홈메이드 양파수프·크림브륄레 맛집 Bistrot Richelieu, 친절한 Le Musset, 음식 빠른 Café de la Régence.",
+        "url": "https://maps.app.goo.gl/okBCsfCztDs3gnYq6",
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEyMjlfMjA3%2FMDAxNzM1NDgxNjI0NTU3.IXz_f1FICm3MMUoOIQzF7KKbyMf3t6Vt9mquDj6ODwog.mlAFNsCnE2aMFWKM49hFjIBHSISisBWYwibpZxdxUwgg.JPEG%2F20230919_174147.jpg&type=sc960_832",
+        "dishes": [
+          {
+            "name": "파리브레스트 디저트 (Le Mesturet)",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODA0MjZfMjM4%2FMDAxNTI0NzQyNjI2NDE2.SClQtRGBf98tYvO_uuekZ86qrwhV45Fh-aRjpMvFYY0g.xSpbJoNOxTHnF42ZUrHtbv9o7z86nFxFRO7a-dHAPG8g.JPEG.coucoufrance%2F2616965108237a8826475d08733db7da--paris-brest-french-patisserie.jpg&type=sc960_832"
+          },
+          {
+            "name": "양파수프 & 에스카르고 (Richelieu)",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fshop1.phinf.naver.net%2F20231211_165%2F1702290243815IQOQa_JPEG%2F103426023460406417_485292209.JPG&type=sc960_832"
+          }
+        ]
+      },
+      {
+        "area": "PARIS · 몽마르트 입구 (2/7 일 저녁)",
+        "name": "Bouillon Pigalle (프렌치 가정식) & Pink Mamma (트러플 파스타)",
+        "reservation": {
+          "status": "required",
+          "badge": "📅 예약 필요",
+          "when": "출발 2~4주 전 (2027년 1월 중순 슬롯 오픈 시)",
+          "tip": "Bouillon Pigalle은 20:30 세느강 유람선 전 대기 방지를 위해 온라인 예약 필수! Pink Mamma 워크인 시에는 오픈 15~20분 전 줄서기가 가장 빠릅니다",
+          "url": "https://bouillonlesite.com/en/bouillon-pigalle-en",
+          "urlLabel": "🗓️ Bouillon 예약하기 →"
+        },
+        "desc": "몽마르트 저녁 대표 2선 — 비프 부르기뇽 등 가성비 프렌치 가정식 Bouillon Pigalle과 위층 온실 인테리어·트러플 파스타로 유명한 이탈리안 Pink Mamma.",
+        "url": "https://maps.google.com?q=Bouillon%20Pigalle,%2022%20Bd%20de%20Clichy,%2075018%20Paris&ftid=0x47e66e45c7d2be55:0x6c3d2c3b62dc00e6",
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA4MDdfMjI0%2FMDAxNzIzMDA5NDU3Mjc3.iURsZ9_rPZ1QD_XniZNDYDQMJfErXkldeRbjpGTvqKIg.FF0AcMEqUkF_0vGQ3FZlhfc2qRKUokQBpTh9xXd_6skg.JPEG%2FIMG_7934.JPG&type=sc960_832",
+        "dishes": [
+          {
+            "name": "뵈프 부르기뇽 (Bouillon)",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MThfOTIg%2FMDAxNzc5MDgxNTQ2MzAy.JsZJUmLNfgizyRWxaAfnCt9VexzsyVM9Zst9qbmHpFEg.yUgGWT0JJyUl6nXXvFeP3USH9UsyqMNMtCLwNgfUmQYg.JPEG%2F2-7.jpg&type=sc960_832"
+          },
+          {
+            "name": "마늘 버터 에스카르고",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA4MTNfMzgg%2FMDAxNTk3MzE2MjY0OTY2.L-nZQnk7WF4sjrNqCyT1T5J2pa8OwZSYCd2Pg3_JFs0g.spwgVTPWSgcfjrYypbgfxYS6A_-wKG-hYtoeZ9fNodYg.JPEG.obonparis%2FDSC02204.jpg&type=sc960_832"
+          }
+        ]
+      },
+      {
+        "area": "PARIS · 15구 호텔 도보권 & 크레페리 (2/6 · 2/8 저녁)",
+        "name": "Le Café du Commerce & Breizh Café (메밀 갈레트)",
+        "reservation": {
+          "status": "required",
+          "badge": "📅 예약 필요",
+          "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
+          "tip": "첫날 토요일 저녁(2/6) Commerce와 2/8(월) 저녁 Breizh Café 모두 4인 가족 좌석은 사전 온라인 예약 권장",
+          "url": "https://www.lecafeducommerce.com/en/",
+          "urlLabel": "🗓️ Commerce 예약 →"
+        },
+        "desc": "파리 숙소(Citadines) 도보권 100년 전통 3층 정원 브라세리 Le Café du Commerce(스테이크·어니언수프)와 브르타뉴 유기농 메밀 갈레트 전문점 Breizh Café.",
+        "url": "https://www.google.com/maps/search/?api=1&query=Le+Cafe+du+Commerce+Paris",
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20160310_176%2Feverafter21_14575938794683xmMc_JPEG%2FIMG_0873.JPG&type=sc960_832",
+        "dishes": [
+          {
+            "name": "스테이크 프리트 (Commerce)",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjhfMTky%2FMDAxNzkwNTU5NzE5NDI1.wTKqgcX1Y43hriwwUO_RfUr6-Mayv8uHwCY3r7BpjAUg.AwxVKcJexWf5uV91fjcoqt0dum0O4BWuOPChTPxrwnsg.JPEG%2FbAi0idc8E1nsOrdgDqMNttpt2ZTMlwWDTREN1BtXTF7lmA6AaS4TeK3KLabZEUd8NEdnugvP3krr.jpg&type=sc960_832"
+          },
+          {
+            "name": "메밀 갈레트 콤플레트 (Breizh)",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MDZfMjI0%2FMDAxNzg4NjYwMDU3NzQ3.aZTWNhrOAzTeekm-dHmFrL12p0C04PKUkpKRhSi3LuAg.m_R4TQuLYl56ZwFodIMQG8PWVZ9duJdpvRtExszJwfEg.PNG%2F4b1c5c9f-2441-4ae4-a7f1-0adf4c39f8d9.png&type=sc960_832"
+          }
+        ]
+      },
+      {
+        "area": "PARIS · 🇰🇷 프렌치가 물릴 때 아시안 국물 & 간편식 맛집",
+        "name": "Pho 14 · Song Heng (쌀국수) · Villa Papillon (태국) · Han Shi Fang (훠궈)",
+        "reservation": {
+          "status": "walkin",
+          "badge": "🚶 예약 불필요 · 워크인",
+          "when": "상시 워크인 가능 (단, Song Heng은 메뉴 2개뿐인 장인 맛집이라 오픈런 추천!)",
+          "tip": "수제버거 PNY Burger(Return of the Cowboy 강추·패티 굽기 선택), 마레 샌드위치 Alfi(테이크아웃), 아이스커피 되는 Partisan Café, 인생 크로크무슈 TRAM 서점카페도 모두 예약 없이 방문 가능!"
+        },
+        "desc": "유럽 겨울 여행 중 얼큰·따뜻한 국물이 그리운 어머니와 가족을 위한 히든카드! 루브르 옆 Pho 14 Opéra, 마레 오픈런 쌀국수 Song Heng, 세련된 태국 맛집 Villa Papillon, 고기 푸짐한 훠궈 Han Shi Fang.",
+        "url": "https://maps.app.goo.gl/bwTq4KLrow29zQNG8",
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA2MTBfMTgz%2FMDAxNzgxMDYzMjQyMDAz.i5kwLginaBb33lKXEwze6NRjWATjNLrcz1zoagzZssgg.0lfi9YbkYCV3ov98fd6I-pFRs6z8Tv2fa1tX-I10QKQg.JPEG%2FIMG%25A3%25DF9777.JPG&type=sc960_832",
+        "dishes": [
+          {
+            "name": "진한 소고기 쌀국수 (Pho 14 / Song Heng)",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20131220_221%2Fkshrx7_1387526812825JQ1wU_JPEG%2FPho_14_%25286%2529.jpg&type=sc960_832"
+          },
+          {
+            "name": "TRAM 서점카페 인생 크로크무슈",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20110625_259%2Fcoolcat1009_1308930157549U7zAj_JPEG%2F2.jpg&type=sc960_832"
           }
         ]
       }
