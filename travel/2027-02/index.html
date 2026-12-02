@@ -191,6 +191,8 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var
 .photo-badge{position:absolute;top:7px;left:7px;z-index:2;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:800;color:#fff;background:rgba(34,64,92,.86);backdrop-filter:blur(4px)}
 .photo-badge.food{background:rgba(182,80,46,.9)}
 .photo-badge.spot{background:rgba(30,122,76,.86)}
+.photo-badge.hotel{background:rgba(34,64,92,.9)}
+.photo-badge.room{background:rgba(169,123,31,.92)}
 .photo-meta{padding:7px 9px;font-size:12px;line-height:1.4;background:var(--surface)}
 .photo-meta strong{display:block;font-size:12.5px;color:var(--ink);margin-bottom:1px}
 .photo-meta span{color:var(--muted);display:block;font-size:11.5px}
@@ -690,7 +692,38 @@ function renderItinerary(itinerary) {
         </div>
       ` : "";
 
-      if (item.isRestaurant && item.storeImage) {
+      if (item.isHotel && item.exteriorImage) {
+        inlineVisualHtml = `
+          <div class="spot-visual-box">
+            ${item.hotelName ? `<div class="rest-name-banner">🏨 ${item.hotelName}</div>` : ""}
+            <div class="rest-photo-grid">
+              <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(item.exteriorImage)}', '${safeEsc(item.exteriorAlt || item.title + " 외부 건물")}')">
+                <span class="photo-badge hotel">🏢 외부 건물</span>
+                <img src="${item.exteriorImage}" alt="${safeEsc(item.exteriorAlt || item.title + " 외부 건물")}" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this, '${safeEsc(item.exteriorImage)}')"/>
+                <figcaption class="photo-meta"><strong>숙소 외부 건물 · 외관</strong><span>${item.exteriorAlt || ""}</span></figcaption>
+              </figure>
+              ${item.roomImage ? `
+                <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(item.roomImage)}', '${safeEsc(item.roomAlt || item.title + " 객실 내부")}')">
+                  <span class="photo-badge room">🛏️ 객실 내부</span>
+                  <img src="${item.roomImage}" alt="${safeEsc(item.roomAlt || item.title + " 객실 내부")}" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this, '${safeEsc(item.roomImage)}')"/>
+                  <figcaption class="photo-meta"><strong>객실 · 침실 내부</strong><span>${item.roomAlt || ""}</span></figcaption>
+                </figure>
+              ` : ""}
+              ${item.facilityImage ? `
+                <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(item.facilityImage)}', '${safeEsc(item.facilityAlt || item.title + " 내부 시설")}')">
+                  <span class="photo-badge spot">🛋️ ${item.facilityBadge || "내부 시설"}</span>
+                  <img src="${item.facilityImage}" alt="${safeEsc(item.facilityAlt || item.title + " 내부 시설")}" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this, '${safeEsc(item.facilityImage)}')"/>
+                  <figcaption class="photo-meta"><strong>${item.facilityTitle || "주방 · 라운지 내부"}</strong><span>${item.facilityAlt || ""}</span></figcaption>
+                </figure>
+              ` : ""}
+            </div>
+          </div>
+        `;
+        detailPhotoHtml = `
+          <figure><img src="${item.exteriorImage}" alt="${safeEsc(item.exteriorAlt || item.title)}" referrerpolicy="no-referrer" loading="lazy" onclick="openImageLightbox('${safeEsc(item.exteriorImage)}', '${safeEsc(item.exteriorAlt || item.title)}')" style="cursor:zoom-in" onerror="handleImageError(this, '${safeEsc(item.exteriorImage)}')"/><figcaption>🏢 ${item.exteriorAlt || item.title}</figcaption></figure>
+          ${item.roomImage ? `<figure><img src="${item.roomImage}" alt="${safeEsc(item.roomAlt || item.title)}" referrerpolicy="no-referrer" loading="lazy" onclick="openImageLightbox('${safeEsc(item.roomImage)}', '${safeEsc(item.roomAlt || item.title)}')" style="cursor:zoom-in" onerror="handleImageError(this, '${safeEsc(item.roomImage)}')"/><figcaption>🛏️ ${item.roomAlt || ""}</figcaption></figure>` : ""}
+        `;
+      } else if (item.isRestaurant && item.storeImage) {
         const dishes = item.dishes || [];
         inlineVisualHtml = `
           <div class="spot-visual-box">
@@ -855,12 +888,40 @@ function renderBookings(bookings) {
     return `<li${doneClass}>${c.text}</li>`;
   }).join("");
 
+  const safeEsc = s => String(s || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  const hotelsHtml = (bookings.hotels || []).map(h => `
+    <div class="card rest">
+      <div class="area">${h.stay}</div>
+      <h3>🏨 ${h.name}</h3>
+      <p style="font-size:13.5px;color:var(--muted);margin:2px 0 8px">📍 ${h.address}</p>
+      <div class="rest-card-photos" style="grid-template-columns:1fr 1fr">
+        ${(h.photos || []).map(p => `
+          <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(p.url)}', '${safeEsc(h.name + " · " + p.label)}')">
+            <span class="photo-badge ${p.type || "hotel"}">${p.badge}</span>
+            <img src="${p.url}" alt="${safeEsc(h.name + " " + p.label)}" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this, '${safeEsc(p.url)}')"/>
+            <figcaption class="photo-meta"><strong>${p.label}</strong></figcaption>
+          </figure>
+        `).join("")}
+      </div>
+      <p>${h.desc}</p>
+      <div class="btnrow">
+        <a class="btn" href="${h.mapUrl}" target="_blank" rel="noopener">📍 구글맵 보기</a>
+        ${h.webUrl ? `<a class="btn ghost" href="${h.webUrl}" target="_blank" rel="noopener">🌐 공식 안내</a>` : ""}
+      </div>
+    </div>
+  `).join("");
+
   const flightHtml = travelData.flights.map(renderFlightCard).join("");
 
   panel.innerHTML = `
     <h2>✈️ 항공편 일정 · 승객별 티켓</h2>
     <p class="sub">티켓을 누르면 해당 승객의 원본 항공권 또는 탑승권을 크게 볼 수 있습니다.</p>
     ${flightHtml}
+    ${hotelsHtml ? `
+      <h2>🏨 확정 숙소 안내 (외부 건물 · 객실 · 부대시설 내부)</h2>
+      <p class="sub">파리 4박 · 바르셀로나 3박 확정 숙소의 실제 건물 외관과 객실·간이주방·라운지 내부 모습입니다. 사진을 누르면 확대됩니다.</p>
+      <div class="grid">${hotelsHtml}</div>
+    ` : ""}
     <h2>${bookings.title}</h2>
     <p class="sub">${bookings.subtitle}</p>
     <div class="grid">${cardsHtml}</div>

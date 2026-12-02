@@ -240,9 +240,17 @@
             "lng": 2.295,
             "photoQuery": "Citadines Tour Eiffel Paris",
             "photoLabel": "시타딘 투르 에펠 호텔",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODAxMzBfMjY1%2FMDAxNTE3MzIxODQzNTg4.kbg1p6tZZYpnqoUTgX0IKboREyE7eY-0_RKHi5_cpj8g.SPHzcJiCSJwv3B3F_bCbbd2DTDat2_fvHaWAGztfX3Mg.JPEG.chobbo1004%2Fa8e3e6c800cae5f21cfb862f126169d3.jpg&type=sc960_832",
-            "imageAlt": "시타딘 투르 에펠 파리(Citadines Tour Eiffel Paris) 호텔 입구 외관",
-            "detail": "파리 호텔 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "isHotel": true,
+            "hotelName": "Citadines Tour Eiffel Paris (파리 4박 · 에펠탑 도보권 아파트형 레지던스)",
+            "exteriorImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA4MDFfMjA1%2FMDAxNzIyNTIxNjYxMzcy.hFU1VctO6BHq389rba6mI0OotSBhisLQaeydJXs4ogwg.Sz6-gfFkIjAWUaNFVHUq_pIeHNPDjgvnTEDZmSn39Zwg.JPEG%2FIMG_5138.jpg&type=sc960_832",
+            "exteriorAlt": "그르넬 대로 모퉁이 Citadines Tour Eiffel Paris 전체 건물 외관 (메트로 6·8·10호선 바로 앞)",
+            "roomImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA1MjRfMjg3%2FMDAxNzE2NTM3MjQ0OTg0.G_KAkoySANDRUqOfHL9BLhZ-obEQ_5FPPsqYWJH9mDIg.Bk_BWm8QadhGTj9gFZ2UMg8i7w6Yb1SaZyQtY88NUW8g.JPEG%2FIMG_8882.jpg&type=sc960_832",
+            "roomAlt": "Citadines Tour Eiffel Paris 객실 내부",
+            "facilityBadge": "조식 라운지 내부",
+            "facilityTitle": "1층 조식 다이닝 라운지 내부",
+            "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMDVfMjQ1%2FMDAxNzkxMTg0OTQ0OTk3.q93z689nIv8n8C74yG-fyljjiaaA-bAQitWob5Ymr7cg.BnwI6Xs-XefvfL8SbXy_yRNPlFhuNefDlTXl4P4ej-gg.PNG%2F%25BD%25C3%25C5%25B8%25B5%25F2_%25C5%25F5%25B8%25A3_%25BF%25A1%25C6%25E7_%25C6%25C4%25B8%25AE5.png&type=sc960_832",
+            "facilityAlt": "옐로우 포인트의 Citadines Tour Eiffel 1층 조식 라운지 내부",
+            "detail": "La Motte-Picquet – Grenelle 메트로역(6·8·10호선) 바로 앞에 위치해 교통이 매우 편리하며, 객실 내 전자레인지·싱크대·식기가 갖춰져 있어 어머니와 아침·야식 챙기기에 최적입니다."
           },
           {
             "time": "19:00",
@@ -346,10 +354,18 @@
             "lat": 48.849,
             "lng": 2.295,
             "photoQuery": "Citadines Tour Eiffel Paris",
-            "photoLabel": "파리 호텔 객실",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA1MjRfMjg3%2FMDAxNzE2NTM3MjQ0OTg0.G_KAkoySANDRUqOfHL9BLhZ-obEQ_5FPPsqYWJH9mDIg.Bk_BWm8QadhGTj9gFZ2UMg8i7w6Yb1SaZyQtY88NUW8g.JPEG%2FIMG_8882.jpg&type=sc960_832",
-            "imageAlt": "시타딘 투르 에펠 파리 레지던스 객실 내부",
-            "detail": "파리 호텔 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "photoLabel": "파리 호텔 야간 외관 · 객실",
+            "isHotel": true,
+            "hotelName": "Citadines Tour Eiffel Paris (야간 건물 외관 & 객실·중정 휴식)",
+            "exteriorImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEwMjJfNDQg%2FMDAxNzI5NTY3NDk2MjI2.vdkAc5Aqzr5pfUdjxzj9kJFXXUox8vAVFutlTgh3HFUg.yjZheyAQ_fHMxWePd0iEmyO9oR2Xt3nfpLDdJgSBkG4g.JPEG%2FIMG_9421.jpg&type=sc960_832",
+            "exteriorAlt": "밤에도 Citadines 파란 네온 간판이 눈에 잘 띄는 호텔 건물 야간 외관",
+            "roomImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA1MjRfMjg3%2FMDAxNzE2NTM3MjQ0OTg0.G_KAkoySANDRUqOfHL9BLhZ-obEQ_5FPPsqYWJH9mDIg.Bk_BWm8QadhGTj9gFZ2UMg8i7w6Yb1SaZyQtY88NUW8g.JPEG%2FIMG_8882.jpg&type=sc960_832",
+            "roomAlt": "편안한 침구와 암막 커튼이 갖춰진 객실 침대 내부",
+            "facilityBadge": "중정 정원 내부",
+            "facilityTitle": "호텔 내부 프라이빗 중정 테라스",
+            "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjZfMjA3%2FMDAxNzkwNDMxMDgxMDEy.V6mNPcHNSIfiJs_FFa5n6xlQc2bvUuNCjjWdnXp8dGUg.pD4x3f8FaYZiyoyX-vUZjUmLDQNnll063j2fmFU_FSog.PNG%2Fimage.png&type=sc960_832",
+            "facilityAlt": "투숙객 전용 조용한 안뜰 야외 라운지 공간",
+            "detail": "야간 에펠탑 산책 후 복귀 시 대로변 모퉁이 Citadines 간판이 밝게 켜져 있어 길 찾기가 안전하고 편리합니다."
           }
         ],
         "tip": "💡 첫날 팁: 장거리 비행 후라 무리한 일정은 피했어요. 야경 산책만 해도 파리 도착 실감이 납니다. 2월 파리 일몰은 18시 전후라 도착 직후부터 야경을 보기 좋습니다.",
@@ -380,10 +396,18 @@
             "lat": 48.849,
             "lng": 2.295,
             "photoQuery": "Citadines Tour Eiffel Paris",
-            "photoLabel": "파리 호텔 조식",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MThfMTgw%2FMDAxNzg5Njk0OTY0MDcw.zD1XaMBrEfRAXESiBx92i6rI0Y8LGtg5A1uwV_--XHcg.pr6bBp_vDowRldVzETO3H-D95gb5-odSjO0_z6mwyf4g.PNG%2Fimage.png&type=sc960_832",
-            "imageAlt": "파리 호텔 크루아상과 커피 조식",
-            "detail": "파리 호텔 조식 및 출발 준비 참고 사진입니다."
+            "photoLabel": "파리 호텔 조식 라운지",
+            "isHotel": true,
+            "hotelName": "Citadines Tour Eiffel Paris (호텔 건물 외관 & 객실·조식당 내부)",
+            "exteriorImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODAxMzBfMjY1%2FMDAxNTE3MzIxODQzNTg4.kbg1p6tZZYpnqoUTgX0IKboREyE7eY-0_RKHi5_cpj8g.SPHzcJiCSJwv3B3F_bCbbd2DTDat2_fvHaWAGztfX3Mg.JPEG.chobbo1004%2Fa8e3e6c800cae5f21cfb862f126169d3.jpg&type=sc960_832",
+            "exteriorAlt": "아침 햇살을 받는 Citadines Tour Eiffel 흰색 오스만 건물 외관",
+            "roomImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA1MjRfMjg3%2FMDAxNzE2NTM3MjQ0OTg0.G_KAkoySANDRUqOfHL9BLhZ-obEQ_5FPPsqYWJH9mDIg.Bk_BWm8QadhGTj9gFZ2UMg8i7w6Yb1SaZyQtY88NUW8g.JPEG%2FIMG_8882.jpg&type=sc960_832",
+            "roomAlt": "Citadines Tour Eiffel Paris 객실 내부",
+            "facilityBadge": "조식 라운지 내부",
+            "facilityTitle": "1층 조식 다이닝 라운지 내부",
+            "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMDVfMjQ1%2FMDAxNzkxMTg0OTQ0OTk3.q93z689nIv8n8C74yG-fyljjiaaA-bAQitWob5Ymr7cg.BnwI6Xs-XefvfL8SbXy_yRNPlFhuNefDlTXl4P4ej-gg.PNG%2F%25BD%25C3%25C5%25B8%25B5%25F2_%25C5%25F5%25B8%25A3_%25BF%25A1%25C6%25E7_%25C6%25C4%25B8%25AE5.png&type=sc960_832",
+            "facilityAlt": "Citadines Tour Eiffel 실제 조식 다이닝 라운지 내부",
+            "detail": "1층 조식 라운지 또는 호텔 바로 옆 파리 블랑제리(빵집) 크루아상으로 아침 식사 후 루브르로 출발합니다."
           },
           {
             "time": "09:00",
@@ -1520,10 +1544,18 @@
             "lat": 41.3872,
             "lng": 2.1732,
             "photoQuery": "Hotel Denit Barcelona",
-            "photoLabel": "Hotel Denit",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDAxMzFfNTIg%2FMDAxNTgwNDgxNDg5NDU2.4WVwfNO-eMyweIXnhOlalbIUwbofEZ_RLm0FK_Qe1XAg.odw89d6eqievg0tUQ4C-6U64lw6MFhu5ow7xJohP87Ig.JPEG.majestichotelgroup%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C4%25AB%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5_%25B0%25A1%25BC%25BA%25BA%25F1_%25C8%25A3%25C5%25DA_%25BC%25F7%25BC%25D2_%25C3%25DF%25C3%25B5_hotel_denit_3%25BC%25BA_%25BF%25B9%25BE%25E0_%25C7%25D2%25C0%25CE_%25C4%25DA%25B5%25E5.jpg&type=sc960_832",
-            "imageAlt": "카탈루냐 광장 인근 부티크 호텔 Hotel Denit Barcelona",
-            "detail": "Hotel Denit 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "photoLabel": "Hotel Denit 체크인",
+            "isHotel": true,
+            "hotelName": "Hotel Denit Barcelona (바르셀로나 3박 · 카탈루냐 광장 도보 3분 부티크 호텔)",
+            "exteriorImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTExMTRfOTUg%2FMDAxNTczNjU4MTIwNDE2.j99eQcCkUZ4sG_12JeDMptZYeuNcRtKXN6yRVzOK_r8g.hCRRO4S4b1Km7O__JmYI-rTVkvs4pxjXJNX3DOJjJXIg.JPEG.majestichotelgroup%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25BC%25F7%25BC%25D2_%25BF%25A9%25C7%25E0_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C8%25A3%25C5%25DA_%25B1%25D9%25C3%25B3_%25C4%25AB%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5_hotel_denit_%25B0%25F8%25C7%25D7_%25B9%25F6%25BD%25BA_%25C3%25DF%25C3%25B5_%25C1%25B6%25BD%25C4_%25C7%25D2%25C0%25CE_%25C4%25DA%25B5%25E5_%25BF%25B9%25BE%25E0_%25C0%25A7%25C4%25A1_%25B0%25A1%25BC%25BA%25BA%25F1.jpg&type=sc960_832",
+            "exteriorAlt": "검은색 'DE NIT' 돌출 간판과 통창 로비가 돋보이는 Hotel Denit 정문 건물 외관 (Carrer d'Estruc 24)",
+            "roomImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDAxMzFfNTIg%2FMDAxNTgwNDgxNDg5NDU2.4WVwfNO-eMyweIXnhOlalbIUwbofEZ_RLm0FK_Qe1XAg.odw89d6eqievg0tUQ4C-6U64lw6MFhu5ow7xJohP87Ig.JPEG.majestichotelgroup%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C4%25AB%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5_%25B0%25A1%25BC%25BA%25BA%25F1_%25C8%25A3%25C5%25DA_%25BC%25F7%25BC%25D2_%25C3%25DF%25C3%25B5_hotel_denit_3%25BC%25BA_%25BF%25B9%25BE%25E0_%25C7%25D2%25C0%25CE_%25C4%25DA%25B5%25E5.jpg&type=sc960_832",
+            "roomAlt": "군더더기 없이 깔끔한 모던 화이트·우드 톤 객실 침실 내부",
+            "facilityBadge": "1층 로비 내부",
+            "facilityTitle": "프런트 리셉션 & 소파 라운지 내부",
+            "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDAxMjBfMjc5%2FMDAxNTc5NTEwNjcyMjc1.38yov-lVvjux4V5GQAg-viTFaVO6KlRSdfZprUTnzgcg.BCapFO9sSs8kb3_XYujUqesNdxzGLBlWPJNjpkQGjB8g.JPEG.majestichotelgroup%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C8%25A3%25C5%25DA_%25B5%25A5%25B4%25CF%25C6%25AE_%25C3%25DF%25C3%25B5_%25B1%25B3%25C5%25EB_%25C0%25A7%25C4%25A1_%25C1%25C1%25C0%25BA_%25C8%25A3%25C5%25DA_%25BC%25F7%25BC%25D2_%25BD%25BA%25C6%25E4%25C0%25CE_%25BF%25A9%25C7%25E0_hotel_denit_%25B0%25F8%25C7%25D7_%25B9%25F6%25BD%25BA_%25C1%25A4%25B7%25F9%25C0%25E5_%25B1%25EE%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5.jpg&type=sc960_832",
+            "facilityAlt": "체크인 카운터와 폭신한 쿠션 소파가 놓인 1층 로비 내부",
+            "detail": "카탈루냐 광장(엘 코르테 잉글레스 백화점 뒤편) 조용한 보행자 골목에 위치해 치안과 정숙성이 뛰어나며, 지하 라운지에서 24시간 무료 커피·차를 이용할 수 있습니다."
           },
           {
             "time": "16:30",
@@ -1711,9 +1743,17 @@
             "lat": 41.3872,
             "lng": 2.1732,
             "photoQuery": "Hotel Denit Barcelona Breakfast",
-            "photoLabel": "Hotel Denit 조식",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA5MTRfMTAz%2FMDAxNjk0Njc3MTQ3NTY1.luq50B8clohFF7w06kRHKWwrqa2uIlq8TcplQZ-H3lMg.rzO1DQ7_8jdAgFOGNlwhT_R2_H8WRUyTthKxTyo_CW4g.JPEG.cysbiue%2F20230914_143520.jpg&type=sc960_832",
-            "imageAlt": "Hotel Denit 조식 라운지",
+            "photoLabel": "Hotel Denit 조식당",
+            "isHotel": true,
+            "hotelName": "Hotel Denit Barcelona (정문 외관 & 조식당·24시간 커피라운지 내부)",
+            "exteriorImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTExMTRfOTUg%2FMDAxNTczNjU4MTIwNDE2.j99eQcCkUZ4sG_12JeDMptZYeuNcRtKXN6yRVzOK_r8g.hCRRO4S4b1Km7O__JmYI-rTVkvs4pxjXJNX3DOJjJXIg.JPEG.majestichotelgroup%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25BC%25F7%25BC%25D2_%25BF%25A9%25C7%25E0_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C8%25A3%25C5%25DA_%25B1%25D9%25C3%25B3_%25C4%25AB%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5_hotel_denit_%25B0%25F8%25C7%25D7_%25B9%25F6%25BD%25BA_%25C3%25DF%25C3%25B5_%25C1%25B6%25BD%25C4_%25C7%25D2%25C0%25CE_%25C4%25DA%25B5%25E5_%25BF%25B9%25BE%25E0_%25C0%25A7%25C4%25A1_%25B0%25A1%25BC%25BA%25BA%25F1.jpg&type=sc960_832",
+            "exteriorAlt": "Hotel Denit Barcelona 석조 건물 입구 외관",
+            "roomImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA3MjdfMTM0%2FMDAxNTY0MTU0MzYwNjYz.PBtWgJfWcsJzvn94iYhPDvQwp5kHPhQ3etcvNAsYCD0g.GUJ32ST1IzvnQN_Y4iGowLxjiISAxGmilu89h4yEF58g.JPEG.majestichotelgroup%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25BF%25A9%25C7%25E0_%25C1%25D8%25BA%25F1_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25B0%25A1%25BC%25BA%25BA%25F1_%25C8%25A3%25C5%25DA_%25C3%25DF%25C3%25B5_%25C0%25FA%25B7%25C5_%25BF%25B9%25BE%25E0_%25C4%25AB%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5_%25BC%25F7%25BC%25D2_%25C7%25D2%25C0%25CE_%25C4%25DA%25B5%25E5_%25B5%25A5%25B4%25CF%25C6%25AE_hotel_denit_%25C0%25A7%25C4%25A1_%25B9%25E6%25B9%25FD_%25C1%25D8%25BA%25F1.jpg&type=sc960_832",
+            "roomAlt": "Hotel Denit 지하 조식 다이닝룸 및 24시간 커피바 내부",
+            "facilityBadge": "조식 플레이트",
+            "facilityTitle": "크루아상 · 커피 모닝 조식",
+            "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA5MTRfMTAz%2FMDAxNjk0Njc3MTQ3NTY1.luq50B8clohFF7w06kRHKWwrqa2uIlq8TcplQZ-H3lMg.rzO1DQ7_8jdAgFOGNlwhT_R2_H8WRUyTthKxTyo_CW4g.JPEG.cysbiue%2F20230914_143520.jpg&type=sc960_832",
+            "facilityAlt": "든든하게 챙겨 먹는 유럽식 아침 식사 플레이트",
             "detail": "호텔 조식 후 사그라다 파밀리아 오전 입장 시간에 맞춰 출발합니다."
           },
           {
@@ -2444,10 +2484,18 @@
             "lat": 41.3872,
             "lng": 2.1732,
             "photoQuery": "Hotel Denit Barcelona Lounge",
-            "photoLabel": "호텔 휴식",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA1MzBfNjcg%2FMDAxNjg1NDQwMTYyODA5.AJSYAVJ3HEEPJNL3YRfmqRGtCEC8Wl0ba-pwsMZlMsEg.JK_0Wb5a_uAoCH-YqOMz-1mMIfEUWduYOAHdF9wzytYg.JPEG.pulitzerhotels%2F0530_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C3%25E2%25C0%25E5_%25BC%25F7%25BC%25D2_%25C3%25DF%25C3%25B5.jpg&type=sc960_832",
-            "imageAlt": "만찬 전 잠시 쉬어가는 바르셀로나 호텔 객실·라운지",
-            "detail": "해변 산책 후 저녁 만찬 전 호텔에서 잠시 체력을 충전하는 구간입니다."
+            "photoLabel": "Hotel Denit 휴식",
+            "isHotel": true,
+            "hotelName": "Hotel Denit Barcelona (건물 외관 & 라운지·객실 휴식)",
+            "exteriorImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTExMTRfOTUg%2FMDAxNTczNjU4MTIwNDE2.j99eQcCkUZ4sG_12JeDMptZYeuNcRtKXN6yRVzOK_r8g.hCRRO4S4b1Km7O__JmYI-rTVkvs4pxjXJNX3DOJjJXIg.JPEG.majestichotelgroup%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25BC%25F7%25BC%25D2_%25BF%25A9%25C7%25E0_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C8%25A3%25C5%25DA_%25B1%25D9%25C3%25B3_%25C4%25AB%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5_hotel_denit_%25B0%25F8%25C7%25D7_%25B9%25F6%25BD%25BA_%25C3%25DF%25C3%25B5_%25C1%25B6%25BD%25C4_%25C7%25D2%25C0%25CE_%25C4%25DA%25B5%25E5_%25BF%25B9%25BE%25E0_%25C0%25A7%25C4%25A1_%25B0%25A1%25BC%25BA%25BA%25F1.jpg&type=sc960_832",
+            "exteriorAlt": "조용한 골목 안 Hotel Denit Barcelona 정문 외관",
+            "roomImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDAxMzFfNTIg%2FMDAxNTgwNDgxNDg5NDU2.4WVwfNO-eMyweIXnhOlalbIUwbofEZ_RLm0FK_Qe1XAg.odw89d6eqievg0tUQ4C-6U64lw6MFhu5ow7xJohP87Ig.JPEG.majestichotelgroup%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C4%25AB%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5_%25B0%25A1%25BC%25BA%25BA%25F1_%25C8%25A3%25C5%25DA_%25BC%25F7%25BC%25D2_%25C3%25DF%25C3%25B5_hotel_denit_3%25BC%25BA_%25BF%25B9%25BE%25E0_%25C7%25D2%25C0%25CE_%25C4%25DA%25B5%25E5.jpg&type=sc960_832",
+            "roomAlt": "저녁 만찬 전 잠시 다리를 쉬어가는 객실 침실 내부",
+            "facilityBadge": "창가 라운지",
+            "facilityTitle": "1층 DE NIT 통창 티 라운지 내부",
+            "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA1MjBfMTA0%2FMDAxNTg5OTA1Mjk1MTg3.wY2CLyeNG8CiVRQsfnf79G_B7U64iDw0Y_rRxbV3OuMg.dKfZaYGeerWqSl4t1TTki7b00spK4qzi6wszpcO5ZSsg.JPEG.majestichotelgroup%2F%25B0%25A1%25BC%25BA%25BA%25F1_%25C1%25C1%25C0%25BA_%25C8%25A3%25C5%25DA_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA.jpg&type=sc960_832",
+            "facilityAlt": "DE NIT 로고 유리창 옆 아늑한 화이트 라운지 좌석",
+            "detail": "해변 산책 후 저녁 만찬(Can Culleretes 도보 8분) 전 호텔에서 잠시 체력을 충전하는 구간입니다."
           },
           {
             "time": "19:30",
@@ -2772,9 +2820,17 @@
             "lng": 2.1732,
             "photoQuery": "Hotel Denit Barcelona",
             "photoLabel": "호텔 짐 수령",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDAxMzFfNTIg%2FMDAxNTgwNDgxNDg5NDU2.4WVwfNO-eMyweIXnhOlalbIUwbofEZ_RLm0FK_Qe1XAg.odw89d6eqievg0tUQ4C-6U64lw6MFhu5ow7xJohP87Ig.JPEG.majestichotelgroup%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C4%25AB%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5_%25B0%25A1%25BC%25BA%25BA%25F1_%25C8%25A3%25C5%25DA_%25BC%25F7%25BC%25D2_%25C3%25DF%25C3%25B5_hotel_denit_3%25BC%25BA_%25BF%25B9%25BE%25E0_%25C7%25D2%25C0%25CE_%25C4%25DA%25B5%25E5.jpg&type=sc960_832",
-            "imageAlt": "Hotel Denit 짐 수령 및 공항 출발 준비",
-            "detail": "보관해 둔 캐리어를 찾고 공항 전용 차량 픽업을 대기합니다."
+            "isHotel": true,
+            "hotelName": "Hotel Denit Barcelona (로비 수하물 수령 & 공항 출발 대기)",
+            "exteriorImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTExMTRfOTUg%2FMDAxNTczNjU4MTIwNDE2.j99eQcCkUZ4sG_12JeDMptZYeuNcRtKXN6yRVzOK_r8g.hCRRO4S4b1Km7O__JmYI-rTVkvs4pxjXJNX3DOJjJXIg.JPEG.majestichotelgroup%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25BC%25F7%25BC%25D2_%25BF%25A9%25C7%25E0_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C8%25A3%25C5%25DA_%25B1%25D9%25C3%25B3_%25C4%25AB%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5_hotel_denit_%25B0%25F8%25C7%25D7_%25B9%25F6%25BD%25BA_%25C3%25DF%25C3%25B5_%25C1%25B6%25BD%25C4_%25C7%25D2%25C0%25CE_%25C4%25DA%25B5%25E5_%25BF%25B9%25BE%25E0_%25C0%25A7%25C4%25A1_%25B0%25A1%25BC%25BA%25BA%25F1.jpg&type=sc960_832",
+            "exteriorAlt": "전용 픽업 차량 이동 전 나서는 Hotel Denit 정문 외관",
+            "roomImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA3MjNfMjg4%2FMDAxNTYzODc1NzkwMzQ5.nkGlQda87rjVx4csqkqLTUyHbfhh1aS4wW2qiyOV5Y0g.HNV-xtucf2eNIO0A0f40KK5qx5rg93flPZ8opbLWr5Ug.JPEG.barcelonaproject%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25B1%25EE%25C5%25BB%25B7%25E7%25B3%25C4_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25B1%25A4%25C0%25E5_%25B1%25D9%25C3%25B3_%25C8%25A3%25C5%25DA_%25C7%25D2%25C0%25CE_%25C3%25DF%25C3%25B5_%25B0%25A1%25BC%25BA%25BA%25F1_%25BC%25F7%25BC%25D2_%25BF%25B9%25BE%25E0_denit_%25B5%25A5%25B4%25CF%25C6%25AE_hotel_3%25BC%25BA_%25C4%25DA%25B5%25E5_%25C0%25A7%25C4%25A1_%25BF%25A9%25C7%25E0_%25C1%25D8%25BA%25F1_%25BD%25C3%25BC%25B3_%25B9%25E6_.jpg&type=sc960_832",
+            "roomAlt": "캐리어 정리 및 픽업 대기하기 편한 1층 모던 로비 홀 내부",
+            "facilityBadge": "리셉션 내부",
+            "facilityTitle": "프런트 데스크 & 대기 소파",
+            "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDAxMjBfMjc5%2FMDAxNTc5NTEwNjcyMjc1.38yov-lVvjux4V5GQAg-viTFaVO6KlRSdfZprUTnzgcg.BCapFO9sSs8kb3_XYujUqesNdxzGLBlWPJNjpkQGjB8g.JPEG.majestichotelgroup%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C8%25A3%25C5%25DA_%25B5%25A5%25B4%25CF%25C6%25AE_%25C3%25DF%25C3%25B5_%25B1%25B3%25C5%25EB_%25C0%25A7%25C4%25A1_%25C1%25C1%25C0%25BA_%25C8%25A3%25C5%25DA_%25BC%25F7%25BC%25D2_%25BD%25BA%25C6%25E4%25C0%25CE_%25BF%25A9%25C7%25E0_hotel_denit_%25B0%25F8%25C7%25D7_%25B9%25F6%25BD%25BA_%25C1%25A4%25B7%25F9%25C0%25E5_%25B1%25EE%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5.jpg&type=sc960_832",
+            "facilityAlt": "수하물 보관 서비스를 제공하는 1층 리셉션 내부",
+            "detail": "보관해 둔 캐리어를 찾고 마지막으로 액체류 선물(올리브오일 등)을 위탁 캐리어에 넣은 뒤 공항으로 이동합니다."
           },
           {
             "time": "16:00",
@@ -2870,6 +2926,76 @@
     ]
   },
   "bookings": {
+    "hotels": [
+      {
+        "stay": "🇫🇷 PARIS · 4박 (2027.02.06 토 ~ 02.10 수)",
+        "name": "Citadines Tour Eiffel Paris (시타딘 투르 에펠 파리)",
+        "address": "132 Bd de Grenelle, 75015 Paris (La Motte-Picquet – Grenelle역 바로 앞)",
+        "desc": "에펠탑·샹드마르스 공원 도보 10분 거리의 아파트형 레지던스 호텔입니다. 객실 내부에 전자레인지·인덕션·냉장고·식기가 완비된 간이주방이 있어 가족 여행 만족도가 매우 높고, 6·8·10호선 트리플 역세권입니다.",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Citadines+Tour+Eiffel+Paris",
+        "webUrl": "https://www.discoverasr.com/en/citadines/france/citadines-tour-eiffel-paris",
+        "photos": [
+          {
+            "badge": "🏢 외부 건물 (주간)",
+            "type": "hotel",
+            "label": "그르넬 대로 건물 외관 전경",
+            "url": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA4MDFfMjA1%2FMDAxNzIyNTIxNjYxMzcy.hFU1VctO6BHq389rba6mI0OotSBhisLQaeydJXs4ogwg.Sz6-gfFkIjAWUaNFVHUq_pIeHNPDjgvnTEDZmSn39Zwg.JPEG%2FIMG_5138.jpg&type=sc960_832"
+          },
+          {
+            "badge": "🌃 외부 건물 (야간)",
+            "type": "hotel",
+            "label": "Citadines 네온 간판 야간 외관",
+            "url": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEwMjJfNDQg%2FMDAxNzI5NTY3NDk2MjI2.vdkAc5Aqzr5pfUdjxzj9kJFXXUox8vAVFutlTgh3HFUg.yjZheyAQ_fHMxWePd0iEmyO9oR2Xt3nfpLDdJgSBkG4g.JPEG%2FIMG_9421.jpg&type=sc960_832"
+          },
+          {
+            "badge": "🛏️ 객실 내부",
+            "type": "room",
+            "label": "Citadines Tour Eiffel 객실 내부",
+            "url": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA1MjRfMjg3%2FMDAxNzE2NTM3MjQ0OTg0.G_KAkoySANDRUqOfHL9BLhZ-obEQ_5FPPsqYWJH9mDIg.Bk_BWm8QadhGTj9gFZ2UMg8i7w6Yb1SaZyQtY88NUW8g.JPEG%2FIMG_8882.jpg&type=sc960_832"
+          },
+          {
+            "badge": "🥐 조식당 · 라운지 내부",
+            "type": "spot",
+            "label": "1층 조식 다이닝 라운지 내부",
+            "url": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMDVfMjQ1%2FMDAxNzkxMTg0OTQ0OTk3.q93z689nIv8n8C74yG-fyljjiaaA-bAQitWob5Ymr7cg.BnwI6Xs-XefvfL8SbXy_yRNPlFhuNefDlTXl4P4ej-gg.PNG%2F%25BD%25C3%25C5%25B8%25B5%25F2_%25C5%25F5%25B8%25A3_%25BF%25A1%25C6%25E7_%25C6%25C4%25B8%25AE5.png&type=sc960_832"
+          }
+        ]
+      },
+      {
+        "stay": "🇪🇸 BARCELONA · 3박 (2027.02.10 수 ~ 02.13 토)",
+        "name": "Hotel Denit Barcelona (호텔 데니트 바르셀로나)",
+        "address": "Carrer d'Estruc, 24, Ciutat Vella, 08002 Barcelona (카탈루냐 광장 도보 3분)",
+        "desc": "카탈루냐 광장·엘 코르테 잉글레스 백화점 바로 뒤편 조용한 보행자 골목에 위치한 모던 부티크 호텔입니다. 고딕 지구·그라시아 거리·음악당이 모두 도보 3~8분 거리이며, 라운지에서 24시간 무료 커피·티를 제공합니다.",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hotel+Denit+Barcelona",
+        "webUrl": "https://www.denit.com/en/",
+        "photos": [
+          {
+            "badge": "🏢 외부 건물 · 정문",
+            "type": "hotel",
+            "label": "DE NIT 간판 & 정문 건물 외관",
+            "url": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTExMTRfOTUg%2FMDAxNTczNjU4MTIwNDE2.j99eQcCkUZ4sG_12JeDMptZYeuNcRtKXN6yRVzOK_r8g.hCRRO4S4b1Km7O__JmYI-rTVkvs4pxjXJNX3DOJjJXIg.JPEG.majestichotelgroup%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25BC%25F7%25BC%25D2_%25BF%25A9%25C7%25E0_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C8%25A3%25C5%25DA_%25B1%25D9%25C3%25B3_%25C4%25AB%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5_hotel_denit_%25B0%25F8%25C7%25D7_%25B9%25F6%25BD%25BA_%25C3%25DF%25C3%25B5_%25C1%25B6%25BD%25C4_%25C7%25D2%25C0%25CE_%25C4%25DA%25B5%25E5_%25BF%25B9%25BE%25E0_%25C0%25A7%25C4%25A1_%25B0%25A1%25BC%25BA%25BA%25F1.jpg&type=sc960_832"
+          },
+          {
+            "badge": "🛏️ 객실 내부",
+            "type": "room",
+            "label": "모던 화이트 객실 침실 내부",
+            "url": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDAxMzFfNTIg%2FMDAxNTgwNDgxNDg5NDU2.4WVwfNO-eMyweIXnhOlalbIUwbofEZ_RLm0FK_Qe1XAg.odw89d6eqievg0tUQ4C-6U64lw6MFhu5ow7xJohP87Ig.JPEG.majestichotelgroup%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C4%25AB%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5_%25B0%25A1%25BC%25BA%25BA%25F1_%25C8%25A3%25C5%25DA_%25BC%25F7%25BC%25D2_%25C3%25DF%25C3%25B5_hotel_denit_3%25BC%25BA_%25BF%25B9%25BE%25E0_%25C7%25D2%25C0%25CE_%25C4%25DA%25B5%25E5.jpg&type=sc960_832"
+          },
+          {
+            "badge": "🛋️ 1층 리셉션 · 로비 내부",
+            "type": "spot",
+            "label": "프런트 데스크 & 로비 소파 홀",
+            "url": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDAxMjBfMjc5%2FMDAxNTc5NTEwNjcyMjc1.38yov-lVvjux4V5GQAg-viTFaVO6KlRSdfZprUTnzgcg.BCapFO9sSs8kb3_XYujUqesNdxzGLBlWPJNjpkQGjB8g.JPEG.majestichotelgroup%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C8%25A3%25C5%25DA_%25B5%25A5%25B4%25CF%25C6%25AE_%25C3%25DF%25C3%25B5_%25B1%25B3%25C5%25EB_%25C0%25A7%25C4%25A1_%25C1%25C1%25C0%25BA_%25C8%25A3%25C5%25DA_%25BC%25F7%25BC%25D2_%25BD%25BA%25C6%25E4%25C0%25CE_%25BF%25A9%25C7%25E0_hotel_denit_%25B0%25F8%25C7%25D7_%25B9%25F6%25BD%25BA_%25C1%25A4%25B7%25F9%25C0%25E5_%25B1%25EE%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5.jpg&type=sc960_832"
+          },
+          {
+            "badge": "🥐 조식당 · 커피바 내부",
+            "type": "spot",
+            "label": "지하 조식 라운지 & 24시 무료 커피바",
+            "url": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA3MjdfMTM0%2FMDAxNTY0MTU0MzYwNjYz.PBtWgJfWcsJzvn94iYhPDvQwp5kHPhQ3etcvNAsYCD0g.GUJ32ST1IzvnQN_Y4iGowLxjiISAxGmilu89h4yEF58g.JPEG.majestichotelgroup%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25BF%25A9%25C7%25E0_%25C1%25D8%25BA%25F1_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25B0%25A1%25BC%25BA%25BA%25F1_%25C8%25A3%25C5%25DA_%25C3%25DF%25C3%25B5_%25C0%25FA%25B7%25C5_%25BF%25B9%25BE%25E0_%25C4%25AB%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5_%25BC%25F7%25BC%25D2_%25C7%25D2%25C0%25CE_%25C4%25DA%25B5%25E5_%25B5%25A5%25B4%25CF%25C6%25AE_hotel_denit_%25C0%25A7%25C4%25A1_%25B9%25E6%25B9%25FD_%25C1%25D8%25BA%25F1.jpg&type=sc960_832"
+          }
+        ]
+      }
+    ],
     "title": "개별 예약 · 선택 관람",
     "subtitle": "기존 루브르·베르사유·사그라다/구엘에 더해 생트샤펠·피카소·음악당은 선택 예약입니다. 아래는 예약 완료 표시가 아니라 추천 후보이며, 2027년 입장 슬롯과 요금은 예약 전 확인하세요.",
     "items": [
