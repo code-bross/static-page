@@ -341,7 +341,7 @@ window.QINGDAO_TRIP_DATA = {
         "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAzMjdfMTU3%2FMDAxNzc0NTg4NjM5MTU5.o1cXAS6m8w6kil_zOsOShxc_j24DZExluVF8pz-3Wb0g.ALS_q3dQ7xqCD4bdC7V_MEbEIHqEnW8295U_a9NKhRQg.JPEG%2FIMG%25EF%25BC%25BF3273.jpg&type=sc960_832"
       ],
       "details": "L5층 루위에서 카오위를 먹은 뒤 바로 아래층으로 내려오며 즐기는 완샹청 에그타르트 도장깨기 코스입니다.\n\n• 🥇 [LG층 · 차오브율리안 (乔布与莉莲)]: 계란 비린내 제로! 바삭한 파이지와 진한 카라멜 에그 필링이 완벽해 블로거 일행 전원 1등으로 꼽은 에그타르트\n• 🥈 [L2층 · 바오스푸 (鲍师傅糕点)]: 식품관 방향 위치, 개당 4.5위안(약 900원!)의 미친 가성비 정석 에그타르트 & 단짠단짠 살살 녹는 로우송(포크플로스)\n• 🥉 [L1층 · 버터풀앤크리멀리스 (구석 줄 서는 곳)]: 피스타치오 가득 고급스러운 '두바이 에그타르트' 추천\n• 🏅 [B2층 · 나이쉐의 차 (奈雪的茶)]: 큼직하고 파이지가 압도적으로 바삭한 꽃모양 에그타르트",
-      "guide": "포장한 에그타르트와 지하 홀리랜드 수건케이크를 들고 5·4광장 야경 산책 후 스위트룸에서 맥주·티와 함께 즐기세요!",
+      "guide": "포장 후 19:00 정각에 '완샹청 1번 게이트(동남광장)'로 나오면 15분간 인공 눈이 내리는 초대형 크리스마스 트리 포토존(평일 18·19·20시 / 주말 17~20시 정각 눈 내림 · 무료!)을 바로 만날 수 있습니다! 지하 올레마트에서 대유행 '나이피즈 우유껍질 요거트(奶皮子酸奶)'도 꼭 하나 챙기세요.",
       "amapQuery": "鲍师傅糕点(青岛万象城店)",
       "gmapQuery": "The MixC Qingdao, 6 Shandong Rd, Shinan District, Qingdao",
       "lat": 36.0692,
@@ -526,7 +526,7 @@ window.QINGDAO_TRIP_DATA = {
         "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20150422_208%2Fdadepoman_1429665141540xDWn6_JPEG%2F042215_0114_6.jpg&type=sc960_832"
       ],
       "details": "1934년 완공된 독일 고딕·로마네스크 절충 양식의 대성당입니다. 노란 화강암 외벽과 붉은 쌍둥이 종탑이 어우러져 크리스마스 당일 유럽 광장에 와 있는 듯한 낭만을 선사합니다.",
-      "guide": "성당 앞 광장 왼쪽 내리막 돌길 모퉁이에서 로우앵글로 찍으면 두 첨탑이 완벽히 담깁니다! 점심 맛집 메이다얼까지 도보 3분",
+      "guide": "성당 앞 광장 왼쪽 내리막 돌길 + 인근 중산로 '상제리(上街里) 무료 루프탑 전망대'에 오르면 붉은 지붕과 성당 첨탑을 한눈에 내려다볼 수 있습니다! 전통 꼬치 골목 '피차이위엔(劈柴院)'도 도보 5분 거리",
       "amapQuery": "圣弥厄尔大教堂",
       "gmapQuery": "St. Michael's Cathedral, 15 Zhejiang Rd, Shinan District, Qingdao",
       "lat": 36.0677,
@@ -655,7 +655,7 @@ window.QINGDAO_TRIP_DATA = {
         "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20151119_182%2Fyou_0604_1447941405519aGrcm_JPEG%2FC360_2015-11-07-14-39-10-155.jpg&type=sc960_832"
       ],
       "details": "해발 60m의 아담한 언덕 공원으로, 계단을 5분만 오르면 3층 팔각 정자 '람조각(览潮阁)'에서 잔교·제1해수욕장·독일식 붉은 지붕 마을이 360도로 펼쳐집니다.",
-      "guide": "일몰 감상 후 아래쪽 '대학로(大学路)·어산로(鱼山路) 붉은 담벼락 모퉁이'에서 인증샷 한 장 남기고 디디 택시로 타이동 이동!",
+      "guide": "일몰 감상 후 아래쪽 '대학로 홍벽(大学路 网红墙)' 인증샷 → 대학로 빈티지 소품샵 '지옌위반(羁言与伴)' & 즉석사진 '1/4 PHOTO' → 고양이 정원 카페 '먀오위 커피(喵屿咖啡馆 · 龙山路41号)' 구경 후 타이동으로 이동!",
       "amapQuery": "小鱼山公园",
       "gmapQuery": "Xiaoyushan Park, Qingdao",
       "lat": 36.0583,
@@ -805,7 +805,7 @@ window.QINGDAO_TRIP_DATA = {
         "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA5MjZfMjM3%2FMDAxNTY5NDg2OTgzNDY1.wjd8tAlrg3PyKHToP3zlMlvZ-gr6u7v511oTSYuIO3Mg.0QLLimhF6h4rIwX1fMdqpZ7BFXQdWmNJqPKtPiskoXog.JPEG.grace5427%2F1569486794094.jpg&type=sc960_832"
       ],
       "details": "만리장성 관문 이름을 딴 가로수길에 유럽 각국 양식의 별장이 모인 '만국 건축 박물관'입니다. 조용한 겨울 아침 부부가 두 손 잡고 산책하며 스냅 사진을 찍기에 가장 우아한 구역입니다.",
-      "guide": "공주루 외관 → 제2해수욕장 방파제 → 화석루 코스로 45분 산책 후 택시로 요트경기장 이동(약 12분)",
+      "guide": "공주루 외관 → 제2해수욕장 방파제 → 화석루 코스로 산책! ★크리스마스 시즌(12/24~27 금~일)에는 바로 옆 옛 벨기에 영사관(比利时领事馆旧址 · 太平角一路21号)에서 우체국 테마 마켓 '기적의 우체국(엽서·빨간가방 세트 12.9위안)'도 열립니다!",
       "amapQuery": "八大关风景区",
       "gmapQuery": "Badaguan Scenic Area, Qingdao",
       "lat": 36.0485,
@@ -839,7 +839,7 @@ window.QINGDAO_TRIP_DATA = {
         "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEyMzBfMjk0%2FMDAxNzY3MTA2MDg0ODE4.wZYOaer4pzjmFtdSChT2P2fABVz3u9ue2IP-OJq-vIog.IiCb2bI6MXYNE7ztWJt6gALLJ9shmowR1sX5W7vzjG8g.JPEG%2F900%25A3%25DF1767106036152.jpg&type=sc960_832"
       ],
       "details": "2008 베이징 올림픽 요트 종목이 열렸던 세련된 마리나 파크입니다. 건너편 5·4광장 스카이라인과 정박한 요트들이 어우러져 이국적인 해안 풍경을 선사합니다.",
-      "guide": "바닷바람이 강할 때는 바로 옆 오션뷰 럭셔리 백화점 '하이신광장(海信广场)' 실내 카페로 유연하게 이동하세요!",
+      "guide": "12월 목~일요일에는 해상 플랫폼에서 '윈터 재즈 타운(16:00~18:00 재즈 라이브 · 17:00 트리 점등식)' 행사도 열립니다! 바람이 강할 땐 바로 옆 '하이신광장(海信广场)' 실내 오션뷰 카페로 이동하세요",
       "amapQuery": "青岛奥林匹克帆船中心",
       "gmapQuery": "Qingdao Olympic Sailing Center",
       "lat": 36.0585,
@@ -976,16 +976,16 @@ window.QINGDAO_TRIP_DATA = {
       "lng": 120.3835,
       "recommendations": [
         {
-          "name": "중국 한정 오레오 (복숭아우롱 · 말차무화과) & 프란지 쿠키",
-          "price": "7~12 CNY (약 1,500~2,400원)",
-          "desc": "한국에 없는 차·과일 블렌딩 시리즈로 회사 동료 선물 만족도 1위",
-          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjJfOCAg%2FMDAxNzkwMDU0MzYxNjAw.vC9y8ia7htDmh43am_m7AI1s6M9L8QtEMuCWdKCVqvcg.LEyg3bGEpog9iiujXOjVji50GgL7RthvdI9ksp05YoUg.JPEG%2FP20260616_182228310_C7E49E3C-E466-4096-948A-B2F516C05405.JPG&type=sc960_832"
+          "name": "나이피즈 우유껍질 요거트(奶皮子酸奶) & 중국 한정 오레오",
+          "price": "요거트 8~15 CNY · 오레오 7~12 CNY",
+          "desc": "크림치즈 같은 꾸덕한 우유막이 올라간 인스타 대유행 요거트(현지 취식!) & 복숭아우롱 오레오",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjFfMjg1%2FMDAxNzg5OTE4NjY3MTc0._lVszXY_ZVM9bNODqs3U3uCLe1cIwv-P3_2ZQvuDn3Ag.2MyZ7nylvMtVwvfHMj5MAj40jf7Rq5_UNldP_LEui2gg.JPEG%2F900_1789917594958.jpg&type=sc960_832"
         },
         {
-          "name": "칭다오 원장맥주(原浆) 1L 알루미늄 보틀 & 꿀땅콩",
-          "price": "원장 1L 약 45~58 CNY (약 10,000원)",
-          "desc": "맥주박물관 휴무 대신 꼭 챙기는 7일 효모 생맥주 (반드시 위탁수하물로 패킹!)",
-          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MTBfNTIg%2FMDAxNzg2MzIwODI0MTAw.Fu90RlZzRO5FxqeyLctH8OS-drLGr3U8sdePyxMXU08g.vCJRCixa-vYfP9Nvo_9jUiCkqbgPE-b9BBI8G8MbR2cg.JPEG%2FIMG%25A3%25DF9887.jpg&type=sc960_832"
+          "name": "강소백 복숭아 고량주(江小白 果立方) & 원장맥주 1L",
+          "price": "강소백 약 18~25 CNY · 원장 1L 약 48 CNY",
+          "desc": "MZ 인기 1위 달콤한 복숭아·유자 고량주와 7일 효모 원장맥주 (100% 위탁수하물 패킹!)",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEwMjZfMzYg%2FMDAxNzYxNDg3MDk4NzAw.R6k8W6wejbnd9_b5uAZDy0xjuv-g8Ia6PjvNbVCL8qkg.svlAjbNq7svj59NBQyAKUeaMJV0meFPZQHOmO0gQJOMg.JPEG%2F900%25A3%25DF20250912%25A3%25DF080924.jpg&type=sc960_832"
         }
       ]
     },
@@ -1258,6 +1258,99 @@ window.QINGDAO_TRIP_DATA = {
       "gmapQuery": "Xiaomaidao Park, Laoshan District, Qingdao",
       "lat": 36.0485,
       "lng": 120.4315
+    },
+    {
+      "id": "opt-laoweidao",
+      "time": "인스타 화제 맛집 후보",
+      "place": "1937 청도노미도 (1937青岛老味道 · 개불덮밥 & 마늘쫑볶음+꽃빵)",
+      "cnName": "1937青岛老味道·海肠捞饭(中山路店)",
+      "emoji": "🥢",
+      "category": "맛집",
+      "isRestaurant": true,
+      "ytBadge": "📱 인스타 릴스 2관왕 맛집",
+      "desc": "향신료·고수 못 먹는 한국인도 극찬! '고기해산물 마늘쫑볶음+꽃빵' & 칭다오 명물 '개불덮밥' (중산로·5.4광장 체인)",
+      "reservation": {
+        "status": "walkin",
+        "badge": "🚶 예약 불필요 · 중산로/5.4광장 체인",
+        "when": "2일차 점심 메이다얼 대기가 길거나 3일차 저녁 대안으로 언제든 워크인 가능",
+        "tip": "이 외에도 숙소 근처 민장루 로컬 양꼬치 노포 '대홍문(大红门济南烧烤)', 완샹청 가성비 중식 '와이포지아(外婆家)', 시뷰가든호텔 광둥식 딤섬 '웨하이 레스토랑(粤海餐厅)'도 인스타 추천 후보!"
+      },
+      "koreanReviewsNote": "인스타 릴스 다수에서 '칭다오 여행 중 제일 맛있었던 집'으로 꼽힌 칭다오 전통 해산물 요리 체인! 한글 메뉴판 기준 '해물이 가득한 작은만두(고기해산물 마늘쫑볶음+빵 · 69위안)'와 탱글한 '개불덮밥(海肠捞饭)'이 시그니처입니다.",
+      "orderTipCn": "海肠捞饭一份，海鲜肉末炒蒜苔配小饼(69元)一份，风味茄子一份。(개불덮밥 1개, 해물고기 마늘쫑볶음+빵 세트 1개, 가지튀김 1개 주세요)",
+      "storeImg": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTRfMjQx%2FMDAxNzk0NTg3MTA1ODYw.rfbFQn4EwzHP2BdlNMMxtFZynw4tWUI2wNYz4oCV15Ug.N8_6b8Hb5x8-LEdqDC4ec1ZhEKek8hcRKpzd84cO_aMg.JPEG%2FDSC07560.JPG&type=sc960_832",
+      "storeAlt": "1937 청도노미도(1937青岛老味道) 한국어·중국어 대표 메뉴 안내",
+      "imgs": [
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTRfNjIg%2FMDAxNzk0NTg3MTI2ODkz.ai38TId9DB1U4_ewNbjTJ1QwyCrdCmPsXOPCTA4Q32Eg.inBImRaYI5rjdqrD36QvWbTSdu1rw_yUj3wb3A3ilKgg.JPEG%2FDSC07538.JPG&type=sc960_832"
+      ],
+      "menus": [
+        {
+          "name": "칭다오 명물 개불덮밥 (海肠捞饭)",
+          "price": "약 78~88 CNY (약 16,000원)",
+          "desc": "꼬들꼬들한 활개불과 부추·감칠맛 소스를 따끈한 밥 위에 듬뿍 얹어 비벼 먹는 칭다오 대표 별미",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTRfNjIg%2FMDAxNzk0NTg3MTI2ODkz.ai38TId9DB1U4_ewNbjTJ1QwyCrdCmPsXOPCTA4Q32Eg.inBImRaYI5rjdqrD36QvWbTSdu1rw_yUj3wb3A3ilKgg.JPEG%2FDSC07538.JPG&type=sc960_832"
+        },
+        {
+          "name": "고기해산물 마늘쫑볶음+빵 & 가지튀김",
+          "price": "69 CNY (약 13,500원)",
+          "desc": "향신료 거부감 제로! 매콤짭조름한 마늘쫑 해물볶음을 따끈한 빵 사이에 넣어 먹는 인기 1위 메뉴",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTRfMjY1%2FMDAxNzk0NTg3MTI1NDYx.Ci95TYLMm_75esrv_EL_8saSgrrK-PauLWVHbmBT2D4g.680L5ckrBZznPNG7U3zrjL8RZ6ln8OOebeVd0CY0F0Ig.JPEG%2FDSC07534.JPG&type=sc960_832"
+        }
+      ],
+      "amapQuery": "1937青岛老味道(中山路店)",
+      "gmapQuery": "76 Gaomi Rd, Shibei District, Qingdao",
+      "lat": 36.0702,
+      "lng": 120.3198
+    },
+    {
+      "id": "opt-beach3",
+      "time": "선택 야경 스팟",
+      "place": "제3해수욕장 야경 포토스팟 (第三海水浴场)",
+      "cnName": "第三海水浴场",
+      "emoji": "🌌",
+      "category": "관광",
+      "desc": "팔대관 바로 동쪽 해변! 5·4광장 정면보다 푸산만 마천루 라이트쇼 스카이라인 전체가 한 프레임에 훨씬 넓고 선명하게 담기는 인스타 야경 명당",
+      "entrance_fee": "무료 (라이트쇼 동절기 18:40~20:00 · 월요일 휴무)",
+      "imgs": [
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fimage.nmv.naver.net%2Fblog_2024_06_30_2001%2FjWCyVNN2q3_01.jpg&type=sc960_832"
+      ],
+      "amapQuery": "青岛第三海水浴场",
+      "gmapQuery": "No. 3 Bathing Beach, Shinan District, Qingdao",
+      "lat": 36.0518,
+      "lng": 120.3658
+    },
+    {
+      "id": "opt-yanerdao",
+      "time": "선택 해안 산책",
+      "place": "옌얼다오 해안공원 (燕儿岛山公园)",
+      "cnName": "燕儿岛山公园",
+      "emoji": "🌊",
+      "category": "관광",
+      "desc": "올림픽 요트경기장 동쪽 바다를 따라 나무 데크길과 해안 동굴 포토존이 이어지는 한적한 현지인 오션뷰 산책 공원",
+      "entrance_fee": "무료",
+      "imgs": [
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA2MTJfMTUy%2FMDAxNzE4MTg0MjAzMDU3.UyI8rtnb-OHjyNyrzKtwdhHTqJojf_lRXruJYs09nNYg.XVDxFw78myril6i5AF1PQX8wobaJa7nuTI17gvAieiQg.JPEG%2F20240609%25A3%25DF181617.jpg&type=sc960_832"
+      ],
+      "amapQuery": "燕儿岛山公园",
+      "gmapQuery": "Yanerdao Mountain Park, Shinan District, Qingdao",
+      "lat": 36.0542,
+      "lng": 120.4135
+    },
+    {
+      "id": "opt-silu",
+      "time": "신상 공연 테마파크 후보",
+      "place": "칭다오 실크로드 로맨스 파크 · 사루천고정 (丝路千古情景区)",
+      "cnName": "青岛丝路千古情景区",
+      "emoji": "🎭",
+      "category": "관광",
+      "desc": "공항 인근 신상 초대형 테마파크! 무대를 따라 객석 의자가 통째로 움직이고 실제 낙타가 등장하는 대륙 스케일 블록버스터 뮤지컬 쇼 (입장+지정석 예약 권장 · 앞쪽 왼쪽/중앙 명당)",
+      "entrance_fee": "성인 공연패키지 약 198~260 CNY (출국/입국일 공항 연계 또는 우천·한파 시 실내 코스로 추천)",
+      "imgs": [
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA3MTBfODMg%2FMDAxNzgzNjY2ODAyODI2.J_KG_ddTRWFC0J3gBrMV3Z8uOgI5ONXRehnIvdgON2Ig.PS9YYgJS2Rg0-Ey2eKUR5qYI_h6N5Zilvtrb8QJRkUgg.JPEG%2F%25DA%25B0%25E3%25E1%253F%25F8%25B8_20260710145856_592_1190.jpg&type=sc960_832"
+      ],
+      "amapQuery": "青岛丝路千古情景区",
+      "gmapQuery": "Hongdao, Chengyang District, Qingdao",
+      "lat": 36.2155,
+      "lng": 120.2685
     }
   ],
   "budgetDefaults": {

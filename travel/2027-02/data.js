@@ -24,15 +24,15 @@
       },
       {
         "icon": "💶",
-        "label": "패키지 총액",
-        "text": "17,796,000원",
-        "bold": "17,796,000원"
+        "label": "확정 총액",
+        "text": "18,396,000원 (패키지+좌석업그레이드)",
+        "bold": "18,396,000원"
       }
     ],
     "dday": {
       "targetDate": "2027-02-06T10:05:00+09:00",
       "balanceDeadline": "2027.01.15 · 8,596,000원",
-      "depositNote": "계약금+항공 예약금 920만원 납부 완료 (10/7)"
+      "depositNote": "계약금+항공예약금 920만(10/7) + 파리행 좌석업그레이드 60만(11/25) = 총 980만원 납부 완료"
     },
     "footer": "일정 기준일: 2027년 2월 6일(토) 출발 · 항공/호텔은 웹투어 패키지 확정 사항 기준 · 개별 투어 상품의 옵션·가격·예약 가능 여부는 각 상품 페이지에서 최종 확인하세요.<br>루브르 운영시간: louvre.fr · 베르사유: chateauversailles.fr 공식 안내 참고.<br>동선·선택 관람 추천안: 2026-11-30 갱신. 사진 검색은 외부 검색 결과, 내장 사진은 해당 장소 또는 명시된 대표 사진입니다. 온라인 지도·외부 사진은 인터넷 연결이 필요합니다."
   },
@@ -48,7 +48,7 @@
       "toCity": "파리 T2E",
       "arrival": "2/6 16:25",
       "duration": "14시간 20분",
-      "note": "직항 · 이코노미 Q · 무료 수하물 1개 · 전자항공권 (탑승권 아님)",
+      "note": "직항 · 파리행 좌석 업그레이드 완료(11/25 결제 · 60만원) · 무료 수하물 1개 · 전자항공권",
       "tickets": [
         "oz-youngkil",
         "oz-sujin",
@@ -279,7 +279,7 @@
               "badge": "📅 예약 필요",
               "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
               "tip": "토요일 저녁이라 현지인 손님이 많습니다. 장거리 비행 직후 추위에 줄 서지 않도록 공식 웹 예약 권장 (항공 도착 여유 고려 19:15~19:30 슬롯 추천)",
-              "url": "https://www.lecafeducommerce.com/en/",
+              "url": "https://www.sevenrooms.com/reservations/cafeducommerce",
               "urlLabel": "🗓️ 공식 예약 페이지"
             },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20160310_176%2Feverafter21_14575938794683xmMc_JPEG%2FIMG_0873.JPG&type=sc960_832",
@@ -717,7 +717,7 @@
               "badge": "📅 예약 필요 (또는 오픈 15분 전 대기)",
               "when": "출발 2~4주 전 (2027년 1월 중순 슬롯 오픈 시)",
               "tip": "20:30 세느강 유람선 일정이 이어지므로 Bouillon Pigalle 온라인 사전 예약 필수! (Pink Mamma를 워크인으로 갈 경우 저녁 오픈 15~20분 전 대기가 가장 빠릅니다)",
-              "url": "https://bouillonlesite.com/en/bouillon-pigalle-en",
+              "url": "https://bouillonlesite.com/en/",
               "urlLabel": "🗓️ Bouillon 예약"
             },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA4MDdfMjI0%2FMDAxNzIzMDA5NDU3Mjc3.iURsZ9_rPZ1QD_XniZNDYDQMJfErXkldeRbjpGTvqKIg.FF0AcMEqUkF_0vGQ3FZlhfc2qRKUokQBpTh9xXd_6skg.JPEG%2FIMG_7934.JPG&type=sc960_832",
@@ -1085,7 +1085,7 @@
               "badge": "📅 예약 필요",
               "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
               "tip": "매장 좌석이 아담해 저녁 시간 4인 테이블은 방문 지점(오데옹·마레 등) 확정 후 온라인 사전 예약 필수",
-              "url": "https://www.breizhcafe.com/en",
+              "url": "https://en.breizhcafe.com/reservation",
               "urlLabel": "🗓️ 지점별 예약 페이지"
             },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEwMTVfMjY2%2FMDAxNzI4OTg2NjAxODI1.THzfLCx_IYIA1AKJFfJ8eScS1pfSzaHBjSlU2z8mtJkg.VE3TBEXBnS35lxGzOQlQwiLeTCCrhqYKw7Joh9IQ4H4g.JPEG%2FIMG_4222.JPG&type=sc960_832",
@@ -1665,7 +1665,7 @@
               "badge": "📅 예약 필요",
               "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
               "tip": "2월은 겨울 대파구이 '깔솟(Calçots)' 제철 성수기이므로 구글맵 예약(El Glop) 또는 공식 웹(Mussol Casp)으로 4인석 사전 예약 필수!",
-              "url": "https://www.mussolrestaurant.cat/en",
+              "url": "https://mussolrestaurant.com/en/reservations/mussol-casp-catalan-grill/",
               "urlLabel": "🗓️ Mussol 공식 예약"
             },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEyMTJfMTc1%2FMDAxNzAyMzgzNjkyOTQ3.LaOoGbO2q70VjQfHTus-8MTiCj9eH1v9BjT_MBaFaS0g.3nhB3_S9_P-si0oh-SukRSdugWADmOkSmLGQ3Vd2aKQg.JPEG.pulitzerhotels%2F1212_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25BF%25A9%25C7%25E0_%25BC%25F7%25BC%25D2_%25C3%25DF%25C3%25B5___%25C5%25D7%25B6%25F3%25BD%25BA_%25C0%25D6%25B4%25C2_%25B0%25B4%25BD%25C7.jpg&type=sc960_832",
@@ -1870,7 +1870,7 @@
               "badge": "📅 예약 필요",
               "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
               "tip": "오후 구엘 공원 시간지정 입장에 늦지 않도록 점심 오픈 첫 타임(통상 13:00 오픈 여부 확인)으로 사전 예약 필수!",
-              "url": "https://elmercaderdeleixample.com/",
+              "url": "https://maps.app.goo.gl/Y5bZqhfgxqZpLvDM8",
               "urlLabel": "🗓️ 공식 예약 페이지"
             },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2FMjAxNzAzMTBfMTI1%2FMDAxNDg5MTM4MDcyMzUz.p9FiZh5qjQfgqC90rzd6cDGfwp8P5hyHwIeN5u55mq4g.Up0hqvBnNOx48yBwz58sX1NJiIjYNJ0fIwlU6BnkCgQg.JPEG.janbiol%2FWI1A2262A.JPG&type=sc960_832",
@@ -2525,7 +2525,7 @@
               "badge": "📅 예약 필요 (1순위!)",
               "when": "출발 3~4주 전 (2027년 1월 초~중순 · 가장 먼저 예약!)",
               "tip": "금요일 저녁 타임은 조기 만석되어 워크인이 거의 불가합니다. 식당 중 1순위로 예약하세요 (저녁 오픈 시각 20:00 전후 확인)",
-              "url": "https://culleretes.com/en/bookings/",
+              "url": "https://www.google.com/maps/search/?api=1&query=Can+Culleretes+Carrer+d%27en+Quintana+5+Barcelona",
               "urlLabel": "🗓️ 공식 예약 페이지"
             },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2F20110929_112%2Fhellokne_1317305918467IJS49_jpg%2F%25BB%25E7%25C1%25F8_384_hellokne.jpg&type=sc960_832",
@@ -2906,8 +2906,8 @@
             "desc": "입국 심사 → 수하물 수령 → 세관 신고(면세 한도 초과 시) → 공항버스/택시로 귀가. 9일 일정 종료.",
             "links": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Incheon+International+Airport",
-                "text": "📍 인천공항 구글맵"
+                "url": "https://www.google.com/maps/search/?api=1&query=Incheon+International+Airport+Terminal+2",
+                "text": "📍 인천공항 T2 구글맵"
               }
             ],
             "id": "day-8-stop-11",
@@ -2967,7 +2967,7 @@
         "address": "Carrer d'Estruc, 24, Ciutat Vella, 08002 Barcelona (카탈루냐 광장 도보 3분)",
         "desc": "카탈루냐 광장·엘 코르테 잉글레스 백화점 바로 뒤편 조용한 보행자 골목에 위치한 모던 부티크 호텔입니다. 고딕 지구·그라시아 거리·음악당이 모두 도보 3~8분 거리이며, 라운지에서 24시간 무료 커피·티를 제공합니다.",
         "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hotel+Denit+Barcelona",
-        "webUrl": "https://www.denit.com/en/",
+        "webUrl": "https://majestichotelgroup.com/en/barcelona/hotel-denit",
         "photos": [
           {
             "badge": "🏢 외부 건물 · 정문",
@@ -3225,7 +3225,7 @@
           "badge": "📅 예약 필요",
           "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
           "tip": "2월은 겨울 깔솟타다(대파구이) 제철이라 저녁 4인석은 구글맵(El Glop) 또는 공식 웹(Mussol Casp) 사전 예약 필수",
-          "url": "https://www.mussolrestaurant.cat/en",
+          "url": "https://mussolrestaurant.com/en/reservations/mussol-casp-catalan-grill/",
           "urlLabel": "🗓️ Mussol 공식 예약 →"
         },
         "desc": "11~3월 겨울 한정 별미인 참숯 대파구이 '깔솟(Calçots)+로메스코 소스' 전문점! 꿀대구·맛조개·파타타스 브라바스·고추구이까지 한 번에 즐기기 좋으며, 바로 옆집 Mussol Casp(★4.1)도 화덕 깔솟으로 유명합니다.",
@@ -3250,7 +3250,7 @@
           "badge": "📅 예약 필요",
           "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
           "tip": "오후 구엘 공원 예약 시간에 늦지 않도록 점심 오픈 첫 타임(통상 13:00 오픈 확인) 사전 예약 필수",
-          "url": "https://elmercaderdeleixample.com/",
+          "url": "https://maps.app.goo.gl/Y5bZqhfgxqZpLvDM8",
           "urlLabel": "🗓️ 공식 예약하기 →"
         },
         "desc": "구글 평점 ★4.7의 한적한 가로수 골목 카탈루냐 맛집. 바삭한 판 콘 토마테와 수제 크로켓이 일품이며 가족 4인이 여유롭게 식사하기 좋습니다.",
@@ -3323,7 +3323,7 @@
           "badge": "📅 예약 필요 (1순위!)",
           "when": "출발 3~4주 전 (2027년 1월 초~중순 · 가장 먼저 예약!)",
           "tip": "금요일 저녁 만찬 타임은 현지인 예약으로 가장 빨리 마감됩니다. 전 일정 식당 중 1순위로 예약하세요!",
-          "url": "https://culleretes.com/en/bookings/",
+          "url": "https://www.google.com/maps/search/?api=1&query=Can+Culleretes+Carrer+d%27en+Quintana+5+Barcelona",
           "urlLabel": "🗓️ 공식 예약하기 →"
         },
         "desc": "1786년 개업, 바르셀로나에서 가장 오래된 식당 중 하나. 카탈루냐 전통 카넬로니와 크레마 카탈라나가 대표 메뉴입니다.",
@@ -3469,7 +3469,7 @@
           "badge": "📅 예약 필요",
           "when": "출발 2~4주 전 (2027년 1월 중순 슬롯 오픈 시)",
           "tip": "Bouillon Pigalle은 20:30 세느강 유람선 전 대기 방지를 위해 온라인 예약 필수! Pink Mamma 워크인 시에는 오픈 15~20분 전 줄서기가 가장 빠릅니다",
-          "url": "https://bouillonlesite.com/en/bouillon-pigalle-en",
+          "url": "https://bouillonlesite.com/en/",
           "urlLabel": "🗓️ Bouillon 예약하기 →"
         },
         "desc": "몽마르트 저녁 대표 2선 — 비프 부르기뇽 등 가성비 프렌치 가정식 Bouillon Pigalle과 위층 온실 인테리어·트러플 파스타로 유명한 이탈리안 Pink Mamma.",
@@ -3494,7 +3494,7 @@
           "badge": "📅 예약 필요",
           "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
           "tip": "첫날 토요일 저녁(2/6) Commerce와 2/8(월) 저녁 Breizh Café 모두 4인 가족 좌석은 사전 온라인 예약 권장",
-          "url": "https://www.lecafeducommerce.com/en/",
+          "url": "https://www.sevenrooms.com/reservations/cafeducommerce",
           "urlLabel": "🗓️ Commerce 예약 →"
         },
         "desc": "파리 숙소(Citadines) 도보권 100년 전통 3층 정원 브라세리 Le Café du Commerce(스테이크·어니언수프)와 브르타뉴 유기농 메밀 갈레트 전문점 Breizh Café.",
@@ -3536,7 +3536,7 @@
       }
     ],
     "confirmedBudget": {
-      "title": "확정 금액 — 웹투어 패키지",
+      "title": "확정 금액 — 웹투어 패키지 + 항공 좌석 업그레이드",
       "headers": [
         "항목",
         "금액"
@@ -3563,6 +3563,16 @@
           "isTotal": false
         },
         {
+          "item": "<b>추가 확정 · 파리행 비행기(OZ501) 좌석 업그레이드</b> (11/25 결제 완료)",
+          "amount": "<b>600,000원</b>",
+          "isTotal": false
+        },
+        {
+          "item": "<b>확정 경비 총합계 (패키지 + 좌석 업그레이드)</b> — 1인 환산 4,599,000원",
+          "amount": "<b>18,396,000원</b>",
+          "isTotal": false
+        },
+        {
           "item": "납부 완료 — 계약금 (10/7)",
           "amount": "1,200,000원",
           "isTotal": false
@@ -3573,17 +3583,22 @@
           "isTotal": false
         },
         {
-          "item": "납부 완료 합계",
-          "amount": "9,200,000원",
+          "item": "납부 완료 — 파리행 비행기 좌석 업그레이드 (11/25)",
+          "amount": "600,000원",
           "isTotal": false
         },
         {
-          "item": "잔금 — 2027.01.15까지",
+          "item": "납부 완료 합계",
+          "amount": "9,800,000원",
+          "isTotal": false
+        },
+        {
+          "item": "패키지 잔금 — 2027.01.15까지",
           "amount": "8,596,000원",
           "isTotal": true
         }
       ],
-      "note": "패키지 포함: 전용 차량 픽업/샌딩, 세느강 유람선, 여행자 보험. 그래서 현지에서 따로 드는 돈은 <b>식사 · 개별·선택 관람 · 시내 교통 · 쇼핑</b>이 전부예요."
+      "note": "패키지 포함: 전용 차량 픽업/샌딩, 세느강 유람선, 여행자 보험 (+ 파리행 OZ501 좌석 업그레이드 60만원 별도 결제 완료). 현지에서 따로 드는 돈은 <b>식사 · 개별·선택 관람 · 시내 교통 · 쇼핑</b>이 전부예요."
     },
     "estimatedBudget": {
       "title": "현지 별도 예산 — 예상 (4인, 쇼핑 제외)",
@@ -3649,7 +3664,7 @@
           "isTotal": true
         }
       ],
-      "note": "<b>총 예상 경비 (쇼핑 제외): 약 2,084만~2,232만원</b> — 패키지 확정 1,779.6만원 + 현지 304만~452만원(현재 환율 1유로 ≒ 1,465원 반영, 기존 1,650원 기준 대비 약 31만~56만원 절감). <b>1인 약 521만~558만원</b>. 실제 출국 시점 환율과 예약 내역에 맞춰 최종 조정하세요."
+      "note": "<b>총 예상 경비 (쇼핑 제외): 약 2,144만~2,292만원</b> — 확정 경비 1,839.6만원(패키지 1,779.6만 + 파리행 좌석 업그레이드 60만) + 현지 304만~452만원(현재 환율 1유로 ≒ 1,465원 반영). <b>1인 약 536만~573만원</b>. 실제 출국 시점 환율과 예약 내역에 맞춰 최종 조정하세요."
     },
     "paymentTips": {
       "title": "💶 결제·환전 팁",
@@ -3665,6 +3680,10 @@
       "items": [
         {
           "text": "계약금 + 항공 예약금 920만원 납부 (10/7)",
+          "done": true
+        },
+        {
+          "text": "파리행(OZ501) 비행기 좌석 업그레이드 60만원 결제 완료 (11/25)",
           "done": true
         },
         {

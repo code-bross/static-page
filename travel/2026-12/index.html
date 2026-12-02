@@ -953,12 +953,13 @@ function renderFoodAndBudget() {
   const panel = document.getElementById("panel-food");
   if (!panel || !travelData) return;
 
-  const restaurants = (travelData.itinerary || []).filter(x => x.isRestaurant);
+  const restaurants = [...(travelData.itinerary || []), ...(travelData.extraPlaces || [])].filter(x => x.isRestaurant);
   const resvRowsHtml = restaurants.map(r => {
     const resv = r.reservation || {};
+    const whenCol = r.date ? `${r.date.replace(".", "/")} · ${r.time}` : r.time;
     return `
       <tr>
-        <td style="white-space:nowrap"><b>${r.date.replace(".", "/")} · ${r.time}</b></td>
+        <td style="white-space:nowrap"><b>${whenCol}</b></td>
         <td><b>${r.place}</b></td>
         <td style="white-space:nowrap"><span class="tag ${resv.status === "required" ? "resv-req" : "resv-walkin"}" style="margin-left:0">${resv.badge || "안내"}</span></td>
         <td>${resv.when || ""}</td>
@@ -972,7 +973,7 @@ function renderFoodAndBudget() {
     return `
       <div class="card rest">
         <div class="rest-head-row">
-          <div class="area">${r.dayLabel} · ${r.time}</div>
+          <div class="area">${r.dayLabel ? r.dayLabel + " · " + r.time : r.time}</div>
           ${resv ? `<span class="tag ${resv.status === "required" ? "resv-req" : "resv-walkin"}" style="margin-left:0">${resv.badge}</span>` : ""}
         </div>
         <h3>${r.emoji || "🍽️"} ${r.place}</h3>
@@ -1033,7 +1034,7 @@ function renderFoodAndBudget() {
   }).join("");
 
   panel.innerHTML = `
-    <h2>🍽️ 한국인 리뷰 검증! 칭다오 8대 맛집 · 디저트 도감</h2>
+    <h2>🍽️ 한국인 리뷰 & 인스타 릴스 검증! 칭다오 9대 맛집 · 디저트 도감</h2>
     <p class="sub">매장 입구 외관과 대표 요리 실물 사진, 웨이팅 골든타임 및 중국어 주문 문장 복사 기능을 한곳에 모았습니다.</p>
 
     <div class="card" style="margin-bottom:16px">
@@ -1119,12 +1120,13 @@ function renderShopping() {
   const shops = [...(travelData.itinerary || []), ...(travelData.extraPlaces || [])].filter(x => x.isShopping);
   const cardsHtml = shops.map(sp => {
     const storePhoto = sp.imgs?.[0] || "";
-    const rec = sp.recommendations?.[0] || null;
+    const recs = (sp.recommendations || []).slice(0, 2);
+    const cols = 1 + recs.length;
     return `
       <div class="card rest">
         <div class="area">${sp.dayLabel || "선택 코스"} · ${sp.time}</div>
         <h3>${sp.emoji || "🛍️"} ${sp.place}</h3>
-        <div class="rest-card-photos" style="grid-template-columns:${rec ? "1fr 1fr" : "1fr"}">
+        <div class="rest-card-photos" style="grid-template-columns:repeat(${cols},minmax(0,1fr))">
           ${storePhoto ? `
             <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(storePhoto)}', '${safeEsc(sp.place)}')">
               <span class="photo-badge">🏪 거리 · 매장 외관</span>
@@ -1132,13 +1134,13 @@ function renderShopping() {
               <figcaption class="photo-meta"><strong>${sp.place}</strong></figcaption>
             </figure>
           ` : ""}
-          ${rec ? `
+          ${recs.map(rec => `
             <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(rec.img)}', '${safeEsc(rec.name + " · " + rec.price)}')">
               <span class="photo-badge food">🛍️ 인기 쇼핑템</span>
               <img src="${rec.img}" alt="${safeEsc(rec.name)}" referrerpolicy="no-referrer" loading="lazy"/>
               <figcaption class="photo-meta"><strong>${rec.name}</strong><span>${rec.price || ""}</span></figcaption>
             </figure>
-          ` : ""}
+          `).join("")}
         </div>
         <p>${sp.details || sp.desc}</p>
         <div class="rest-actions">
@@ -1151,9 +1153,21 @@ function renderShopping() {
   }).join("");
 
   panel.innerHTML = `
-    <h2>🛍️ 칭다오 추천 쇼핑거리 & 필수 장보기 도감</h2>
-    <p class="sub">MZ 감성 소품샵 골목 '은어항'부터 한국인 인기 코너가 있는 '따룬파 마트', 디저트·트렌드 몰 '완샹청'까지 동선 순으로 정리했습니다.</p>
+    <h2>🛍️ 칭다오 추천 쇼핑거리 & 인스타 화제 장보기 도감</h2>
+    <p class="sub">MZ 감성 소품샵 골목 '은어항·대학로'부터 한국인 필수 장보기 성지 '따룬파 마트', 디저트·트렌드 몰 '완샹청'까지 동선 순으로 정리했습니다.</p>
     <div class="grid">${cardsHtml}</div>
+    <div class="card">
+      <h3>📱 인스타 릴스·피드 화제! 마트·편의점 필수 쇼핑 & 간식 체크</h3>
+      <table>
+        <tr><th>품목 (중국어 표기)</th><th>특징 & 구매처</th></tr>
+        <tr><td><b>🥛 나이피즈 우유껍질 요거트</b> (<code>奶皮子酸奶</code>)</td><td>크림치즈처럼 꾸덕한 노란 우유막이 올라간 대유행 수제 요거트! 완샹청 올레마트·따룬파·편의점에서 사서 <b>숙소에서 꼭 떠먹기</b> (액체류라 현지 취식 추천)</td></tr>
+        <tr><td><b>🍑 강소백 과립방 과일 고량주</b> (<code>江小白 果立方</code>)</td><td>복숭아·유자·백포도 맛 저도수(15~23도) 미니 고량주! 병 디자인이 예쁘고 달콤해 2030 선물 만족도 1위 (위탁수하물 패킹)</td></tr>
+        <tr><td><b>🍺 칭다오 원장맥주 1L 보틀</b> (<code>青岛原浆</code>)</td><td>유통기한 단 7일 효모 생맥주! 맥주박물관 휴무 아쉬움을 완벽히 달래주는 1순위 기념품 (위탁수하물 필수)</td></tr>
+        <tr><td><b>🍪 중국 한정 오레오 · 프란지 쿠키 · 대백토 캔디</b></td><td>복숭아우롱·말차무화과 오레오, 대백토(<code>大白兔</code>) 연유캔디, 레이즈(<code>乐事</code>) 오이맛·마라맛 감자칩 (직장 동료 선물용 최고)</td></tr>
+        <tr><td><b>🌻 차차 해바라기씨 & 해산물 건어물</b> (<code>洽洽瓜子</code>)</td><td>카라멜·피칸 풍미 해바라기씨와 칭다오 특산 구운 오징어포·조개 간식 (맥주 안주로 최고)</td></tr>
+        <tr><td><b>🧲 은어항·대학로 감성 소품</b> (<code>羁言与伴</code> 등)</td><td>은어항 자개 마그넷, 대학로 빈티지 소품샵 '지옌위반(<code>羁言与伴</code>)' 캐릭터 굿즈 & '1/4 PHOTO' 레트로 즉석사진</td></tr>
+      </table>
+    </div>
     <div class="card">
       <h3>⚠️ 귀국 수하물 & 한국 세관 반입 필수 체크</h3>
       <ul class="check">
