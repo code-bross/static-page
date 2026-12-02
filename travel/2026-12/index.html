@@ -301,7 +301,8 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
 
 <nav class="tabs" role="tablist" aria-label="칭다오 여행 정보 탭">
   <button role="tab" aria-selected="true" data-tab="itinerary">📅 일정표</button>
-  <button role="tab" aria-selected="false" data-tab="booking">🎟️ 예약·준비</button>
+  <button role="tab" aria-selected="false" data-tab="prep">🧭 사전준비·교통·앱</button>
+  <button role="tab" aria-selected="false" data-tab="booking">🎟️ 예약·후보</button>
   <button role="tab" aria-selected="false" data-tab="food">🍽️ 식당·예산</button>
   <button role="tab" aria-selected="false" data-tab="shopping">🛍️ 쇼핑</button>
   <button role="tab" aria-selected="false" data-tab="timetable">📋 타임테이블 표</button>
@@ -338,7 +339,10 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
   </div>
 </section>
 
-<!-- 2. 예약·준비 -->
+<!-- 2. 사전준비·교통·앱 가이드 -->
+<section class="panel" id="panel-prep" role="tabpanel"></section>
+
+<!-- 3. 예약·준비 -->
 <section class="panel" id="panel-booking" role="tabpanel"></section>
 
 <!-- 3. 식당·예산 -->
@@ -435,6 +439,19 @@ function copyText(text, label = "텍스트") {
 
 const safeEsc = s => String(s || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 
+function getAmapUrl(query) {
+  return `https://uri.amap.com/search?keyword=${encodeURIComponent(query || "青岛")}&city=370200&src=qingdao2026&callnative=1`;
+}
+
+function getGmapUrl(item) {
+  const q = item.gmapQuery || ((item.amapQuery || item.cnName || item.place) + " Qingdao");
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+}
+
+function getNaverMapUrl(query) {
+  return `https://map.naver.com/p/search/${encodeURIComponent(query || "인천국제공항제1여객터미널")}`;
+}
+
 function spotIcon(item) {
   if (item.emoji) return item.emoji;
   const title = item.place || item.title || "";
@@ -515,10 +532,14 @@ function buildTextTableRowsHtml(items, forItineraryMap = false) {
     if (hasDocent) {
       linksArr.push(`<button type="button" onclick="event.stopPropagation(); openGuideModal('${item.id}')">[🎧 도슨트 해설]</button>`);
     }
-    if (item.amapQuery || item.cnName) {
+    if (item.isKorea) {
+      linksArr.push(`<a href="${getNaverMapUrl(item.naverMapQuery)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">[🗺️ 네이버지도]</a>`);
+      linksArr.push(`<a href="${getGmapUrl(item)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">[📍 구글맵]</a>`);
+    } else if (item.amapQuery || item.cnName) {
       const q = item.amapQuery || item.cnName;
       linksArr.push(`<button type="button" onclick="event.stopPropagation(); copyText('${safeEsc(q)}', '한자 주소')">[📋 한자복사]</button>`);
-      linksArr.push(`<a href="https://uri.amap.com/search?keyword=${encodeURIComponent(q)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">[📍 고덕지도]</a>`);
+      linksArr.push(`<a href="${getAmapUrl(q)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">[🗺️ 고덕지도]</a>`);
+      linksArr.push(`<a href="${getGmapUrl(item)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">[📍 구글맵]</a>`);
     }
     if (item.orderTipCn) {
       linksArr.push(`<button type="button" onclick="event.stopPropagation(); copyText('${safeEsc(item.orderTipCn)}', '중국어 주문문장')">[🗣️ 주문문장 복사]</button>`);
@@ -747,11 +768,16 @@ function renderItinerary() {
         ` : "";
 
         const amapKey = item.amapQuery || item.cnName || item.place;
-        const linksHtml = `
+        const linksHtml = item.isKorea ? `
+          <span class="place-links">
+            <a class="mapbtn" href="${getNaverMapUrl(item.naverMapQuery)}" target="_blank" rel="noopener">🗺️ 네이버 지도 (인천공항 T1)</a>
+            <a class="mapbtn" href="${getGmapUrl(item)}" target="_blank" rel="noopener">📍 구글맵 (인천공항 T1)</a>
+          </span>
+        ` : `
           <span class="place-links">
             <button type="button" class="mapbtn" onclick="event.stopPropagation(); copyText('${safeEsc(amapKey)}', '고덕지도·DiDi 한자명')">📋 한자 복사 (${amapKey})</button>
-            <a class="mapbtn" href="https://uri.amap.com/search?keyword=${encodeURIComponent(amapKey)}" target="_blank" rel="noopener">🗺️ 고덕지도(Amap)</a>
-            <a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(amapKey + " Qingdao")}" target="_blank" rel="noopener">📍 구글맵</a>
+            <a class="mapbtn" href="${getAmapUrl(amapKey)}" target="_blank" rel="noopener">🗺️ 고덕지도(Amap)</a>
+            <a class="mapbtn" href="${getGmapUrl(item)}" target="_blank" rel="noopener">📍 구글맵</a>
             ${item.blogUrl ? `<a class="mapbtn" href="${item.blogUrl}" target="_blank" rel="noopener">📝 블로그 후기 원문</a>` : ""}
           </span>
         `;
@@ -826,8 +852,8 @@ function renderBookings() {
       <p><b>객실 타입:</b> ${h.roomType}<br><b>체크인/아웃:</b> ${h.checkIn} / ${h.checkOut}<br><b>주요 시설:</b> ${h.amenities}</p>
       <div class="btnrow">
         <button type="button" class="btn" onclick="copyText('${safeEsc(h.amapQuery)}', '숙소 한자명')">📋 숙소 한자명 복사 (${h.amapQuery})</button>
-        <a class="btn ghost" href="https://uri.amap.com/search?keyword=${encodeURIComponent(h.amapQuery)}" target="_blank" rel="noopener">🗺️ 고덕지도 열기</a>
-        <a class="btn ghost" href="${h.mapUrl}" target="_blank" rel="noopener">📍 구글맵</a>
+        <a class="btn ghost" href="${getAmapUrl(h.amapQuery)}" target="_blank" rel="noopener">🗺️ 고덕지도 열기</a>
+        <a class="btn ghost" href="${getGmapUrl(h)}" target="_blank" rel="noopener">📍 구글맵</a>
       </div>
     </div>
   ` : "";
@@ -849,7 +875,8 @@ function renderBookings() {
         <div class="place-links">
           ${hasDoc ? `<button type="button" class="mapbtn" onclick="openGuideModal('${ex.id}')">🎧 도슨트 해설 보기</button>` : ""}
           <button type="button" class="mapbtn" onclick="copyText('${safeEsc(ex.amapQuery || ex.cnName)}', '한자명')">📋 한자 복사</button>
-          <a class="mapbtn" href="https://uri.amap.com/search?keyword=${encodeURIComponent(ex.amapQuery || ex.cnName)}" target="_blank" rel="noopener">🗺️ 고덕지도</a>
+          <a class="mapbtn" href="${getAmapUrl(ex.amapQuery || ex.cnName)}" target="_blank" rel="noopener">🗺️ 고덕지도</a>
+          <a class="mapbtn" href="${getGmapUrl(ex)}" target="_blank" rel="noopener">📍 구글맵</a>
         </div>
       </div>
     `;
@@ -978,8 +1005,8 @@ function renderFoodAndBudget() {
         ` : ""}
         <div class="rest-actions">
           <button type="button" class="mapbtn" style="margin-top:0" onclick="copyText('${safeEsc(r.amapQuery || r.cnName)}', '식당 한자명')">📋 한자 복사</button>
-          <a href="https://uri.amap.com/search?keyword=${encodeURIComponent(r.amapQuery || r.cnName)}" target="_blank" rel="noopener">🗺️ 고덕지도 →</a>
-          <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((r.amapQuery || r.cnName) + " Qingdao")}" target="_blank" rel="noopener">📍 구글맵 →</a>
+          <a href="${getAmapUrl(r.amapQuery || r.cnName)}" target="_blank" rel="noopener">🗺️ 고덕지도 →</a>
+          <a href="${getGmapUrl(r)}" target="_blank" rel="noopener">📍 구글맵 →</a>
           ${r.blogUrl ? `<a href="${r.blogUrl}" target="_blank" rel="noopener">📝 블로그 후기 →</a>` : ""}
         </div>
       </div>
@@ -1006,7 +1033,7 @@ function renderFoodAndBudget() {
   }).join("");
 
   panel.innerHTML = `
-    <h2>🍽️ 한국인 리뷰 검증! 칭다오 7대 맛집 도감</h2>
+    <h2>🍽️ 한국인 리뷰 검증! 칭다오 8대 맛집 · 디저트 도감</h2>
     <p class="sub">매장 입구 외관과 대표 요리 실물 사진, 웨이팅 골든타임 및 중국어 주문 문장 복사 기능을 한곳에 모았습니다.</p>
 
     <div class="card" style="margin-bottom:16px">
@@ -1116,7 +1143,8 @@ function renderShopping() {
         <p>${sp.details || sp.desc}</p>
         <div class="rest-actions">
           <button type="button" class="mapbtn" style="margin-top:0" onclick="copyText('${safeEsc(sp.amapQuery || sp.cnName)}', '쇼핑 스팟 한자명')">📋 한자 복사</button>
-          <a href="https://uri.amap.com/search?keyword=${encodeURIComponent(sp.amapQuery || sp.cnName)}" target="_blank" rel="noopener">🗺️ 고덕지도 →</a>
+          <a href="${getAmapUrl(sp.amapQuery || sp.cnName)}" target="_blank" rel="noopener">🗺️ 고덕지도 →</a>
+          <a href="${getGmapUrl(sp)}" target="_blank" rel="noopener">📍 구글맵 →</a>
         </div>
       </div>
     `;
@@ -1133,6 +1161,219 @@ function renderShopping() {
         <li class="done"><b>바오스푸 포크플로스(육송빵 · 고기가루 포함)</b> — 축산물 가공품은 한국 입국 시 반입 제한 대상이므로 반드시 <b>귀국 전 현지 아침 간식</b>으로 드세요.</li>
         <li class="done"><b>중국 한정 오레오 · 프란지 쿠키 · 구운 견과류 · 자개 마그넷</b> — 기내/위탁 모두 안전하게 반입 가능한 베스트 선물입니다.</li>
       </ul>
+    </div>
+  `;
+}
+
+function renderPrepGuide() {
+  const panel = document.getElementById("panel-prep");
+  if (!panel || !travelData) return;
+
+  const doneSet = new Set(
+    Array.isArray(savedState.checklist)
+      ? savedState.checklist
+      : (travelData.checklist || []).filter(c => c.defaultDone).map(c => c.id)
+  );
+  const chkHtml = (travelData.checklist || []).map(c => `
+    <li class="${doneSet.has(c.id) ? "done" : ""}" data-chk-id="${c.id}">
+      <span class="tag incl" style="margin-left:0;margin-right:6px">${c.category}</span>
+      <strong>${c.title}</strong>
+      <div style="font-size:13px;color:var(--muted);margin-top:2px">${c.tip}</div>
+    </li>
+  `).join("");
+
+  panel.innerHTML = `
+    <h2>🧭 중국(칭다오) 출국 전 필수 사전준비 & 현지 교통·앱 완벽 가이드</h2>
+    <p class="sub">중국 여행은 <b>한국에서 출국 전에 앱 가입·여권 실명인증·카드 연동을 끝내는 것</b>이 가장 중요합니다. 현지 도착 후에는 한국 유심 문자(SMS) 인증이 번거로우므로 아래 순서대로 미리 세팅하세요.</p>
+
+    <div class="card">
+      <h3>⏰ 한눈에 보는 출국 전 타임라인 (D-7 ~ 출국 당일)</h3>
+      <div class="tt-wrap">
+        <table class="tt-table">
+          <thead>
+            <tr><th>준비 시점</th><th>필수 작업</th><th>핵심 주의사항</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="tt-time">D-7 ~ D-3</td>
+              <td><b>① 알리페이(Alipay) & 위챗(WeChat) 설치·여권인증·카드연동</b></td>
+              <td>여권 사진 촬영 & 안면인식 승인에 시간이 걸릴 수 있으므로 최소 3일 전 완료! (남편·아내 <b>각자 휴대폰 모두</b> 설치 필수)</td>
+            </tr>
+            <tr>
+              <td class="tt-time">D-5 ~ D-2</td>
+              <td><b>② 고덕지도(Amap) 설치 & 영문 설정 + 우회 eSIM/로밍 구매</b></td>
+              <td>호텔 Wi-Fi는 카톡·인스타·네이버·구글이 차단됨! 반드시 <b>로밍 또는 홍콩/마카오 경유 우회 eSIM</b> 준비</td>
+            </tr>
+            <tr>
+              <td class="tt-time">D-1 (전날)</td>
+              <td><b>③ 보조배터리 표기 점검 & 바우처 캡처 · 상비물품 패킹</b></td>
+              <td>용량(Wh/mAh)·정격 표기 지워진 보조배터리는 칭다오 출국 시 즉시 압수! 라이터 절대 금지 · 휴대용 휴지/물티슈 필수</td>
+            </tr>
+            <tr>
+              <td class="tt-time">당일 기내</td>
+              <td><b>④ 외국인 입국카드(Arrival Card) 작성 & 착륙 직후 eSIM 켜기</b></td>
+              <td>무비자 입국 가능(관광 목적) · 기내에서 볼펜으로 입국카드 미리 작성하면 입국심사 대기 시간 20분 단축!</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h2>💳 1. 알리페이(Alipay) & 위챗페이 설치 · 한국 번호 인증 · 결제법</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="rest-head-row">
+          <span class="tag resv-req" style="margin-left:0">필수 1순위 · 메인 결제/교통/택시</span>
+        </div>
+        <h3>🟦 알리페이 (Alipay · 支付宝) 세팅 4단계</h3>
+        <ol style="padding-left:18px;font-size:14.5px;margin:8px 0">
+          <li><b>설치 & 한국 번호 가입:</b> 앱스토어/플레이스토어에서 <b>Alipay</b> 설치 → 국가번호 <b>+82</b> 선택 → 맨 앞 0을 뺀 <code>10-XXXX-XXXX</code> 입력 후 SMS 인증번호 입력</li>
+          <li><b>여권 실명인증:</b> 우측 하단 <b>[Account]</b> → 우측 상단 톱니바퀴 <b>[Settings]</b> → <b>[Account and Security]</b> → <b>[Identity Information]</b> → 여권 스캔 + 얼굴 인증 완료</li>
+          <li><b>결제 카드 등록 & 6자리 비번:</b> 홈 화면 <b>[Bank Cards]</b> 또는 <b>[Pay/Collect]</b> → 트래블로그 / 트래블월렛 / Visa·Master 카드 등록 후 <b>6자리 숫자 결제 비밀번호</b> 설정</li>
+          <li><b>현장 결제 2가지 방법:</b> 상점 스캐너가 있으면 내 <b>[Pay/Collect]</b> 바코드 제시 / 노점·야시장은 <b>[Scan]</b>으로 상인 QR 스캔 후 금액 입력 + 6자리 비번!</li>
+        </ol>
+        <div class="cn-order-box">
+          <span>💰 <b>200위안 초과 수수료(3%) 면제 주문어:</b> <code>分开付 (펀카이 푸 · 나눠 결제할게요)</code></span>
+          <button type="button" class="mapbtn" style="margin-top:0" onclick="copyText('分开付，先刷200元', '나눠 결제 중국어')">📋 문장 복사</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="rest-head-row">
+          <span class="tag resv-walkin" style="margin-left:0">필수 2순위 · 식당 테이블 QR주문 & 백업결제</span>
+        </div>
+        <h3>🟩 위챗페이 (WeChat · 微信) 세팅 이유 & 방법</h3>
+        <p style="font-size:14.5px">중국 식당 테이블에 붙은 <b>모바일 메뉴판 QR코드</b>나 <b>명월산해간 불야성 공연 시간표 QR</b>은 위챗 전용 미니프로그램(小程序)으로 열리는 곳이 많고, 간혹 알리페이 결제 오류 시 즉시 대체할 수 있어 <b>반드시 서브로 준비</b>해야 합니다.</p>
+        <ol style="padding-left:18px;font-size:14.5px;margin:8px 0">
+          <li><b>가입:</b> WeChat 설치 → <b>[Sign up] → [Sign up via Mobile]</b> → 국가코드 <b>+82</b> (<code>10-XXXX-XXXX</code>) 입력 및 본인 카드 인증(보안 확인용 소액 승인 안 나감)</li>
+          <li><b>위챗페이 활성화:</b> 하단 <b>[Me(나)] → [Pay and Services(서비스)] → [Wallet(지갑)] → [Bank Cards]</b> → 해외결제 카드 추가 & 여권 정보 입력</li>
+          <li><b>식당 QR 주문 팁:</b> 테이블 QR 스캔 후 중국어 화면 우측 상단 <code>⋯</code> 버튼을 누르면 <b>[Translate / 번역]</b> 기능으로 메뉴판을 읽을 수 있습니다!</li>
+        </ol>
+      </div>
+    </div>
+
+    <h2>🚇 2. 칭다오 지하철 타는 법 (표 안 사고 알리페이 QR로 10초 승차!)</h2>
+    <div class="card">
+      <div class="note" style="margin-top:0"><b>⚠️ 가장 중요한 원칙 — 부부 1인 1휴대폰 QR 필수!</b><br>지하철 승차 QR은 승차역·하차역 출입 기록이 1:1로 매칭되므로 <b>한 사람의 휴대폰으로 두 번 연속 찍을 수 없습니다.</b> 남편·아내 두 분 각자 휴대폰 알리페이에서 미리 승차코드를 개통해 두세요!</div>
+      <div class="grid" style="margin-top:12px">
+        <div>
+          <h3>📲 Step A. 알리페이 지하철 QR 발급 순서 (최초 1회)</h3>
+          <ol style="padding-left:18px;font-size:14.5px;margin:8px 0">
+            <li>알리페이 홈 좌측 상단 도시를 <b>Qingdao (青岛)</b>로 선택 (현지 도착 시 GPS로 자동 변경됨)</li>
+            <li>상단 파란 아이콘 중 <b>[Transport (교통 / 出行)]</b> 터치</li>
+            <li>상단 탭에서 <b>[Metro (지하철 / 地铁)]</b> 선택 → <b>[Get Now / 立即领卡]</b> 버튼 클릭</li>
+            <li>약관 체크 후 결제 비밀번호 6자리를 입력하면 <b>'칭다오 지하철 승차코드(青岛地铁乘车码)'</b> QR이 즉시 생성됩니다!</li>
+          </ol>
+        </div>
+        <div>
+          <h3>🚉 Step B. 실제 지하철역 보안검색 ~ 개찰구 탑승법</h3>
+          <ol style="padding-left:18px;font-size:14.5px;margin:8px 0">
+            <li><b>가방 X-ray 보안검색 통과 (전 역사 필수):</b> 개찰구 진입 전 모든 가방(에코백·크로스백 포함)을 컨베이어에 통과시킵니다. <b>손에 물·밀크티·음료를 들고 있다면</b> 보안요원 앞에서 한 모금 마셔 보이거나 액체 스캐너에 올리면 바로 통과됩니다.</li>
+            <li><b>개찰구 승차:</b> 알리페이 <b>[Transport → Metro]</b> QR을 켜서 개찰구 스캐너 유리에 대면 '디!' 소리와 함께 문이 열립니다.</li>
+            <li><b>하차 & 자동정산:</b> 내리는 역 개찰구에서도 똑같이 QR을 찍으면 2~5위안(약 400~1,000원)이 연결된 카드로 자동 결제됩니다.</li>
+          </ol>
+        </div>
+      </div>
+      <div class="tt-wrap" style="margin-top:10px">
+        <table class="tt-table">
+          <thead><tr><th>우리 일정 핵심 지하철역</th><th>노선</th><th>연결되는 주요 여행지</th></tr></thead>
+          <tbody>
+            <tr><td><b>5·4광장역 (五四广场站)</b></td><td><span class="tt-pill cat-move">2호선 · 3호선 환승</span></td><td>하이 인터내셔널 숙소(도보 7분) · 완샹청 MIXC 몰(직결) · 5·4광장 해안</td></tr>
+            <tr><td><b>칭다오역 (青岛站)</b></td><td><span class="tt-pill cat-sight">1호선 · 3호선</span></td><td>잔교 회란각(도보 5분) · 성 미카엘 대성당 · 메이다얼 · 은어항거리</td></tr>
+            <tr><td><b>인민회당역 (人民会堂站)</b></td><td><span class="tt-pill cat-sight">3호선 · 4호선</span></td><td>소어산공원 · 대학로 붉은 담벼락 포토존 · 독일총독관저 영빈관</td></tr>
+            <tr><td><b>타이동역 (台东站)</b></td><td><span class="tt-pill cat-shop">1호선 · 2호선</span></td><td>타이동 3로 보행거리 & 타이동 야시장 바로 연결</td></tr>
+            <tr><td><b>자오둥공항역 (胶东机场站)</b></td><td><span class="tt-pill cat-hotel">8호선</span></td><td>공항 → 칭다오북역(青岛北站)에서 3호선 환승 시 5·4광장 연결 (약 85분 · 캐리어 동반 시엔 디디택시 추천!)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h2>🚕 3. 디디택시(DiDi) 별도 설치 없이 알리페이로 부르는 법 & 공항 픽업존</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>📱 알리페이 내 DiDi(영문) 호출 5단계</h3>
+        <ol style="padding-left:18px;font-size:14.5px;margin:8px 0">
+          <li><b>별도 앱 불필요!</b> 알리페이 홈 화면에서 <b>[DiDi Travel]</b> 아이콘 클릭 → 위치 권한 허용 및 번호 연동 동의 (전체 영문 UI 지원!)</li>
+          <li><b>출발지(초록 핀) 확인:</b> 건물 실내에서 부르면 핀이 반대편 차선으로 튈 수 있으니 건물 밖 인도에 나와서 핀 위치를 확인하세요.</li>
+          <li><b>목적지(주황 핀 · Where to?) 입력:</b> 본 페이지 일정표의 <b>[📋 한자 복사]</b> 버튼을 눌러 한자 상호명을 그대로 붙여넣고 첫 번째 자동완성 항목 선택!</li>
+          <li><b>차종 체크 후 호출:</b> 시내 단거리는 <b>Discount Express / Express(일반 가성비)</b>, 공항 이동이나 밤길(불야성 복귀)은 쾌적한 <b>Premier(专车·고급 세단)</b> 선택 후 <b>[Confirm Pickup]</b> 클릭!</li>
+          <li><b>차량 탑승 암호(뒷번호 4자리):</b> 예약된 차량 번호판을 확인하고 타면 기사님이 <code>尾号多少? (웨이하오 두어샤오?)</code>라고 묻습니다. 이때 알리페이에 가입한 <b>내 휴대폰 번호 맨 뒤 4자리 숫자</b>(예: 5678)를 말하거나 화면에 적힌 4자리 숫자를 보여주면 출발하며, 도착 후엔 <b>내리기만 하면 자동 결제</b>됩니다!</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h3>🛫 자오둥공항 픽업존 & 새벽 07:00 예약 호출법</h3>
+        <div class="resv-guide-box walkin" style="margin-top:4px">
+          <div class="resv-guide-top"><span class="resv-when">📍 공항 도착 시 '出租车(일반택시)' 말고 '网约车(왕웨처)' 표지판 따라가기!</span></div>
+          <div class="resv-tip">• 중국 공항은 일반 택시 승강장과 <b>앱 호출 차량(DiDi) 전용 주차장(网约车上客区)</b>이 완전히 분리되어 있습니다. 수하물을 찾은 뒤 천장 안내판의 <b>网约车 (E-hailing)</b> 화살표를 따라 이동해 내가 서 있는 <b>구역·기둥 번호(예: P1주차장 B구 03번)</b>를 확인한 뒤 호출하세요!</div>
+        </div>
+        <h3 style="margin-top:14px">⏰ 귀국일(12/27 일) 07:00 공항행 예약 호출(Reserve)</h3>
+        <p style="font-size:14.5px">마지막 날 아침 07:00 조기 체크아웃을 위해 토요일 밤 DiDi 첫 화면 우측의 <b>[Reserve (시계 아이콘 · 预约)]</b>를 눌러 <b>일요일 07:00 출발 → 목적지 <code>青岛胶东国际机场 T1出发</code></b>를 미리 예약해 두면 전담 기사님이 배정되어 아침에 1분도 기다리지 않고 탑승할 수 있습니다.</p>
+        <div class="place-links">
+          <button type="button" class="mapbtn" onclick="copyText('青岛胶东国际机场出发大厅', '칭다오공항 출국장 한자')">📋 공항 출국장 한자 복사</button>
+          <button type="button" class="mapbtn" onclick="copyText('海逸国际酒店公寓(青岛五四广场店)', '숙소 한자명')">📋 우리 숙소 한자 복사</button>
+        </div>
+      </div>
+    </div>
+
+    <h2>🗺️ 4. 고덕지도(Amap · 高德地图) 설치 · 영문 설정 · 번호 인증 · 사용법</h2>
+    <div class="card">
+      <div class="resv-guide-box required" style="margin-top:0">
+        <div class="resv-guide-top">
+          <span class="tag resv-req" style="margin-left:0">필독</span>
+          <span class="resv-when">왜 중국 현지에서는 구글맵 대신 '고덕지도(Amap)'를 써야 할까요?</span>
+        </div>
+        <div class="resv-tip">• 중국은 국가 지리 보안 규정에 따라 독자적인 암호화 좌표계(GCJ-02)를 사용합니다. 이 때문에 구글맵은 중국 현지에서 실제 위치가 <b>200~500m 어긋나거나 도보·지하철 길찾기가 지원되지 않습니다.</b><br>• 본 페이지의 <b>[📍 구글맵]</b> 버튼은 한국에서 대략적인 권역을 살펴보는 용도로 모두 정상 연결되도록 검증·보정해 두었으며, <b>칭다오 현지에서 실제 도보·지하철 내비게이션을 켤 때는 반드시 [🗺️ 고덕지도(Amap)] 또는 [📋 한자 복사]를 사용</b>하세요!</div>
+      </div>
+      <div class="grid" style="margin-top:12px">
+        <div>
+          <h3>📲 고덕지도 설치 & 영문(English) 모드 설정법</h3>
+          <ol style="padding-left:18px;font-size:14.5px;margin:8px 0">
+            <li>앱스토어 / 구글 플레이스토어에서 <b>Amap</b> (또는 <code>高德地图</code>) 검색 후 설치</li>
+            <li><b>영문 모드 전환 (2025~2026 공식 지원!):</b> 앱 첫 실행 시 언어를 <b>English</b>로 선택하거나, 중국어로 열렸다면 우측 하단 <b>[我的(Me)]</b> → 우측 상단 톱니바퀴 <b>[设置(Settings)]</b> → <b>[通用(General)]</b> → <b>[语言设置(Language)]</b> → <b>[English]</b> 선택!</li>
+            <li><b>한국 휴대폰(+82) 인증 & 즐겨찾기 저장:</b> 단순 길찾기는 <b>비로그인 상태에서도 100% 무료 작동</b>합니다! 장소 북마크(⭐) 기능을 쓰려면 출국 전 한국에서 로그인 화면 국가번호를 <b>+82</b>로 바꾸고 <code>10XXXXXXXX</code> 입력 → 문자 인증번호 6자리 입력(또는 알리페이 간편 로그인)으로 인증하세요.</li>
+          </ol>
+        </div>
+        <div>
+          <h3>🧭 현지에서 길 헤매지 않는 100% 활용 공식</h3>
+          <ol style="padding-left:18px;font-size:14.5px;margin:8px 0">
+            <li>고덕지도는 영문이나 한글 검색보다 <b>중국어 간체자 검색 정확도가 압도적</b>입니다.</li>
+            <li>이 페이지 각 일정의 <b>[🗺️ 고덕지도(Amap)]</b> 버튼을 누르면 <b>칭다오시(도시코드 370200 고정) 고덕지도 앱이 자동으로 바로 호출</b>됩니다!</li>
+            <li>직접 검색할 때는 <b>[📋 한자 복사]</b> 버튼을 누른 뒤 고덕지도 검색창에 붙여넣기 → 파란색 <b>[Directions(路线)]</b> 클릭 → <b>Walk(도보) / Public Transit(지하철·버스)</b> 탭을 누르면 몇 번 출구로 나와 몇 미터 걸어야 하는지 1m 단위로 정확히 안내해 줍니다.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <h2>🛂 5. 무비자 외국인 입국카드 작성 샘플 & 공항 보안검색 필수 주의</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>✍️ 외국인 입국카드(Arrival Card) 그대로 베껴 쓰기</h3>
+        <p style="font-size:13.5px;color:var(--muted)">기내에서 승무원이 나눠주거나 자오둥공항 입국심사대 앞 작성대에서 영문 대문자로 기입하세요 (검정/파랑 볼펜 1자루 기내 가방에 지참 추천!).</p>
+        <table>
+          <tr><th>입국카드 항목</th><th>기입 내용</th></tr>
+          <tr><td><b>Category / Visa</b></td><td><b>Visa-Free (무비자 체크)</b></td></tr>
+          <tr><td><b>Purpose of Visit</b></td><td><b>Sightseeing / Leisure (관광 체크)</b></td></tr>
+          <tr><td><b>Flight No.</b></td><td><b>MU5022</b> (출발 도시: <b>INCHEON / SEOUL</b>)</td></tr>
+          <tr><td><b>Cities in China</b></td><td><b>QINGDAO</b></td></tr>
+          <tr><td><b>Address in China</b></td><td><b>HAIYI INTERNATIONAL HOTEL APARTMENT, 29 DONGHAI WEST RD, SHINAN, QINGDAO</b></td></tr>
+        </table>
+        <button type="button" class="mapbtn" onclick="copyText('HAIYI INTERNATIONAL HOTEL APARTMENT, 29 DONGHAI WEST RD, SHINAN, QINGDAO', '입국카드용 영문 숙소주소')">📋 영문 숙소주소 복사</button>
+      </div>
+
+      <div class="card">
+        <h3>🚨 칭다오 공항 출국 보안검색 3대 압수 주의보</h3>
+        <ul class="check" style="cursor:default">
+          <li class="done" style="cursor:default"><b>① 보조배터리 (가장 많이 압수됨!)</b><br><span style="font-size:13.5px;color:var(--muted)">반드시 <b>기내 휴대(위탁수하물 절대 금지)</b>해야 하며, 배터리 본체에 <b>정격 용량(Wh 또는 mAh·전압V) 및 인증 마크(CCC 등) 글씨가 지워지지 않고 선명</b>하게 인쇄된 제품만 통과됩니다 (100Wh 이하 기준).</span></li>
+          <li class="done" style="cursor:default"><b>② 라이터 · 성냥 · 전자담배</b><br><span style="font-size:13.5px;color:var(--muted)">중국 모든 공항은 <b>라이터·성냥의 기내 및 위탁 반입이 100% 금지</b>됩니다.</span></li>
+          <li class="done" style="cursor:default"><b>③ 원장맥주 · 고량주 · 반숙케이크 · 소스류</b><br><span style="font-size:13.5px;color:var(--muted)">100ml 초과 액체·젤류는 기내 반입 불가하므로 따룬파에서 산 맥주·주류는 옷과 지퍼백으로 감싸 <b>100% 위탁수하물</b>에 넣으세요!</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>✅ 출발 전 최종 준비 체크리스트 (클릭하면 완료 상태가 저장됩니다)</h2>
+    <div class="card">
+      <ul class="check" id="prep-checklist">${chkHtml}</ul>
     </div>
   `;
 }
@@ -1669,7 +1910,7 @@ document.getElementById("panel-itinerary").addEventListener("click", event => {
   }
 });
 
-document.getElementById("panel-booking").addEventListener("click", event => {
+function handleChecklistClick(event) {
   const chkLi = event.target.closest("li[data-chk-id]");
   if (!chkLi) return;
   const id = chkLi.dataset.chkId;
@@ -1682,8 +1923,11 @@ document.getElementById("panel-booking").addEventListener("click", event => {
   else cur.add(id);
   savedState.checklist = [...cur];
   persistState();
-  chkLi.classList.toggle("done", cur.has(id));
-});
+  document.querySelectorAll(`li[data-chk-id="${id}"]`).forEach(el => el.classList.toggle("done", cur.has(id)));
+}
+
+document.getElementById("panel-booking").addEventListener("click", handleChecklistClick);
+document.getElementById("panel-prep").addEventListener("click", handleChecklistClick);
 
 document.getElementById("panel-food").addEventListener("input", event => {
   if (!event.target.matches(".budget-edit-input")) return;
@@ -1752,6 +1996,7 @@ window.onload = function() {
     if (travelData) {
       renderHero(travelData.meta);
       renderItinerary();
+      renderPrepGuide();
       renderBookings();
       renderFoodAndBudget();
       renderShopping();
