@@ -283,8 +283,8 @@ window.QINGDAO_TRIP_DATA = {
       "imgs": [
         "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA4MjdfMTcy%2FMDAxNjkzMTIxOTE0MjYz.GC8a_QsITLHdwndCG0qP-JN_k1Mbt-nmZn54cnTNHFUg.NdPL55Oj1S02R5sECo7FoOT4p95JvGOYBJz5oYKOg4gg.JPEG.win0239%2FSmartSelect_20230827_134247_Chrome.jpg&type=sc960_832"
       ],
-      "details": "칭다오 자오둥 국제공항(TAO) 도착 후 외국인 입국카드를 작성하고 입국심사를 거칩니다. 공항에서 5·4광장 숙소까지는 약 55km 거리로, 알리페이 내 '디디추싱(DiDi)' 호출이 가장 편하고 가성비가 좋습니다.",
-      "guide": "공항 내 '网约车(차량호출 픽업존)' 표지판을 따라 이동 후 디디 호출 / 지하철 이용 시 8호선 → 칭다오북역 3호선 환승",
+      "details": "칭다오 자오둥 국제공항(TAO) 도착 후 출국 전날 미리 발급·캡처해 둔 '중국 온라인 입국신고서 모바일 QR코드'를 제시해 빠르게 입국심사를 통과합니다. 공항에서 5·4광장 숙소까지는 약 55km 거리로, 알리페이 내 '디디추싱(DiDi)' 호출이 가장 편하고 가성비가 좋습니다.",
+      "guide": "입국심사 시 저장해 둔 모바일 QR 제시 → 수하물 수령 후 '网约车(차량호출 픽업존)' 표지판 따라 이동해 디디 호출!",
       "amapQuery": "青岛胶东国际机场",
       "gmapQuery": "Qingdao Jiaodong International Airport",
       "lat": 36.3644,
@@ -1439,8 +1439,8 @@ window.QINGDAO_TRIP_DATA = {
       "imgs": [
         "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA4MjdfMTcy%2FMDAxNjkzMTIxOTE0MjYz.GC8a_QsITLHdwndCG0qP-JN_k1Mbt-nmZn54cnTNHFUg.NdPL55Oj1S02R5sECo7FoOT4p95JvGOYBJz5oYKOg4gg.JPEG.win0239%2FSmartSelect_20230827_134247_Chrome.jpg&type=sc960_832"
       ],
-      "details": "칭다오 자오둥 국제공항에서 출국 수속 후 10:40 MU 5021편에 탑승하여 13:15 인천에 도착합니다. 일요일 점심 무렵 도착이라 오후 내내 집에서 푹 쉴 수 있는 완벽한 귀국 일정입니다.",
-      "guide": "원장맥주·고량주·소스류 100% 위탁수하물 / 라이터 절대 반입 금지 / 보조배터리 기내 휴대 필수!",
+      "details": "칭다오 자오둥 국제공항에서 출국 수속 후 10:40 MU 5021편에 탑승하여 13:15 인천에 도착합니다. 한국 입국 시 면세 한도(1인 $800 + 별도 주류 1인 2병·2L 이하) 이내라면 세관신고서 작성 없이 바로 통과하며, 한도 초과 시 '여행자 세관신고' 앱/웹으로 자진신고(30% 감면)하세요.",
+      "guide": "원장맥주·고량주·소스 100% 위탁(주류 면세 1인 2병·2L) / 육송빵 등 육류 반입 금지 / 보조배터리 기내 휴대 필수!",
       "amapQuery": "青岛胶东国际机场",
       "gmapQuery": "Qingdao Jiaodong International Airport",
       "lat": 36.3644,
@@ -1654,6 +1654,12 @@ window.QINGDAO_TRIP_DATA = {
       "category": "지도 · 이동",
       "title": "고덕지도(Amap · 高德地图) 앱 설치 & 페이지 내 한자명 복사해 즐겨찾기",
       "tip": "중국 내 구글맵은 좌표 오차가 있으므로 현지 길찾기는 고덕지도 + 알리페이 내 DiDi 택시 조합 사용"
+    },
+    {
+      "id": "chk-arrival-qr",
+      "category": "입국신고 QR (필수!)",
+      "title": "출국 전날(12/23 수 · 72시간 이내) 중국 온라인 입국신고서 모바일 QR 2인 각각 발급 & 캡처 저장",
+      "tip": "2025.11.20 개편으로 종이 입국카드 대신 국가이민관리국(s.nia.gov.cn) 한국어 페이지에서 사전 QR 발급 후 스크린샷 저장!"
     },
     {
       "id": "chk-passport",
