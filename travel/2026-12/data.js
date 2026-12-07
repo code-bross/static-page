@@ -4,7 +4,7 @@ window.QINGDAO_TRIP_DATA = {
     "title": "칭다오 크리스마스 부부 여행",
     "subtitle": "2026.12.24(목) – 12.27(일) · 3박 4일 · 5·4광장 오션뷰 스위트룸 거점 · 한국인 검증 미식·감성·힐링 루트",
     "departureDate": "2026-12-24T14:20:00+09:00",
-    "breweryNotice": "칭다오 맥주박물관(제1공장)은 방문 기간 휴무로 일정에서 제외했으며, 대신 식당·따룬파 마트·공항에서 '칭다오 원장맥주(유통기한 7일 생맥주)'를 즐기는 동선으로 구성했습니다.",
+    "breweryNotice": "칭다오 맥주박물관(제1공장)은 2026년 12월 1일부터 2027년 6월 하순까지 보수 공사로 휴관 중이라 일정에서 제외했으며, 대신 2일차 오후 '칭다오 맥주 순생 투어(타이류로 2공장, 온라인 예약제)'를 대체 코스로 넣었습니다. 식당·따룬파 마트·공항에서 '칭다오 원장맥주(유통기한 7일 생맥주)'를 즐기는 동선도 유지했습니다.",
     "facts": [
       { "label": "항공", "value": "중국동방항공 직항 (QX74E3)" },
       { "label": "숙소", "value": "하이 인터내셔널 아파트먼트 3박 (5·4광장)" },
@@ -574,7 +574,7 @@ window.QINGDAO_TRIP_DATA = {
         "./assets/zhanqiao.webp",
         "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTAzMjdfMjUg%2FMDAxNTUzNjE1MTQzNjI2.ZWk768dJGa-7GYrDcqh3KgYwTyN0pGoW65u5leS6qkkg.3eM4MegUiN_bhsGOZ5AtdeEMy8Ztnkc6W2ocZUYkQIYg.JPEG.travelami%2FSE-a3250043-ab41-453c-8507-30eb408843dc.jpg&type=sc960_832"
       ],
-      "details": "칭다오 맥주 라벨 정중앙에 그려진 팔각정 '회란각(回澜阁)'까지 바다 위로 440m 뻗어 나간 해상 다리입니다. 겨울에만 만날 수 있는 수천 마리 시베리아 갈매기떼가 환상적입니다.",
+      "details": "칭다오 맥주 라벨 정중앙에 그려진 팔각정 '회란각(回澜阁)'까지 바다 위로 440m 뻗어 나간 해상 다리입니다. 겨울에만 만날 수 있는 수천 마리 시베리아 갈매기떼가 환상적입니다. ⚠️ 회란각은 2026년 10월 13일 22시부터 보수 공사로 폐쇄 중입니다. 12월 5일 해빈景区 공지로 개장이 12월 하순으로 연기됐고, 정확한 날짜는 아직 발표되지 않았습니다. 잔교 다리 자체는 걸을 수 있고 갈매기는 그대로 볼 수 있습니다.",
       "guide": "잔교 해변 오른쪽 방파제 계단에서 찍으면 인파 없이 회란각과 갈매기를 배경으로 부부 사진을 건질 수 있습니다! 이후 중산로 따라 대성당까지 도보 12분",
       "amapQuery": "栈桥",
       "gmapQuery": "Zhanqiao Pier, Qingdao",
@@ -838,6 +838,24 @@ window.QINGDAO_TRIP_DATA = {
       ]
     },
     {
+      "id": "d2-chunsheng",
+      "date": "12.25",
+      "dayLabel": "2일차 · 크리스마스",
+      "time": "15:30 (선택)",
+      "place": "칭다오 맥주 순생 투어 (青岛啤酒纯生之旅 · 타이류로 2공장)",
+      "cnName": "青岛啤酒纯生之旅",
+      "country_flag": "🇨🇳",
+      "emoji": "🍺",
+      "category": "관광",
+      "tags": [{ "type": "book", "text": "온라인 예약 필수 · 맥주박물관 대체 코스" }],
+      "desc": "맥주박물관 휴관 기간에도 정상 운영되는 2공장 산업관광! 갓 나온 순생 생맥주를 마시는 대체 코스",
+      "entrance_fee": "온라인 예약제 (가격은 예약 시 확인)",
+      "details": "칭다오 맥주박물관(제1공장)이 2026년 12월 1일부터 2027년 6월 하순까지 보수 공사로 휴관 중이라, 대신 타이류로에 있는 칭다오 맥주 2공장 '순생 투어(纯生之旅)'를 대체 코스로 넣었습니다. 휴관 기간에도 온라인 예약제로 정상 운영하며, 생산 라인 견학과 갓 나온 순생 생맥주 시음이 가능합니다. 덩저우루 1903 빵집과 기념품점도 계속 영업 중입니다.",
+      "guide": "선택 시 소어산공원(15:25)을 건너뛰고 디디로 타이류로로 이동합니다. 투어(약 1시간) 후 디디로 실크로드 천고정 로맨스파크로 이동하면 18:30 공연 전 도착 가능합니다. 온라인 예약을 미리 마쳐두세요!",
+      "amapQuery": "青岛啤酒纯生之旅",
+      "gmapQuery": "Tsingtao Brewery Pure Draft Tour, Qingdao"
+    },
+    {
       "id": "d2-silu",
       "date": "12.25",
       "dayLabel": "2일차 · 크리스마스",
@@ -955,6 +973,24 @@ window.QINGDAO_TRIP_DATA = {
           "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA0MTVfOTIg%2FMDAxNzQ0NjkxNDQ0NTM0.F2dEiI6hPaTfTaPGk2fKb1ubyC2QcWgEOJImZUcsNFAg.Q8N248LZ8VWXGQSOHTKhR2SEYG7TW-kSoPNypHUSuRwg.JPEG%2F900%25A3%25DF20250317%25A3%25DF163347.jpg&type=sc960_832"
         }
       ]
+    },
+    {
+      "id": "d3-laoshan",
+      "date": "12.26",
+      "dayLabel": "3일차 · 해안·쇼핑·미쉐린",
+      "time": "08:00 (선택)",
+      "place": "라오산 양커우 (崂山仰口游览区 · 바다·기암 코스)",
+      "cnName": "崂山仰口游览区",
+      "country_flag": "🇨🇳",
+      "emoji": "🏔️",
+      "category": "관광",
+      "tags": [{ "type": "book", "text": "선택 코스 · 3일차 오전 대안" }],
+      "desc": "바다와 기암이 만나는 라오산 북쪽 코스 — 양커우 케이블카로 오르는 해안 절경",
+      "entrance_fee": "케이블카 별도 (현장 확인)",
+      "details": "이 코스를 선택하면 3일차 오전(팔대관·요트경기장)이 라오산 양커우로 바뀝니다. 양커우 케이블카는 정상 운행 중입니다. 거봉 케이블카는 2026년 11월 30일~12월 14일 정비로 12월 15일 재개 예정(미확정)이며, 태청 케이블카는 2026년 4월부터 운휴 중으로 재개일이 발표되지 않았습니다. 겨울 운영 시간 07:30~17:00, 매표 마감 15:00입니다.",
+      "guide": "08:00 숙소 출발, 디디로 약 1시간 소요. 양커우 케이블카 왕복 후 오후 일정(따룬파 마트 14:15)에 맞춰 복귀합니다.",
+      "amapQuery": "崂山仰口游览区",
+      "gmapQuery": "Laoshan Yangko Scenic Area, Qingdao"
     },
     {
       "id": "d3-badaguan",
