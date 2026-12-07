@@ -214,11 +214,11 @@ window.QINGDAO_TRIP_DATA = {
       "isoDate": "2026-12-25",
       "dayNum": "DAY 2",
       "title": "12/25 (금) 크리스마스 — 구도심 유럽 거리 · 은어항·순생 투어 · 실크로드 천고정 · 불야성 · 양꼬치",
-      "city": "구도심 → 실크로드 천고정·불야성 → 민장루",
+      "city": "구도심 → 실크로드 천고정·불야성 → 사평로 무예슬거",
       "banner": "./assets/zhanqiao.webp",
       "bannerAlt": "칭다오 잔교 회란각과 겨울 바다 갈매기",
       "route": "선가어수교 → 잔교 → 성 미카엘 대성당·상제리 전망대 → 메이다얼/1937청도노미도(점심) → 은어항 → 순생 투어(타이류로) → 실크로드 천고정(테마존+18:30 공연) → 명월산해간 불야성 → 무예슬거 양꼬치",
-      "tip": "💡 크리스마스 핵심 동선: 북서쪽 '실크로드 천고정(18:30 공연)'과 '명월산해간 불야성'은 같은 방면(차로 22분)이라 한 번에 묶어 돌고 시내로 복귀해 민장루 양꼬치로 마무리하면 이동시간과 택시비를 절반으로 아낄 수 있습니다!"
+      "tip": "💡 크리스마스 핵심 동선: 북서쪽 '실크로드 천고정(18:30 공연)'과 '명월산해간 불야성'은 같은 방면(차로 22분)이라 한 번에 묶어 돌고 시내로 복귀해 사평로 무예슬거 양꼬치로 마무리하면 이동시간과 택시비를 절반으로 아낄 수 있습니다!"
     },
     {
       "date": "12.26",
@@ -844,7 +844,7 @@ window.QINGDAO_TRIP_DATA = {
         "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA0MDRfMTE2%2FMDAxNzc1MjMwNTE5NDcw.0hURiV5HBc-GWA4xZNe3WScVfa6KoRT3D2qifyzUSTIg.hAlxZ1SRSGQ7p5ZqWvZ6yNcWam6r4zBH6ask08wA2Zsg.JPEG%2FSE-c2e4d308-2f6e-11f1-b35a-17d128dc5bb8.jpg&type=sc960_832"
       ],
       "details": "실크로드 천고정(자오저우)에서 시내(5·4광장)로 돌아오는 고속화도로 중간 지점(청양구 홍다오역 옆 · 차로 약 22분)에 위치해 한 번에 묶어 보기 최고의 동선입니다!\n\n• 🧜‍♀️ [핵심 관람 포인트]: 거대 수직 원통형 수조 안 '인어공주 수중 쇼'와 전 직원 뮤직 퍼레이드, 참여형 강강수월래 댄스타임!\n• 🚻 [화장실 필수 꿀팁]: 복잡한 중앙 화장실 대신 반드시 '불야성 메인 성곽 바깥쪽 외곽 화장실'을 이용하세요(한산하고 깨끗함!).",
-      "guide": "약 50분~1시간 핵심 야경·공연 감상 후 20:50경 DiDi 택시를 불러 시내 민장루 양꼬치 거리로 복귀합니다(약 35분)",
+      "guide": "약 50분~1시간 핵심 야경·공연 감상 후 20:50경 DiDi 택시를 불러 사평로 무예슬거로 이동합니다(약 35분)",
       "amapQuery": "青岛明月山海间不夜城",
       "gmapQuery": "Hongdao Railway Station, Chengyang District, Qingdao",
       "lat": 36.2082,
@@ -865,34 +865,29 @@ window.QINGDAO_TRIP_DATA = {
       "date": "12.25",
       "dayLabel": "2일차 · 크리스마스",
       "time": "21:20",
-      "place": "무예슬거 양로우촨 (牧野石歌 · 크리스마스 밤 양꼬치&생맥주)",
-      "cnName": "牧野石歌羊肉串(闽江路店)",
+      "place": "무예슬거 양로우촨 (牧野石歌 · 사평로점 · 크리스마스 밤 양꼬치&생맥주)",
+      "cnName": "牧野石歌羊肉串(四平路店)",
       "country_flag": "🇨🇳",
       "emoji": "🍢",
       "category": "맛집",
       "ytBadge": "🎥 한여름 '인생 1등 양꼬치'",
-      "desc": "숙소 근처 민장루 복귀! 심야까지 문 여는 참숯 후룬베이얼 어린양꼬치 & 칭다오 순생 생맥주로 크리스마스 축배",
+      "desc": "불야성에서 디디로 이동! 24:00까지 문 여는 참숯 후룬베이얼 어린양꼬치 & 칭다오 순생 생맥주로 크리스마스 축배",
       "isRestaurant": true,
       "reservation": {
         "status": "walkin",
-        "badge": "🚶 심야 웨이팅 없음 · 숙소 도보 10분",
-        "when": "사전 예약 불필요 (민장루 양꼬치 거리는 밤늦게까지 영업하며 21시 이후엔 저녁 웨이팅 없이 쾌적하게 착석!)",
-        "tip": "만약 더 진한 현지 노포 감성 양꼬치를 원하면 바로 같은 길(闽江路118号甲) 인스타 추천 맛집 '대홍문 지난샤오카오(大红门济南烧烤)'도 선택 가능!"
+        "badge": "🚕 불야성에서 디디 약 35분 · 심야 웨이팅 없음",
+        "when": "사전 예약 불필요 (12/25 영업 16:00–24:00, 21시 이후엔 저녁 웨이팅 없이 쾌적하게 착석!)",
+        "tip": "사평로 지점(四平路39号甲 · 평점 4.6 · 1인 83위안) — 고덕지도 직접 링크로 내비게이션을 열면 정확히 안내됩니다."
       },
       "koreanReviewsNote": "2025~2026 한국인 칭다오 여행객 압도적 후기 1위 양꼬치 전문점! 잡내 제로 어린양고기를 직원이 가장 맛있는 굽기로 직접 구워줍니다.",
       "orderTipCn": "呼伦贝尔羔羊肉串10串，五花肉串6串，金针菇2串，烤面包片一份，青岛纯生扎啤两杯。(어린양꼬치 10개, 삼겹살꼬치 6개, 팽이버섯 2개, 연유식빵구이 1개, 순생 생맥주 2잔 주세요)",
-      "storeImg": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMjVfMjk3%2FMDAxNzkyOTA1MzM0MTIx._nyf-hPmtNrH6yKE6favhNVccFt5TCt6cI2LkVfNvMgg.2IcYxhdIDzncP-WnHL8uxpQRFndOQ2npXGN1N09zGIQg.JPEG%2FIMG%25A3%25DF1620.jpg&type=sc960_832",
-      "storeAlt": "민장루 무예슬거(牧野石歌 羊肉串) 본점 노란 간판 입구 외관",
-      "imgs": [
-        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMjVfMjk3%2FMDAxNzkyOTA1MzM0MTIx._nyf-hPmtNrH6yKE6favhNVccFt5TCt6cI2LkVfNvMgg.2IcYxhdIDzncP-WnHL8uxpQRFndOQ2npXGN1N09zGIQg.JPEG%2FIMG%25A3%25DF1620.jpg&type=sc960_832"
-      ],
-      "details": "5·4광장 숙소에서 도보 10분(디디 기본요금 3분) 거리인 민장루 미식거리에 위치해 심야 맥주 한잔 후 숙소 복귀가 가장 안전하고 편합니다.",
-      "guide": "200위안 초과 시 부부가 나눠 결제('分开付')하면 알리페이 3% 수수료 면제! 식후 숙소로 복귀",
-      "amapQuery": "牧野石歌羊肉串(闽江路店)",
+      "details": "스베이구 사평로 39호갑(四平路39号甲) 지점 — 5·4광장 숙소에서는 디디로 이동합니다. 평점 4.6 · 1인 83위안, 12/25 영업 16:00–24:00라 21:20 방문도 여유 있습니다. 식후 디디로 숙소 복귀.",
+      "guide": "200위안 초과 시 부부가 나눠 결제('分开付')하면 알리페이 3% 수수료 면제! 식후 디디로 숙소 복귀",
+      "amapQuery": "牧野石歌羊肉串(四平路店)",
       "amapUrl": "https://surl.amap.com/gYAHjTg175zw",
-      "gmapQuery": "Minjiang Rd, Shinan District, Qingdao",
-      "lat": 36.0708,
-      "lng": 120.3905,
+      "gmapQuery": "39 Siping Rd, Shibei District, Qingdao",
+      "lat": 36.085,
+      "lng": 120.3621,
       "menus": [
         {
           "name": "후룬베이얼 어린양꼬치 (呼伦贝尔羔羊肉串)",
@@ -1499,7 +1494,7 @@ window.QINGDAO_TRIP_DATA = {
       "isRestaurant": true,
       "ytBadge": "📱 @magu.suwon 추천 로컬 양꼬치",
       "blogUrl": "https://www.instagram.com/p/Db8VRqXFHeS/",
-      "desc": "숙소 인근 민장루 위치! 육향 진한 현지식 숯불 양꼬치와 마늘굴구이를 즐길 수 있는 로컬 노포 (무예슬거 대안)",
+      "desc": "숙소 인근 민장루 위치! 육향 진한 현지식 숯불 양꼬치와 마늘굴구이를 즐길 수 있는 로컬 노포 (양꼬치 대안 맛집)",
       "reservation": {
         "status": "walkin",
         "badge": "🚶 예약 불필요 · 심야 영업",
