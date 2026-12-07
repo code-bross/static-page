@@ -440,7 +440,7 @@ function copyText(text, label = "텍스트") {
 const safeEsc = s => String(s || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 
 function getAmapUrl(query) {
-  return `https://uri.amap.com/search?keyword=${encodeURIComponent(query || "青岛")}&city=370200&src=qingdao2026&callnative=1`;
+  return `https://www.amap.com/search?query=${encodeURIComponent(query || "青岛")}&city=370200`;
 }
 
 function getGmapUrl(item) {
