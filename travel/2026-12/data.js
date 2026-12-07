@@ -889,6 +889,7 @@ window.QINGDAO_TRIP_DATA = {
       "details": "5·4광장 숙소에서 도보 10분(디디 기본요금 3분) 거리인 민장루 미식거리에 위치해 심야 맥주 한잔 후 숙소 복귀가 가장 안전하고 편합니다.",
       "guide": "200위안 초과 시 부부가 나눠 결제('分开付')하면 알리페이 3% 수수료 면제! 식후 숙소로 복귀",
       "amapQuery": "牧野石歌羊肉串(闽江路店)",
+      "amapUrl": "https://surl.amap.com/gYAHjTg175zw",
       "gmapQuery": "Minjiang Rd, Shinan District, Qingdao",
       "lat": 36.0708,
       "lng": 120.3905,
