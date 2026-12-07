@@ -964,6 +964,7 @@ window.QINGDAO_TRIP_DATA = {
       "details": "팔대관 화석루에서 해안 산책로를 따라 조금만 걸어가면 나오는 옛 벨기에 영사관(太平角一路21号 · Meet Milano) 정원에서 12월 24일~27일 금~일 주말 한정으로 열리는 우체국 콘셉트 크리스마스 마켓입니다. 귀여운 빨간 우체국 가방과 여권 모양 스탬프 지도·엽서 세트를 기념품으로 남기기 좋습니다.",
       "guide": "가볍게 구경 후 디디 택시로 올림픽 요트경기장(약 10분)으로 이동!",
       "amapQuery": "青岛遇见米兰(比利时领事馆旧址)",
+      "amapUrl": "https://surl.amap.com/VWEnr8UdsN",
       "gmapQuery": "21 Taipingjiao 1st Rd, Shinan District, Qingdao",
       "lat": 36.0489,
       "lng": 120.3625,
