@@ -166,7 +166,7 @@ window.QINGDAO_TRIP_DATA = {
         "author": "@doitdhae",
         "title": "칭다오 알짜배기 감성 스팟 (상제리 전망대 · 대학로 지옌위반 & 1/4 PHOTO · 제3해수욕장 · 옌얼다오 · 웨하이 딤섬)",
         "summary": "성 미카엘 성당 무료 루프탑 상제리 전망대, 대학로 소품샵·포토부스, 5·4광장보다 잘 나오는 제3해수욕장 야경 명당",
-        "appliedTo": "2일차 상제리·대학로 소품샵 코스 & 3일차 17:55 제3해수욕장 야경 포토존 정식 반영",
+        "appliedTo": "2일차 상제리 코스 & 3일차 17:55 제3해수욕장 야경 포토존 정식 반영",
         "url": "https://www.instagram.com/p/DgZytdbklxt/"
       },
       {
@@ -182,7 +182,7 @@ window.QINGDAO_TRIP_DATA = {
         "author": "@traveler_rabby & @magu.suwon",
         "title": "1937 청도노미도(개불덮밥·마늘쫑볶음+꽃빵) & 대홍문 양꼬치 · 먀오위 고양이카페",
         "summary": "향신료 못 먹는 한국인도 극찬한 1937 청도노미도와 대학로 고양이 정원 카페, 민장루 로컬 양꼬치 대홍문",
-        "appliedTo": "2일차 1937 청도노미도 점심 & 대학로 먀오위 카페, 민장루 대홍문 맛집 도감 반영",
+        "appliedTo": "2일차 1937 청도노미도 점심 & 민장루 대홍문 맛집 도감 반영",
         "url": "https://www.instagram.com/reel/DaE4w7XymP3/"
       },
       {
@@ -213,11 +213,11 @@ window.QINGDAO_TRIP_DATA = {
       "date": "12.25",
       "isoDate": "2026-12-25",
       "dayNum": "DAY 2",
-      "title": "12/25 (금) 크리스마스 — 구도심 유럽 거리 · 은어항·대학로 · 실크로드 천고정 · 불야성 · 양꼬치",
+      "title": "12/25 (금) 크리스마스 — 구도심 유럽 거리 · 은어항·순생 투어 · 실크로드 천고정 · 불야성 · 양꼬치",
       "city": "구도심 → 실크로드 천고정·불야성 → 민장루",
       "banner": "./assets/zhanqiao.webp",
       "bannerAlt": "칭다오 잔교 회란각과 겨울 바다 갈매기",
-      "route": "선가어수교 → 잔교 → 성 미카엘 대성당·상제리 전망대 → 메이다얼/1937청도노미도(점심) → 은어항 → 대학로 홍벽·소품샵·소어산 → 실크로드 천고정(테마존+18:30 공연) → 명월산해간 불야성 → 무예슬거 양꼬치",
+      "route": "선가어수교 → 잔교 → 성 미카엘 대성당·상제리 전망대 → 메이다얼/1937청도노미도(점심) → 은어항 → 순생 투어(타이류로) → 실크로드 천고정(테마존+18:30 공연) → 명월산해간 불야성 → 무예슬거 양꼬치",
       "tip": "💡 크리스마스 핵심 동선: 북서쪽 '실크로드 천고정(18:30 공연)'과 '명월산해간 불야성'은 같은 방면(차로 22분)이라 한 번에 묶어 돌고 시내로 복귀해 민장루 양꼬치로 마무리하면 이동시간과 택시비를 절반으로 아낄 수 있습니다!"
     },
     {
@@ -740,7 +740,7 @@ window.QINGDAO_TRIP_DATA = {
         "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAzMTlfMTA1%2FMDAxNzczOTA1MTM5MTEx.-actqUo-J5IfqJtr5ru_z_DmRH84b-sFJKcVxkfoUmkg.fg_pN8a7ayECynsPxZswjFYYunNXQqZa_14vmXg47eMg.JPEG%2FIMG%25A3%25DF7146.jpg&type=sc960_832"
       ],
       "details": "프로미스나인 칭다오 편과 30대 커플 여행자 사이에서 가장 핫한 감성 골목입니다. 로컬 디자이너 마그넷·엽서 소품샵, 빈티지 숍, 스페셜티 로스터리 카페(M Stand 등), 레트로 포토부스가 오밀조밀 모여 있습니다.",
-      "guide": "자개·진주 마그넷과 칭다오 일러스트 엽서 구매 강추! 카페에서 따뜻한 라떼를 마신 뒤 16:15경 디디 택시로 소어산 이동(7분)",
+      "guide": "자개·진주 마그넷과 칭다오 일러스트 엽서 구매 강추! 카페에서 따뜻한 라떼를 마신 뒤 디디로 타이류로 순생 투어로 이동합니다 (약 30~40분 · 14:30 도착 목표)",
       "amapQuery": "银鱼巷",
       "gmapQuery": "Ningyang Rd, Shinan District, Qingdao",
       "lat": 36.0695,
@@ -771,77 +771,10 @@ window.QINGDAO_TRIP_DATA = {
       ]
     },
     {
-      "id": "d2-daxuelu",
-      "date": "12.25",
-      "dayLabel": "2일차 · 크리스마스",
-      "time": "14:45",
-      "place": "대학로 홍벽(网红墙) · 소품샵 지옌위반 · 1/4 PHOTO · 먀오위 고양이카페",
-      "cnName": "大学路网红墙 · 羁言与伴 · 喵屿咖啡馆",
-      "country_flag": "🇨🇳",
-      "emoji": "🧱",
-      "category": "쇼핑",
-      "ytBadge": "📱 @doitdhae & @magu.suwon 감성 코스",
-      "blogUrl": "https://www.instagram.com/p/DgZytdbklxt/",
-      "desc": "소어산 아랫길! 붉은 기와 담벼락 커플 포토존 → 빈티지 소품샵 '지옌위반' → '1/4 PHOTO' 즉석사진 → 고양이 정원 카페",
-      "isShopping": true,
-      "entrance_fee": "무료 (카페·소품 개별 구매)",
-      "imgs": [
-        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTExMThfMTIg%2FMDAxNzYzNDE0NjY5NjUw.Vu0JDecC-wXrpTaxNnvuIBtRg3v62TsxricBgWYxJhUg.hukXaTqlOkiDecVak5FM9XGdztEB05cig7Ytu0yGooEg.JPEG%2F20251108%25A3%25DF204658%25A3%25DF204.jpg&type=sc960_832",
-        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjJfMTkz%2FMDAxNzkwMDQzMjQ3MjIy.v0B8p0hzCZ-JOwnioVfYgre-fsbfLfJS_3NnSiM3US8g.JhhbJp63trKEw999Fyh2ko_PaUHSA25xprv3SfFIYxwg.JPEG%2FIMG%25A3%25DF9921.jpg&type=sc960_832"
-      ],
-      "details": "대학로(大学路)와 어산로(鱼山路)가 만나는 붉은 담벼락 모퉁이는 칭다오 최고 인기 거리 포토스팟입니다. 골목을 따라 아기자기한 캐릭터·빈티지 굿즈샵 '지옌위반(羁言与伴)', 레트로 감성 즉석 포토부스 '1/4 PHOTO', 고양이들과 쉬어가는 '먀오위 커피(喵屿咖啡馆 · 龙山路41号)'가 소어산 입구까지 이어집니다.",
-      "guide": "산책하며 바로 위 소어산공원 입구(도보 4분)로 연결됩니다!",
-      "amapQuery": "大学路网红墙",
-      "gmapQuery": "Daxue Rd, Shinan District, Qingdao",
-      "lat": 36.0612,
-      "lng": 120.3312,
-      "recommendations": [
-        {
-          "name": "지옌위반(羁言与伴) 캐릭터·빈티지 소품 & 1/4 PHOTO 네컷사진",
-          "price": "네컷사진 약 25~35 CNY · 소품 15~50 CNY",
-          "desc": "산리오·토이스토리·레트로 소품 구경과 칭다오 여행 기념 흑백/빈티지 즉석사진",
-          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjJfMTkz%2FMDAxNzkwMDQzMjQ3MjIy.v0B8p0hzCZ-JOwnioVfYgre-fsbfLfJS_3NnSiM3US8g.JhhbJp63trKEw999Fyh2ko_PaUHSA25xprv3SfFIYxwg.JPEG%2FIMG%25A3%25DF9921.jpg&type=sc960_832"
-        }
-      ]
-    },
-    {
-      "id": "d2-xiaoyushan",
-      "date": "12.25",
-      "dayLabel": "2일차 · 크리스마스",
-      "time": "15:25",
-      "place": "소어산공원 (小鱼山公园 · 붉은 지붕 파노라마)",
-      "cnName": "小鱼山公园",
-      "country_flag": "🇨🇳",
-      "emoji": "⛰️",
-      "category": "관광",
-      "desc": "오르막 단 5분! 주황빛 독일식 기와지붕과 에메랄드빛 제1해수욕장이 360도로 펼쳐지는 전망 정자",
-      "entrance_fee": "무료 (실물 여권 지참 권장)",
-      "imgs": [
-        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNjEyMDFfMjk1%2FMDAxNDgwNTc1OTk4OTU3.QbshHVAAbVz_2I1ALCkjMgjvr7qnmfbwc9JqKZvn8A4g.m3l-H7QslpDFIc7WKEjZSALDPi20mFZ9FkYYL7v7XBsg.JPEG.balbalbalbal%2FDSC02298.JPG&type=sc960_832",
-        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20151119_182%2Fyou_0604_1447941405519aGrcm_JPEG%2FC360_2015-11-07-14-39-10-155.jpg&type=sc960_832"
-      ],
-      "details": "해발 60m의 아담한 언덕 공원으로, 계단을 5분만 오르면 3층 팔각 정자 '람조각(览潮阁)'에서 잔교·제1해수욕장·독일식 붉은 지붕 마을이 한눈에 펼쳐집니다.",
-      "guide": "조망 감상 후 15:45경 알리페이 DiDi 택시를 호출해 자오저우만 대교를 건너 '실크로드 천고정 로맨스파크'로 출발합니다 (약 50분 소요 · 18:30 공연 전 테마거리 낮 구경을 위해 일찍 출발!)",
-      "amapQuery": "小鱼山公园",
-      "gmapQuery": "Xiaoyushan Park, Qingdao",
-      "lat": 36.0583,
-      "lng": 120.3338,
-      "docent_topic": "캉유웨이의 찬사 '홍와녹수 벽해람천'과 120년 스카이라인 고도제한의 기적",
-      "docent_guide": "입구에서 불과 5분 걸어 올랐을 뿐인데 눈앞에 유럽 해안 마을 같은 풍경이 펼쳐지는 **소어산공원(小鱼山 · 해발 60m)**입니다! 원래 산 아래 어부들이 작은 물고기를 말리던 언덕이라 하여 '소어산'이라 불렸습니다.\n\n### 🎨 '홍와녹수 벽해람천(红瓦绿树, 碧海蓝天)'이 탄생한 자리\n청나라 말기 개혁 사상가이자 대문호 **캉유웨이(康有为)**는 말년에 소어산 바로 아래 저택에 머물며 칭다오의 풍경을 **\"붉은 기와와 푸른 나무, 쪽빛 바다와 파란 하늘\"**이라는 여덟 글자로 찬미했습니다. 구도심 전체의 지붕 색깔이 이토록 조화로운 이유는 1900년경 독일 도시계획가들이 해안 구릉의 스카이라인을 해치지 않도록 **건물 고도를 엄격히 제한하고 모든 지붕에 붉은 점토 기와를 얹도록 법제화**했으며, 칭다오 시가 오늘날까지도 이 구도심 보호 구역에 고층 빌딩 신축을 금지해 100년 전 풍경을 지켜냈기 때문입니다!\n\n### 🌅 람조각(览潮阁) 좌·우 감상 포인트\n초록 유리기와를 얹은 18m 높이의 3층 팔각정 **람조각** 난간에 서서 오른쪽(서쪽)을 보면 **잔교와 소청도 등대**가, 정면(남쪽)을 보면 초승달처럼 휘어진 **제1해수욕장 백사장과 팔대관 숲**이 한눈에 들어옵니다.",
-      "masterpieces": [
-        {
-          "title": "람조각 (览潮阁, 1985) & 제1해수욕장·구도심 360° 파노라마",
-          "artist": "중국 고전 원림 건축가 설계 · 바다 테마 채색 벽화",
-          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNjEyMDFfMjk1%2FMDAxNDgwNTc1OTk4OTU3.QbshHVAAbVz_2I1ALCkjMgjvr7qnmfbwc9JqKZvn8A4g.m3l-H7QslpDFIc7WKEjZSALDPi20mFZ9FkYYL7v7XBsg.JPEG.balbalbalbal%2FDSC02298.JPG&type=sc960_832",
-          "desc": "신호산보다 바다와 훨씬 가까워 붉은 기와지붕의 결까지 생생하게 내려다보이는 구도심 대표 전망대."
-        }
-      ]
-    },
-    {
       "id": "d2-chunsheng",
       "date": "12.25",
       "dayLabel": "2일차 · 크리스마스",
-      "time": "15:30 (선택)",
+      "time": "14:30",
       "place": "칭다오 맥주 순생 투어 (青岛啤酒纯生之旅 · 타이류로 2공장)",
       "cnName": "青岛啤酒纯生之旅",
       "country_flag": "🇨🇳",
@@ -849,9 +782,9 @@ window.QINGDAO_TRIP_DATA = {
       "category": "관광",
       "tags": [{ "type": "book", "text": "온라인 예약 필수 · 맥주박물관 대체 코스" }],
       "desc": "맥주박물관 휴관 기간에도 정상 운영되는 2공장 산업관광! 갓 나온 순생 생맥주를 마시는 대체 코스",
-      "entrance_fee": "온라인 예약제 (가격은 예약 시 확인)",
-      "details": "칭다오 맥주박물관(제1공장)이 2026년 12월 1일부터 2027년 6월 하순까지 보수 공사로 휴관 중이라, 대신 타이류로에 있는 칭다오 맥주 2공장 '순생 투어(纯生之旅)'를 대체 코스로 넣었습니다. 휴관 기간에도 온라인 예약제로 정상 운영하며, 생산 라인 견학과 갓 나온 순생 생맥주 시음이 가능합니다. 덩저우루 1903 빵집과 기념품점도 계속 영업 중입니다.",
-      "guide": "선택 시 소어산공원(15:25)을 건너뛰고 디디로 타이류로로 이동합니다. 투어(약 1시간) 후 디디로 실크로드 천고정 로맨스파크로 이동하면 18:30 공연 전 도착 가능합니다. 온라인 예약을 미리 마쳐두세요!",
+      "entrance_fee": "KKday 1인 5.97달러(약 8,700원) · 당일 23시까지 무료 취소 · 현장 여권 제시",
+      "details": "칭다오 맥주박물관(제1공장)이 2026년 12월 1일부터 2027년 6월 하순까지 보수 공사로 휴관 중이라, 대신 타이류로에 있는 칭다오 맥주 2공장 '순생 투어(纯生之旅)'를 대체 코스로 넣었습니다. 운영 시간 08:30~16:00라 오후 늦게 가면 못 들어가니 14:30 도착으로 앞당겼습니다. 휴관 기간에도 온라인 예약제로 정상 운영하며, 생산 라인 견학과 원장맥주 150ml 1잔 + 순생 생맥주 150ml 1잔 + 맥주 안주 1팩 시음이 포함됩니다. 덩저우루 1903 빵집과 기념품점도 계속 영업 중입니다.",
+      "guide": "은어항거리(13:45)에서 디디로 타이류로로 이동합니다 (약 30~40분 · 14:30 도착 목표). 15:45까지 관람한 뒤 디디로 실크로드 천고정 로맨스파크로 이동하면 18:30 공연 전 도착 가능합니다. 온라인 예약을 미리 마쳐두세요!",
       "amapQuery": "青岛啤酒纯生之旅",
       "gmapQuery": "Tsingtao Brewery Pure Draft Tour, Qingdao"
     },
@@ -1634,9 +1567,9 @@ window.QINGDAO_TRIP_DATA = {
       {
         "id": "shopping",
         "icon": "🛍️",
-        "name": "따룬파 · 완샹청 · 은어항·대학로·우체국마켓 쇼핑",
+        "name": "따룬파 · 완샹청 · 은어항·우체국마켓 쇼핑",
         "cny": 550,
-        "detail": "원장맥주 1L, 강소백 복숭아 고량주, 나이피즈 요거트, 한정 오레오·해바라기씨, 기적의우체국·대학로 소품, 팝마트"
+        "detail": "원장맥주 1L, 강소백 복숭아 고량주, 나이피즈 요거트, 한정 오레오·해바라기씨, 기적의우체국 소품, 팝마트"
       },
       {
         "id": "buffer",
@@ -1683,7 +1616,7 @@ window.QINGDAO_TRIP_DATA = {
       "id": "chk-passport",
       "category": "서류 · 입장",
       "title": "여권 유효기간 6개월 이상 확인 & 관광 중 실물 여권 항상 휴대",
-      "tip": "호텔 체크인뿐 아니라 소어산·운상해천·영빈관 등 주요 명소 입장 시 여권 확인 요구"
+      "tip": "호텔 체크인뿐 아니라 운상해천·영빈관 등 주요 명소 입장 시 여권 확인 요구"
     },
     {
       "id": "chk-battery",
