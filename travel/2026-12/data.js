@@ -881,6 +881,13 @@ window.QINGDAO_TRIP_DATA = {
       },
       "koreanReviewsNote": "2025~2026 한국인 칭다오 여행객 압도적 후기 1위 양꼬치 전문점! 잡내 제로 어린양고기를 직원이 가장 맛있는 굽기로 직접 구워줍니다.",
       "orderTipCn": "呼伦贝尔羔羊肉串10串，五花肉串6串，金针菇2串，烤面包片一份，青岛纯生扎啤两杯。(어린양꼬치 10개, 삼겹살꼬치 6개, 팽이버섯 2개, 연유식빵구이 1개, 순생 생맥주 2잔 주세요)",
+      "storeImg": "https://dimg04.c-ctrip.com/images/1me4s12000q75nqij37AA_D_750_500_Q90.jpg?proc=autoorient",
+      "storeAlt": "사평로 지점 무예슬거(牧野石歌) 숯불 양꼬치",
+      "imgs": [
+        "https://dimg04.c-ctrip.com/images/1me2a12000bfq5gya12DB_D_750_500_Q90.jpg?proc=autoorient",
+        "https://dimg04.c-ctrip.com/images/1me3312000bfq3n09A839_D_750_500_Q90.jpg?proc=autoorient",
+        "https://dimg04.c-ctrip.com/images/100k0u000000jlcn9A21B_D_750_500_Q90.jpg?proc=autoorient"
+      ],
       "details": "스베이구 사평로 39호갑(四平路39号甲) 지점 — 5·4광장 숙소에서는 디디로 이동합니다. 평점 4.6 · 1인 83위안, 12/25 영업 16:00–24:00라 21:20 방문도 여유 있습니다. 식후 디디로 숙소 복귀.",
       "guide": "200위안 초과 시 부부가 나눠 결제('分开付')하면 알리페이 3% 수수료 면제! 식후 디디로 숙소 복귀",
       "amapQuery": "牧野石歌羊肉串(四平路店)",
