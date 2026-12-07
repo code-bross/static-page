@@ -439,7 +439,8 @@ function copyText(text, label = "텍스트") {
 
 const safeEsc = s => String(s || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 
-function getAmapUrl(query) {
+function getAmapUrl(query, directUrl) {
+  if (directUrl) return directUrl;
   return `https://www.amap.com/search?query=${encodeURIComponent(query || "青岛")}&city=370200`;
 }
 
@@ -538,7 +539,7 @@ function buildTextTableRowsHtml(items, forItineraryMap = false) {
     } else if (item.amapQuery || item.cnName) {
       const q = item.amapQuery || item.cnName;
       linksArr.push(`<button type="button" onclick="event.stopPropagation(); copyText('${safeEsc(q)}', '한자 주소')">[📋 한자복사]</button>`);
-      linksArr.push(`<a href="${getAmapUrl(q)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">[🗺️ 고덕지도]</a>`);
+      linksArr.push(`<a href="${getAmapUrl(q, item.amapUrl)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">[🗺️ 고덕지도]</a>`);
       linksArr.push(`<a href="${getGmapUrl(item)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">[📍 구글맵]</a>`);
     }
     if (item.orderTipCn) {
@@ -776,7 +777,7 @@ function renderItinerary() {
         ` : `
           <span class="place-links">
             <button type="button" class="mapbtn" onclick="event.stopPropagation(); copyText('${safeEsc(amapKey)}', '고덕지도·DiDi 한자명')">📋 한자 복사 (${amapKey})</button>
-            <a class="mapbtn" href="${getAmapUrl(amapKey)}" target="_blank" rel="noopener">🗺️ 고덕지도(Amap)</a>
+            <a class="mapbtn" href="${getAmapUrl(amapKey, item.amapUrl)}" target="_blank" rel="noopener">🗺️ 고덕지도(Amap)</a>
             <a class="mapbtn" href="${getGmapUrl(item)}" target="_blank" rel="noopener">📍 구글맵</a>
             ${item.blogUrl ? `<a class="mapbtn" href="${item.blogUrl}" target="_blank" rel="noopener">📝 블로그 후기 원문</a>` : ""}
           </span>
