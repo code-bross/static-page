@@ -1,0 +1,1562 @@
+<!doctype html>
+<html lang="ko" data-ha-style="teaching">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>모바일 개발자 알고리즘 라이브 코딩</title>
+  <meta name="description" content="배열, 문자열, 트리, 힙, LRU 캐시, Rate Limiter, Debounce, DP 문제를 브라우저에서 Kotlin으로 직접 작성하고 즉시 테스트해 보세요.">
+  <meta property="og:title" content="모바일 개발자 알고리즘 라이브 코딩 (Kotlin)">
+  <meta property="og:description" content="라이브 코딩 면접 대비 알고리즘 11문제를 브라우저에서 Kotlin으로 직접 구현하고 경계 조건까지 검증합니다.">
+  <style>
+    :root {
+      --bg: #f6fbfb; --surface: #fff; --tint: #edf7f5; --line: #d4e5e1;
+      --ink: #10201f; --muted: #486360; --primary: #0f766e; --deep: #115e59;
+      --stage: #102c2b; --stage-text: #d2f1ea; --amber: #f59e0b;
+      --code-bg: #0f1f1f; --code-ink: #e8f5f2; --code-muted: #8fb3ad;
+      --correct: #146340; --correct-bg: #e8f7ec; --wrong: #9b2828; --wrong-bg: #fff0ed;
+      --easy: #0f766e; --medium: #b45309; --hard: #b91c1c;
+      --round: 16px; --shadow: 0 12px 32px rgba(16, 44, 43, .07);
+      font: 15px/1.55 system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body {
+      margin: 0; color: var(--ink); background-color: var(--bg);
+      background-image: radial-gradient(var(--line) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    h1, h2, h3, p, pre { margin: 0; }
+    a { color: var(--deep); text-underline-offset: .2em; }
+    button, select, textarea { font: inherit; color: inherit; }
+    button, select, summary { cursor: pointer; }
+    :focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+    .skip-link { position: absolute; top: 8px; left: 8px; z-index: 2; padding: 10px; background: var(--surface); }
+    .skip-link:not(:focus) { clip-path: inset(50%); }
+    .page { max-width: 1520px; margin: auto; padding: clamp(12px, 2.5vw, 30px); }
+    .masthead { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+    .eyebrow { font-size: .74rem; font-weight: 800; letter-spacing: .12em; color: var(--deep); }
+    h1 { font-size: clamp(1.45rem, 3.2vw, 2.2rem); letter-spacing: -.04em; line-height: 1.2; margin: 4px 0 6px; }
+    .muted, footer { color: var(--muted); }
+    .meta-bar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+    .count-badge, .chip {
+      display: inline-flex; align-items: center; gap: 6px; border-radius: 999px;
+      padding: 5px 12px; background: var(--tint); color: var(--deep); font-size: .82rem; font-weight: 750;
+    }
+    .timer-box {
+      display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px 4px 12px;
+      border-radius: 999px; border: 1px solid var(--line); background: var(--surface); font-size: .85rem;
+    }
+    .timer-box strong { font-variant-numeric: tabular-nums; min-width: 48px; text-align: center; }
+    .timer-box button { min-height: 32px; padding: 4px 10px; border-radius: 999px; font-size: .78rem; }
+    .lesson-shell { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; align-items: start; }
+    .panel {
+      min-width: 0; padding: clamp(14px, 1.8vw, 20px); border: 1px solid var(--line);
+      border-radius: var(--round); background: var(--surface); box-shadow: var(--shadow);
+    }
+    button, select, summary {
+      min-height: 40px; border-radius: 10px; border: 1px solid var(--line);
+      background: var(--surface); padding: 7px 12px; font-weight: 650;
+    }
+    button:not(:disabled):hover, summary:hover { border-color: var(--primary); background: var(--tint); }
+    button:disabled { cursor: default; opacity: .55; }
+    .primary, .primary:not(:disabled):hover { color: var(--surface); background: var(--deep); border-color: var(--deep); }
+    .primary:not(:disabled):hover { background: var(--stage); }
+    .step-rail h2 { font-size: 1rem; margin-bottom: 10px; }
+    .cat-filter { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 10px; }
+    .cat-filter button { min-height: 32px; padding: 4px 9px; font-size: .78rem; border-radius: 999px; }
+    .cat-filter button[aria-pressed="true"] { background: var(--deep); color: var(--surface); border-color: var(--deep); }
+    .problem-list { display: grid; gap: 6px; }
+    .problem-list button {
+      display: flex; width: 100%; justify-content: space-between; align-items: center;
+      gap: 8px; text-align: left; padding: 9px 11px;
+    }
+    .problem-list button[aria-pressed="true"] { background: var(--tint); border-color: var(--primary); color: var(--deep); }
+    .problem-name { flex: 1; min-width: 0; font-size: .88rem; overflow-wrap: anywhere; }
+    .problem-meta { display: inline-flex; align-items: center; gap: 5px; flex: none; font-size: .74rem; }
+    .diff { font-weight: 800; }
+    .diff[data-level="Easy"] { color: var(--easy); }
+    .diff[data-level="Medium"] { color: var(--medium); }
+    .diff[data-level="Hard"] { color: var(--hard); }
+    .solved-mark { color: var(--correct); font-weight: 900; }
+    .problem-head { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+    .problem-title { font-size: clamp(1.18rem, 2vw, 1.48rem); line-height: 1.3; margin-bottom: 10px; overflow-wrap: anywhere; }
+    .problem-desc { white-space: pre-line; margin-bottom: 14px; font-size: .94rem; }
+    .section-label { font-size: .78rem; font-weight: 800; letter-spacing: .06em; color: var(--deep); margin: 14px 0 6px; }
+    .examples { display: grid; gap: 8px; }
+    .example-card {
+      padding: 10px 12px; border-radius: 10px; background: var(--tint);
+      font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .82rem; overflow-x: auto;
+    }
+    .checklist { margin: 0; padding-inline-start: 18px; font-size: .88rem; color: var(--muted); display: grid; gap: 4px; }
+    .guide-details { margin-top: 10px; }
+    .guide-details summary { width: fit-content; min-height: 36px; padding: 5px 11px; font-size: .84rem; }
+    .guide-body {
+      margin-top: 8px; padding: 11px 13px; border-inline-start: 3px solid var(--amber);
+      background: var(--tint); border-radius: 8px; font-size: .88rem;
+    }
+    .solution-code {
+      margin-top: 8px; padding: 10px 12px; border-radius: 8px; background: var(--code-bg);
+      color: var(--code-ink); font-family: ui-monospace, "SF Mono", Menlo, monospace;
+      font-size: .8rem; overflow-x: auto; white-space: pre;
+    }
+    .editor-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .editor-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+    .code-editor-wrap {
+      position: relative; width: 100%; height: 340px; min-height: 260px;
+      border: 1px solid #203c3b; border-radius: 12px; background: var(--code-bg);
+      overflow: hidden; resize: vertical;
+    }
+    .monaco-host { width: 100%; height: 100%; }
+    .code-editor {
+      width: 100%; height: 100%; min-height: 260px; padding: 14px; border: 0; border-radius: 12px;
+      background: var(--code-bg); color: var(--code-ink); resize: none;
+      font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .86rem; line-height: 1.55;
+      tab-size: 4;
+    }
+    .code-editor:focus-visible { outline-color: var(--amber); }
+    .editor-tip { margin-top: 6px; font-size: .78rem; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; }
+    .output-box { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 14px; }
+    .summary-banner {
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+      padding: 10px 14px; border-radius: 10px; background: var(--tint); font-weight: 700; font-size: .9rem; margin-bottom: 10px;
+    }
+    .summary-banner[data-state="pass"] { background: var(--correct-bg); color: var(--correct); }
+    .summary-banner[data-state="fail"] { background: var(--wrong-bg); color: var(--wrong); }
+    .test-list { display: grid; gap: 8px; }
+    .test-card {
+      padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface);
+      font-size: .84rem; overflow-wrap: anywhere;
+    }
+    .test-card[data-state="pass"] { border-color: #9dd4b5; background: #f5fcf7; }
+    .test-card[data-state="fail"] { border-color: #ebb0a7; background: #fff8f7; }
+    .test-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-weight: 750; margin-bottom: 4px; }
+    .test-io { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .79rem; color: var(--muted); white-space: pre-wrap; }
+    .console-box {
+      margin-top: 10px; padding: 10px 12px; border-radius: 10px; background: var(--code-bg);
+      color: var(--code-muted); font-family: ui-monospace, "SF Mono", Menlo, monospace;
+      font-size: .79rem; white-space: pre-wrap; overflow-x: auto;
+    }
+    .print-panel {
+      margin-top: 10px; border: 1px solid #203c3b; border-radius: 10px;
+      background: var(--code-bg); color: var(--code-ink); overflow: hidden;
+    }
+    .print-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 7px 12px; border-bottom: 1px solid #203c3b; font-size: .78rem; color: var(--stage-text);
+    }
+    .print-head button {
+      min-height: 28px; padding: 2px 10px; font-size: .74rem; border-radius: 8px;
+      background: transparent; color: var(--stage-text); border-color: #2d5552;
+    }
+    .print-head button:not(:disabled):hover { background: #183635; border-color: var(--amber); }
+    .print-log {
+      max-height: 220px; overflow-y: auto; padding: 8px 12px;
+      font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .79rem;
+      display: grid; gap: 8px;
+    }
+    .print-entry { border-bottom: 1px dashed #203c3b; padding-bottom: 6px; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .print-entry:last-child { border-bottom: 0; padding-bottom: 0; }
+    .print-meta { display: block; color: var(--amber); font-size: .73rem; margin-bottom: 2px; }
+    .process-strip {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px;
+      margin-bottom: 14px; padding: 10px 14px; border-radius: 12px; background: var(--stage); color: var(--surface);
+      font-size: .82rem;
+    }
+    .process-strip strong { color: var(--stage-text); display: block; font-size: .75rem; }
+    .recap-strip { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 18px; font-size: .84rem; }
+    @media (min-width: 1080px) {
+      .lesson-shell { grid-template-columns: minmax(220px, .72fr) minmax(0, 1.15fr) minmax(0, 1.35fr); }
+    }
+    @media (max-width: 560px) {
+      .problem-list { grid-template-columns: minmax(0, 1fr); }
+      .code-editor { min-height: 230px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#editor">코드 에디터로 바로 가기</a>
+  <div class="page">
+    <header class="masthead">
+      <div>
+        <p class="eyebrow">ALGORITHM LAB / 모바일 라이브 코딩 연습</p>
+        <h1>알고리즘 라이브 코딩 워크벤치</h1>
+        <p class="muted">코드를 치기 전에 요구사항 재정의 → 접근 전략·복잡도 설명 → 경계 조건 확인 순서로 연습해 보세요.</p>
+      </div>
+      <div class="meta-bar">
+        <span class="count-badge" id="solved-badge"></span>
+        <div class="timer-box" aria-label="면접 타이머">
+          <strong id="timer-display">45:00</strong>
+          <button type="button" id="timer-toggle">시작</button>
+          <button type="button" id="timer-reset">리셋</button>
+        </div>
+      </div>
+    </header>
+    <div class="process-strip" aria-label="라이브 코딩 진행 순서">
+      <div><strong>1. 요구사항 분석</strong>입력 범위, 반환 형식, 예외 조건 확인</div>
+      <div><strong>2. 전략 구두 설명</strong>자료구조 선택과 시간·공간 복잡도 예상</div>
+      <div><strong>3. 읽기 쉬운 구현</strong>명확한 변수명과 함수 분리, println 디버깅</div>
+      <div><strong>4. 경계 조건 검증</strong>빈 입력, 중복, 음수, 단일 원소 케이스 테스트</div>
+    </div>
+    <noscript><p>라이브 코딩 테스트를 실행하려면 브라우저에서 JavaScript를 켜 주세요.</p></noscript>
+    <div class="lesson-shell">
+      <nav class="panel step-rail" aria-labelledby="rail-title">
+        <h2 id="rail-title">알고리즘 문제</h2>
+        <div class="cat-filter" id="cat-filter"></div>
+        <div class="problem-list" id="problem-list"></div>
+      </nav>
+      <section class="panel concept-drawer" id="statement" aria-labelledby="problem-title">
+        <div class="problem-head">
+          <span class="chip" id="problem-cat"></span>
+          <span class="chip diff" id="problem-diff"></span>
+          <span class="chip" id="problem-target"></span>
+        </div>
+        <h2 class="problem-title" id="problem-title" tabindex="-1"></h2>
+        <p class="problem-desc" id="problem-desc"></p>
+        <p class="section-label">입출력 예시</p>
+        <div class="examples" id="problem-examples"></div>
+        <p class="section-label">제약 및 경계 조건 체크</p>
+        <ul class="checklist" id="problem-checks"></ul>
+        <details class="guide-details" id="hint-box">
+          <summary>접근 힌트 보기</summary>
+          <div class="guide-body" id="hint-body"></div>
+        </details>
+        <details class="guide-details" id="solution-box">
+          <summary>모범 답안 · 복잡도 해설</summary>
+          <div class="guide-body">
+            <p id="solution-explain"></p>
+            <pre class="solution-code" id="solution-code"></pre>
+            <div style="margin-top:8px">
+              <button type="button" id="load-solution">모범 답안 에디터에 불러오기</button>
+            </div>
+          </div>
+        </details>
+      </section>
+      <main class="panel lesson-stage check-yourself" aria-labelledby="editor-heading">
+        <div class="editor-head">
+          <h2 id="editor-heading" style="font-size:1rem">라이브 에디터 (Kotlin 2.5)</h2>
+          <div class="editor-actions">
+            <button type="button" id="reset-code">초기 코드로</button>
+            <button type="button" class="primary" id="run-btn">Kotlin 실행 · 테스트</button>
+          </div>
+        </div>
+        <div class="code-editor-wrap" id="editor-wrap">
+          <div class="monaco-host" id="monaco-host" hidden></div>
+          <textarea class="code-editor" id="editor" spellcheck="false" aria-label="Kotlin 알고리즘 풀이 코드 에디터"></textarea>
+        </div>
+        <div class="editor-tip">
+          <span>단축키: Ctrl/Cmd + Enter 실행 · Ctrl + Space 자동완성(IntelliSense) · Kotlin 2.5</span>
+          <span id="save-status">코드 자동 저장됨</span>
+        </div>
+        <div class="output-box" id="output-box" aria-live="polite">
+          <div class="summary-banner" id="run-summary">코드 실행 버튼을 눌러 테스트 케이스를 검증하세요.</div>
+          <div class="test-list" id="test-list"></div>
+          <div class="console-box" id="console-box" hidden></div>
+          <div class="print-panel" id="print-panel" hidden>
+            <div class="print-head">
+              <strong>Print 출력 (println)</strong>
+              <button type="button" id="clear-prints">지우기</button>
+            </div>
+            <div class="print-log" id="print-log"></div>
+          </div>
+        </div>
+      </main>
+    </div>
+    <footer class="recap-strip">
+      <a href="../quiz/index.html">안드로이드 · Java · Kotlin 면접 퀴즈로 이동</a>
+      <span id="storage-status" role="status">풀이 코드와 해결 기록은 이 브라우저에 저장됩니다.</span>
+    </footer>
+  </div>
+  <script>
+    (() => {
+      'use strict';
+
+      const KOTLIN_API = 'https://api.kotlinlang.org/api/2.5.0/compiler/run';
+      const KOTLIN_COMPLETE_API = 'https://api.kotlinlang.org/api/2.2.21/compiler/complete';
+      const MONACO_VS = 'https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs';
+      const COMPLETION_PRELUDE = `class TreeNode(var \`val\`: Int, var left: TreeNode? = null, var right: TreeNode? = null)
+class ListNode(var \`val\`: Int, var next: ListNode? = null)`;
+
+      // Main.kt 공용 런타임 (TreeNode, ListNode, 테스트 러너, stdout 캡처)
+      const KOTLIN_PRELUDE = `import java.io.ByteArrayOutputStream
+import java.io.PrintStream
+import java.util.Locale
+
+class TreeNode(var \`val\`: Int, var left: TreeNode? = null, var right: TreeNode? = null)
+class ListNode(var \`val\`: Int, var next: ListNode? = null)
+
+fun buildTree(arr: List<Int?>): TreeNode? {
+    if (arr.isEmpty() || arr[0] == null) return null
+    val root = TreeNode(arr[0]!!)
+    val q = ArrayDeque<TreeNode>()
+    q.addLast(root)
+    var i = 1
+    while (q.isNotEmpty() && i < arr.size) {
+        val cur = q.removeFirst()
+        if (i < arr.size) {
+            arr[i]?.let { cur.left = TreeNode(it); q.addLast(cur.left!!) }
+            i++
+        }
+        if (i < arr.size) {
+            arr[i]?.let { cur.right = TreeNode(it); q.addLast(cur.right!!) }
+            i++
+        }
+    }
+    return root
+}
+
+fun buildList(arr: List<Int>): ListNode? {
+    val dummy = ListNode(0)
+    var cur = dummy
+    for (v in arr) {
+        cur.next = ListNode(v)
+        cur = cur.next!!
+    }
+    return dummy.next
+}
+
+fun listToList(head: ListNode?): List<Int> {
+    val out = mutableListOf<Int>()
+    var cur = head
+    var guard = 0
+    while (cur != null && guard < 10000) {
+        out.add(cur.\`val\`)
+        cur = cur.next
+        guard++
+    }
+    return out
+}
+
+fun jsonEsc(s: String): String = buildString {
+    append('"')
+    for (c in s) when (c) {
+        '\\\\' -> append("\\\\\\\\")
+        '"' -> append("\\\\\\"")
+        '\\n' -> append("\\\\n")
+        '\\r' -> append("\\\\r")
+        '\\t' -> append("\\\\t")
+        else -> append(c)
+    }
+    append('"')
+}
+
+val _results = mutableListOf<String>()
+val _logs = mutableListOf<String>()
+
+fun runCase(name: String, input: String, expected: String, block: () -> Pair<Boolean, String>) {
+    val orig = System.out
+    val buf = ByteArrayOutputStream()
+    System.setOut(PrintStream(buf, true, "UTF-8"))
+    val start = System.nanoTime()
+    var ok = false
+    var actual = ""
+    var errMsg = ""
+    try {
+        val (pass, act) = block()
+        ok = pass
+        actual = act
+    } catch (t: Throwable) {
+        errMsg = "\${t::class.simpleName}: \${t.message ?: ""}".trimEnd(':', ' ')
+    } finally {
+        System.out.flush()
+        System.setOut(orig)
+    }
+    val ms = (System.nanoTime() - start) / 1_000_000.0
+    val outText = buf.toString("UTF-8").trimEnd()
+    if (outText.isNotEmpty()) _logs.add("[\$name] \$outText")
+    _results.add(
+        "{\\"name\\":\${jsonEsc(name)},\\"input\\":\${jsonEsc(input)},\\"expected\\":\${jsonEsc(expected)},\\"actual\\":\${jsonEsc(actual)},\\"pass\\":\$ok,\\"ms\\":\${String.format(Locale.US, "%.2f", ms)},\\"error\\":\${jsonEsc(errMsg)}}"
+    )
+}
+
+fun finishSuite() {
+    println("__ALGO_JSON__")
+    println("{\\"results\\":[\${_results.joinToString(",")}],\\"logs\\":\${jsonEsc(_logs.joinToString("\\n"))}}")
+}
+`;
+
+      const problems = [
+        {
+          id: 'two-sum',
+          category: '배열 · 해시',
+          diff: 'Easy',
+          target: '목표 O(n)',
+          title: 'Two Sum (두 수의 합)',
+          desc: '정수 배열 nums와 정수 target이 주어질 때, 합이 target이 되는 서로 다른 두 원소의 인덱스를 IntArray로 반환하세요.\n각 입력에는 정확히 하나의 해답만 존재하며, 같은 원소를 두 번 사용할 수 없습니다.',
+          examples: [
+            '입력: nums = [2, 7, 11, 15], target = 9\n출력: [0, 1]',
+            '입력: nums = [3, 2, 4], target = 6\n출력: [1, 2]'
+          ],
+          checks: [
+            '배열에 음수나 중복 값이 들어와도 동작해야 합니다.',
+            '이중 반복문 O(n²) 대신 HashMap으로 O(n)에 푸는 전략을 설명해 보세요.'
+          ],
+          hint: 'HashMap<Int, Int>에 (값 → 인덱스)를 저장하면서 순회하세요. 현재 값 num에 대해 보수(target - num)가 맵에 이미 있다면 즉시 intArrayOf(idx, i)를 반환할 수 있습니다.',
+          explain: '단일 순회(One-pass) HashMap으로 시간 복잡도 O(n), 공간 복잡도 O(n)에 해결합니다. 먼저 조회 후 저장하면 같은 인덱스를 두 번 쓰는 실수를 자연스럽게 방지합니다.',
+          starter: `fun twoSum(nums: IntArray, target: Int): IntArray {
+    // 여기에 풀이를 작성하세요
+    return intArrayOf()
+}`,
+          solution: `fun twoSum(nums: IntArray, target: Int): IntArray {
+    val seen = HashMap<Int, Int>()
+    for (i in nums.indices) {
+        val diff = target - nums[i]
+        seen[diff]?.let { return intArrayOf(it, i) }
+        seen[nums[i]] = i
+    }
+    return intArrayOf()
+}`,
+          testMain: `fun main() {
+    runCase("기본 예제", "nums=[2,7,11,15], target=9", "[0, 1]") {
+        val r = twoSum(intArrayOf(2, 7, 11, 15), 9)
+        (r.contentEquals(intArrayOf(0, 1))) to r.contentToString()
+    }
+    runCase("중간 인덱스 조합", "nums=[3,2,4], target=6", "[1, 2]") {
+        val r = twoSum(intArrayOf(3, 2, 4), 6)
+        (r.contentEquals(intArrayOf(1, 2))) to r.contentToString()
+    }
+    runCase("중복 원소", "nums=[3,3], target=6", "[0, 1]") {
+        val r = twoSum(intArrayOf(3, 3), 6)
+        (r.contentEquals(intArrayOf(0, 1))) to r.contentToString()
+    }
+    runCase("음수 포함", "nums=[-4,-1,2,3,10], target=-1", "[0, 3]") {
+        val r = twoSum(intArrayOf(-4, -1, 2, 3, 10), -1)
+        (r.contentEquals(intArrayOf(0, 3))) to r.contentToString()
+    }
+    finishSuite()
+}`
+        },
+        {
+          id: 'two-sum-ii',
+          category: '배열 · 해시',
+          diff: 'Medium',
+          target: '목표 O(n) / O(1)',
+          title: 'Two Sum II (정렬 배열)',
+          desc: '오름차순으로 정렬된 정수 배열 numbers와 target이 주어집니다.\n합이 target이 되는 두 수의 1-based 인덱스를 IntArray(index1, index2) 형태로 반환하세요. 추가 공간 O(1)로 풀어 보세요.',
+          examples: [
+            '입력: numbers = [2, 7, 11, 15], target = 9\n출력: [1, 2]',
+            '입력: numbers = [-1, 0], target = -1\n출력: [1, 2]'
+          ],
+          checks: [
+            '반환값은 0-based가 아니라 1-based 인덱스입니다.',
+            'HashMap 대신 양 끝 투 포인터(Two Pointers)로 공간 복잡도 O(1)을 달성하세요.'
+          ],
+          hint: 'left = 0, right = numbers.lastIndex에서 시작합니다. 합이 target보다 크면 right--, 작으면 left++로 좁혀 나갑니다.',
+          explain: '정렬된 특성을 이용한 투 포인터로 시간 O(n), 공간 O(1)에 해결합니다. 인터뷰에서 정렬 조건이 주어지면 해시맵보다 공간 효율을 먼저 고려하는지 확인합니다.',
+          starter: `fun twoSumSorted(numbers: IntArray, target: Int): IntArray {
+    // 추가 공간 O(1) 투 포인터로 구현하세요 (1-based 인덱스 반환)
+    return intArrayOf()
+}`,
+          solution: `fun twoSumSorted(numbers: IntArray, target: Int): IntArray {
+    var left = 0
+    var right = numbers.lastIndex
+    while (left < right) {
+        val sum = numbers[left] + numbers[right]
+        when {
+            sum == target -> return intArrayOf(left + 1, right + 1)
+            sum < target -> left++
+            else -> right--
+        }
+    }
+    return intArrayOf()
+}`,
+          testMain: `fun main() {
+    runCase("기본 예제", "numbers=[2,7,11,15], target=9", "[1, 2]") {
+        val r = twoSumSorted(intArrayOf(2, 7, 11, 15), 9)
+        (r.contentEquals(intArrayOf(1, 2))) to r.contentToString()
+    }
+    runCase("양 끝 조합", "numbers=[2,3,4], target=6", "[1, 3]") {
+        val r = twoSumSorted(intArrayOf(2, 3, 4), 6)
+        (r.contentEquals(intArrayOf(1, 3))) to r.contentToString()
+    }
+    runCase("음수 포함", "numbers=[-1,0], target=-1", "[1, 2]") {
+        val r = twoSumSorted(intArrayOf(-1, 0), -1)
+        (r.contentEquals(intArrayOf(1, 2))) to r.contentToString()
+    }
+    runCase("큰 배열 중간 조합", "numbers=[1,2,3,4,4,9,56,90], target=8", "[4, 5]") {
+        val r = twoSumSorted(intArrayOf(1, 2, 3, 4, 4, 9, 56, 90), 8)
+        (r.contentEquals(intArrayOf(4, 5))) to r.contentToString()
+    }
+    finishSuite()
+}`
+        },
+        {
+          id: 'find-anagrams',
+          category: '배열 · 해시',
+          diff: 'Medium',
+          target: '목표 O(n)',
+          title: 'Find All Anagrams in a String',
+          desc: '영어 소문자로 이루어진 문자열 s와 p가 주어질 때, s 안에서 p의 애너그램(문자 구성과 빈도가 같은 부분 문자열)이 시작되는 모든 인덱스를 오름차순 List<Int>로 반환하세요.',
+          examples: [
+            '입력: s = "cbaebabacd", p = "abc"\n출력: [0, 6]',
+            '입력: s = "abab", p = "ab"\n출력: [0, 1, 2]'
+          ],
+          checks: [
+            'p.length > s.length인 경우 빈 리스트를 반환해야 합니다.',
+            '매 위치마다 정렬 O(k log k)하지 말고 고정 길이 슬라이딩 윈도우(26칸 IntArray)를 사용해 보세요.'
+          ],
+          hint: '크기 26의 빈도 배열 need와 win을 두고, 오른쪽 문자를 추가하며 윈도우 크기가 p.length를 넘으면 왼쪽 문자를 빼면서 contentEquals로 비교합니다.',
+          explain: '슬라이딩 윈도우와 26칸 빈도 배열 비교(O(26)=O(1))를 결합해 시간 O(|s| + |p|), 공간 O(1)로 해결합니다.',
+          starter: `fun findAnagrams(s: String, p: String): List<Int> {
+    // 슬라이딩 윈도우로 애너그램 시작 인덱스를 찾으세요
+    return emptyList()
+}`,
+          solution: `fun findAnagrams(s: String, p: String): List<Int> {
+    if (p.length > s.length) return emptyList()
+    val need = IntArray(26)
+    val win = IntArray(26)
+    for (ch in p) need[ch - 'a']++
+    val res = mutableListOf<Int>()
+    val k = p.length
+    for (i in s.indices) {
+        win[s[i] - 'a']++
+        if (i >= k) win[s[i - k] - 'a']--
+        if (i >= k - 1 && win.contentEquals(need)) {
+            res.add(i - k + 1)
+        }
+    }
+    return res
+}`,
+          testMain: `fun main() {
+    runCase("기본 예제", "s=\\"cbaebabacd\\", p=\\"abc\\"", "[0, 6]") {
+        val r = findAnagrams("cbaebabacd", "abc")
+        (r == listOf(0, 6)) to r.toString()
+    }
+    runCase("겹치는 애너그램", "s=\\"abab\\", p=\\"ab\\"", "[0, 1, 2]") {
+        val r = findAnagrams("abab", "ab")
+        (r == listOf(0, 1, 2)) to r.toString()
+    }
+    runCase("p가 더 긴 경우", "s=\\"ab\\", p=\\"abc\\"", "[]") {
+        val r = findAnagrams("ab", "abc")
+        (r.isEmpty()) to r.toString()
+    }
+    runCase("일치 없음", "s=\\"abcdef\\", p=\\"xyz\\"", "[]") {
+        val r = findAnagrams("abcdef", "xyz")
+        (r.isEmpty()) to r.toString()
+    }
+    finishSuite()
+}`
+        },
+        {
+          id: 'longest-palindrome',
+          category: '문자열',
+          diff: 'Medium',
+          target: '목표 O(n²) / O(1)',
+          title: 'Longest Palindromic Substring',
+          desc: '문자열 s가 주어질 때, s에서 가장 긴 팰린드롬(앞뒤가 똑같은) 부분 문자열을 반환하세요.\n길이가 같은 최장 팰린드롬이 여러 개면 그중 하나를 반환하면 됩니다.',
+          examples: [
+            '입력: s = "babad"\n출력: "bab" (또는 "aba")',
+            '입력: s = "cbbd"\n출력: "bb"'
+          ],
+          checks: [
+            '홀수 길이("aba")와 짝수 길이("bb") 중심을 모두 확장해야 합니다.',
+            '빈 문자열이나 길이 1 문자열도 안전하게 처리해야 합니다.'
+          ],
+          hint: '각 인덱스 i를 중심으로 (i, i)와 (i, i + 1) 두 가지 경우에서 좌우로 문자가 같은 동안 확장하는 헬퍼 함수를 작성하세요.',
+          explain: '중심 확장(Expand Around Center)은 시간 O(n²), 추가 공간 O(1)로 2D DP(공간 O(n²))보다 메모리 효율이 좋고 구현이 간결합니다.',
+          starter: `fun longestPalindrome(s: String): String {
+    // 중심 확장(Expand Around Center)으로 구현해 보세요
+    return ""
+}`,
+          solution: `fun longestPalindrome(s: String): String {
+    if (s.length < 2) return s
+    var start = 0
+    var maxLen = 1
+    fun expand(leftInit: Int, rightInit: Int) {
+        var l = leftInit
+        var r = rightInit
+        while (l >= 0 && r < s.length && s[l] == s[r]) {
+            if (r - l + 1 > maxLen) {
+                start = l
+                maxLen = r - l + 1
+            }
+            l--
+            r++
+        }
+    }
+    for (i in s.indices) {
+        expand(i, i)
+        expand(i, i + 1)
+    }
+    return s.substring(start, start + maxLen)
+}`,
+          testMain: `fun main() {
+    runCase("홀수 길이 팰린드롬", "s=\\"babad\\"", "\\"bab\\" 또는 \\"aba\\"") {
+        val r = longestPalindrome("babad")
+        (r == "bab" || r == "aba") to "\\"\$r\\""
+    }
+    runCase("짝수 길이 팰린드롬", "s=\\"cbbd\\"", "\\"bb\\"") {
+        val r = longestPalindrome("cbbd")
+        (r == "bb") to "\\"\$r\\""
+    }
+    runCase("단일 문자", "s=\\"a\\"", "\\"a\\"") {
+        val r = longestPalindrome("a")
+        (r == "a") to "\\"\$r\\""
+    }
+    runCase("전체가 팰린드롬", "s=\\"racecar\\"", "\\"racecar\\"") {
+        val r = longestPalindrome("racecar")
+        (r == "racecar") to "\\"\$r\\""
+    }
+    finishSuite()
+}`
+        },
+        {
+          id: 'max-depth',
+          category: '트리 · 그래프',
+          diff: 'Easy',
+          target: '목표 O(n)',
+          title: 'Maximum Depth of Binary Tree',
+          desc: '이진 트리의 루트 노드 root가 주어질 때, 트리의 최대 깊이(루트에서 가장 먼 리프 노드까지의 노드 수)를 반환하세요.\nTreeNode(var `val`: Int, var left: TreeNode?, var right: TreeNode?) 클래스가 미리 제공됩니다.',
+          examples: [
+            '입력: root = [3, 9, 20, null, null, 15, 7]\n출력: 3',
+            '입력: root = []\n출력: 0'
+          ],
+          checks: [
+            'root == null일 때 0을 반환해야 합니다.',
+            '재귀 DFS의 공간 복잡도 O(h)와 한쪽으로 치우친 트리에서의 스택 깊이를 설명해 보세요.'
+          ],
+          hint: '루트가 null이면 0, 아니면 1 + maxOf(maxDepth(root.left), maxDepth(root.right))입니다. 반복문 BFS(ArrayDeque)로도 풀 수 있습니다.',
+          explain: '모든 노드를 한 번씩 방문하므로 시간 O(n), 공간은 재귀 호출 스택 깊이 O(h) (최악 O(n), 균형 트리 O(log n))입니다.',
+          starter: `// 제공됨: class TreeNode(var \`val\`: Int, var left: TreeNode? = null, var right: TreeNode? = null)
+fun maxDepth(root: TreeNode?): Int {
+    // 여기에 풀이를 작성하세요
+    return 0
+}`,
+          solution: `fun maxDepth(root: TreeNode?): Int {
+    if (root == null) return 0
+    return 1 + maxOf(maxDepth(root.left), maxDepth(root.right))
+}`,
+          testMain: `fun main() {
+    runCase("기본 이진 트리", "root=[3,9,20,null,null,15,7]", "3") {
+        val r = maxDepth(buildTree(listOf(3, 9, 20, null, null, 15, 7)))
+        (r == 3) to r.toString()
+    }
+    runCase("빈 트리", "root=[]", "0") {
+        val r = maxDepth(buildTree(emptyList()))
+        (r == 0) to r.toString()
+    }
+    runCase("단일 노드", "root=[1]", "1") {
+        val r = maxDepth(buildTree(listOf(1)))
+        (r == 1) to r.toString()
+    }
+    runCase("한쪽으로 치우친 트리", "root=[1,null,2,null,3]", "3") {
+        val r = maxDepth(buildTree(listOf(1, null, 2, null, 3)))
+        (r == 3) to r.toString()
+    }
+    finishSuite()
+}`
+        },
+        {
+          id: 'balanced-tree',
+          category: '트리 · 그래프',
+          diff: 'Easy',
+          target: '목표 O(n)',
+          title: 'Balanced Binary Tree (균형 이진 트리)',
+          desc: '이진 트리의 루트 root가 주어질 때, 모든 노드에서 왼쪽·오른쪽 서브트리의 높이 차이가 1 이하인 높이 균형 이진 트리인지 Boolean으로 반환하세요.',
+          examples: [
+            '입력: root = [3, 9, 20, null, null, 15, 7]\n출력: true',
+            '입력: root = [1, 2, 2, 3, 3, null, null, 4, 4]\n출력: false'
+          ],
+          checks: [
+            '매 노드마다 높이를 다시 구하면 O(n²)가 됩니다. Bottom-up DFS로 O(n)에 푸는 것이 핵심입니다.',
+            '빈 트리는 균형 트리(true)로 간주합니다.'
+          ],
+          hint: '높이를 반환하되 불균형을 발견하면 즉시 -1을 전파하는 재귀 함수 height(node)를 작성하면 O(n)에 끝납니다.',
+          explain: '후위 순회(Bottom-up)로 높이와 균형 여부를 한 번에 계산해 시간 O(n), 공간 O(h)에 해결합니다.',
+          starter: `// 제공됨: class TreeNode(var \`val\`: Int, var left: TreeNode? = null, var right: TreeNode? = null)
+fun isBalanced(root: TreeNode?): Boolean {
+    // Bottom-up DFS로 O(n)에 구현해 보세요
+    return false
+}`,
+          solution: `fun isBalanced(root: TreeNode?): Boolean {
+    fun height(node: TreeNode?): Int {
+        if (node == null) return 0
+        val left = height(node.left)
+        if (left == -1) return -1
+        val right = height(node.right)
+        if (right == -1) return -1
+        if (kotlin.math.abs(left - right) > 1) return -1
+        return 1 + maxOf(left, right)
+    }
+    return height(root) != -1
+}`,
+          testMain: `fun main() {
+    runCase("균형 트리", "root=[3,9,20,null,null,15,7]", "true") {
+        val r = isBalanced(buildTree(listOf(3, 9, 20, null, null, 15, 7)))
+        (r == true) to r.toString()
+    }
+    runCase("불균형 트리", "root=[1,2,2,3,3,null,null,4,4]", "false") {
+        val r = isBalanced(buildTree(listOf(1, 2, 2, 3, 3, null, null, 4, 4)))
+        (r == false) to r.toString()
+    }
+    runCase("빈 트리", "root=[]", "true") {
+        val r = isBalanced(buildTree(emptyList()))
+        (r == true) to r.toString()
+    }
+    runCase("루트만 2단계 치우침", "root=[1,2,null,3]", "false") {
+        val r = isBalanced(buildTree(listOf(1, 2, null, 3)))
+        (r == false) to r.toString()
+    }
+    finishSuite()
+}`
+        },
+        {
+          id: 'merge-k-lists',
+          category: '연결 리스트 · 힙',
+          diff: 'Hard',
+          target: '목표 O(N log k)',
+          title: 'Merge k Sorted Lists',
+          desc: '각각 오름차순으로 정렬된 k개의 연결 리스트 배열 lists: Array<ListNode?>가 주어집니다.\n모든 연결 리스트를 하나의 오름차순 정렬 연결 리스트로 병합해 헤드 노드를 반환하세요.\nListNode(var `val`: Int, var next: ListNode?) 클래스가 제공됩니다.',
+          examples: [
+            '입력: lists = [[1,4,5], [1,3,4], [2,6]]\n출력: [1,1,2,3,4,4,5,6]',
+            '입력: lists = []\n출력: []'
+          ],
+          checks: [
+            '빈 배열이나 null 리스트가 섞여 있는 경우를 처리해야 합니다.',
+            'PriorityQueue(최소 힙) 또는 분할 정복 병합으로 O(N log k)를 달성하세요.'
+          ],
+          hint: 'java.util.PriorityQueue<ListNode>(compareBy { it.`val` })에 각 리스트의 헤드 노드를 넣고, 최소 노드를 꺼낼 때마다 next를 다시 힙에 넣으세요.',
+          explain: '최소 힙(PriorityQueue)에는 최대 k개 노드만 유지되므로 각 노드 삽입·삭제가 O(log k)이며, 전체 시간 O(N log k), 공간 O(k)로 해결합니다.',
+          starter: `import java.util.PriorityQueue
+
+// 제공됨: class ListNode(var \`val\`: Int, var next: ListNode? = null)
+fun mergeKLists(lists: Array<ListNode?>): ListNode? {
+    // PriorityQueue(최소 힙) 또는 분할 정복으로 O(N log k) 구현
+    return null
+}`,
+          solution: `import java.util.PriorityQueue
+
+fun mergeKLists(lists: Array<ListNode?>): ListNode? {
+    val pq = PriorityQueue<ListNode>(compareBy { it.\`val\` })
+    for (node in lists) {
+        if (node != null) pq.offer(node)
+    }
+    val dummy = ListNode(0)
+    var tail = dummy
+    while (pq.isNotEmpty()) {
+        val minNode = pq.poll()
+        tail.next = minNode
+        tail = minNode
+        minNode.next?.let { pq.offer(it) }
+    }
+    return dummy.next
+}`,
+          testMain: `fun main() {
+    runCase("3개 리스트 병합", "lists=[[1,4,5],[1,3,4],[2,6]]", "[1, 1, 2, 3, 4, 4, 5, 6]") {
+        val lists = arrayOf(buildList(listOf(1, 4, 5)), buildList(listOf(1, 3, 4)), buildList(listOf(2, 6)))
+        val r = listToList(mergeKLists(lists))
+        (r == listOf(1, 1, 2, 3, 4, 4, 5, 6)) to r.toString()
+    }
+    runCase("빈 배열", "lists=[]", "[]") {
+        val r = listToList(mergeKLists(emptyArray()))
+        (r.isEmpty()) to r.toString()
+    }
+    runCase("빈 리스트 혼합", "lists=[[],[-2,0],[],[-1,3]]", "[-2, -1, 0, 3]") {
+        val lists = arrayOf(buildList(emptyList()), buildList(listOf(-2, 0)), buildList(emptyList()), buildList(listOf(-1, 3)))
+        val r = listToList(mergeKLists(lists))
+        (r == listOf(-2, -1, 0, 3)) to r.toString()
+    }
+    finishSuite()
+}`
+        },
+        {
+          id: 'lru-cache',
+          category: '시스템 · 모바일 실무',
+          diff: 'Medium',
+          target: '목표 get/put O(1)',
+          title: 'LRU Cache 설계',
+          desc: '용량 capacity를 갖는 LRU(Least Recently Used) 캐시 클래스 LRUCache를 구현하세요.\n• get(key: Int): Int — 키가 존재하면 값을 반환하고 최근 사용으로 갱신, 없으면 -1\n• put(key: Int, value: Int) — 키를 삽입/갱신하고 용량을 초과하면 가장 오래 미사용된 항목을 제거\n모바일 이미지/API 응답 메모리 캐시의 핵심 구조입니다.',
+          examples: [
+            'LRUCache(2) → put(1,1), put(2,2), get(1)=1, put(3,3) [2 제거], get(2)=-1'
+          ],
+          checks: [
+            'get과 put 모두 평균 O(1)이어야 합니다.',
+            '기존 키를 put으로 덮어쓸 때도 최근 사용 순서가 맨 뒤로 갱신되어야 합니다.'
+          ],
+          hint: 'JVM Kotlin에서는 accessOrder = true인 LinkedHashMap(capacity, 0.75f, true)과 removeEldestEntry를 오버라이드하거나, HashMap + 이중 연결 리스트로 직접 O(1)을 구현할 수 있습니다.',
+          explain: 'LinkedHashMap(accessOrder = true)은 내부적으로 HashMap + 이중 연결 리스트로 동작해 get/put 모두 O(1)을 보장합니다. Android의 androidx.collection.LruCache도 같은 원리입니다.',
+          starter: `class LRUCache(private val capacity: Int) {
+    fun get(key: Int): Int {
+        return -1
+    }
+
+    fun put(key: Int, value: Int) {
+    }
+}`,
+          solution: `class LRUCache(private val capacity: Int) {
+    private val map = object : LinkedHashMap<Int, Int>(capacity, 0.75f, true) {
+        override fun removeEldestEntry(eldest: MutableMap.MutableEntry<Int, Int>?): Boolean {
+            return size > capacity
+        }
+    }
+
+    fun get(key: Int): Int = map[key] ?: -1
+
+    fun put(key: Int, value: Int) {
+        map[key] = value
+    }
+}`,
+          testMain: `fun main() {
+    runCase("기본 퇴출 시나리오", "cap=2, put(1,1), put(2,2), get(1), put(3,3), get(2), put(4,4), get(1), get(3), get(4)", "[1, -1, -1, 3, 4]") {
+        val c = LRUCache(2)
+        c.put(1, 1); c.put(2, 2)
+        val out = mutableListOf(c.get(1))
+        c.put(3, 3)
+        out.add(c.get(2))
+        c.put(4, 4)
+        out.add(c.get(1)); out.add(c.get(3)); out.add(c.get(4))
+        (out == listOf(1, -1, -1, 3, 4)) to out.toString()
+    }
+    runCase("기존 키 갱신 시 순서 유지", "cap=2, put(1,1), put(2,2), put(1,10), put(3,3), get(1), get(2)", "[10, -1]") {
+        val c = LRUCache(2)
+        c.put(1, 1); c.put(2, 2); c.put(1, 10); c.put(3, 3)
+        val out = listOf(c.get(1), c.get(2))
+        (out == listOf(10, -1)) to out.toString()
+    }
+    finishSuite()
+}`
+        },
+        {
+          id: 'rate-limiter',
+          category: '시스템 · 모바일 실무',
+          diff: 'Medium',
+          target: '목표 amortized O(1)',
+          title: 'Rate Limiter (슬라이딩 윈도우)',
+          desc: '사용자별로 최근 windowMs 밀리초 동안 최대 limit회 요청만 허용하는 RateLimiter 클래스를 구현하세요.\n• allowRequest(userId: String, nowMs: Long): Boolean\n현재 시각 nowMs 기준으로 (nowMs - windowMs) 이하의 만료된 기록은 제거하고, 남은 요청 수가 limit 미만이면 현재 시각을 기록하고 true, 아니면 false를 반환합니다.',
+          examples: [
+            'RateLimiter(limit=2, windowMs=1000)\nallow("u1", 100)=true, allow("u1", 400)=true, allow("u1", 900)=false, allow("u1", 1100)=true'
+          ],
+          checks: [
+            '서로 다른 userId의 요청 한도는 독립적으로 계산되어야 합니다.',
+            '거절(false)된 요청은 타임스탬프 큐에 저장하지 않아야 합니다.'
+          ],
+          hint: 'HashMap<String, ArrayDeque<Long>>에 사용자별 허용 타임스탬프를 저장하고, while (q.isNotEmpty() && q.first() <= nowMs - windowMs) q.removeFirst()로 만료 기록을 제거하세요.',
+          explain: '각 타임스탬프는 ArrayDeque에 최대 1번 들어가고 1번 제거되므로 호출당 분할 상환(Amortized) O(1)입니다. 클라이언트의 API 재시도 폭주 방지에도 활용됩니다.',
+          starter: `class RateLimiter(private val limit: Int, private val windowMs: Long) {
+    fun allowRequest(userId: String, nowMs: Long): Boolean {
+        return false
+    }
+}`,
+          solution: `class RateLimiter(private val limit: Int, private val windowMs: Long) {
+    private val logs = HashMap<String, ArrayDeque<Long>>()
+
+    fun allowRequest(userId: String, nowMs: Long): Boolean {
+        val q = logs.getOrPut(userId) { ArrayDeque() }
+        val cutoff = nowMs - windowMs
+        while (q.isNotEmpty() && q.first() <= cutoff) {
+            q.removeFirst()
+        }
+        if (q.size >= limit) return false
+        q.addLast(nowMs)
+        return true
+    }
+}`,
+          testMain: `fun main() {
+    runCase("단일 사용자 슬라이딩 윈도우", "limit=2, window=1000ms", "[true, true, false, true]") {
+        val rl = RateLimiter(2, 1000L)
+        val r = listOf(
+            rl.allowRequest("u1", 100L),
+            rl.allowRequest("u1", 400L),
+            rl.allowRequest("u1", 900L),
+            rl.allowRequest("u1", 1100L)
+        )
+        (r == listOf(true, true, false, true)) to r.toString()
+    }
+    runCase("다중 사용자 격리", "limit=1, window=500ms", "[true, true, false, true]") {
+        val rl = RateLimiter(1, 500L)
+        val r = listOf(
+            rl.allowRequest("a", 0L),
+            rl.allowRequest("b", 100L),
+            rl.allowRequest("a", 499L),
+            rl.allowRequest("a", 500L)
+        )
+        (r == listOf(true, true, false, true)) to r.toString()
+    }
+    finishSuite()
+}`
+        },
+        {
+          id: 'debounce',
+          category: '시스템 · 모바일 실무',
+          diff: 'Easy',
+          target: '상태 설계 · O(1)',
+          title: 'Debounce 검색기 구현',
+          desc: '모바일 검색창 자동완성처럼 빠른 연속 입력을 합쳐 마지막 입력만 delayMs 뒤에 방출하는 Debouncer(delayMs: Long) 클래스를 구현하세요.\n• submit(value: String, nowMs: Long): 새 입력을 예약 (기존 대기 입력은 취소)\n• poll(nowMs: Long): String? — 마지막 입력으로부터 delayMs 이상 지났다면 그 값을 반환하고 대기 상태를 비움, 아직 안 지났거나 대기 값이 없으면 null 반환',
+          examples: [
+            'delay=300ms: submit("k", 0), submit("ko", 100), poll(350)=null, poll(400)="ko", poll(500)=null'
+          ],
+          checks: [
+            '연속 입력이 들어오면 이전 타이머는 취소되고 새 시각(nowMs) 기준으로 다시 delayMs를 기다려야 합니다.',
+            '한 번 방출(poll)된 값은 중복 방출되지 않고 null을 반환해야 합니다.'
+          ],
+          hint: 'pendingValue: String?와 lastSubmitMs: Long 두 상태만 유지하면 O(1)로 구현할 수 있습니다. (Android Coroutine Flow의 debounce 연산자와 동일한 타이머 리셋 규칙)',
+          explain: '결정적 가상 시계(nowMs) 기반으로 상태를 관리하면 시간 O(1), 공간 O(1)이며 Android 단위 테스트(TestDispatcher)와 같은 방식으로 경계 시각을 검증할 수 있습니다.',
+          starter: `class Debouncer(private val delayMs: Long) {
+    fun submit(value: String, nowMs: Long) {
+    }
+
+    fun poll(nowMs: Long): String? {
+        return null
+    }
+}`,
+          solution: `class Debouncer(private val delayMs: Long) {
+    private var pending: String? = null
+    private var lastTime: Long = 0L
+
+    fun submit(value: String, nowMs: Long) {
+        pending = value
+        lastTime = nowMs
+    }
+
+    fun poll(nowMs: Long): String? {
+        val value = pending ?: return null
+        if (nowMs - lastTime >= delayMs) {
+            pending = null
+            return value
+        }
+        return null
+    }
+}`,
+          testMain: `fun main() {
+    runCase("연속 입력 중 마지막 값만 방출", "delay=300ms, submit k@0, ko@100, kot@200", "[null, kot, null]") {
+        val d = Debouncer(300L)
+        d.submit("k", 0L)
+        d.submit("ko", 100L)
+        d.submit("kot", 200L)
+        val r = listOf(d.poll(450L), d.poll(500L), d.poll(800L))
+        (r == listOf(null, "kot", null)) to r.toString()
+    }
+    runCase("방출 후 새 입력 재예약", "delay=200ms", "[first, null, second]") {
+        val d = Debouncer(200L)
+        d.submit("first", 0L)
+        val r1 = d.poll(200L)
+        d.submit("second", 250L)
+        val r2 = d.poll(400L)
+        val r3 = d.poll(450L)
+        val r = listOf(r1, r2, r3)
+        (r == listOf("first", null, "second")) to r.toString()
+    }
+    finishSuite()
+}`
+        },
+        {
+          id: 'climbing-stairs',
+          category: '동적 프로그래밍',
+          diff: 'Easy',
+          target: '목표 O(n) / O(1)',
+          title: 'Climbing Stairs (동적 프로그래밍)',
+          desc: '총 n개의 계단을 오르려고 합니다. 한 번에 1칸 또는 2칸을 오를 수 있을 때, 정상(n번째 계단)에 도달하는 서로 다른 방법의 수를 반환하세요.',
+          examples: [
+            '입력: n = 3\n출력: 3 (1+1+1, 1+2, 2+1)',
+            '입력: n = 5\n출력: 8'
+          ],
+          checks: [
+            '단순 재귀 O(2^n)에서 메모이제이션 O(n) → 공간 O(1) Bottom-up DP로 발전시키는 과정을 설명해 보세요.',
+            'n = 1, 2 같은 작은 기저 조건을 정확히 처리해야 합니다.'
+          ],
+          hint: 'dp[i] = dp[i - 1] + dp[i - 2] 점화식입니다. 직전 두 값(prev2, prev1)만 유지하면 배열 없이 O(1) 공간으로 풀 수 있습니다.',
+          explain: '피보나치 점화식을 변수 2개로 롤링해 시간 O(n), 공간 O(1)에 해결합니다.',
+          starter: `fun climbStairs(n: Int): Int {
+    // Bottom-up DP (공간 O(1))로 구현해 보세요
+    return 0
+}`,
+          solution: `fun climbStairs(n: Int): Int {
+    if (n <= 2) return n
+    var prev2 = 1
+    var prev1 = 2
+    for (i in 3..n) {
+        val next = prev1 + prev2
+        prev2 = prev1
+        prev1 = next
+    }
+    return prev1
+}`,
+          testMain: `fun main() {
+    runCase("n = 1", "n=1", "1") {
+        val r = climbStairs(1)
+        (r == 1) to r.toString()
+    }
+    runCase("n = 3", "n=3", "3") {
+        val r = climbStairs(3)
+        (r == 3) to r.toString()
+    }
+    runCase("n = 5", "n=5", "8") {
+        val r = climbStairs(5)
+        (r == 8) to r.toString()
+    }
+    runCase("n = 30", "n=30", "1346269") {
+        val r = climbStairs(30)
+        (r == 1346269) to r.toString()
+    }
+    finishSuite()
+}`
+        }
+      ];
+
+      const categories = ['전체', ...new Set(problems.map(p => p.category))];
+      const STORAGE_KEY = 'mobile-algo-lab-kt-v1';
+      const $ = id => document.getElementById(id);
+
+      let storageOk = true;
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return { currentId: problems[0].id, category: '전체', codes: {}, solved: {} };
+          const parsed = JSON.parse(raw);
+          return {
+            currentId: problems.some(p => p.id === parsed.currentId) ? parsed.currentId : problems[0].id,
+            category: categories.includes(parsed.category) ? parsed.category : '전체',
+            codes: parsed.codes && typeof parsed.codes === 'object' ? parsed.codes : {},
+            solved: parsed.solved && typeof parsed.solved === 'object' ? parsed.solved : {}
+          };
+        } catch {
+          storageOk = false;
+          return { currentId: problems[0].id, category: '전체', codes: {}, solved: {} };
+        }
+      }
+
+      const state = loadState();
+      function persist() {
+        if (!storageOk) return;
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch { storageOk = false; }
+      }
+
+      const currentProblem = () => problems.find(p => p.id === state.currentId) || problems[0];
+
+      function renderSidebar() {
+        const solvedCount = problems.filter(p => state.solved[p.id]).length;
+        $('solved-badge').textContent = `${solvedCount} / ${problems.length} 해결`;
+
+        $('cat-filter').replaceChildren(...categories.map(cat => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.textContent = cat;
+          btn.setAttribute('aria-pressed', String(state.category === cat));
+          btn.addEventListener('click', () => {
+            state.category = cat;
+            const visible = problems.filter(p => cat === '전체' || p.category === cat);
+            if (!visible.some(p => p.id === state.currentId) && visible.length) {
+              state.currentId = visible[0].id;
+            }
+            persist();
+            renderAll();
+          });
+          return btn;
+        }));
+
+        const visible = problems.filter(p => state.category === '전체' || p.category === state.category);
+        $('problem-list').replaceChildren(...visible.map(p => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('aria-pressed', String(p.id === state.currentId));
+          const name = document.createElement('span');
+          name.className = 'problem-name';
+          name.textContent = p.title;
+          const meta = document.createElement('span');
+          meta.className = 'problem-meta';
+          if (state.solved[p.id]) {
+            const mark = document.createElement('span');
+            mark.className = 'solved-mark';
+            mark.textContent = '✓';
+            mark.title = '해결 완료';
+            meta.append(mark);
+          }
+          const diff = document.createElement('span');
+          diff.className = 'diff';
+          diff.dataset.level = p.diff;
+          diff.textContent = p.diff;
+          meta.append(diff);
+          btn.append(name, meta);
+          btn.addEventListener('click', () => {
+            state.currentId = p.id;
+            persist();
+            renderAll();
+            $('problem-title').focus();
+          });
+          return btn;
+        }));
+      }
+
+      let monacoEditor = null;
+      let monacoApi = null;
+      let suppressEditorSync = false;
+
+      function getCode() {
+        return monacoEditor ? monacoEditor.getValue() : $('editor').value;
+      }
+
+      function setCode(val) {
+        $('editor').value = val;
+        if (monacoEditor && monacoEditor.getValue() !== val) {
+          suppressEditorSync = true;
+          monacoEditor.setValue(val);
+          suppressEditorSync = false;
+        }
+      }
+
+      function clearEditorMarkers() {
+        if (monacoApi && monacoEditor) {
+          monacoApi.editor.setModelMarkers(monacoEditor.getModel(), 'kotlin-compiler', []);
+        }
+      }
+
+      function applyEditorMarkers(errorsObj) {
+        if (!monacoApi || !monacoEditor) return;
+        const diags = (errorsObj && errorsObj['Solution.kt']) || [];
+        const markers = diags
+          .filter(d => d.interval && d.interval.start && d.interval.end)
+          .map(d => ({
+            severity: d.severity === 'ERROR'
+              ? monacoApi.MarkerSeverity.Error
+              : monacoApi.MarkerSeverity.Warning,
+            startLineNumber: d.interval.start.line + 1,
+            startColumn: d.interval.start.ch + 1,
+            endLineNumber: d.interval.end.line + 1,
+            endColumn: Math.max(d.interval.end.ch + 1, d.interval.start.ch + 2),
+            message: d.message || 'Kotlin 오류'
+          }));
+        monacoApi.editor.setModelMarkers(monacoEditor.getModel(), 'kotlin-compiler', markers);
+      }
+
+      function colorizeSolutionCode() {
+        const el = $('solution-code');
+        if (monacoApi && el && el.textContent) {
+          monacoApi.editor.colorize(el.textContent, 'kotlin', {}).then(html => {
+            el.innerHTML = html;
+          }).catch(() => {});
+        }
+      }
+
+      function initMonacoEditor() {
+        const script = document.createElement('script');
+        script.src = `${MONACO_VS}/loader.js`;
+        script.async = true;
+        script.onload = () => {
+          if (!window.require) return;
+          window.require.config({ paths: { vs: MONACO_VS } });
+          window.require(['vs/editor/editor.main'], monaco => {
+            monacoApi = monaco;
+            monaco.editor.defineTheme('algo-kotlin-dark', {
+              base: 'vs-dark',
+              inherit: true,
+              rules: [
+                { token: 'keyword', foreground: '5eead4', fontStyle: 'bold' },
+                { token: 'type.identifier', foreground: '93c5fd' },
+                { token: 'identifier', foreground: 'e8f5f2' },
+                { token: 'string', foreground: 'fde68a' },
+                { token: 'number', foreground: 'fca5a5' },
+                { token: 'comment', foreground: '6b908a', fontStyle: 'italic' },
+                { token: 'annotation', foreground: 'c4b5fd' },
+                { token: 'delimiter', foreground: '94a3b8' },
+                { token: 'operator', foreground: '5eead4' }
+              ],
+              colors: {
+                'editor.background': '#0f1f1f',
+                'editor.foreground': '#e8f5f2',
+                'editor.lineHighlightBackground': '#16302f',
+                'editorLineNumber.foreground': '#4f736e',
+                'editorLineNumber.activeForeground': '#5eead4',
+                'editorCursor.foreground': '#f59e0b',
+                'editor.selectionBackground': '#1e4b48',
+                'editorSuggestWidget.background': '#102928',
+                'editorSuggestWidget.border': '#25524f',
+                'editorSuggestWidget.selectedBackground': '#194340'
+              }
+            });
+
+            const localSnippets = [
+              { label: 'println', kind: 'Function', insertText: 'println($1)', detail: '표준 출력 (Print 패널에 누적)', snippet: true },
+              { label: 'fun', kind: 'Keyword', insertText: 'fun ${1:name}(${2:params}): ${3:Unit} {\n    $0\n}', detail: '함수 선언', snippet: true },
+              { label: 'when', kind: 'Keyword', insertText: 'when (${1:x}) {\n    ${2:cond} -> $0\n    else -> \n}', detail: 'when 분기문', snippet: true },
+              { label: 'for (i in indices)', kind: 'Snippet', insertText: 'for (i in ${1:nums}.indices) {\n    $0\n}', detail: '인덱스 반복', snippet: true },
+              { label: 'HashMap', kind: 'Class', insertText: 'HashMap<${1:Int}, ${2:Int}>()', detail: 'kotlin.collections.HashMap', snippet: true },
+              { label: 'ArrayDeque', kind: 'Class', insertText: 'ArrayDeque<${1:Int}>()', detail: 'kotlin.collections.ArrayDeque', snippet: true },
+              { label: 'PriorityQueue', kind: 'Class', insertText: 'PriorityQueue<${1:Int}>()', detail: 'java.util.PriorityQueue', snippet: true },
+              { label: 'LinkedHashMap', kind: 'Class', insertText: 'LinkedHashMap<${1:Int}, ${2:Int}>()', detail: 'java.util.LinkedHashMap', snippet: true },
+              { label: 'mutableListOf', kind: 'Function', insertText: 'mutableListOf<${1:Int}>()', detail: '가변 리스트 생성', snippet: true },
+              { label: 'intArrayOf', kind: 'Function', insertText: 'intArrayOf($1)', detail: 'IntArray 생성', snippet: true },
+              { label: 'IntArray', kind: 'Class', insertText: 'IntArray(${1:size})', detail: '고정 크기 Int 배열', snippet: true },
+              { label: 'maxOf', kind: 'Function', insertText: 'maxOf(${1:a}, ${2:b})', detail: '최댓값 반환', snippet: true },
+              { label: 'minOf', kind: 'Function', insertText: 'minOf(${1:a}, ${2:b})', detail: '최솟값 반환', snippet: true },
+              { label: 'TreeNode', kind: 'Class', insertText: 'TreeNode(${1:value})', detail: '내장 이진 트리 노드', snippet: true },
+              { label: 'ListNode', kind: 'Class', insertText: 'ListNode(${1:value})', detail: '내장 연결 리스트 노드', snippet: true }
+            ];
+
+            let completionAbort = null;
+            monaco.languages.registerCompletionItemProvider('kotlin', {
+              triggerCharacters: ['.'],
+              provideCompletionItems: async (model, position) => {
+                const word = model.getWordUntilPosition(position);
+                const range = {
+                  startLineNumber: position.lineNumber,
+                  endLineNumber: position.lineNumber,
+                  startColumn: word.startColumn,
+                  endColumn: word.endColumn
+                };
+                const linePrefix = model.getLineContent(position.lineNumber).slice(0, position.column - 1);
+                const isDot = linePrefix.trimEnd().endsWith('.') || /\.[A-Za-z0-9_]*$/.test(linePrefix);
+
+                const suggestions = isDot ? [] : localSnippets.map(s => ({
+                  label: s.label,
+                  kind: monaco.languages.CompletionItemKind[s.kind] || monaco.languages.CompletionItemKind.Text,
+                  insertText: s.insertText,
+                  insertTextRules: s.snippet ? monaco.languages.CompletionItemInsertTextRule.InsertAsSnippet : undefined,
+                  detail: s.detail,
+                  range
+                }));
+
+                // JetBrains Kotlin 컴파일러 기반 타입 추론 IntelliSense
+                try {
+                  if (completionAbort) completionAbort.abort();
+                  completionAbort = new AbortController();
+                  const timer = setTimeout(() => completionAbort.abort(), 2500);
+                  const resp = await fetch(
+                    `${KOTLIN_COMPLETE_API}?line=${position.lineNumber - 1}&ch=${position.column - 1}`,
+                    {
+                      method: 'POST',
+                      headers: { 'Content-Type': 'application/json' },
+                      signal: completionAbort.signal,
+                      body: JSON.stringify({
+                        args: '',
+                        files: [
+                          { name: 'Solution.kt', text: model.getValue() },
+                          { name: 'Prelude.kt', text: COMPLETION_PRELUDE }
+                        ]
+                      })
+                    }
+                  );
+                  clearTimeout(timer);
+                  if (resp.ok) {
+                    const items = await resp.json();
+                    const iconMap = {
+                      method: monaco.languages.CompletionItemKind.Method,
+                      function: monaco.languages.CompletionItemKind.Function,
+                      class: monaco.languages.CompletionItemKind.Class,
+                      property: monaco.languages.CompletionItemKind.Property,
+                      field: monaco.languages.CompletionItemKind.Field,
+                      package: monaco.languages.CompletionItemKind.Module,
+                      genericValue: monaco.languages.CompletionItemKind.Variable
+                    };
+                    for (const [idx, item] of (items || []).slice(0, 60).entries()) {
+                      suggestions.push({
+                        label: item.displayText || item.text,
+                        kind: iconMap[item.icon] || monaco.languages.CompletionItemKind.Text,
+                        insertText: item.text || item.displayText,
+                        detail: item.tail ? `→ ${item.tail}` : 'Kotlin stdlib',
+                        sortText: `0_${String(idx).padStart(3, '0')}`,
+                        range
+                      });
+                    }
+                  }
+                } catch {
+                  // 오프라인·타임아웃 시 로컬 자동완성만 조용히 반환
+                }
+                return { suggestions };
+              }
+            });
+
+            const host = $('monaco-host');
+            host.hidden = false;
+            $('editor').hidden = true;
+            monacoEditor = monaco.editor.create(host, {
+              value: $('editor').value,
+              language: 'kotlin',
+              theme: 'algo-kotlin-dark',
+              fontSize: 13.5,
+              lineHeight: 22,
+              tabSize: 4,
+              insertSpaces: true,
+              automaticLayout: true,
+              minimap: { enabled: false },
+              scrollBeyondLastLine: false,
+              wordWrap: 'on',
+              suggestOnTriggerCharacters: true,
+              quickSuggestions: { other: true, comments: false, strings: false },
+              wordBasedSuggestions: 'off',
+              padding: { top: 12, bottom: 12 },
+              fontFamily: 'ui-monospace, "SF Mono", Menlo, Consolas, monospace'
+            });
+
+            monacoEditor.onDidChangeModelContent(() => {
+              if (suppressEditorSync) return;
+              const p = currentProblem();
+              const val = monacoEditor.getValue();
+              $('editor').value = val;
+              state.codes[p.id] = val;
+              persist();
+              $('save-status').textContent = '자동 저장됨';
+            });
+
+            monacoEditor.addCommand(monaco.KeyMod.CtrlCmd | monaco.KeyCode.Enter, () => {
+              runTests();
+            });
+
+            colorizeSolutionCode();
+          });
+        };
+        document.head.append(script);
+      }
+
+      function renderProblem() {
+        const p = currentProblem();
+        $('problem-cat').textContent = p.category;
+        $('problem-diff').textContent = p.diff;
+        $('problem-diff').dataset.level = p.diff;
+        $('problem-target').textContent = p.target;
+        $('problem-title').textContent = p.title;
+        $('problem-desc').textContent = p.desc;
+
+        $('problem-examples').replaceChildren(...p.examples.map(ex => {
+          const pre = document.createElement('pre');
+          pre.className = 'example-card';
+          pre.textContent = ex;
+          return pre;
+        }));
+
+        $('problem-checks').replaceChildren(...p.checks.map(c => {
+          const li = document.createElement('li');
+          li.textContent = c;
+          return li;
+        }));
+
+        $('hint-box').open = false;
+        $('hint-body').textContent = p.hint;
+        $('solution-box').open = false;
+        $('solution-explain').textContent = p.explain;
+        $('solution-code').textContent = p.solution;
+        colorizeSolutionCode();
+
+        setCode(state.codes[p.id] ?? p.starter);
+        clearEditorMarkers();
+        $('run-summary').dataset.state = '';
+        $('run-summary').textContent = 'Kotlin 실행 버튼을 눌러 테스트 케이스를 검증하세요.';
+        $('test-list').replaceChildren();
+        $('console-box').hidden = true;
+        $('console-box').textContent = '';
+      }
+
+      function renderAll() {
+        renderSidebar();
+        renderProblem();
+      }
+
+      function formatCompilerErrors(errorsObj) {
+        const lines = [];
+        for (const [file, diags] of Object.entries(errorsObj || {})) {
+          for (const d of diags || []) {
+            if (d.severity !== 'ERROR') continue;
+            const pos = d.interval && d.interval.start ? `${d.interval.start.line + 1}:${d.interval.start.ch + 1}` : '';
+            lines.push(`${file}${pos ? ':' + pos : ''} — ${d.message}`);
+          }
+        }
+        return lines;
+      }
+
+      async function runTests() {
+        const p = currentProblem();
+        const code = getCode();
+        state.codes[p.id] = code;
+        persist();
+        clearEditorMarkers();
+
+        $('run-btn').disabled = true;
+        $('run-summary').dataset.state = '';
+        $('run-summary').textContent = 'Kotlin 컴파일 및 테스트 실행 중...';
+        $('test-list').replaceChildren();
+        $('console-box').hidden = true;
+
+        try {
+          const res = await fetch(KOTLIN_API, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              args: '',
+              files: [
+                { name: 'Solution.kt', text: code },
+                { name: 'Main.kt', text: `${KOTLIN_PRELUDE}\n${p.testMain}` }
+              ]
+            })
+          });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const data = await res.json();
+
+          const errLines = formatCompilerErrors(data.errors);
+          applyEditorMarkers(data.errors);
+          if (errLines.length > 0) {
+            $('run-summary').dataset.state = 'fail';
+            $('run-summary').textContent = `Kotlin 컴파일 오류 (${errLines.length}건)`;
+            $('console-box').hidden = false;
+            $('console-box').textContent = errLines.join('\n');
+            return;
+          }
+
+          if (data.exception) {
+            $('run-summary').dataset.state = 'fail';
+            $('run-summary').textContent = `런타임 예외: ${data.exception.fullName || ''} ${data.exception.message || ''}`.trim();
+            return;
+          }
+
+          const rawText = (data.text || '').replace(/<\/?outStream>/g, '').replace(/<\/?errStream>/g, '');
+          const marker = '__ALGO_JSON__';
+          const idx = rawText.indexOf(marker);
+          if (idx === -1) {
+            $('run-summary').dataset.state = 'fail';
+            $('run-summary').textContent = '테스트 결과를 파싱하지 못했습니다.';
+            $('console-box').hidden = !rawText.trim();
+            $('console-box').textContent = rawText.trim();
+            return;
+          }
+
+          const payload = JSON.parse(rawText.slice(idx + marker.length).trim());
+          const results = payload.results || [];
+          let passed = 0;
+
+          const cards = results.map(t => {
+            if (t.pass) passed++;
+            const card = document.createElement('div');
+            card.className = 'test-card';
+            card.dataset.state = t.pass ? 'pass' : 'fail';
+
+            const head = document.createElement('div');
+            head.className = 'test-head';
+            const titleSpan = document.createElement('span');
+            titleSpan.textContent = `${t.pass ? 'PASS' : 'FAIL'} · ${t.name}`;
+            const timeSpan = document.createElement('span');
+            timeSpan.className = 'muted';
+            timeSpan.textContent = `${t.ms}ms`;
+            head.append(titleSpan, timeSpan);
+
+            const io = document.createElement('div');
+            io.className = 'test-io';
+            io.textContent = t.error
+              ? `입력: ${t.input}\n오류: ${t.error}`
+              : `입력: ${t.input}\n기대값: ${t.expected}\n실제값: ${t.actual}`;
+            card.append(head, io);
+            return card;
+          });
+
+          const allPass = results.length > 0 && passed === results.length;
+          $('run-summary').dataset.state = allPass ? 'pass' : 'fail';
+          $('run-summary').textContent = allPass
+            ? `모든 테스트 통과! (${passed} / ${results.length})`
+            : `${passed} / ${results.length} 테스트 통과 — 실패한 경계 조건을 확인해 보세요.`;
+          $('test-list').replaceChildren(...cards);
+
+          const logText = (payload.logs || '').trim();
+          if (logText) {
+            appendPrintLog(p.title, logText);
+          }
+
+          if (allPass && !state.solved[p.id]) {
+            state.solved[p.id] = true;
+            persist();
+            renderSidebar();
+          }
+        } catch (err) {
+          $('run-summary').dataset.state = 'fail';
+          $('run-summary').textContent = `Kotlin 컴파일 서버 오류: ${err && err.message ? err.message : String(err)}`;
+        } finally {
+          $('run-btn').disabled = false;
+        }
+      }
+
+      let printRunSeq = 0;
+      function appendPrintLog(problemTitle, logText) {
+        printRunSeq++;
+        const entry = document.createElement('div');
+        entry.className = 'print-entry';
+        const meta = document.createElement('span');
+        meta.className = 'print-meta';
+        const now = new Date().toLocaleTimeString('ko-KR', { hour12: false });
+        meta.textContent = `#${printRunSeq} · ${problemTitle} (${now})`;
+        const body = document.createElement('div');
+        body.textContent = logText;
+        entry.append(meta, body);
+        $('print-panel').hidden = false;
+        $('print-log').append(entry);
+        $('print-log').scrollTop = $('print-log').scrollHeight;
+      }
+
+      $('clear-prints').addEventListener('click', () => {
+        printRunSeq = 0;
+        $('print-log').replaceChildren();
+        $('print-panel').hidden = true;
+      });
+
+      // 에디터 입력, 단축키, 버튼 이벤트
+      $('editor').addEventListener('input', () => {
+        const p = currentProblem();
+        state.codes[p.id] = $('editor').value;
+        persist();
+        $('save-status').textContent = '자동 저장됨';
+      });
+      $('editor').addEventListener('keydown', e => {
+        if (e.key === 'Tab') {
+          e.preventDefault();
+          const el = e.target;
+          const start = el.selectionStart;
+          const end = el.selectionEnd;
+          el.value = el.value.slice(0, start) + '    ' + el.value.slice(end);
+          el.selectionStart = el.selectionEnd = start + 4;
+          state.codes[currentProblem().id] = el.value;
+          persist();
+        } else if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') {
+          e.preventDefault();
+          runTests();
+        }
+      });
+      $('run-btn').addEventListener('click', runTests);
+      $('reset-code').addEventListener('click', () => {
+        const p = currentProblem();
+        delete state.codes[p.id];
+        setCode(p.starter);
+        clearEditorMarkers();
+        persist();
+      });
+      $('load-solution').addEventListener('click', () => {
+        const p = currentProblem();
+        setCode(p.solution);
+        clearEditorMarkers();
+        state.codes[p.id] = p.solution;
+        persist();
+      });
+
+      // 45분 라이브 코딩 타이머
+      let remainingSec = 45 * 60;
+      let timerId = null;
+      const updateTimer = () => {
+        const m = String(Math.floor(remainingSec / 60)).padStart(2, '0');
+        const s = String(remainingSec % 60).padStart(2, '0');
+        $('timer-display').textContent = `${m}:${s}`;
+      };
+      $('timer-toggle').addEventListener('click', () => {
+        if (timerId) {
+          clearInterval(timerId);
+          timerId = null;
+          $('timer-toggle').textContent = '재개';
+        } else {
+          timerId = setInterval(() => {
+            if (remainingSec > 0) remainingSec--;
+            updateTimer();
+            if (remainingSec === 0) {
+              clearInterval(timerId);
+              timerId = null;
+              $('timer-toggle').textContent = '종료';
+            }
+          }, 1000);
+          $('timer-toggle').textContent = '일시정지';
+        }
+      });
+      $('timer-reset').addEventListener('click', () => {
+        clearInterval(timerId);
+        timerId = null;
+        remainingSec = 45 * 60;
+        updateTimer();
+        $('timer-toggle').textContent = '시작';
+      });
+
+      renderAll();
+      initMonacoEditor();
+    })();
+  </script>
+</body>
+</html>
