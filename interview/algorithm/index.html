@@ -6,7 +6,7 @@
   <title>모바일 개발자 알고리즘 라이브 코딩</title>
   <meta name="description" content="배열, 문자열, 트리, 힙, LRU 캐시, Rate Limiter, Debounce, DP 문제를 브라우저에서 Kotlin으로 직접 작성하고 즉시 테스트해 보세요.">
   <meta property="og:title" content="모바일 개발자 알고리즘 라이브 코딩 (Kotlin)">
-  <meta property="og:description" content="라이브 코딩 면접 대비 알고리즘 11문제를 브라우저에서 Kotlin으로 직접 구현하고 경계 조건까지 검증합니다.">
+  <meta property="og:description" content="라이브 코딩 면접 대비 알고리즘 20문제를 브라우저에서 Kotlin으로 직접 구현하고 경계 조건까지 검증합니다.">
   <style>
     :root {
       --bg: #f6fbfb; --surface: #fff; --tint: #edf7f5; --line: #d4e5e1;
@@ -986,6 +986,514 @@ fun mergeKLists(lists: Array<ListNode?>): ListNode? {
     runCase("n = 30", "n=30", "1346269") {
         val r = climbStairs(30)
         (r == 1346269) to r.toString()
+    }
+    finishSuite()
+}`
+        },
+        {
+          id: 'valid-parentheses',
+          category: '스택 · 이진 탐색',
+          diff: 'Easy',
+          target: '목표 O(n)',
+          title: 'Valid Parentheses (유효한 괄호)',
+          desc: "'(', ')', '{', '}', '[', ']' 문자로만 이루어진 문자열 s가 주어질 때, 괄호가 올바른 순서와 짝으로 닫혔는지 Boolean으로 반환하세요.",
+          examples: [
+            '입력: s = "()[]{}"\n출력: true',
+            '입력: s = "(]"\n출력: false'
+          ],
+          checks: [
+            '여는 괄호만 남고 문자열이 끝나는 경우(예: "((")는 false여야 합니다.',
+            '닫는 괄호가 먼저 나오는 경우(예: "])")에서 빈 스택 예외가 나지 않아야 합니다.'
+          ],
+          hint: 'ArrayDeque<Char>를 스택으로 사용하고, 여는 괄호가 나오면 대응하는 닫는 괄호를 push하거나 맵으로 짝을 비교하면 분기 코드가 깔끔해집니다.',
+          explain: '스택(ArrayDeque)에 여는 괄호를 쌓고 닫는 괄호가 나올 때 top과 비교합니다. 시간 O(n), 공간 O(n)이며 모든 문자를 처리한 뒤 스택이 비어 있어야 true입니다.',
+          starter: `fun isValid(s: String): Boolean {
+    // ArrayDeque를 스택으로 사용해 괄호 유효성을 검사하세요
+    return false
+}`,
+          solution: `fun isValid(s: String): Boolean {
+    val stack = ArrayDeque<Char>()
+    for (ch in s) {
+        when (ch) {
+            '(' -> stack.addLast(')')
+            '{' -> stack.addLast('}')
+            '[' -> stack.addLast(']')
+            else -> if (stack.isEmpty() || stack.removeLast() != ch) return false
+        }
+    }
+    return stack.isEmpty()
+}`,
+          testMain: `fun main() {
+    runCase("기본 중첩·연속", "s=\\"()[]{}\\"", "true") {
+        val r = isValid("()[]{}")
+        (r == true) to r.toString()
+    }
+    runCase("중첩 괄호", "s=\\"({[]})\\"", "true") {
+        val r = isValid("({[]})")
+        (r == true) to r.toString()
+    }
+    runCase("짝 불일치", "s=\\"(]\\"", "false") {
+        val r = isValid("(]")
+        (r == false) to r.toString()
+    }
+    runCase("닫히지 않은 괄호", "s=\\"((\\"", "false") {
+        val r = isValid("((")
+        (r == false) to r.toString()
+    }
+    runCase("닫는 괄호 먼저 등장", "s=\\"])\\"", "false") {
+        val r = isValid("])")
+        (r == false) to r.toString()
+    }
+    finishSuite()
+}`
+        },
+        {
+          id: 'search-rotated',
+          category: '스택 · 이진 탐색',
+          diff: 'Medium',
+          target: '목표 O(log n)',
+          title: 'Search in Rotated Sorted Array',
+          desc: '서로 다른 정수가 오름차순 정렬된 뒤 임의의 피벗에서 회전된 배열 nums와 target이 주어집니다.\ntarget의 인덱스를 반환하고, 없으면 -1을 반환하세요. 반드시 시간 복잡도 O(log n)으로 풀어야 합니다.',
+          examples: [
+            '입력: nums = [4,5,6,7,0,1,2], target = 0\n출력: 4',
+            '입력: nums = [4,5,6,7,0,1,2], target = 3\n출력: -1'
+          ],
+          checks: [
+            '배열을 반으로 나누면 왼쪽 절반 또는 오른쪽 절반 중 최소 한쪽은 반드시 정렬된 상태입니다.',
+            '단일 원소 배열이나 회전되지 않은 정렬 배열에서도 정상 동작해야 합니다.'
+          ],
+          hint: 'mid를 기준으로 nums[left] <= nums[mid]이면 왼쪽 구간이 정렬되어 있습니다. target이 그 정렬 구간 안에 있는지 확인해 탐색 범위를 절반으로 줄이세요.',
+          explain: '변형 이진 탐색으로 매 단계 정렬된 절반을 판별해 범위를 반으로 줄이므로 시간 O(log n), 공간 O(1)에 해결합니다.',
+          starter: `fun searchRotated(nums: IntArray, target: Int): Int {
+    // 변형 이진 탐색 O(log n)으로 구현하세요
+    return -1
+}`,
+          solution: `fun searchRotated(nums: IntArray, target: Int): Int {
+    var left = 0
+    var right = nums.lastIndex
+    while (left <= right) {
+        val mid = left + (right - left) / 2
+        if (nums[mid] == target) return mid
+        if (nums[left] <= nums[mid]) {
+            if (target in nums[left] until nums[mid]) {
+                right = mid - 1
+            } else {
+                left = mid + 1
+            }
+        } else {
+            if (target in (nums[mid] + 1)..nums[right]) {
+                left = mid + 1
+            } else {
+                right = mid - 1
+            }
+        }
+    }
+    return -1
+}`,
+          testMain: `fun main() {
+    runCase("회전 배열 탐색 성공", "nums=[4,5,6,7,0,1,2], target=0", "4") {
+        val r = searchRotated(intArrayOf(4, 5, 6, 7, 0, 1, 2), 0)
+        (r == 4) to r.toString()
+    }
+    runCase("존재하지 않는 값", "nums=[4,5,6,7,0,1,2], target=3", "-1") {
+        val r = searchRotated(intArrayOf(4, 5, 6, 7, 0, 1, 2), 3)
+        (r == -1) to r.toString()
+    }
+    runCase("단일 원소", "nums=[1], target=1", "0") {
+        val r = searchRotated(intArrayOf(1), 1)
+        (r == 0) to r.toString()
+    }
+    runCase("2개 원소 회전", "nums=[3,1], target=1", "1") {
+        val r = searchRotated(intArrayOf(3, 1), 1)
+        (r == 1) to r.toString()
+    }
+    finishSuite()
+}`
+        },
+        {
+          id: 'longest-unique-substr',
+          category: '문자열',
+          diff: 'Medium',
+          target: '목표 O(n)',
+          title: 'Longest Substring Without Repeating Characters',
+          desc: '문자열 s가 주어질 때, 중복 문자가 포함되지 않은 가장 긴 연속 부분 문자열(substring)의 길이를 반환하세요.',
+          examples: [
+            '입력: s = "abcabcbb"\n출력: 3 ("abc")',
+            '입력: s = "pwwkew"\n출력: 3 ("wke")'
+          ],
+          checks: [
+            '부분 수열(subsequence)이 아니라 연속된 부분 문자열(substring)이어야 합니다.',
+            '빈 문자열 ""은 0, 모두 같은 문자 "bbbbb"는 1을 반환해야 합니다.'
+          ],
+          hint: 'HashMap<Char, Int>에 각 문자의 마지막 등장 인덱스를 기록하고, 현재 윈도우(left..right) 안에서 중복을 만나면 left = maxOf(left, prev + 1)로 한 번에 점프하세요.',
+          explain: '가변 슬라이딩 윈도우 + 마지막 인덱스 해시맵으로 각 문자를 한 번씩만 훑어 시간 O(n), 공간 O(min(n, 문자집합))에 해결합니다.',
+          starter: `fun lengthOfLongestSubstring(s: String): Int {
+    // 가변 슬라이딩 윈도우 O(n)으로 구현해 보세요
+    return 0
+}`,
+          solution: `fun lengthOfLongestSubstring(s: String): Int {
+    val lastIdx = HashMap<Char, Int>()
+    var left = 0
+    var best = 0
+    for (right in s.indices) {
+        val ch = s[right]
+        lastIdx[ch]?.let { prev ->
+            if (prev >= left) left = prev + 1
+        }
+        lastIdx[ch] = right
+        best = maxOf(best, right - left + 1)
+    }
+    return best
+}`,
+          testMain: `fun main() {
+    runCase("기본 예제", "s=\\"abcabcbb\\"", "3") {
+        val r = lengthOfLongestSubstring("abcabcbb")
+        (r == 3) to r.toString()
+    }
+    runCase("모두 같은 문자", "s=\\"bbbbb\\"", "1") {
+        val r = lengthOfLongestSubstring("bbbbb")
+        (r == 1) to r.toString()
+    }
+    runCase("중간 중복 점프", "s=\\"pwwkew\\"", "3") {
+        val r = lengthOfLongestSubstring("pwwkew")
+        (r == 3) to r.toString()
+    }
+    runCase("빈 문자열", "s=\\"\\"", "0") {
+        val r = lengthOfLongestSubstring("")
+        (r == 0) to r.toString()
+    }
+    finishSuite()
+}`
+        },
+        {
+          id: 'merge-intervals',
+          category: '배열 · 해시',
+          diff: 'Medium',
+          target: '목표 O(n log n)',
+          title: 'Merge Intervals (구간 병합)',
+          desc: '구간 배열 intervals: Array<IntArray> (각 원소는 [start, end])가 주어집니다.\n서로 겹치는 모든 구간을 하나로 병합해 시작점 오름차순으로 정렬된 Array<IntArray>를 반환하세요.',
+          examples: [
+            '입력: [[1,3],[2,6],[8,10],[15,18]]\n출력: [[1,6],[8,10],[15,18]]',
+            '입력: [[1,4],[4,5]]\n출력: [[1,5]]'
+          ],
+          checks: [
+            '입력 구간들이 정렬되어 있지 않을 수 있으므로 먼저 시작점 기준 정렬이 필요합니다.',
+            '끝점과 시작점이 정확히 맞닿는 경우([1,4], [4,5])도 겹치는 것으로 병합해야 합니다.'
+          ],
+          hint: 'intervals.sortedBy { it[0] }로 정렬한 뒤, 결과 리스트의 마지막 구간 end와 현재 구간 start를 비교해 start <= last[1]이면 last[1] = maxOf(last[1], end)로 확장하세요.',
+          explain: '시작점 기준 정렬 O(n log n) 후 한 번의 선형 스캔 O(n)으로 병합합니다. 캘린더 일정 병합이나 미디어 버퍼 구간 통합 등에 자주 출제됩니다.',
+          starter: `fun mergeIntervals(intervals: Array<IntArray>): Array<IntArray> {
+    // 시작점 정렬 후 겹치는 구간을 병합하세요
+    return emptyArray()
+}`,
+          solution: `fun mergeIntervals(intervals: Array<IntArray>): Array<IntArray> {
+    if (intervals.isEmpty()) return emptyArray()
+    val sorted = intervals.sortedBy { it[0] }
+    val merged = mutableListOf(intArrayOf(sorted[0][0], sorted[0][1]))
+    for (i in 1 until sorted.size) {
+        val cur = sorted[i]
+        val last = merged.last()
+        if (cur[0] <= last[1]) {
+            last[1] = maxOf(last[1], cur[1])
+        } else {
+            merged.add(intArrayOf(cur[0], cur[1]))
+        }
+    }
+    return merged.toTypedArray()
+}`,
+          testMain: `fun main() {
+    fun fmt(a: Array<IntArray>) = a.joinToString(", ", "[", "]") { it.contentToString() }
+    runCase("기본 구간 병합", "[[1,3],[2,6],[8,10],[15,18]]", "[[1, 6], [8, 10], [15, 18]]") {
+        val r = mergeIntervals(arrayOf(intArrayOf(1, 3), intArrayOf(2, 6), intArrayOf(8, 10), intArrayOf(15, 18)))
+        val exp = arrayOf(intArrayOf(1, 6), intArrayOf(8, 10), intArrayOf(15, 18))
+        (r.size == exp.size && r.indices.all { r[it].contentEquals(exp[it]) }) to fmt(r)
+    }
+    runCase("경계 맞닿음 + 미정렬 입력", "[[4,5],[1,4]]", "[[1, 5]]") {
+        val r = mergeIntervals(arrayOf(intArrayOf(4, 5), intArrayOf(1, 4)))
+        val exp = arrayOf(intArrayOf(1, 5))
+        (r.size == exp.size && r.indices.all { r[it].contentEquals(exp[it]) }) to fmt(r)
+    }
+    runCase("포함 관계 구간", "[[1,10],[2,3],[4,8]]", "[[1, 10]]") {
+        val r = mergeIntervals(arrayOf(intArrayOf(1, 10), intArrayOf(2, 3), intArrayOf(4, 8)))
+        val exp = arrayOf(intArrayOf(1, 10))
+        (r.size == exp.size && r.indices.all { r[it].contentEquals(exp[it]) }) to fmt(r)
+    }
+    finishSuite()
+}`
+        },
+        {
+          id: 'best-time-stock',
+          category: '배열 · 해시',
+          diff: 'Easy',
+          target: '목표 O(n) / O(1)',
+          title: 'Best Time to Buy and Sell Stock',
+          desc: '날짜별 주식 가격 배열 prices가 주어집니다.\n딱 한 번 매수하고 그 이후 날짜에 매도하여 얻을 수 있는 최대 수익을 반환하세요. 수익을 낼 수 없으면 0을 반환합니다.',
+          examples: [
+            '입력: prices = [7,1,5,3,6,4]\n출력: 5 (1에 매수, 6에 매도)',
+            '입력: prices = [7,6,4,3,1]\n출력: 0'
+          ],
+          checks: [
+            '매도는 반드시 매수 이후 날짜여야 합니다.',
+            '단일 원소 배열이나 계속 하락하는 가격에서도 0을 반환해야 합니다.'
+          ],
+          hint: '지금까지 본 최저가 minPrice를 갱신하면서, 매 날짜마다 (price - minPrice)로 최대 수익 best를 업데이트하세요.',
+          explain: '단일 순회(Greedy)로 최저 매수가와 최대 차익을 동시에 추적해 시간 O(n), 공간 O(1)에 해결합니다.',
+          starter: `fun maxProfit(prices: IntArray): Int {
+    // O(n) 시간, O(1) 공간으로 최대 수익을 계산하세요
+    return 0
+}`,
+          solution: `fun maxProfit(prices: IntArray): Int {
+    var minPrice = Int.MAX_VALUE
+    var best = 0
+    for (price in prices) {
+        if (price < minPrice) {
+            minPrice = price
+        } else {
+            best = maxOf(best, price - minPrice)
+        }
+    }
+    return best
+}`,
+          testMain: `fun main() {
+    runCase("기본 예제", "prices=[7,1,5,3,6,4]", "5") {
+        val r = maxProfit(intArrayOf(7, 1, 5, 3, 6, 4))
+        (r == 5) to r.toString()
+    }
+    runCase("계속 하락", "prices=[7,6,4,3,1]", "0") {
+        val r = maxProfit(intArrayOf(7, 6, 4, 3, 1))
+        (r == 0) to r.toString()
+    }
+    runCase("단일 날짜", "prices=[5]", "0") {
+        val r = maxProfit(intArrayOf(5))
+        (r == 0) to r.toString()
+    }
+    runCase("마지막에 최대 상승", "prices=[2,4,1,7]", "6") {
+        val r = maxProfit(intArrayOf(2, 4, 1, 7))
+        (r == 6) to r.toString()
+    }
+    finishSuite()
+}`
+        },
+        {
+          id: 'reverse-linked-list',
+          category: '연결 리스트 · 힙',
+          diff: 'Easy',
+          target: '목표 O(n) / O(1)',
+          title: 'Reverse Linked List (연결 리스트 뒤집기)',
+          desc: '단일 연결 리스트의 헤드 노드 head: ListNode?가 주어질 때, 리스트의 방향을 완전히 뒤집어 새로운 헤드 노드를 반환하세요.',
+          examples: [
+            '입력: head = [1, 2, 3, 4, 5]\n출력: [5, 4, 3, 2, 1]',
+            '입력: head = []\n출력: []'
+          ],
+          checks: [
+            '추가 배열을 쓰지 말고 포인터(prev, cur, next)만으로 공간 O(1)에 뒤집어 보세요.',
+            '빈 리스트(null)와 노드 1개 리스트를 안전하게 처리해야 합니다.'
+          ],
+          hint: 'var prev: ListNode? = null, var cur = head로 시작해 루프마다 val next = cur.next; cur.next = prev; prev = cur; cur = next를 반복합니다.',
+          explain: '반복문 포인터 전환으로 시간 O(n), 공간 O(1)에 해결합니다. 재귀 풀이는 스택 공간 O(n)이 드는 차이점도 면접에서 자주 묻습니다.',
+          starter: `// 제공됨: class ListNode(var \`val\`: Int, var next: ListNode? = null)
+fun reverseList(head: ListNode?): ListNode? {
+    // 추가 공간 O(1)로 연결 리스트를 뒤집으세요
+    return null
+}`,
+          solution: `fun reverseList(head: ListNode?): ListNode? {
+    var prev: ListNode? = null
+    var cur = head
+    while (cur != null) {
+        val next = cur.next
+        cur.next = prev
+        prev = cur
+        cur = next
+    }
+    return prev
+}`,
+          testMain: `fun main() {
+    runCase("5개 노드 뒤집기", "head=[1,2,3,4,5]", "[5, 4, 3, 2, 1]") {
+        val r = listToList(reverseList(buildList(listOf(1, 2, 3, 4, 5))))
+        (r == listOf(5, 4, 3, 2, 1)) to r.toString()
+    }
+    runCase("2개 노드", "head=[1,2]", "[2, 1]") {
+        val r = listToList(reverseList(buildList(listOf(1, 2))))
+        (r == listOf(2, 1)) to r.toString()
+    }
+    runCase("빈 리스트", "head=[]", "[]") {
+        val r = listToList(reverseList(buildList(emptyList())))
+        (r.isEmpty()) to r.toString()
+    }
+    finishSuite()
+}`
+        },
+        {
+          id: 'top-k-frequent',
+          category: '연결 리스트 · 힙',
+          diff: 'Medium',
+          target: '목표 O(n log k) 또는 O(n)',
+          title: 'Top K Frequent Elements',
+          desc: '정수 배열 nums와 정수 k가 주어질 때, 등장 빈도가 가장 높은 k개의 원소를 IntArray로 반환하세요.\n반환 순서는 무관하며, 답은 유일하게 결정됩니다.',
+          examples: [
+            '입력: nums = [1,1,1,2,2,3], k = 2\n출력: [1, 2]',
+            '입력: nums = [1], k = 1\n출력: [1]'
+          ],
+          checks: [
+            '전체 정렬 O(n log n)보다 빠른 크기 k 최소 힙 O(n log k) 또는 버킷 정렬 O(n)을 고려해 보세요.',
+            '음수 원소가 포함되어도 동작해야 합니다.'
+          ],
+          hint: 'HashMap으로 빈도를 센 뒤, PriorityQueue<Pair<Int, Int>>(compareBy { it.second })의 크기를 k 이하로 유지하면 상위 k개만 O(n log k)에 추출할 수 있습니다.',
+          explain: '빈도 맵(O(n)) + 크기 k 최소 힙(O(n log k)) 또는 빈도 인덱스 버킷 정렬(O(n))로 해결합니다. 실시간 인기 검색어·로그 집계 문제의 기본 패턴입니다.',
+          starter: `import java.util.PriorityQueue
+
+fun topKFrequent(nums: IntArray, k: Int): IntArray {
+    // 빈도 집계 후 최소 힙(크기 k) 또는 버킷 정렬로 구현하세요
+    return intArrayOf()
+}`,
+          solution: `import java.util.PriorityQueue
+
+fun topKFrequent(nums: IntArray, k: Int): IntArray {
+    val freq = HashMap<Int, Int>()
+    for (n in nums) freq[n] = (freq[n] ?: 0) + 1
+
+    val pq = PriorityQueue<Pair<Int, Int>>(compareBy { it.second })
+    for ((num, count) in freq) {
+        pq.offer(num to count)
+        if (pq.size > k) pq.poll()
+    }
+    return IntArray(pq.size) { pq.poll().first }
+}`,
+          testMain: `fun main() {
+    runCase("기본 예제", "nums=[1,1,1,2,2,3], k=2", "{1, 2}") {
+        val r = topKFrequent(intArrayOf(1, 1, 1, 2, 2, 3), 2)
+        (r.size == 2 && r.toSet() == setOf(1, 2)) to r.contentToString()
+    }
+    runCase("단일 원소", "nums=[1], k=1", "{1}") {
+        val r = topKFrequent(intArrayOf(1), 1)
+        (r.size == 1 && r.toSet() == setOf(1)) to r.contentToString()
+    }
+    runCase("음수 포함 상위 2개", "nums=[4,1,-1,2,-1,2,3], k=2", "{-1, 2}") {
+        val r = topKFrequent(intArrayOf(4, 1, -1, 2, -1, 2, 3), 2)
+        (r.size == 2 && r.toSet() == setOf(-1, 2)) to r.contentToString()
+    }
+    finishSuite()
+}`
+        },
+        {
+          id: 'number-of-islands',
+          category: '트리 · 그래프',
+          diff: 'Medium',
+          target: '목표 O(R·C)',
+          title: 'Number of Islands (섬의 개수)',
+          desc: "'1'(땅)과 '0'(물)으로 이루어진 2D 격자 grid: Array<CharArray>가 주어집니다.\n상하좌우로 인접한 땅을 하나의 섬으로 볼 때, 격자 안에 존재하는 섬의 총 개수를 반환하세요.",
+          examples: [
+            '입력: [["1","1","0"],["1","1","0"],["0","0","1"]]\n출력: 2'
+          ],
+          checks: [
+            '대각선은 연결된 것으로 보지 않고 상하좌우 4방향만 인접으로 판단합니다.',
+            '방문한 땅을 물(\'0\')로 바꾸거나 visited 배열로 표시해 중복 카운트를 방지하세요.'
+          ],
+          hint: '격자를 순회하며 \'1\'을 만나면 섬 카운트를 1 증가시키고, DFS 또는 BFS(ArrayDeque)로 연결된 모든 \'1\'을 \'0\'으로 지워 나갑니다.',
+          explain: '각 칸을 최대 한 번씩 방문하므로 시간 O(R·C), 공간은 탐색 큐/스택 크기 O(R·C)입니다. 2D 격자 그래프 탐색의 대표 문제입니다.',
+          starter: `fun numIslands(grid: Array<CharArray>): Int {
+    // 4방향 DFS 또는 BFS로 섬의 개수를 구하세요
+    return 0
+}`,
+          solution: `fun numIslands(grid: Array<CharArray>): Int {
+    if (grid.isEmpty()) return 0
+    val rows = grid.size
+    val cols = grid[0].size
+    val dirs = arrayOf(1 to 0, -1 to 0, 0 to 1, 0 to -1)
+    var count = 0
+
+    for (r in 0 until rows) {
+        for (c in 0 until cols) {
+            if (grid[r][c] != '1') continue
+            count++
+            val q = ArrayDeque<Pair<Int, Int>>()
+            q.addLast(r to c)
+            grid[r][c] = '0'
+            while (q.isNotEmpty()) {
+                val (cr, cc) = q.removeFirst()
+                for ((dr, dc) in dirs) {
+                    val nr = cr + dr
+                    val nc = cc + dc
+                    if (nr in 0 until rows && nc in 0 until cols && grid[nr][nc] == '1') {
+                        grid[nr][nc] = '0'
+                        q.addLast(nr to nc)
+                    }
+                }
+            }
+        }
+    }
+    return count
+}`,
+          testMain: `fun main() {
+    fun gridOf(vararg rows: String) = Array(rows.size) { rows[it].toCharArray() }
+    runCase("섬 1개", "4x5 연결된 땅", "1") {
+        val g = gridOf("11110", "11010", "11000", "00000")
+        val r = numIslands(g)
+        (r == 1) to r.toString()
+    }
+    runCase("섬 3개 (대각선 분리)", "4x5 대각선 포함", "3") {
+        val g = gridOf("11000", "11000", "00100", "00011")
+        val r = numIslands(g)
+        (r == 3) to r.toString()
+    }
+    runCase("모두 물", "2x2 all 0", "0") {
+        val g = gridOf("00", "00")
+        val r = numIslands(g)
+        (r == 0) to r.toString()
+    }
+    finishSuite()
+}`
+        },
+        {
+          id: 'coin-change',
+          category: '동적 프로그래밍',
+          diff: 'Medium',
+          target: '목표 O(amount · coins)',
+          title: 'Coin Change (동전 교환)',
+          desc: '서로 다른 액면가의 동전 배열 coins와 목표 금액 amount가 주어집니다.\n각 동전을 무제한 사용할 수 있을 때, amount를 만들기 위해 필요한 최소 동전 개수를 반환하세요. 만들 수 없다면 -1을 반환합니다.',
+          examples: [
+            '입력: coins = [1, 2, 5], amount = 11\n출력: 3 (5 + 5 + 1)',
+            '입력: coins = [2], amount = 3\n출력: -1'
+          ],
+          checks: [
+            '큰 동전부터 쓰는 Greedy는 [1, 3, 4], amount=6(최적 3+3=2개 vs 그리디 4+1+1=3개)에서 실패합니다.',
+            'amount == 0일 때는 동전 0개가 필요하므로 0을 반환해야 합니다.'
+          ],
+          hint: 'dp[x] = 금액 x를 만드는 최소 동전 수로 두고, dp를 amount + 1로 초기화한 뒤 dp[0] = 0부터 1..amount까지 dp[x] = minOf(dp[x], dp[x - coin] + 1)을 채우세요.',
+          explain: 'Bottom-up 1차원 DP(Unbounded Knapsack)로 시간 O(amount × coins.size), 공간 O(amount)에 해결합니다. 오버플로우 방지를 위해 초기값은 Int.MAX_VALUE 대신 amount + 1을 쓰는 것이 안전합니다.',
+          starter: `fun coinChange(coins: IntArray, amount: Int): Int {
+    // 1차원 Bottom-up DP로 최소 동전 개수를 구하세요
+    return -1
+}`,
+          solution: `fun coinChange(coins: IntArray, amount: Int): Int {
+    val inf = amount + 1
+    val dp = IntArray(amount + 1) { inf }
+    dp[0] = 0
+    for (x in 1..amount) {
+        for (coin in coins) {
+            if (x >= coin) {
+                dp[x] = minOf(dp[x], dp[x - coin] + 1)
+            }
+        }
+    }
+    return if (dp[amount] > amount) -1 else dp[amount]
+}`,
+          testMain: `fun main() {
+    runCase("기본 예제", "coins=[1,2,5], amount=11", "3") {
+        val r = coinChange(intArrayOf(1, 2, 5), 11)
+        (r == 3) to r.toString()
+    }
+    runCase("만들 수 없는 금액", "coins=[2], amount=3", "-1") {
+        val r = coinChange(intArrayOf(2), 3)
+        (r == -1) to r.toString()
+    }
+    runCase("amount = 0", "coins=[1], amount=0", "0") {
+        val r = coinChange(intArrayOf(1), 0)
+        (r == 0) to r.toString()
+    }
+    runCase("그리디 반례 케이스", "coins=[1,3,4], amount=6", "2") {
+        val r = coinChange(intArrayOf(1, 3, 4), 6)
+        (r == 2) to r.toString()
     }
     finishSuite()
 }`
