@@ -168,7 +168,7 @@ window.QINGDAO_TRIP_DATA = {
           "운상해천 81층 유리 전망대",
           "도보 피로 푸는 발·전신 마사지"
         ],
-        "appliedTo": "1일차 루위 & 5·4광장 야경, 3일차 운상해천 노을 전망대 & 구적족도 마사지 반영 (맥주박물관은 휴무 제외)"
+        "appliedTo": "1일차 루위 & 5·4광장 야경, 3일차 은어항거리 & 구적족도 마사지 반영 (맥주박물관은 휴무 제외, 운상해천은 12/25 버라이어티 투어로 이동)"
       }
     ],
     "instagramSources": [
@@ -259,12 +259,12 @@ window.QINGDAO_TRIP_DATA = {
       "date": "12.26",
       "isoDate": "2026-12-26",
       "dayNum": "DAY 3",
-      "title": "12/26 (토) 팔대관·기적의 우체국 마켓 · 요트장 · 33호대원 동파육 · 따룬파 · 81층 노을 · 제3해수욕장 · 카이하이",
+      "title": "12/26 (토) 팔대관·기적의 우체국 마켓 · 요트장 · 33호대원 동파육 · 따룬파 · 은어항거리 · 제3해수욕장 · 카이하이",
       "city": "팔대관 · 푸산만 해안 · 타이동",
       "banner": "./assets/badaguan.webp",
       "bannerAlt": "팔대관 유럽식 별장 숲길과 해안",
-      "route": "팔대관·화석루 → 기적의 우체국 마켓(12/24~27 한정) → 요트경기장 → 33호대원 동파육(점심) → 따룬파 & 완샹청 쇼핑 → 운상해천 81층 일몰 → 제3해수욕장 야경 → 카이하이 만찬 → 타이동 야시장 → 마사지",
-      "tip": "💡 3일차 야경 포인트: 운상해천 81층 전망대에서 내려와 카이하이로 걸어가는 해변이 바로 인스타 야경 1위 '제3해수욕장'입니다! 5·4광장보다 마천루 라이트쇼 전체가 훨씬 넓게 한 프레임에 담깁니다."
+      "route": "팔대관·화석루 → 기적의 우체국 마켓(12/24~27 한정) → 요트경기장 → 33호대원 동파육(점심) → 따룬파 & 완샹청 쇼핑 → 은어항거리 → 제3해수욕장 야경 → 카이하이 만찬 → 타이동 야시장 → 마사지",
+      "tip": "💡 3일차 변경: 운상해천 81층은 12/25 버라이어티 투어에서 낮에 관람했으니 12/26 일정에서 제외했습니다. 대신 12/25에서 밀린 은어항거리(16:30) 산책 후 제3해수욕장 야경으로 이어집니다. 메이다얼/1937노미도는 12:15 33호대원 대안 점심으로 넣었습니다."
     },
     {
       "date": "12.27",
@@ -925,6 +925,113 @@ window.QINGDAO_TRIP_DATA = {
       ]
     },
     {
+      "id": "d3-meidaer",
+      "date": "12.26",
+      "dayLabel": "3일차 · 해안·쇼핑·미쉐린",
+      "time": "12:15 (선택)",
+      "place": "메이다얼 중산로점 (美达尔 · 점심 옵션 A)",
+      "cnName": "美达尔烧烤海鲜家常菜(中山路店)",
+      "country_flag": "🇨🇳",
+      "emoji": "🍆",
+      "category": "맛집",
+      "ytBadge": "🎥 프로미스나인 & 봄비 동시 픽",
+      "desc": "12/25에서 밀린 점심 후보 — 33호대원 대신 선택 가능한 중산로 점심 옵션. 성당 도보 3분! 한국인 필수 코스 '풍미 가지튀김 · 매콤 바지락볶음 · 옛날식 꿔바로우'",
+      "isRestaurant": true,
+      "reservation": {
+        "status": "walkin",
+        "badge": "🚶 예약 불필요 · 회전 빠름",
+        "when": "사전 예약 불필요 (1~2층 좌석 회전이 빠르며 한국어 사진 메뉴판 구비!)",
+        "tip": "1층보다 2층 홀이 한결 쾌적합니다. 만약 대기가 너무 길면 바로 옆 130년 전통 꿔바로우 원조 '춘화루(春和楼)'로 대체 가능!"
+      },
+      "koreanReviewsNote": "프로미스나인 채영&나경과 봄비 영상 모두 등장한 중산로 터줏대감 맛집! 한국어 사진 메뉴판이 있어 주문이 아주 쉽습니다.",
+      "orderTipCn": "风味茄子一份，辣炒蛤蜊一份，老式锅包肉一份。(풍미 가지튀김 1개, 매콤 바지락볶음 1개, 옛날식 꿔바로우 1개 주세요)",
+      "storeImg": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjFfMjEg%2FMDAxNzk1MjY2MTIxNzk0.srs5NTUNswwaXiIyoF8NP8zEZE6lu-AJ_5vCLxp4-3gg.3jRdZ06QyYEacMpUj0Mo26n_25zA91Hl6jRn7ZuOerIg.JPEG%2FIMG%25A3%25DF8363.JPG&type=sc960_832",
+      "storeAlt": "중산로 메이다얼(美达尔) 본점 붉은 한자 간판 입구 외관",
+      "imgs": [
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjFfMjEg%2FMDAxNzk1MjY2MTIxNzk0.srs5NTUNswwaXiIyoF8NP8zEZE6lu-AJ_5vCLxp4-3gg.3jRdZ06QyYEacMpUj0Mo26n_25zA91Hl6jRn7ZuOerIg.JPEG%2FIMG%25A3%25DF8363.JPG&type=sc960_832"
+      ],
+      "details": "성 미카엘 대성당에서 걸어서 3분 거리에 있는 칭다오 가정식 & 해산물 볶음 노포입니다. 바삭달콤한 '풍미 가지튀김'과 '매콤 바지락볶음' 조합이 일품입니다.",
+      "guide": "식사 후 디디로 따룬파 마트(14:15)로 이동합니다(약 15분).",
+      "amapQuery": "美达尔烧烤海鲜(中山路店)",
+      "gmapQuery": "112 Zhongshan Rd, Shinan District, Qingdao",
+      "lat": 36.0689,
+      "lng": 120.3179,
+      "menus": [
+        {
+          "name": "풍미 가지튀김 (风味茄子)",
+          "price": "38 CNY (약 7,600원)",
+          "desc": "겉은 페이스트리처럼 바삭하고 속은 크림처럼 부드러운 단짠단짠 마성의 가지 요리",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAxMDZfMjU4%2FMDAxNzY3NjMzMDg3NjEz.kVT0BWo9GDISkCZmCe5JaYLd_-Kn9uoOSg-O3HlA8aYg.xlROrPKEPVj6HzAZWRzTvQHdDPqEgp193ixoX40pxOcg.JPEG%2FIMG%25A3%25DF1103.JPG&type=sc960_832"
+        },
+        {
+          "name": "칭다오 매콤 바지락볶음 & 꿔바로우",
+          "price": "32~48 CNY (약 6,500~9,500원)",
+          "desc": "신선한 칭다오 바지락 볶음과 새콤달콤 바삭한 찹쌀 꿔바로우 조합",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAzMTlfNjAg%2FMDAxNzQyMzc1NDM0OTEy.NgYUMSTYaETdFsGVHZ8ycOAs5EA4XIHu513x4uceBDMg.58MXvzX74dL4I3AB6g3kScflvFXVFV-6XmaqldoGesgg.JPEG%2FKakaoTalk_20250318_122115299_10.jpg&type=sc960_832"
+        }
+      ],
+      "tags": [
+        {
+          "type": "incl",
+          "text": "33호대원·희가훠궈와 점심 택1"
+        }
+      ]
+    },
+    {
+      "id": "d3-laoweidao",
+      "date": "12.26",
+      "dayLabel": "3일차 · 해안·쇼핑·미쉐린",
+      "time": "12:15 (선택)",
+      "place": "1937 청도노미도 중산로점 (1937青岛老味道 · 점심 옵션 B)",
+      "cnName": "1937青岛老味道·海肠捞饭(中山路店)",
+      "country_flag": "🇨🇳",
+      "emoji": "🥢",
+      "category": "맛집",
+      "tags": [
+        {
+          "type": "incl",
+          "text": "33호대원·희가훠궈와 점심 택1"
+        }
+      ],
+      "ytBadge": "📱 인스타 릴스 2관왕 맛집",
+      "blogUrl": "https://www.instagram.com/reel/DaE4w7XymP3/",
+      "desc": "12/25에서 밀린 점심 후보 — 33호대원 대신 선택 가능한 중산로 점심 옵션. 향신료·마라·고수 못 먹는 한국인도 극찬! '고기해산물 마늘쫑볶음+꽃빵(69위안)' & 칭다오 명물 '개불덮밥'",
+      "isRestaurant": true,
+      "reservation": {
+        "status": "walkin",
+        "badge": "🚶 예약 불필요 · 깔끔한 실내",
+        "when": "메이다얼 대기가 길거나 좀 더 세련된 실내 좌석·개불덮밥을 원할 때 바로 선택 (5·4광장 인근 지점도 보유)",
+        "tip": "한글 번역 메뉴판에서 '해물이 가득한 작은만두(69위안)'가 바로 고기해산물 마늘쫑볶음+꽃빵 세트입니다!"
+      },
+      "koreanReviewsNote": "인스타 릴스(@traveler_rabby · @magu.suwon)에서 '칭다오 여행 중 제일 맛있었던 집'으로 꼽힌 전통 칭다오 해산물 요리점! 마늘쫑 해물볶음을 따끈한 빵에 채워 먹는 메뉴와 꼬들꼬들한 개불덮밥이 일품입니다.",
+      "orderTipCn": "海肠捞饭一份，海鲜肉末炒蒜苔配小饼(69元)一份，风味茄子一份。(개불덮밥 1개, 해물고기 마늘쫑볶음+빵 세트 1개, 가지튀김 1개 주세요)",
+      "storeImg": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA3MDJfMTcz%2FMDAxNzgyOTYyMTMwOTQ4.E4TNgt9-n_cwa9h5-NbwgfMFBj52s-17hPJ4DCr_AUog.aFBliheZFEPPFrI4XcYoR_VWGcQafviHQjaZqNj1Czog.JPEG%2F900_20260628_113715.jpg&type=sc960_832",
+      "storeAlt": "중산로 백예리 건물 1937 청도노미도(1937青岛老味道) 외관 간판",
+      "imgs": [
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA3MDJfMTcz%2FMDAxNzgyOTYyMTMwOTQ4.E4TNgt9-n_cwa9h5-NbwgfMFBj52s-17hPJ4DCr_AUog.aFBliheZFEPPFrI4XcYoR_VWGcQafviHQjaZqNj1Czog.JPEG%2F900_20260628_113715.jpg&type=sc960_832"
+      ],
+      "details": "성 미카엘 대성당·메이다얼에서 도보 3분(高密路76号) 거리에 위치한 칭다오 로컬 요리 전문점입니다. 노포 분위기인 메이다얼보다 홀이 깔끔하고, 향신료 부담 없는 단짠 감칠맛 요리들이 가득합니다.",
+      "guide": "식사 후 디디로 따룬파 마트(14:15)로 이동합니다(약 15분).",
+      "amapQuery": "1937青岛老味道(中山路店)",
+      "gmapQuery": "76 Gaomi Rd, Shibei District, Qingdao",
+      "lat": 36.0702,
+      "lng": 120.3198,
+      "menus": [
+        {
+          "name": "칭다오 명물 개불덮밥 (海肠捞饭)",
+          "price": "약 78~88 CNY (약 16,000원)",
+          "desc": "꼬들꼬들한 활개불과 부추·특제 간장 소스를 밥 위에 듬뿍 얹어 비벼 먹는 칭다오 별미",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTRfNjIg%2FMDAxNzk0NTg3MTI2ODkz.ai38TId9DB1U4_ewNbjTJ1QwyCrdCmPsXOPCTA4Q32Eg.inBImRaYI5rjdqrD36QvWbTSdu1rw_yUj3wb3A3ilKgg.JPEG%2FDSC07538.JPG&type=sc960_832"
+        },
+        {
+          "name": "고기해산물 마늘쫑볶음+꽃빵 세트 & 가지튀김",
+          "price": "69 CNY (약 13,500원)",
+          "desc": "한국인 입맛 저격! 짭조름한 마늘쫑 해물고기볶음을 따끈한 빵 사이에 듬뿍 넣어 먹는 시그니처",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTRfMjY1%2FMDAxNzk0NTg3MTI1NDYx.Ci95TYLMm_75esrv_EL_8saSgrrK-PauLWVHbmBT2D4g.680L5ckrBZznPNG7U3zrjL8RZ6ln8OOebeVd0CY0F0Ig.JPEG%2FDSC07534.JPG&type=sc960_832"
+        }
+      ]
+    },
+    {
       "id": "d3-xijia",
       "date": "12.26",
       "dayLabel": "3일차 · 해안·쇼핑·미쉐린",
@@ -937,7 +1044,7 @@ window.QINGDAO_TRIP_DATA = {
       "tags": [
         {
           "type": "incl",
-          "text": "33호대원과 점심 택1"
+          "text": "33호대원·메이다얼·1937노미도와 점심 택1"
         }
       ],
       "ytBadge": "🎥 윤윤데 갓성비 회전훠궈",
@@ -995,7 +1102,7 @@ window.QINGDAO_TRIP_DATA = {
         "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjJfOCAg%2FMDAxNzkwMDU0MzYxNjAw.vC9y8ia7htDmh43am_m7AI1s6M9L8QtEMuCWdKCVqvcg.LEyg3bGEpog9iiujXOjVji50GgL7RthvdI9ksp05YoUg.JPEG%2FP20260616_182228310_C7E49E3C-E466-4096-948A-B2F516C05405.JPG&type=sc960_832"
       ],
       "details": "칭다오 기념품·간식 쇼핑 성지인 대형 할인마트 따룬파(닝샤루점)입니다. 직장 동료 선물용 과자부터 원장맥주·고량주까지 시내 최저가로 한 번에 해결할 수 있습니다.",
-      "guide": "장본 뒤 숙소에 잠깐 들러 무거운 마트 짐을 내려놓고 나오면 이후 81층 전망대와 만찬 코스가 훨씬 가볍습니다!",
+      "guide": "장본 뒤 숙소에 잠깐 들러 무거운 마트 짐을 내려놓고 나오면 이후 은어항거리와 만찬 코스가 훨씬 가볍습니다!",
       "amapQuery": "大润发(宁夏路店)",
       "gmapQuery": "RT-Mart, 162 Ningxia Rd, Shinan District, Qingdao",
       "lat": 36.0792,
@@ -1054,42 +1161,51 @@ window.QINGDAO_TRIP_DATA = {
       ]
     },
     {
-      "id": "d3-haitian",
+      "id": "d3-yinyuxiang",
       "date": "12.26",
       "dayLabel": "3일차 · 해안·쇼핑·미쉐린",
       "time": "16:30",
-      "place": "운상해천 81층 도시전망대 (云上海天 · 노을&야경)",
-      "cnName": "云上海天城市观光厅",
+      "place": "은어항거리 (银鱼巷 · Silver Fish St)",
+      "cnName": "银鱼巷",
       "country_flag": "🇨🇳",
-      "emoji": "🌇",
-      "category": "관광",
-      "tags": [
-        {
-          "type": "book",
-          "text": "선택 · 당일/전일 예매"
-        }
-      ],
-      "ytBadge": "🎥 봄비 인생샷 강추 전망대",
-      "desc": "해발 369m 산둥성 최고층! 허공 돌출 유리 '다이아몬드 코너'에서 맞이하는 일몰과 보랏빛 매직아워",
-      "entrance_fee": "성인 1인 약 100~120 CNY (트립닷컴 전날/당일 예매 또는 현장 발권 · 여권 지참)",
+      "emoji": "☕",
+      "category": "쇼핑",
+      "ytBadge": "🎥 프로미스나인 느좋 1순위",
+      "desc": "12/25에서 밀린 코스 — 운상해천 81층 대신 들어간 오후 산책 코스. 칭다오의 성수동! 100년 전통 이위안(里院) 벽돌 중정 가옥 속 MZ 소품샵 · 스페셜티 카페",
+      "isShopping": true,
+      "entrance_fee": "무료",
       "imgs": [
-        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MDNfMTAz%2FMDAxNzg4NDA1NzAzMjAx.9R0S2JuorxA403pEqEUFard_CKteV5G8w_dGGY0CGvkg.lsvuuXVXc2zoJf4mUHp2oEtK4-OTspU6irLgQD2cB1Ag.JPEG%2FIMG%25A3%25DF4799.JPG&type=sc960_832",
-        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAxMDhfMTEy%2FMDAxNzY3ODM3MjQxNDcx.eKHIB4NMUAwj4gsDTC43jr0NLgkdL8r8Thgf-eIC6LMg.IxCswr2fR8CmLa_3BUHS-21-ST5A6568PBts2BjYFQ8g.JPEG%2F900%25A3%25DF20251018%25A3%25DF173354.jpg&type=sc960_832"
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAxMzFfMzYg%2FMDAxNzY5ODExMTY2NTY2.BeI84Z3bzzqWvdhCZnNWfhZo2fDumyXOfmjuPEdIG8og.HE3dJ31QwK6XL3RynIp5kNNxZuFbU2Tm5QXoGAOdcg4g.JPEG%2FKakaoTalk_20260114_090813136_07.jpg&type=sc960_832",
+        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAzMTlfMTA1%2FMDAxNzczOTA1MTM5MTEx.-actqUo-J5IfqJtr5ru_z_DmRH84b-sFJKcVxkfoUmkg.fg_pN8a7ayECynsPxZswjFYYunNXQqZa_14vmXg47eMg.JPEG%2FIMG%25A3%25DF7146.jpg&type=sc960_832"
       ],
-      "details": "산둥성 최고층 하이톈 센터(369m) 81층 통유리 전망대입니다. 12월 일몰(16:50경) 20분 전에 올라가면 낮 바다, 붉은 석양, 마천루 야경까지 3가지 풍경을 한 번에 담을 수 있습니다.",
-      "guide": "날씨가 맑은 날 전날/당일 트립닷컴 예매 추천(안개 낀 날엔 과감히 패스 가능!) / 관람 후 만찬 식당 카이하이까지 도보 8분!",
-      "amapQuery": "云上海天城市观光厅",
-      "gmapQuery": "Qingdao Haitian Center, 48 Hong Kong West Rd, Shinan District, Qingdao",
-      "lat": 36.0573,
-      "lng": 120.3698,
-      "docent_topic": "옛 국빈 호텔의 변신, 구름 위 369m에서 한눈에 가르는 '100년 구도심 vs 미래 신도심'",
-      "docent_guide": "초속 9m의 초고속 엘리베이터를 타고 단 45초 만에 해발 **369m, 산둥성에서 가장 높은 하늘 위 81층 운상해천(云上海天)**에 오르셨습니다!\n\n### 🏙️ 1992년 한중 수교 사절단도 묵었던 '옛 하이톈 호텔'의 화려한 부활\n원래 이 자리에는 1988년 개관해 칭다오 최초의 5성급 국빈 호텔로 사랑받던 옛 '하이톈 대주점'이 서 있었습니다. 시대가 바뀌며 2013년 옛 건물을 역사의 뒤안길로 떠나보내고, 세계적인 건축사사무소 **콘 페더슨 폭스(KPF · 서울 롯데월드타워 설계사!)**가 바닷물결이 층층이 반짝이는 모습을 형상화한 3개의 초고층 유리 타워(최고 369m, 2021년 개관)로 새롭게 탄생시켰습니다.\n\n### 💎 허공 위에 떠 있는 유리 발코니 <스카이 다이아몬드>\n81층 전망대의 하이라이트는 건물 외벽 밖 허공으로 **2m 돌출된 삼각형 통유리 바닥 포토존(다이아몬드 코너)**입니다! 특히 이 빌딩이 서 있는 위치가 절묘한데요:\n- **서쪽(오른편)**을 내려다보면 오전 내내 산책했던 **팔대관 소나무 숲과 붉은 기와지붕 구도심(1900년대)**이 펼쳐지고,\n- **동쪽(왼편)**을 바라보면 **5·4광장과 초고층 마천루 신도심(2020년대)**이 맞닿아 칭다오 130년 시간의 파노라마를 양옆으로 동시에 감상할 수 있습니다!",
+      "details": "프로미스나인 칭다오 편과 30대 커플 여행자 사이에서 가장 핫한 감성 골목입니다. 로컬 디자이너 마그넷·엽서 소품샵, 빈티지 숍, 스페셜티 로스터리 카페(M Stand 등), 레트로 포토부스가 오밀조밀 모여 있습니다.",
+      "guide": "자개·진주 마그넷과 칭다오 일러스트 엽서 구매 강추! 카페에서 따뜻한 라떼를 마시며 여유 있게 둘러본 뒤 디디로 제3해수욕장(17:55)으로 이동합니다(약 15분).",
+      "amapQuery": "银鱼巷",
+      "gmapQuery": "Ningyang Rd, Shinan District, Qingdao",
+      "lat": 36.0695,
+      "lng": 120.3168,
+      "docent_topic": "서양 상가 외벽 안에 중국 사합원을 품은 세계 유일의 혼혈 가옥 '이위안(里院)'",
+      "docent_guide": "지금 두 분이 걷고 계신 **은어항(银鱼巷 · 옛 이름 닝양루)** 골목의 독특한 2~3층 중정 건물들은 오직 칭다오에만 존재하는 근대 건축 양식인 **'이위안(里院)'**입니다!\n\n### 🏘️ 상하이엔 스쿠먼, 베이징엔 사합원, 칭다오엔 '이위안'!\n20세기 초 칭다오 기차역 바로 앞 항구 상권으로 수많은 상인과 노동자가 몰려들자, 거리 바깥쪽 외벽은 **독일풍 아치창과 유럽식 상가 파사드**로 세련되게 짓고, 아치문을 통과해 안으로 들어가면 **네모난 마당(중정)을 2층 나무 복도가 빙 둘러싼 중국 전통 사합원 구조**로 설계한 동서양 융합 공동주택이 탄생했습니다. 1층 길가에서는 장사를 하고 안뜰 위층에서는 이웃들이 함께 살던 정겨운 생활 공간이었죠.\n\n### 🎨 은빛 물고기 골목으로 부활한 도시재생\n과거 건어물과 은어(뱅어) 도매상들이 모여 있던 역사에서 착안해 **'은어항(Silver Fish Street)'**이라는 새 이름을 붙이고, 허물어져 가던 100년 벽돌 기둥과 나무 난간을 보존한 채 독립 서점·향수 공방·스페셜티 카페를 입점시켜 칭다오 젊은 세대가 가장 사랑하는 문화 골목으로 거듭났습니다.",
       "masterpieces": [
         {
-          "title": "하이톈 센터 T2 타워 (369m) & 81층 스카이 다이아몬드 유리 전망대",
-          "artist": "KPF (Kohn Pedersen Fox) 건축 설계 · 2021 개관",
-          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MDNfMTAz%2FMDAxNzg4NDA1NzAzMjAx.9R0S2JuorxA403pEqEUFard_CKteV5G8w_dGGY0CGvkg.lsvuuXVXc2zoJf4mUHp2oEtK4-OTspU6irLgQD2cB1Ag.JPEG%2FIMG%25A3%25DF4799.JPG&type=sc960_832",
-          "desc": "발아래 해안 절벽과 황해 수평선이 아찔하게 펼쳐지는 칭다오 최고의 일몰·매직아워 스팟."
+          "title": "닝양루 100년 전통 이위안(里院) 중정 건축군",
+          "artist": "1920–1930년대 동서양 절충 상가주택 · 2021 도시재생",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAxMzFfMzYg%2FMDAxNzY5ODExMTY2NTY2.BeI84Z3bzzqWvdhCZnNWfhZo2fDumyXOfmjuPEdIG8og.HE3dJ31QwK6XL3RynIp5kNNxZuFbU2Tm5QXoGAOdcg4g.JPEG%2FKakaoTalk_20260114_090813136_07.jpg&type=sc960_832",
+          "desc": "유럽풍 석조 아치 출입문을 지나면 나무 회랑 안뜰이 펼쳐지는 칭다오 고유의 건축 유산."
+        }
+      ],
+      "recommendations": [
+        {
+          "name": "칭다오 일러스트 마그넷 · 자개/진주 소품",
+          "price": "15~45 CNY (약 3,000~9,000원)",
+          "desc": "은어항 독립 디자이너 소품샵 한정 붉은 지붕 일러스트 엽서 & 자개 오브제",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMDNfMTIw%2FMDAxNzkzNjgxNzM5OTYz.BFtFhyKkJ2cqxxA8ACe27UJWjurf0DOb6_NaW846x1og.GbE_wZHbmyt7Ji38FKURIN2BUwjKjTUXiR99zD4IEZkg.JPEG%2FIMG%25A3%25DF8205.JPG&type=sc960_832"
+        },
+        {
+          "name": "M Stand & 로컬 로스터리 시그니처 커피",
+          "price": "32~38 CNY (약 6,500~7,600원)",
+          "desc": "쿠키컵 에스프레소·코코넛 라떼 등 감각적인 스페셜티 카페 휴식",
+          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEyMTBfNDQg%2FMDAxNzMzODA3NzgxNTgz.UgNcHnc_F_RhSCHu89xtETCTFVB8wfAZRD4KKJl9xlUg.cSgbS34eMaLuFaYaI5y-vYZQ81x1ipSzKJjXJ3ddM9Ag.JPEG%2FIMG_9627.jpg&type=sc960_832"
         }
       ]
     },
@@ -1105,12 +1221,12 @@ window.QINGDAO_TRIP_DATA = {
       "category": "관광",
       "ytBadge": "📱 @doitdhae 야경 인생샷 1위",
       "blogUrl": "https://www.instagram.com/p/DgZytdbklxt/",
-      "desc": "운상해천에서 카이하이 걸어가는 해변! 5·4광장보다 푸산만 마천루 라이트쇼가 한 프레임에 훨씬 넓고 선명하게 담기는 스팟",
+      "desc": "은어항거리에서 디디로 이동해 카이하이 만찬 전 들르는 해변! 5·4광장보다 푸산만 마천루 라이트쇼가 한 프레임에 훨씬 넓고 선명하게 담기는 스팟",
       "entrance_fee": "무료 (동절기 라이트쇼 18:40~20:00 · 초저녁 빌딩 점등 야경도 절경)",
       "imgs": [
         "https://search.pstatic.net/common/?src=http%3A%2F%2Fimage.nmv.naver.net%2Fblog_2024_06_30_2001%2FjWCyVNN2q3_01.jpg&type=sc960_832"
       ],
-      "details": "운상해천 전망대(하이톈 센터)에서 내려와 서쪽 해변으로 5분만 걸으면 제3해수욕장 모래사장입니다. 바다 건너편으로 5·4광장 초고층 빌딩 숲 전체가 한눈에 들어와 인물+마천루 야경 구도가 5·4광장 정면보다 훨씬 예쁘게 나옵니다!",
+      "details": "은어항거리에서 디디로 이동합니다(약 15분). 바다 건너편으로 5·4광장 초고층 빌딩 숲 전체가 한눈에 들어와 인물+마천루 야경 구도가 5·4광장 정면보다 훨씬 예쁘게 나옵니다!",
       "guide": "해변에서 커플 야경 스냅 촬영 후 바로 위쪽 골목 카이하이 신잔루 본점(도보 6분)으로 입장!",
       "amapQuery": "青岛第三海水浴场",
       "gmapQuery": "No. 3 Bathing Beach, Shinan District, Qingdao",
@@ -1128,7 +1244,7 @@ window.QINGDAO_TRIP_DATA = {
       "emoji": "🦐",
       "category": "맛집",
       "ytBadge": "🎥 프로미스나인 극찬 해산물 명가",
-      "desc": "운상해천 도보 8분! 통새우 수교 · 마늘당면 활가리비찜 · 설탕 실타래 빠스고구마",
+      "desc": "제3해수욕장 도보 6분! 통새우 수교 · 마늘당면 활가리비찜 · 설탕 실타래 빠스고구마",
       "isRestaurant": true,
       "reservation": {
         "status": "required",
@@ -1143,7 +1259,7 @@ window.QINGDAO_TRIP_DATA = {
       "imgs": [
         "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzA1MDRfMTY5%2FMDAxNDkzOTAzNjc3OTA3.1lOWrTW6JRUPcq9Q6wnFWAjQtilFrWNOENBDl2BkVO4g.XwSGOdIwzyjaADulg2V5vZ7Cxyy6kb2b33mr0IsX2Egg.JPEG.mj07077%2Fse3_image_2331013734.jpg&type=sc960_832"
       ],
-      "details": "프로미스나인 채영&나경이 극찬한 칭다오 최고 인기 해산물 & 새우만두 레스토랑입니다. 운상해천 전망대에서 걸어서 8분 거리라 노을 감상 직후 만찬 코스로 완벽합니다.",
+      "details": "프로미스나인 채영&나경이 극찬한 칭다오 최고 인기 해산물 & 새우만두 레스토랑입니다. 제3해수욕장에서 걸어서 6분 거리라 야경 스냅 직후 만찬 코스로 완벽합니다.",
       "guide": "입구 수조 쇼케이스를 돌며 직원의 태블릿 안내에 따라 원하는 조리법만 고르면 됩니다! 식후 마사지샵까지 택시 5분",
       "amapQuery": "开海红岛海鲜虾水饺(新湛路店)",
       "gmapQuery": "Kaihai Seafood Restaurant, 2 Xinzhan Rd, Shinan District, Qingdao",
@@ -1475,156 +1591,6 @@ window.QINGDAO_TRIP_DATA = {
       "guide": "은어항거리(13:45)에서 디디로 타이류로로 이동합니다 (약 30~40분 · 14:30 도착 목표). 15:45까지 관람한 뒤 디디로 실크로드 천고정 로맨스파크로 이동하면 18:30 공연 전 도착 가능합니다. 온라인 예약을 미리 마쳐두세요!",
       "amapQuery": "青岛啤酒纯生之旅",
       "gmapQuery": "Tsingtao Brewery Pure Draft Tour, Qingdao"
-    },
-    {
-      "id": "opt-meidaer",
-      "date": "12.25",
-      "dayLabel": "2일차 · 크리스마스",
-      "time": "선택 후보",
-      "place": "메이다얼 중산로점 (美达尔 · 점심 옵션 A)",
-      "cnName": "美达尔烧烤海鲜家常菜(中山路店)",
-      "country_flag": "🇨🇳",
-      "emoji": "🍆",
-      "category": "맛집",
-      "ytBadge": "🎥 프로미스나인 & 봄비 동시 픽",
-      "desc": "12/25 버라이어티 투어(12:30 집합) 때문에 일정에서 제외 — 다른 날 점심 후보. 성당 도보 3분! 한국인 필수 코스 '풍미 가지튀김 · 매콤 바지락볶음 · 옛날식 꿔바로우'",
-      "isRestaurant": true,
-      "reservation": {
-        "status": "walkin",
-        "badge": "🚶 예약 불필요 · 회전 빠름",
-        "when": "사전 예약 불필요 (1~2층 좌석 회전이 빠르며 한국어 사진 메뉴판 구비!)",
-        "tip": "1층보다 2층 홀이 한결 쾌적합니다. 만약 대기가 너무 길면 바로 옆 130년 전통 꿔바로우 원조 '춘화루(春和楼)'로 대체 가능!"
-      },
-      "koreanReviewsNote": "프로미스나인 채영&나경과 봄비 영상 모두 등장한 중산로 터줏대감 맛집! 한국어 사진 메뉴판이 있어 주문이 아주 쉽습니다.",
-      "orderTipCn": "风味茄子一份，辣炒蛤蜊一份，老式锅包肉一份。(풍미 가지튀김 1개, 매콤 바지락볶음 1개, 옛날식 꿔바로우 1개 주세요)",
-      "storeImg": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjFfMjEg%2FMDAxNzk1MjY2MTIxNzk0.srs5NTUNswwaXiIyoF8NP8zEZE6lu-AJ_5vCLxp4-3gg.3jRdZ06QyYEacMpUj0Mo26n_25zA91Hl6jRn7ZuOerIg.JPEG%2FIMG%25A3%25DF8363.JPG&type=sc960_832",
-      "storeAlt": "중산로 메이다얼(美达尔) 본점 붉은 한자 간판 입구 외관",
-      "imgs": [
-        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjFfMjEg%2FMDAxNzk1MjY2MTIxNzk0.srs5NTUNswwaXiIyoF8NP8zEZE6lu-AJ_5vCLxp4-3gg.3jRdZ06QyYEacMpUj0Mo26n_25zA91Hl6jRn7ZuOerIg.JPEG%2FIMG%25A3%25DF8363.JPG&type=sc960_832"
-      ],
-      "details": "성 미카엘 대성당에서 걸어서 3분 거리에 있는 칭다오 가정식 & 해산물 볶음 노포입니다. 바삭달콤한 '풍미 가지튀김'과 '매콤 바지락볶음' 조합이 일품입니다.",
-      "guide": "식사 후 은어항거리까지 도보 6분 거리라 소화 겸 산책 동선으로 완벽합니다!",
-      "amapQuery": "美达尔烧烤海鲜(中山路店)",
-      "gmapQuery": "112 Zhongshan Rd, Shinan District, Qingdao",
-      "lat": 36.0689,
-      "lng": 120.3179,
-      "menus": [
-        {
-          "name": "풍미 가지튀김 (风味茄子)",
-          "price": "38 CNY (약 7,600원)",
-          "desc": "겉은 페이스트리처럼 바삭하고 속은 크림처럼 부드러운 단짠단짠 마성의 가지 요리",
-          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAxMDZfMjU4%2FMDAxNzY3NjMzMDg3NjEz.kVT0BWo9GDISkCZmCe5JaYLd_-Kn9uoOSg-O3HlA8aYg.xlROrPKEPVj6HzAZWRzTvQHdDPqEgp193ixoX40pxOcg.JPEG%2FIMG%25A3%25DF1103.JPG&type=sc960_832"
-        },
-        {
-          "name": "칭다오 매콤 바지락볶음 & 꿔바로우",
-          "price": "32~48 CNY (약 6,500~9,500원)",
-          "desc": "신선한 칭다오 바지락 볶음과 새콤달콤 바삭한 찹쌀 꿔바로우 조합",
-          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAzMTlfNjAg%2FMDAxNzQyMzc1NDM0OTEy.NgYUMSTYaETdFsGVHZ8ycOAs5EA4XIHu513x4uceBDMg.58MXvzX74dL4I3AB6g3kScflvFXVFV-6XmaqldoGesgg.JPEG%2FKakaoTalk_20250318_122115299_10.jpg&type=sc960_832"
-        }
-      ]
-    },
-    {
-      "id": "opt-laoweidao",
-      "date": "12.25",
-      "dayLabel": "2일차 · 크리스마스",
-      "time": "선택 후보",
-      "place": "1937 청도노미도 중산로점 (1937青岛老味道 · 점심 옵션 B)",
-      "cnName": "1937青岛老味道·海肠捞饭(中山路店)",
-      "country_flag": "🇨🇳",
-      "emoji": "🥢",
-      "category": "맛집",
-      "tags": [
-        {
-          "type": "incl",
-          "text": "메이다얼 도보 3분 · 점심 택1"
-        }
-      ],
-      "ytBadge": "📱 인스타 릴스 2관왕 맛집",
-      "blogUrl": "https://www.instagram.com/reel/DaE4w7XymP3/",
-      "desc": "12/25 버라이어티 투어(12:30 집합) 때문에 일정에서 제외 — 다른 날 점심 후보. 향신료·마라·고수 못 먹는 한국인도 극찬! '고기해산물 마늘쫑볶음+꽃빵(69위안)' & 칭다오 명물 '개불덮밥'",
-      "isRestaurant": true,
-      "reservation": {
-        "status": "walkin",
-        "badge": "🚶 예약 불필요 · 깔끔한 실내",
-        "when": "메이다얼 대기가 길거나 좀 더 세련된 실내 좌석·개불덮밥을 원할 때 바로 선택 (5·4광장 인근 지점도 보유)",
-        "tip": "한글 번역 메뉴판에서 '해물이 가득한 작은만두(69위안)'가 바로 고기해산물 마늘쫑볶음+꽃빵 세트입니다!"
-      },
-      "koreanReviewsNote": "인스타 릴스(@traveler_rabby · @magu.suwon)에서 '칭다오 여행 중 제일 맛있었던 집'으로 꼽힌 전통 칭다오 해산물 요리점! 마늘쫑 해물볶음을 따끈한 빵에 채워 먹는 메뉴와 꼬들꼬들한 개불덮밥이 일품입니다.",
-      "orderTipCn": "海肠捞饭一份，海鲜肉末炒蒜苔配小饼(69元)一份，风味茄子一份。(개불덮밥 1개, 해물고기 마늘쫑볶음+빵 세트 1개, 가지튀김 1개 주세요)",
-      "storeImg": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA3MDJfMTcz%2FMDAxNzgyOTYyMTMwOTQ4.E4TNgt9-n_cwa9h5-NbwgfMFBj52s-17hPJ4DCr_AUog.aFBliheZFEPPFrI4XcYoR_VWGcQafviHQjaZqNj1Czog.JPEG%2F900_20260628_113715.jpg&type=sc960_832",
-      "storeAlt": "중산로 백예리 건물 1937 청도노미도(1937青岛老味道) 외관 간판",
-      "imgs": [
-        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA3MDJfMTcz%2FMDAxNzgyOTYyMTMwOTQ4.E4TNgt9-n_cwa9h5-NbwgfMFBj52s-17hPJ4DCr_AUog.aFBliheZFEPPFrI4XcYoR_VWGcQafviHQjaZqNj1Czog.JPEG%2F900_20260628_113715.jpg&type=sc960_832"
-      ],
-      "details": "성 미카엘 대성당·메이다얼에서 도보 3분(高密路76号) 거리에 위치한 칭다오 로컬 요리 전문점입니다. 노포 분위기인 메이다얼보다 홀이 깔끔하고, 향신료 부담 없는 단짠 감칠맛 요리들이 가득합니다.",
-      "guide": "점심 식사 후 은어항거리까지 도보 6분 이동!",
-      "amapQuery": "1937青岛老味道(中山路店)",
-      "gmapQuery": "76 Gaomi Rd, Shibei District, Qingdao",
-      "lat": 36.0702,
-      "lng": 120.3198,
-      "menus": [
-        {
-          "name": "칭다오 명물 개불덮밥 (海肠捞饭)",
-          "price": "약 78~88 CNY (약 16,000원)",
-          "desc": "꼬들꼬들한 활개불과 부추·특제 간장 소스를 밥 위에 듬뿍 얹어 비벼 먹는 칭다오 별미",
-          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTRfNjIg%2FMDAxNzk0NTg3MTI2ODkz.ai38TId9DB1U4_ewNbjTJ1QwyCrdCmPsXOPCTA4Q32Eg.inBImRaYI5rjdqrD36QvWbTSdu1rw_yUj3wb3A3ilKgg.JPEG%2FDSC07538.JPG&type=sc960_832"
-        },
-        {
-          "name": "고기해산물 마늘쫑볶음+꽃빵 세트 & 가지튀김",
-          "price": "69 CNY (약 13,500원)",
-          "desc": "한국인 입맛 저격! 짭조름한 마늘쫑 해물고기볶음을 따끈한 빵 사이에 듬뿍 넣어 먹는 시그니처",
-          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTRfMjY1%2FMDAxNzk0NTg3MTI1NDYx.Ci95TYLMm_75esrv_EL_8saSgrrK-PauLWVHbmBT2D4g.680L5ckrBZznPNG7U3zrjL8RZ6ln8OOebeVd0CY0F0Ig.JPEG%2FDSC07534.JPG&type=sc960_832"
-        }
-      ]
-    },
-    {
-      "id": "opt-yinyuxiang",
-      "date": "12.25",
-      "dayLabel": "2일차 · 크리스마스",
-      "time": "선택 후보",
-      "place": "은어항거리 (银鱼巷 · Silver Fish St)",
-      "cnName": "银鱼巷",
-      "country_flag": "🇨🇳",
-      "emoji": "☕",
-      "category": "쇼핑",
-      "ytBadge": "🎥 프로미스나인 느좋 1순위",
-      "desc": "12/25 버라이어티 투어 때문에 일정에서 제외 — 다른 날 후보. 칭다오의 성수동! 100년 전통 이위안(里院) 벽돌 중정 가옥 속 MZ 소품샵 · 스페셜티 카페",
-      "isShopping": true,
-      "entrance_fee": "무료",
-      "imgs": [
-        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAxMzFfMzYg%2FMDAxNzY5ODExMTY2NTY2.BeI84Z3bzzqWvdhCZnNWfhZo2fDumyXOfmjuPEdIG8og.HE3dJ31QwK6XL3RynIp5kNNxZuFbU2Tm5QXoGAOdcg4g.JPEG%2FKakaoTalk_20260114_090813136_07.jpg&type=sc960_832",
-        "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAzMTlfMTA1%2FMDAxNzczOTA1MTM5MTEx.-actqUo-J5IfqJtr5ru_z_DmRH84b-sFJKcVxkfoUmkg.fg_pN8a7ayECynsPxZswjFYYunNXQqZa_14vmXg47eMg.JPEG%2FIMG%25A3%25DF7146.jpg&type=sc960_832"
-      ],
-      "details": "프로미스나인 칭다오 편과 30대 커플 여행자 사이에서 가장 핫한 감성 골목입니다. 로컬 디자이너 마그넷·엽서 소품샵, 빈티지 숍, 스페셜티 로스터리 카페(M Stand 등), 레트로 포토부스가 오밀조밀 모여 있습니다.",
-      "guide": "자개·진주 마그넷과 칭다오 일러스트 엽서 구매 강추! 카페에서 따뜻한 라떼를 마시며 여유 있게 둘러보세요.",
-      "amapQuery": "银鱼巷",
-      "gmapQuery": "Ningyang Rd, Shinan District, Qingdao",
-      "lat": 36.0695,
-      "lng": 120.3168,
-      "docent_topic": "서양 상가 외벽 안에 중국 사합원을 품은 세계 유일의 혼혈 가옥 '이위안(里院)'",
-      "docent_guide": "지금 두 분이 걷고 계신 **은어항(银鱼巷 · 옛 이름 닝양루)** 골목의 독특한 2~3층 중정 건물들은 오직 칭다오에만 존재하는 근대 건축 양식인 **'이위안(里院)'**입니다!\n\n### 🏘️ 상하이엔 스쿠먼, 베이징엔 사합원, 칭다오엔 '이위안'!\n20세기 초 칭다오 기차역 바로 앞 항구 상권으로 수많은 상인과 노동자가 몰려들자, 거리 바깥쪽 외벽은 **독일풍 아치창과 유럽식 상가 파사드**로 세련되게 짓고, 아치문을 통과해 안으로 들어가면 **네모난 마당(중정)을 2층 나무 복도가 빙 둘러싼 중국 전통 사합원 구조**로 설계한 동서양 융합 공동주택이 탄생했습니다. 1층 길가에서는 장사를 하고 안뜰 위층에서는 이웃들이 함께 살던 정겨운 생활 공간이었죠.\n\n### 🎨 은빛 물고기 골목으로 부활한 도시재생\n과거 건어물과 은어(뱅어) 도매상들이 모여 있던 역사에서 착안해 **'은어항(Silver Fish Street)'**이라는 새 이름을 붙이고, 허물어져 가던 100년 벽돌 기둥과 나무 난간을 보존한 채 독립 서점·향수 공방·스페셜티 카페를 입점시켜 칭다오 젊은 세대가 가장 사랑하는 문화 골목으로 거듭났습니다.",
-      "masterpieces": [
-        {
-          "title": "닝양루 100년 전통 이위안(里院) 중정 건축군",
-          "artist": "1920–1930년대 동서양 절충 상가주택 · 2021 도시재생",
-          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAxMzFfMzYg%2FMDAxNzY5ODExMTY2NTY2.BeI84Z3bzzqWvdhCZnNWfhZo2fDumyXOfmjuPEdIG8og.HE3dJ31QwK6XL3RynIp5kNNxZuFbU2Tm5QXoGAOdcg4g.JPEG%2FKakaoTalk_20260114_090813136_07.jpg&type=sc960_832",
-          "desc": "유럽풍 석조 아치 출입문을 지나면 나무 회랑 안뜰이 펼쳐지는 칭다오 고유의 건축 유산."
-        }
-      ],
-      "recommendations": [
-        {
-          "name": "칭다오 일러스트 마그넷 · 자개/진주 소품",
-          "price": "15~45 CNY (약 3,000~9,000원)",
-          "desc": "은어항 독립 디자이너 소품샵 한정 붉은 지붕 일러스트 엽서 & 자개 오브제",
-          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMDNfMTIw%2FMDAxNzkzNjgxNzM5OTYz.BFtFhyKkJ2cqxxA8ACe27UJWjurf0DOb6_NaW846x1og.GbE_wZHbmyt7Ji38FKURIN2BUwjKjTUXiR99zD4IEZkg.JPEG%2FIMG%25A3%25DF8205.JPG&type=sc960_832"
-        },
-        {
-          "name": "M Stand & 로컬 로스터리 시그니처 커피",
-          "price": "32~38 CNY (약 6,500~7,600원)",
-          "desc": "쿠키컵 에스프레소·코코넛 라떼 등 감각적인 스페셜티 카페 휴식",
-          "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEyMTBfNDQg%2FMDAxNzMzODA3NzgxNTgz.UgNcHnc_F_RhSCHu89xtETCTFVB8wfAZRD4KKJl9xlUg.cSgbS34eMaLuFaYaI5y-vYZQ81x1ipSzKJjXJ3ddM9Ag.JPEG%2FIMG_9627.jpg&type=sc960_832"
-        }
-      ]
     }
   ],
   "budgetDefaults": {
@@ -1650,15 +1616,15 @@ window.QINGDAO_TRIP_DATA = {
         "id": "city_taxi",
         "icon": "🚗",
         "name": "시내 & 12/25 투어 전후 디디(DiDi)",
-        "cny": 220,
-        "detail": "시내 이동(180) + 2일차 성당-집합장소·타이동-무예슬거·무예슬거-숙소 디디(약 40) — 실크로드 왕복 디디는 버라이어티 투어 이동으로 대체"
+        "cny": 250,
+        "detail": "시내 이동(180) + 2일차 성당-집합장소·타이동-무예슬거·무예슬거-숙소 디디(약 40) + 3일차 완샹청-은어항거리·은어항거리-제3해수욕장 디디(약 30) — 실크로드 왕복 디디는 버라이어티 투어 이동으로 대체"
       },
       {
         "id": "massage_ticket",
         "icon": "🎭",
-        "name": "운상해천 · 마사지 (2인)",
-        "cny": 580,
-        "detail": "운상해천 81층 전망대 2인(220) + 구적족도 마사지 2인(360)"
+        "name": "마사지 (2인)",
+        "cny": 360,
+        "detail": "구적족도 마사지 2인(360) — 운상해천 81층 전망대는 12/25 버라이어티 투어에 포함돼 12/26 일정에서 제외"
       },
       {
         "id": "silu_show",
