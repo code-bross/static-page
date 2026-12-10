@@ -465,8 +465,9 @@ function moveTraveler(item) {
 }
 
 function spotIcon(title) {
-  if (/공항|OZ50|OZ51|VY80|기내/.test(title)) return "✈️";
-  if (/호텔|체크인|체크아웃|복귀|휴식|짐 보관|짐 찾기/.test(title)) return "🏨";
+  if (/호텔|숙소|체크인|체크아웃|복귀|짐 보관|짐 찾기|짐 수령/.test(title) && !/카운터|인천공항|샤를드골|오를리|엘프라트/.test(title)) return "🏨";
+  if (/공항|OZ50|OZ51|VY80|기내|귀가/.test(title)) return "✈️";
+  if (/휴식/.test(title)) return "🏨";
   if (/빵집|베이커리|바게트|마카롱|디저트|L'Artisan|Merci Jérôme|Grenier|Mamiche|Ladurée|라뒤레|Pierre Hermé|Angelina|안젤리나|Hofmann|호프만|Mistral/.test(title)) return "🥐";
   if (/모닝 커피|카페|Syra|Right Side|Nuances|Carette|까레뜨|LV DREAM|루이비통 드림|Nomad/.test(title)) return "☕";
   if (/올리브 쇼핑|La Chinata/.test(title)) return "🫒";
@@ -703,10 +704,10 @@ function renderFlightCard(flight) {
 
 function spotCategory(item) {
   const title = item.title || "";
-  if (item.isHotel || /호텔|체크인|체크아웃|복귀|휴식|짐 보관|짐 수령|짐 찾기/.test(title)) {
+  if (item.isHotel || (/호텔|숙소|체크인|체크아웃|복귀|휴식|짐 보관|짐 수령|짐 찾기/.test(title) && !/카운터|기내식/.test(title))) {
     return { label: "숙소", cls: "cat-hotel" };
   }
-  if ((/공항|OZ50|OZ51|VY80|기내식|귀환|입국/.test(title)) && !item.docent_guide && !item.isRestaurant) {
+  if ((/공항|OZ50|OZ51|VY80|기내식|귀환|입국|귀가/.test(title)) && !item.docent_guide && !item.isRestaurant) {
     return { label: "항공·이동", cls: "cat-move" };
   }
   if (item.spotKind === "cafe" || /빵집|베이커리|바게트|마카롱|디저트|모닝 커피|카페|Syra|Right Side|Nuances|Angelina|안젤리나|Ladurée|라뒤레|Carette|까레뜨|Mamiche|Grenier|L'Artisan|Merci Jérôme|LV DREAM/.test(title)) {

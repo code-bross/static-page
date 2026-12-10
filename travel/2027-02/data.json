@@ -350,23 +350,28 @@
             "detail": "에펠탑 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
           },
           {
-            "time": "22:00",
-            "title": "호텔 복귀 · 휴식",
-            "tags": [],
-            "desc": "다음날 루브르 09:00 입장을 위해 이른 취침. 여권·귀중품은 호텔 금고 보관.",
+            "time": "21:40",
+            "title": "Citadines 숙소 복귀 · 휴식",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "숙소 복귀 · 도보 12분"
+              }
+            ],
+            "desc": "21:00 정각 화이트 에펠 스파클링 감상 후 샹드마르스 공원에서 그르넬 대로를 따라 도보 10~12분(피곤할 경우 우버 4분) 이동해 21:40경 숙소로 복귀합니다. 다음날 루브르 09:00 입장을 위해 일찍 취침하세요.",
             "links": [
               {
                 "url": "https://www.google.com/maps/search/?api=1&query=Citadines%20Tour%20Eiffel%20Paris",
-                "text": "📍 파리 호텔 구글맵"
+                "text": "📍 파리 숙소 구글맵"
               }
             ],
             "id": "day-1-stop-7",
             "lat": 48.849,
             "lng": 2.295,
             "photoQuery": "Citadines Tour Eiffel Paris",
-            "photoLabel": "파리 호텔 야간 외관 · 객실",
+            "photoLabel": "파리 숙소 야간 복귀",
             "isHotel": true,
-            "hotelName": "Citadines Tour Eiffel Paris (야간 건물 외관 & 객실·중정 휴식)",
+            "hotelName": "Citadines Tour Eiffel Paris (21:40 숙소 복귀 · 야간 외관 & 객실 휴식)",
             "exteriorImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEwMjJfNDQg%2FMDAxNzI5NTY3NDk2MjI2.vdkAc5Aqzr5pfUdjxzj9kJFXXUox8vAVFutlTgh3HFUg.yjZheyAQ_fHMxWePd0iEmyO9oR2Xt3nfpLDdJgSBkG4g.JPEG%2FIMG_9421.jpg&type=sc960_832",
             "exteriorAlt": "밤에도 Citadines 파란 네온 간판이 눈에 잘 띄는 호텔 건물 야간 외관",
             "roomImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA1MjRfMjg3%2FMDAxNzE2NTM3MjQ0OTg0.G_KAkoySANDRUqOfHL9BLhZ-obEQ_5FPPsqYWJH9mDIg.Bk_BWm8QadhGTj9gFZ2UMg8i7w6Yb1SaZyQtY88NUW8g.JPEG%2FIMG_8882.jpg&type=sc960_832",
@@ -378,8 +383,8 @@
             "detail": "야간 에펠탑 산책 후 복귀 시 대로변 모퉁이 Citadines 간판이 밝게 켜져 있어 길 찾기가 안전하고 편리합니다."
           }
         ],
-        "tip": "💡 첫날 팁: 호텔 바로 옆 코메르스 쇼핑거리(Rue du Commerce) 모노프리에서 물·간식을 사고, 21:00 정각 에펠탑 스파클링만 가볍게 보고 일찍 쉬세요.",
-        "route": "CDG → Citadines 호텔(코메르스 거리) → Le Café du Commerce 저녁 → 21:00 정각 에펠탑 야경 → 호텔."
+        "tip": "💡 첫날 팁: 호텔 바로 옆 코메르스 쇼핑거리(Rue du Commerce) 모노프리에서 물·간식을 사고, 21:00 정각 에펠탑 스파클링만 가볍게 본 뒤 21:40 숙소로 복귀해 푹 쉬세요.",
+        "route": "CDG → Citadines 체크인(코메르스 거리) → Le Café du Commerce 저녁 → 21:00 화이트 에펠 야경 → 21:40 Citadines 숙소 복귀."
       },
       {
         "dayNum": "DAY 2",
@@ -891,11 +896,44 @@
                 "desc": "에펠탑, 앵발리드, 루브르, 시테섬 노트르담 대성당까지 파리 핵심 명소를 한눈에 훑는 파노라마 물길."
               }
             ],
-            "detail": "바토 파리지앵은 에펠탑 바로 앞 선착장에서 출발해 Citadines 호텔 복귀가 도보 12분으로 매우 가깝습니다(바우처 업체명 확인)."
+            "detail": "바토 파리지앵은 에펠탑 바로 앞 선착장에서 출발해 하선 후 숙소 복귀가 매우 가깝습니다(바우처 업체명 확인)."
+          },
+          {
+            "time": "21:50",
+            "title": "Citadines 숙소 복귀 · 휴식",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "숙소 복귀 · 우버 5분/도보 12분"
+              }
+            ],
+            "desc": "유람선 약 1시간 운항 후(21:30경 하선) 바토 파리지앵 선착장 기준 도보 12분 또는 우버 5분(바토무슈 선착장 기준 우버 7분)으로 21:50경 숙소에 편안하게 복귀합니다. 박물관·언덕 산책으로 걸음 수가 많은 날이니 따뜻하게 족욕 후 휴식하세요.",
+            "links": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Citadines%20Tour%20Eiffel%20Paris",
+                "text": "📍 파리 숙소 구글맵"
+              }
+            ],
+            "id": "day-2-stop-11",
+            "lat": 48.849,
+            "lng": 2.295,
+            "photoQuery": "Citadines Tour Eiffel Paris Night",
+            "photoLabel": "Citadines 숙소 복귀",
+            "isHotel": true,
+            "hotelName": "Citadines Tour Eiffel Paris (21:50 숙소 복귀 · 2일차 일정 마무리)",
+            "exteriorImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEwMjJfNDQg%2FMDAxNzI5NTY3NDk2MjI2.vdkAc5Aqzr5pfUdjxzj9kJFXXUox8vAVFutlTgh3HFUg.yjZheyAQ_fHMxWePd0iEmyO9oR2Xt3nfpLDdJgSBkG4g.JPEG%2FIMG_9421.jpg&type=sc960_832",
+            "exteriorAlt": "야간 유람선 관람 후 돌아오는 Citadines Tour Eiffel 외관",
+            "roomImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA1MjRfMjg3%2FMDAxNzE2NTM3MjQ0OTg0.G_KAkoySANDRUqOfHL9BLhZ-obEQ_5FPPsqYWJH9mDIg.Bk_BWm8QadhGTj9gFZ2UMg8i7w6Yb1SaZyQtY88NUW8g.JPEG%2FIMG_8882.jpg&type=sc960_832",
+            "roomAlt": "Citadines Tour Eiffel 객실 침실 내부",
+            "facilityBadge": "조식·라운지",
+            "facilityTitle": "1층 다이닝 라운지",
+            "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMDVfMjQ1%2FMDAxNzkxMTg0OTQ0OTk3.q93z689nIv8n8C74yG-fyljjiaaA-bAQitWob5Ymr7cg.BnwI6Xs-XefvfL8SbXy_yRNPlFhuNefDlTXl4P4ej-gg.PNG%2F%25BD%25C3%25C5%25B8%25B5%25F2_%25C5%25F5%25B8%25A3_%25BF%25A1%25C6%25E7_%25C6%25C4%25B8%25AE5.png&type=sc960_832",
+            "facilityAlt": "Citadines 1층 라운지 내부",
+            "detail": "2월 밤 강바람이 차가우므로 하선 직후 어머니 컨디션에 맞춰 4인 우버(약 €8~12)를 호출해 숙소 정문 앞에 바로 내리는 것을 추천합니다."
           }
         ],
-        "tip": "💡 강북 일직선 동선 팁: [루브르(1구) → 팔레 루아얄·안젤리나/뉘앙스(1구) → 오페라·라파예트 백화점(9구) → 몽마르트 1등 바게트·사크레쾨르(18구)]로 강을 건너지 않고 북상하도록 설계해 어머니 체력을 크게 아꼈습니다!",
-        "route": "L'Artisan 빵집 → 루브르 → 팔레 루아얄·점심 → 안젤리나/Café Nuances → 갤러리 라파예트(루프탑) → 몽마르트(사랑해벽·1등 바게트·사크레쾨르) → 저녁 → 세느강 유람선."
+        "tip": "💡 강북 일직선 동선 팁: [루브르(1구) → 팔레 루아얄·안젤리나/뉘앙스(1구) → 오페라·라파예트 백화점(9구) → 몽마르트 1등 바게트·사크레쾨르(18구)]로 강을 건너지 않고 북상한 뒤 유람선 관람 후 21:50 숙소로 복귀합니다!",
+        "route": "L'Artisan 빵집 → 루브르 → 팔레 루아얄·점심 → 안젤리나/Café Nuances → 갤러리 라파예트(루프탑) → 몽마르트 → 저녁 → 20:30 세느강 유람선 → 21:50 Citadines 숙소 복귀."
       },
       {
         "dayNum": "DAY 3",
@@ -1348,8 +1386,8 @@
               }
             ],
             "id": "day-3-stop-8",
-            "lat": 48.849,
-            "lng": 2.295,
+            "lat": 48.8522,
+            "lng": 2.3385,
             "photoQuery": "Breizh Cafe Le Relais de l'Entrecote Paris",
             "photoLabel": "Breizh Café · 앙트르꼬뜨",
             "isRestaurant": true,
@@ -1376,11 +1414,44 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MDZfMjI0%2FMDAxNzg4NjYwMDU3NzQ3.aZTWNhrOAzTeekm-dHmFrL12p0C04PKUkpKRhSi3LuAg.m_R4TQuLYl56ZwFodIMQG8PWVZ9duJdpvRtExszJwfEg.PNG%2F4b1c5c9f-2441-4ae4-a7f1-0adf4c39f8d9.png&type=sc960_832"
               }
             ],
-            "detail": "식사 후 다음날 베르사유 일정을 위해 일찍 호텔에서 휴식합니다."
+            "detail": "오데옹·생제르맹 지점에서는 메트로 10호선 환승 없이 숙소 앞 역까지 한 번에 이어집니다."
+          },
+          {
+            "time": "20:20",
+            "title": "Citadines 숙소 복귀 · 쇼핑 영수증 정리 · 휴식",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "숙소 복귀 · 메트로 15분"
+              }
+            ],
+            "desc": "저녁 식사 후 메트로(10·6호선 La Motte-Picquet역 바로 앞 하차, 약 15분) 또는 우버로 20:20경 숙소에 일찍 복귀합니다. 마레·생토노레·샹젤리제 쇼핑 물품과 택스리펀 서류를 정리하고 다음날 아침 베르사유 출발(08:00)을 위해 푹 쉬세요.",
+            "links": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Citadines%20Tour%20Eiffel%20Paris",
+                "text": "📍 파리 숙소 구글맵"
+              }
+            ],
+            "id": "day-3-stop-9",
+            "lat": 48.849,
+            "lng": 2.295,
+            "photoQuery": "Citadines Tour Eiffel Paris",
+            "photoLabel": "Citadines 숙소 복귀",
+            "isHotel": true,
+            "hotelName": "Citadines Tour Eiffel Paris (20:20 숙소 복귀 · 3일차 일정 마무리)",
+            "exteriorImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA4MDFfMjA1%2FMDAxNzIyNTIxNjYxMzcy.hFU1VctO6BHq389rba6mI0OotSBhisLQaeydJXs4ogwg.Sz6-gfFkIjAWUaNFVHUq_pIeHNPDjgvnTEDZmSn39Zwg.JPEG%2FIMG_5138.jpg&type=sc960_832",
+            "exteriorAlt": "La Motte-Picquet역 출구 바로 앞에 위치한 Citadines 건물 외관",
+            "roomImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA1MjRfMjg3%2FMDAxNzE2NTM3MjQ0OTg0.G_KAkoySANDRUqOfHL9BLhZ-obEQ_5FPPsqYWJH9mDIg.Bk_BWm8QadhGTj9gFZ2UMg8i7w6Yb1SaZyQtY88NUW8g.JPEG%2FIMG_8882.jpg&type=sc960_832",
+            "roomAlt": "Citadines Tour Eiffel 객실 내부",
+            "facilityBadge": "중정 테라스",
+            "facilityTitle": "호텔 프라이빗 중정",
+            "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjZfMjA3%2FMDAxNzkwNDMxMDgxMDEy.V6mNPcHNSIfiJs_FFa5n6xlQc2bvUuNCjjWdnXp8dGUg.pD4x3f8FaYZiyoyX-vUZjUmLDQNnll063j2fmFU_FSog.PNG%2Fimage.png&type=sc960_832",
+            "facilityAlt": "Citadines 안뜰 휴식 공간",
+            "detail": "쇼핑백이 많을 경우 식당 앞에서 4인 우버를 타면 숙소 로비 앞까지 편하게 이동할 수 있습니다."
           }
         ],
-        "tip": "💡 쇼핑거리 & 카페 황금비율: 무리한 박물관 연타를 피하고 오전엔 [마레 지구 쇼핑거리·메르시·보쥬광장 Carette], 오후엔 [생토노레·샹젤리제 쇼핑거리·라뒤레]를 조급함 없이 모두 누릴 수 있습니다!",
-        "route": "시테섬 → 퐁뇌프 LV DREAM → 마레(프랑 부르주아·메르시·보쥬광장) → 생제르맹 점심 → 콩코르드·생토노레 → 샹젤리제·라뒤레 → 개선문·트로카데로 → 저녁."
+        "tip": "💡 쇼핑거리 & 카페 황금비율: 무리한 박물관 연타를 피하고 오전엔 [마레 지구 쇼핑거리·메르시·보쥬광장 Carette], 오후엔 [생토노레·샹젤리제 쇼핑거리·라뒤레]를 즐긴 뒤 20:20 일찍 숙소로 복귀합니다!",
+        "route": "시테섬 → 퐁뇌프 LV DREAM → 마레(프랑 부르주아·메르시·보쥬광장) → 생제르맹 점심 → 콩코르드·생토노레 → 샹젤리제·라뒤레 → 개선문·트로카데로 → 18:30 저녁 → 20:20 Citadines 숙소 복귀."
       },
       {
         "dayNum": "DAY 4",
@@ -1742,11 +1813,44 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20131220_221%2Fkshrx7_1387526812825JQ1wU_JPEG%2FPho_14_%25286%2529.jpg&type=sc960_832"
               }
             ],
-            "detail": "식사 후 가볍게 와인 한 잔 더 하고 싶다면 마레 중심 테라스 와인바 Le Barav(https://maps.app.goo.gl/FCL5jNETEGo6i7kJ8)도 가까이 있습니다. 귀가 후에는 다음날 바르셀로나 이동을 위해 캐리어를 90% 싸두세요."
+            "detail": "식사 후 가볍게 와인 한 잔 더 하고 싶다면 마레 중심 테라스 와인바 Le Barav(https://maps.app.goo.gl/FCL5jNETEGo6i7kJ8)도 가까이 있습니다."
+          },
+          {
+            "time": "21:00",
+            "title": "Citadines 숙소 복귀 · 버터 냉장 & 캐리어 패킹 · 휴식",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "숙소 복귀 · 메트로 8호선 직통"
+              }
+            ],
+            "desc": "마레 지구에서 메트로 8호선 환승 없이 직통(약 20분, La Motte-Picquet역 하차) 또는 우버로 21:00 숙소에 복귀합니다. 다음날 아침(07:30 체크아웃 · 08:00 오를리 공항 이동)을 위해 캐리어를 90% 미리 싸두고, 진공포장 보르디에 버터는 객실 냉장고에 차갑게 보관했다가 아침 출발 직전 위탁 캐리어 중앙(옷 사이)에 넣으세요!",
+            "links": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Citadines%20Tour%20Eiffel%20Paris",
+                "text": "📍 파리 숙소 구글맵"
+              }
+            ],
+            "id": "day-4-stop-10",
+            "lat": 48.849,
+            "lng": 2.295,
+            "photoQuery": "Citadines Tour Eiffel Paris",
+            "photoLabel": "Citadines 숙소 복귀 · 패킹",
+            "isHotel": true,
+            "hotelName": "Citadines Tour Eiffel Paris (21:00 숙소 복귀 · 파리 마지막 밤 패킹 & 휴식)",
+            "exteriorImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEwMjJfNDQg%2FMDAxNzI5NTY3NDk2MjI2.vdkAc5Aqzr5pfUdjxzj9kJFXXUox8vAVFutlTgh3HFUg.yjZheyAQ_fHMxWePd0iEmyO9oR2Xt3nfpLDdJgSBkG4g.JPEG%2FIMG_9421.jpg&type=sc960_832",
+            "exteriorAlt": "파리 마지막 밤 돌아오는 Citadines Tour Eiffel 야간 외관",
+            "roomImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA1MjRfMjg3%2FMDAxNzE2NTM3MjQ0OTg0.G_KAkoySANDRUqOfHL9BLhZ-obEQ_5FPPsqYWJH9mDIg.Bk_BWm8QadhGTj9gFZ2UMg8i7w6Yb1SaZyQtY88NUW8g.JPEG%2FIMG_8882.jpg&type=sc960_832",
+            "roomAlt": "캐리어 패킹 및 휴식을 취하는 Citadines 객실 내부",
+            "facilityBadge": "객실 간이주방·냉장고",
+            "facilityTitle": "버터 냉장 보관 & 모닝 준비",
+            "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMDVfMjQ1%2FMDAxNzkxMTg0OTQ0OTk3.q93z689nIv8n8C74yG-fyljjiaaA-bAQitWob5Ymr7cg.BnwI6Xs-XefvfL8SbXy_yRNPlFhuNefDlTXl4P4ej-gg.PNG%2F%25BD%25C3%25C5%25B8%25B5%25F2_%25C5%25F5%25B8%25A3_%25BF%25A1%25C6%25E7_%25C6%25C4%25B8%25AE5.png&type=sc960_832",
+            "facilityAlt": "Citadines 라운지 및 부대시설",
+            "detail": "부엘링 항공(VY8015) 수하물 규정 무게를 확인하며 액체류(립밤·크림·버터·잼)를 모두 위탁 캐리어에 배분하세요."
           }
         ],
-        "tip": "💡 버터 진공포장 타이밍 팁: 파리 마지막 전날 오후 르 봉 마르셰 식품관(La Grande Épicerie)에서 진공포장 후 Citadines 객실 냉장고에 하루 얼리듯 냉장해 두었다가 다음날 위탁 수하물에 넣으면 신선하게 바르셀로나·한국까지 가져갈 수 있습니다!",
-        "route": "Merci Jérôme 빵집 → 베르사유 본궁·정원·트리아농 → 파리 귀환 → 르 봉 마르셰(버터 진공포장)·불리 1803 → 호텔 짐 보관 → 저녁 만찬."
+        "tip": "💡 버터 진공포장 타이밍 팁: 르 봉 마르셰 식품관(La Grande Épicerie)에서 진공포장 후 Citadines 객실 냉장고에 밤새 냉장해 두었다가 다음날 위탁 수하물에 넣으면 신선하게 바르셀로나·한국까지 가져갈 수 있습니다!",
+        "route": "Merci Jérôme 빵집 → 베르사유 본궁·정원·트리아농 → 파리 귀환 → 르 봉 마르셰(버터 진공포장)·불리 1803 → 18:45 저녁 만찬 → 21:00 Citadines 숙소 복귀·패킹."
       },
       {
         "dayNum": "DAY 5",
@@ -2007,13 +2111,13 @@
             "detail": "Txapela(핀초스 체인·평점 3.3)보다 정통 참숯 화덕구이 전문점인 El Glop(Casp 21)과 바로 옆집 Mussol Casp(Casp 19, ★4.1)에서 훨씬 제대로 된 기와장 숯불 깔솟타다(Calçotada)를 맛볼 수 있으며, 식사 후 숙소(Hotel Denit)까지 도보 3분이면 도착합니다."
           },
           {
-            "time": "19:45",
-            "title": "호텔 복귀 · 휴식",
-            "desc": "식당에서 도보 3분 거리인 호텔로 복귀해 다음날 가우디 투어 입장 시간을 확인하고 쉬세요.",
+            "time": "20:00",
+            "title": "Hotel Denit 숙소 복귀 · 휴식",
+            "desc": "식당(Casp 거리)에서 도보 단 3분 거리인 Hotel Denit 숙소로 20:00경 복귀합니다. 1층 24시 무료 커피·티 라운지에서 따뜻한 차 한 잔을 챙기고 다음날 가우디 투어(09:00 사그라다 파밀리아) 바우처를 확인한 뒤 푹 쉬세요.",
             "tags": [
               {
                 "type": "incl",
-                "text": "추천 일정"
+                "text": "숙소 복귀 · 도보 3분"
               }
             ],
             "links": [
@@ -2026,14 +2130,22 @@
             "lat": 41.3872,
             "lng": 2.1732,
             "photoQuery": "Hotel Denit Barcelona",
-            "photoLabel": "고딕 지구 복귀길",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTNfMjc2%2FMDAxNzk0NTc2MTQ4OTkz.tUnrbd0yUE8d8ba5YVCqfYR4UrjgN8dC2uhrtQvtlOAg.hrv1DWMQYZVax82Qsfn0GbdUmIfAeQfgt-5AmhtCz14g.JPEG%2F%25BC%25F7%25BC%25D2_%25BB%25E7%25C1%25F8_2.jpg&type=sc960_832",
-            "imageAlt": "바르셀로나 숙소 객실 휴식",
-            "detail": "Hotel Denit 복귀 및 휴식 참고 사진입니다."
+            "photoLabel": "Hotel Denit 숙소 복귀",
+            "isHotel": true,
+            "hotelName": "Hotel Denit Barcelona (20:00 숙소 복귀 · 바르셀로나 1박차 휴식)",
+            "exteriorImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTExMTRfOTUg%2FMDAxNTczNjU4MTIwNDE2.j99eQcCkUZ4sG_12JeDMptZYeuNcRtKXN6yRVzOK_r8g.hCRRO4S4b1Km7O__JmYI-rTVkvs4pxjXJNX3DOJjJXIg.JPEG.majestichotelgroup%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25BC%25F7%25BC%25D2_%25BF%25A9%25C7%25E0_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C8%25A3%25C5%25DA_%25B1%25D9%25C3%25B3_%25C4%25AB%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5_hotel_denit_%25B0%25F8%25C7%25D7_%25B9%25F6%25BD%25BA_%25C3%25DF%25C3%25B5_%25C1%25B6%25BD%25C4_%25C7%25D2%25C0%25CE_%25C4%25DA%25B5%25E5_%25BF%25B9%25BE%25E0_%25C0%25A7%25C4%25A1_%25B0%25A1%25BC%25BA%25BA%25F1.jpg&type=sc960_832",
+            "exteriorAlt": "카탈루냐 광장 뒤편 조용한 보행자 골목의 Hotel Denit 정문 외관",
+            "roomImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDAxMzFfNTIg%2FMDAxNTgwNDgxNDg5NDU2.4WVwfNO-eMyweIXnhOlalbIUwbofEZ_RLm0FK_Qe1XAg.odw89d6eqievg0tUQ4C-6U64lw6MFhu5ow7xJohP87Ig.JPEG.majestichotelgroup%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C4%25AB%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5_%25B0%25A1%25BC%25BA%25BA%25F1_%25C8%25A3%25C5%25DA_%25BC%25F7%25BC%25D2_%25C3%25DF%25C3%25B5_hotel_denit_3%25BC%25BA_%25BF%25B9%25BE%25E0_%25C7%25D2%25C0%25CE_%25C4%25DA%25B5%25E5.jpg&type=sc960_832",
+            "roomAlt": "모던 화이트톤 Hotel Denit 객실 내부",
+            "facilityBadge": "24시 커피·티바",
+            "facilityTitle": "무료 커피·허브티 라운지",
+            "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA3MjdfMTM0%2FMDAxNTY0MTU0MzYwNjYz.PBtWgJfWcsJzvn94iYhPDvQwp5kHPhQ3etcvNAsYCD0g.GUJ32ST1IzvnQN_Y4iGowLxjiISAxGmilu89h4yEF58g.JPEG.majestichotelgroup%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25BF%25A9%25C7%25E0_%25C1%25D8%25BA%25F1_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25B0%25A1%25BC%25BA%25BA%25F1_%25C8%25A3%25C5%25DA_%25C3%25DF%25C3%25B5_%25C0%25FA%25B7%25C5_%25BF%25B9%25BE%25E0_%25C4%25AB%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5_%25BC%25F7%25BC%25D2_%25C7%25D2%25C0%25CE_%25C4%25DA%25B5%25E5_%25B5%25A5%25B4%25CF%25C6%25AE_hotel_denit_%25C0%25A7%25C4%25A1_%25B9%25E6%25B9%25FD_%25C1%25D8%25BA%25F1.jpg&type=sc960_832",
+            "facilityAlt": "투숙객 전용 24시간 커피·티 라운지",
+            "detail": "식당에서 숙소까지 밝은 큰길로 도보 3분이라 항공 이동일 저녁 피로 부담이 전혀 없습니다."
           }
         ],
-        "tip": "💡 이동일 & 깔솟 팁: 2월은 바르셀로나 겨울 대파구이 '깔솟(Calçots)' 제철입니다! 숙소 도보 3분 거리의 El Glop / Mussol Casp에서 비닐장갑·앞치마 키트를 받아 로메스코 소스에 찍어 드셔보세요.",
-        "route": "BCN 공항 → Hotel Denit → 대성당 → 비스베 다리·Right Side Coffee → El Glop/Mussol Casp(깔솟 저녁) → 호텔."
+        "tip": "💡 이동일 & 깔솟 팁: 2월은 바르셀로나 겨울 대파구이 '깔솟(Calçots)' 제철입니다! 숙소 도보 3분 거리의 El Glop / Mussol Casp에서 맛있게 드신 뒤 20:00 숙소로 바로 복귀해 휴식하세요.",
+        "route": "파리 체크아웃 → ORY 공항 → BCN 공항 → Hotel Denit 체크인 → 대성당·비스베 다리·Right Side Coffee → 18:15 깔솟 저녁 → 20:00 Hotel Denit 숙소 복귀."
       },
       {
         "dayNum": "DAY 6",
@@ -2426,13 +2538,13 @@
             "detail": "비니투스는 18:30~19:00경 일찍 방문하면 긴 웨이팅 없이 입장하기 수월하며, 식사 후 Hotel Denit까지 도보 10분입니다."
           },
           {
-            "time": "20:30",
-            "title": "호텔 복귀",
-            "desc": "그라시아·카탈루냐 광장 야경을 보며 도보(약 10분) 또는 택시로 호텔에 복귀합니다.",
+            "time": "20:40",
+            "title": "Hotel Denit 숙소 복귀 · 휴식",
+            "desc": "비니투스 저녁 식사 후 그라시아 거리·카탈루냐 광장 야경을 감상하며 도보 약 10분(또는 택시 4분) 이동해 20:40경 숙소에 복귀합니다. La Chinata 올리브오일·투론 선물과 영수증을 정리하고 편안히 휴식하세요.",
             "tags": [
               {
                 "type": "incl",
-                "text": "추천 일정"
+                "text": "숙소 복귀 · 도보 10분"
               }
             ],
             "links": [
@@ -2445,14 +2557,22 @@
             "lat": 41.3872,
             "lng": 2.1732,
             "photoQuery": "Passeig de Gracia Night Barcelona",
-            "photoLabel": "바르셀로나 야경 복귀길",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA2MjZfMTc4%2FMDAxNzUwOTIxMzY3ODcx.3f9q6_7GB9q-mJpQ-aPr7X5ubCxi65BHoP-ukNzBBZMg.OWjGnq0BYkO7PxnvbO0WQ50sY2VFEeEB0uCmpiSwwD8g.JPEG%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_360%25B5%25B5_%25C6%25C4%25B3%25EB%25B6%25F3%25B8%25B6%25BA%25E4.JPG&type=sc960_832",
-            "imageAlt": "바르셀로나 도심 저녁 파노라마 야경",
-            "detail": "식사 후 도보로 Hotel Denit까지 복귀하는 구간입니다."
+            "photoLabel": "Hotel Denit 숙소 복귀",
+            "isHotel": true,
+            "hotelName": "Hotel Denit Barcelona (20:40 숙소 복귀 · 가우디 투어 일정 마무리)",
+            "exteriorImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTExMTRfOTUg%2FMDAxNTczNjU4MTIwNDE2.j99eQcCkUZ4sG_12JeDMptZYeuNcRtKXN6yRVzOK_r8g.hCRRO4S4b1Km7O__JmYI-rTVkvs4pxjXJNX3DOJjJXIg.JPEG.majestichotelgroup%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25BC%25F7%25BC%25D2_%25BF%25A9%25C7%25E0_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C8%25A3%25C5%25DA_%25B1%25D9%25C3%25B3_%25C4%25AB%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5_hotel_denit_%25B0%25F8%25C7%25D7_%25B9%25F6%25BD%25BA_%25C3%25DF%25C3%25B5_%25C1%25B6%25BD%25C4_%25C7%25D2%25C0%25CE_%25C4%25DA%25B5%25E5_%25BF%25B9%25BE%25E0_%25C0%25A7%25C4%25A1_%25B0%25A1%25BC%25BA%25BA%25F1.jpg&type=sc960_832",
+            "exteriorAlt": "야경 산책 후 돌아오는 Hotel Denit 정문 외관",
+            "roomImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTNfMjc2%2FMDAxNzk0NTc2MTQ4OTkz.tUnrbd0yUE8d8ba5YVCqfYR4UrjgN8dC2uhrtQvtlOAg.hrv1DWMQYZVax82Qsfn0GbdUmIfAeQfgt-5AmhtCz14g.JPEG%2F%25BC%25F7%25BC%25D2_%25BB%25E7%25C1%25F8_2.jpg&type=sc960_832",
+            "roomAlt": "바르셀로나 숙소 객실 휴식",
+            "facilityBadge": "그라시아 야경 복귀길",
+            "facilityTitle": "카탈루냐 광장 야경 산책로",
+            "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA2MjZfMTc4%2FMDAxNzUwOTIxMzY3ODcx.3f9q6_7GB9q-mJpQ-aPr7X5ubCxi65BHoP-ukNzBBZMg.OWjGnq0BYkO7PxnvbO0WQ50sY2VFEeEB0uCmpiSwwD8g.JPEG%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_360%25B5%25B5_%25C6%25C4%25B3%25EB%25B6%25F3%25B8%25B6%25BA%25E4.JPG&type=sc960_832",
+            "facilityAlt": "식사 후 호텔까지 이어지는 바르셀로나 도심 야경",
+            "detail": "식사 후 그라시아 대로를 따라 평지로 도보 10분이면 Hotel Denit에 도착합니다."
           }
         ],
-        "tip": "카사 밀라(Torrons Vicens) → 카사 바트요(Baluard) → La Chinata(올리브 쇼핑) → Vinitus(타파스 저녁) → Hotel Denit이 북에서 남으로 완벽한 일직선 도보 코스로 이어집니다!",
-        "route": "사그라다 → 산 파우 → Mercader(점심) → 구엘 공원 → 카사 밀라·Vicens → 카사 바트요·Baluard → La Chinata → Vinitus → Hotel Denit."
+        "tip": "카사 밀라(Torrons Vicens) → 카사 바트요(Baluard) → La Chinata(올리브 쇼핑) → Vinitus(타파스 저녁) → 20:40 Hotel Denit 숙소 복귀까지 북에서 남으로 완벽한 일직선 도보 코스로 이어집니다!",
+        "route": "사그라다 → 산 파우 → Mercader(점심) → 구엘 공원 → 카사 밀라·Vicens → 카사 바트요·Baluard → La Chinata → 19:00 Vinitus → 20:40 Hotel Denit 숙소 복귀."
       },
       {
         "dayNum": "DAY 7",
@@ -2870,13 +2990,13 @@
             "detail": "Can Culleretes 입구와 대표 코스 요리 사진입니다. 가족 만찬으로 인기가 높으니 출발 전 온라인 예약을 권장합니다."
           },
           {
-            "time": "21:00",
-            "title": "호텔 복귀 · 짐 정리",
-            "desc": "여권·영수증·세금 환급 서류를 따로 모으고 다음날 호텔 짐 보관 가능 여부를 확인하세요.",
+            "time": "21:20",
+            "title": "Hotel Denit 숙소 복귀 · 세금환급 서류 & 귀국 짐 정리",
+            "desc": "Can Culleretes 만찬을 마치고 고딕 지구 골목(도보 8분)을 걸어 21:20경 Hotel Denit 숙소로 복귀합니다. 파리·바르셀로나 세금 환급(Tax Refund) 서류를 여권 지갑에 한데 모으고 귀국 위탁 수하물을 최종 패킹하세요.",
             "tags": [
               {
                 "type": "incl",
-                "text": "추천 일정"
+                "text": "숙소 복귀 · 도보 8분"
               }
             ],
             "links": [
@@ -2889,14 +3009,22 @@
             "lat": 41.3872,
             "lng": 2.1732,
             "photoQuery": "Placa Catalunya Barcelona",
-            "photoLabel": "카탈루냐 광장 · 호텔 복귀",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA4MjZfMjIg%2FMDAxNzU2MTg5ODc4MDUy.hZTr2i_Los5zT1iDqOg2cO_lOLa8SFskDESEGcFDZZYg.qAW0c2LoaZ-AOu4bZ0SMC4yjH76N0Yi99m3VFN-bOhUg.JPEG%2FIMG%25A3%25DF7736.JPG&type=sc960_832",
-            "imageAlt": "Hotel Denit 인근 바르셀로나 카탈루냐 광장 풍경",
-            "detail": "출국 전날 밤 세금 환급(Tax Refund) 영수증과 수하물을 정리하는 시간입니다."
+            "photoLabel": "Hotel Denit 숙소 복귀 · 패킹",
+            "isHotel": true,
+            "hotelName": "Hotel Denit Barcelona (21:20 숙소 복귀 · 유럽 마지막 밤 패킹 & 휴식)",
+            "exteriorImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTExMTRfOTUg%2FMDAxNTczNjU4MTIwNDE2.j99eQcCkUZ4sG_12JeDMptZYeuNcRtKXN6yRVzOK_r8g.hCRRO4S4b1Km7O__JmYI-rTVkvs4pxjXJNX3DOJjJXIg.JPEG.majestichotelgroup%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25BC%25F7%25BC%25D2_%25BF%25A9%25C7%25E0_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C8%25A3%25C5%25DA_%25B1%25D9%25C3%25B3_%25C4%25AB%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5_hotel_denit_%25B0%25F8%25C7%25D7_%25B9%25F6%25BD%25BA_%25C3%25DF%25C3%25B5_%25C1%25B6%25BD%25C4_%25C7%25D2%25C0%25CE_%25C4%25DA%25B5%25E5_%25BF%25B9%25BE%25E0_%25C0%25A7%25C4%25A1_%25B0%25A1%25BC%25BA%25BA%25F1.jpg&type=sc960_832",
+            "exteriorAlt": "고딕 지구 만찬 후 돌아오는 Hotel Denit 외관",
+            "roomImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA3MjNfMjg4%2FMDAxNTYzODc1NzkwMzQ5.nkGlQda87rjVx4csqkqLTUyHbfhh1aS4wW2qiyOV5Y0g.HNV-xtucf2eNIO0A0f40KK5qx5rg93flPZ8opbLWr5Ug.JPEG.barcelonaproject%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25B1%25EE%25C5%25BB%25B7%25E7%25B3%25C4_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25B1%25A4%25C0%25E5_%25B1%25D9%25C3%25B3_%25C8%25A3%25C5%25DA_%25C7%25D2%25C0%25CE_%25C3%25DF%25C3%25B5_%25B0%25A1%25BC%25BA%25BA%25F1_%25BC%25F7%25BC%25D2_%25BF%25B9%25BE%25E0_denit_%25B5%25A5%25B4%25CF%25C6%25AE_hotel_3%25BC%25BA_%25C4%25DA%25B5%25E5_%25C0%25A7%25C4%25A1_%25BF%25A9%25C7%25E0_%25C1%25D8%25BA%25F1_%25BD%25C3%25BC%25B3_%25B9%25E6_.jpg&type=sc960_832",
+            "roomAlt": "귀국 짐 정리를 마치는 Hotel Denit 실내 공간",
+            "facilityBadge": "카탈루냐 광장 인접",
+            "facilityTitle": "호텔 앞 카탈루냐 광장",
+            "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA4MjZfMjIg%2FMDAxNzU2MTg5ODc4MDUy.hZTr2i_Los5zT1iDqOg2cO_lOLa8SFskDESEGcFDZZYg.qAW0c2LoaZ-AOu4bZ0SMC4yjH76N0Yi99m3VFN-bOhUg.JPEG%2FIMG%25A3%25DF7736.JPG&type=sc960_832",
+            "facilityAlt": "Hotel Denit 인근 카탈루냐 광장 풍경",
+            "detail": "출국 전날 밤 세금 환급(Tax Refund) 영수증과 수하물을 정리하고 다음날 아침 프런트 짐 보관을 요청하세요."
           }
         ],
-        "tip": "피카소 미술관을 선택 예약으로 추가했습니다. 관심이 적으면 미술관 시간은 엘 보른 카페로 바꾸세요. 무료입장·지역 행사·특별 개방은 2027년 공지가 나오기 전까지 확정 일정으로 간주하지 않습니다.",
-        "route": "Hotel Denit → 보케리아 → 피카소 미술관 → 엘 보른 점심 → 산타 마리아 델 마르 → 해변 → 포트 벨. 구시가지에서 동쪽으로 이동한 뒤 항구를 따라 돌아오는 코스."
+        "tip": "피카소 미술관을 선택 예약으로 추가했습니다. 관심이 적으면 미술관 시간은 엘 보른 카페로 바꾸세요. 만찬 후 21:20 도보 8분 거리인 숙소로 복귀해 귀국 짐을 여유롭게 정리합니다.",
+        "route": "Hotel Denit → Forn Mistral·보케리아 → 피카소 미술관 → 7 Portes 점심 → 산타 마리아 델 마르·호프만 → 해변·포트 벨 → 17:30 숙소 휴식 → 19:30 만찬 → 21:20 Hotel Denit 숙소 복귀."
       },
       {
         "dayNum": "DAY 8–9",
@@ -3127,12 +3255,12 @@
           },
           {
             "time": "15:00",
-            "title": "호텔 짐 찾기 · 공항 이동 준비",
-            "desc": "오후 관광은 여기서 종료합니다. 16:00 공항 출발 전 여권·항공권·환급 서류와 구매 물품을 점검하세요.",
+            "title": "Hotel Denit 숙소 복귀 · 보관 짐 찾기 · 공항 출발 준비",
+            "desc": "엘 보른에서 도보 8분 거리인 Hotel Denit 숙소로 15:00 복귀해 시내 일정을 마무리합니다. 프런트에 맡겨둔 캐리어를 수령해 마지막 액체류 선물을 위탁 가방에 넣고, 화장실 이용 후 16:00 공항 출발을 준비하세요.",
             "tags": [
               {
                 "type": "incl",
-                "text": "추천 일정"
+                "text": "숙소 복귀 · 짐 수령"
               }
             ],
             "links": [
@@ -3227,9 +3355,9 @@
           {
             "time": "2/14 17:00",
             "date": "2027-02-14",
-            "title": "인천(ICN) 도착 · 입국 · 귀가",
+            "title": "인천(ICN) 제2터미널 도착 · 입국 · 수하물 수령",
             "tags": [],
-            "desc": "입국 심사 → 수하물 수령 → 세관 신고(면세 한도 초과 시) → 공항버스/택시로 귀가. 9일 일정 종료.",
+            "desc": "입국 심사 → 위탁 수하물(보르디에 버터·올리브오일 포함) 수령 → 세관 신고(면세 한도 초과 시).",
             "links": [
               {
                 "url": "https://www.google.com/maps/search/?api=1&query=Incheon+International+Airport+Terminal+2",
@@ -3243,11 +3371,30 @@
             "photoLabel": "인천공항 도착",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2FMjAxODEwMDJfNDIg%2FMDAxNTM4NDY3MTUyODQy.Tk-zQ3AcN5Ng0XFzIoK9hRI8eSdIRsXusSnkHpKiOBAg.N9rp_pae-GJgB5raYfU0JwLUY-HVq9u3NwLFQvULxE4g.JPEG.0meechea%2FIE002272783_STD.jpg&type=sc960_832",
             "imageAlt": "인천국제공항 제2터미널 도착 로비",
-            "detail": "인천공항 T2 입국 및 귀가 참고 사진입니다."
+            "detail": "인천공항 T2 입국 및 위탁 수하물 수령 구간입니다."
+          },
+          {
+            "time": "2/14 18:40",
+            "date": "2027-02-14",
+            "title": "자택(집) 복귀 완료 · 8박 9일 가족 여행 마무리",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "자택 귀가 · 일정 종료"
+              }
+            ],
+            "desc": "공항버스/콜밴/택시로 이동해 저녁 무렵 자택에 무사히 복귀합니다. 진공포장해 온 파리 보르디에·이즈니 버터는 도착 즉시 냉장·냉동실에 소분 보관하세요!",
+            "links": [],
+            "id": "day-8-stop-12",
+            "photoQuery": "Incheon Airport Limousine Bus Sunset",
+            "photoLabel": "자택 복귀 · 여행 마무리",
+            "image": "images/day8_flight_sunset.jpg",
+            "imageAlt": "8박 9일 파리·바르셀로나 가족 여행 마무리",
+            "detail": "8박 9일 파리·바르셀로나 4인 가족 여행의 모든 일정을 마치고 집으로 돌아오는 마무리 시간입니다."
           }
         ],
-        "tip": "음악당 내부 투어는 선택입니다. 20:40 항공편과 공항 여유 시간을 우선하며 몬세라트·지로나 같은 외곽 당일치기는 이번 출국일에 넣지 않았어요. 환급 대상 물품을 위탁하기 전 세관 확인 필요 여부를 확인하세요.",
-        "route": "호텔 짐 보관 → 음악당 → 개선문 → 시우타데야 → 엘 보른 점심 → 15:00 호텔 복귀 → 16:00 공항 이동. 귀국 다음날은 관광 동선이 없습니다."
+        "tip": "음악당 내부 투어는 선택입니다. 시내 일정 후 15:00 Hotel Denit 숙소에 복귀해 짐을 찾고 16:00 공항으로 여유 있게 이동하며, 익일 17:00 인천 도착 후 18:40경 자택 복귀로 마무리됩니다.",
+        "route": "08:30 체크아웃·짐 보관 → Syra 커피·음악당 → 개선문·시우타데야 → 엘 보른 점심 → 15:00 Hotel Denit 숙소 복귀(짐 수령) → 16:00 BCN 공항 → 익일 17:00 인천 도착 · 18:40 자택 복귀."
       }
     ]
   },
