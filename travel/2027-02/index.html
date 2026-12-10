@@ -299,8 +299,8 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
 <nav class="tabs" role="tablist" aria-label="여행 정보 탭">
   <button role="tab" aria-selected="true" data-tab="itinerary">📅 일정표</button>
   <button role="tab" aria-selected="false" data-tab="booking">🎟️ 예약·준비</button>
-  <button role="tab" aria-selected="false" data-tab="food">🍽️ 식당·예산</button>
-  <button role="tab" aria-selected="false" data-tab="shopping">🛍️ 쇼핑</button>
+  <button role="tab" aria-selected="false" data-tab="food">🍽️ 식당·카페·예산</button>
+  <button role="tab" aria-selected="false" data-tab="shopping">🛍️ 쇼핑거리</button>
   <button role="tab" aria-selected="false" data-tab="timetable">📋 타임테이블 표</button>
 </nav>
 
@@ -465,15 +465,15 @@ function moveTraveler(item) {
 }
 
 function spotIcon(title) {
-  if (/공항|출발|도착/.test(title)) return "✈️";
-  if (/호텔|체크인|체크아웃|복귀|휴식/.test(title)) return "🏨";
-  if (/빵집|베이커리/.test(title)) return "🥐";
-  if (/모닝 커피|Syra|Right Side/.test(title)) return "☕";
+  if (/공항|OZ50|OZ51|VY80|기내/.test(title)) return "✈️";
+  if (/호텔|체크인|체크아웃|복귀|휴식|짐 보관|짐 찾기/.test(title)) return "🏨";
+  if (/빵집|베이커리|바게트|마카롱|디저트|L'Artisan|Merci Jérôme|Grenier|Mamiche|Ladurée|라뒤레|Pierre Hermé|Angelina|안젤리나|Hofmann|호프만|Mistral/.test(title)) return "🥐";
+  if (/모닝 커피|카페|Syra|Right Side|Nuances|Carette|까레뜨|LV DREAM|루이비통 드림|Nomad/.test(title)) return "☕";
   if (/올리브 쇼핑|La Chinata/.test(title)) return "🫒";
-  if (/점심|저녁|타파스|만찬|깔솟|커피/.test(title)) return "🍽️";
+  if (/쇼핑|백화점|라파예트|봉 마르셰|메르시|불리|사마리텐|보르디에|시장/.test(title)) return "🛍️";
+  if (/점심|저녁|타파스|만찬|깔솟/.test(title)) return "🍽️";
   if (/미술관|박물관/.test(title)) return "🎨";
   if (/공원|정원|해변|강변/.test(title)) return "🌿";
-  if (/쇼핑|시장/.test(title)) return "🛍️";
   return "🏛️";
 }
 
@@ -703,16 +703,16 @@ function renderFlightCard(flight) {
 
 function spotCategory(item) {
   const title = item.title || "";
-  if (item.isHotel || /호텔|체크인|체크아웃|복귀|휴식|짐 보관|짐 수령/.test(title)) {
+  if (item.isHotel || /호텔|체크인|체크아웃|복귀|휴식|짐 보관|짐 수령|짐 찾기/.test(title)) {
     return { label: "숙소", cls: "cat-hotel" };
   }
-  if ((/공항|OZ50|OZ51|VY80|기내식|출발|귀환|입국/.test(title)) && !item.docent_guide) {
+  if ((/공항|OZ50|OZ51|VY80|기내식|귀환|입국/.test(title)) && !item.docent_guide && !item.isRestaurant) {
     return { label: "항공·이동", cls: "cat-move" };
   }
-  if (/빵집|베이커리|모닝 커피|Syra|Right Side/.test(title)) {
+  if (item.spotKind === "cafe" || /빵집|베이커리|바게트|마카롱|디저트|모닝 커피|카페|Syra|Right Side|Nuances|Angelina|안젤리나|Ladurée|라뒤레|Carette|까레뜨|Mamiche|Grenier|L'Artisan|Merci Jérôme|LV DREAM/.test(title)) {
     return { label: "카페·빵집", cls: "cat-cafe" };
   }
-  if (/올리브 쇼핑|쇼핑/.test(title) && !item.docent_guide) {
+  if (item.spotKind === "shop" || (/올리브 쇼핑|쇼핑거리|백화점|라파예트|봉 마르셰|메르시|불리/.test(title) && !/점심|저녁|만찬/.test(title))) {
     return { label: "쇼핑", cls: "cat-shop" };
   }
   if (item.isRestaurant || /점심|저녁|만찬|깔솟|타파스/.test(title)) {
@@ -756,8 +756,9 @@ function buildTextTableRowsHtml(items, forItineraryMap = false) {
       linksArr.push(`<a href="${l.url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">[${l.text}]</a>`);
     });
 
+    const subIcon = item.spotKind === "shop" ? "🛍️" : item.spotKind === "cafe" ? "🥐" : "🍽️";
     const subName = item.restaurantName
-      ? `<strong style="display:block;font-size:13px;color:var(--accent);margin-bottom:2px">🍽️ ${item.restaurantName}</strong>`
+      ? `<strong style="display:block;font-size:13px;color:var(--accent);margin-bottom:2px">${subIcon} ${item.restaurantName}</strong>`
       : item.hotelName
         ? `<strong style="display:block;font-size:13px;color:var(--navy);margin-bottom:2px">🏨 ${item.hotelName}</strong>`
         : "";
@@ -894,19 +895,23 @@ function renderItinerary(itinerary) {
         `;
       } else if (item.isRestaurant && item.storeImage) {
         const dishes = item.dishes || [];
+        const bannerIcon = item.spotKind === "shop" ? "🛍️" : item.spotKind === "cafe" ? "🥐" : "🍽️";
+        const storeBadge = item.spotKind === "shop" ? "🏬 매장 · 거리 외관" : item.spotKind === "cafe" ? "☕ 카페 · 베이커리" : "🏪 음식점 입구";
+        const storeCaption = item.spotKind === "shop" ? "쇼핑거리 · 매장 외관" : item.spotKind === "cafe" ? "카페 · 블랑제리 외관" : "음식점 외관 · 입구";
+        const dishBadge = item.spotKind === "shop" ? "🛍️ 추천 쇼핑템" : item.spotKind === "cafe" ? "🥐 시그니처 메뉴" : "🍽️ 대표 음식";
         inlineVisualHtml = `
           <div class="spot-visual-box">
-            ${item.restaurantName ? `<div class="rest-name-banner">🍽️ ${item.restaurantName}</div>` : ""}
+            ${item.restaurantName ? `<div class="rest-name-banner">${bannerIcon} ${item.restaurantName}</div>` : ""}
             ${resvBoxHtml}
             <div class="rest-photo-grid">
-              <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(item.storeImage)}', '${safeEsc(item.storeAlt || item.title + " 입구")}')">
-                <span class="photo-badge">🏪 음식점 입구</span>
-                <img src="${item.storeImage}" alt="${safeEsc(item.storeAlt || item.title + " 입구")}" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this, '${safeEsc(item.storeImage)}')"/>
-                <figcaption class="photo-meta"><strong>음식점 외관 · 입구</strong><span>${item.storeAlt || item.title}</span></figcaption>
+              <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(item.storeImage)}', '${safeEsc(item.storeAlt || item.title + " 외관")}')">
+                <span class="photo-badge">${storeBadge}</span>
+                <img src="${item.storeImage}" alt="${safeEsc(item.storeAlt || item.title + " 외관")}" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this, '${safeEsc(item.storeImage)}')"/>
+                <figcaption class="photo-meta"><strong>${storeCaption}</strong><span>${item.storeAlt || item.title}</span></figcaption>
               </figure>
               ${dishes.map(d => `
                 <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(d.image)}', '${safeEsc(d.name + (d.desc ? " — " + d.desc : ""))}')">
-                  <span class="photo-badge food">🍽️ 대표 음식</span>
+                  <span class="photo-badge food">${dishBadge}</span>
                   <img src="${d.image}" alt="${safeEsc(d.name)}" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this, '${safeEsc(d.image)}')"/>
                   <figcaption class="photo-meta"><strong>${d.name}</strong><span>${d.desc || ""}</span></figcaption>
                 </figure>
@@ -915,7 +920,7 @@ function renderItinerary(itinerary) {
           </div>
         `;
         detailPhotoHtml = `
-          <figure><img src="${item.storeImage}" alt="${safeEsc(item.storeAlt || item.title)}" referrerpolicy="no-referrer" loading="lazy" onclick="openImageLightbox('${safeEsc(item.storeImage)}', '${safeEsc(item.storeAlt || item.title)}')" style="cursor:zoom-in" onerror="handleImageError(this, '${safeEsc(item.storeImage)}')"/><figcaption>🏪 ${item.storeAlt || item.title}</figcaption></figure>
+          <figure><img src="${item.storeImage}" alt="${safeEsc(item.storeAlt || item.title)}" referrerpolicy="no-referrer" loading="lazy" onclick="openImageLightbox('${safeEsc(item.storeImage)}', '${safeEsc(item.storeAlt || item.title)}')" style="cursor:zoom-in" onerror="handleImageError(this, '${safeEsc(item.storeImage)}')"/><figcaption>${bannerIcon} ${item.storeAlt || item.title}</figcaption></figure>
         `;
       } else if (item.image) {
         const extras = item.extraImages || [];
@@ -1108,7 +1113,7 @@ function renderFoodAndBudget(fb) {
   if (!panel || !fb) return;
 
   const safeEsc = s => String(s || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
-  const restsHtml = (fb.restaurants || []).map(r => {
+  const renderDiningCard = (r, isCafeCard = false) => {
     const resv = r.reservation || null;
     const resvBadge = resv
       ? `<span class="tag ${resv.status === "required" ? "resv-req" : resv.status === "walkin" ? "resv-walkin" : "resv-none"}" style="margin-left:0">${resv.badge || (resv.status === "required" ? "📅 예약 필요" : "안내")}</span>`
@@ -1116,27 +1121,31 @@ function renderFoodAndBudget(fb) {
     const resvCardBox = resv ? `
       <div class="resv-guide-box ${resv.status || ""}">
         <div class="resv-guide-top">
-          <span class="resv-when">⏰ ${resv.status === "required" ? "권장 예약 시기:" : "이용 방법:"} ${resv.when}</span>
+          <span class="resv-when">⏰ ${resv.status === "required" ? "권장 예약 시기:" : "이용 팁:"} ${resv.when}</span>
         </div>
         ${resv.tip ? `<div class="resv-tip">• ${resv.tip}</div>` : ""}
       </div>
     ` : "";
+    const entBadge = isCafeCard ? "☕ 매장 외관" : "🏪 음식점 입구";
+    const entLabel = isCafeCard ? "카페 · 베이커리 외관" : "음식점 입구";
+    const menuBadge = isCafeCard ? "🥐 시그니처" : "🍽️ 대표 음식";
     const restPhotos = r.storeImage ? `
       <div class="rest-card-photos">
-        <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(r.storeImage)}', '${safeEsc(r.name + " 입구 외관")}')">
-          <span class="photo-badge">🏪 음식점 입구</span>
-          <img src="${r.storeImage}" alt="${safeEsc(r.name)} 입구 외관" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this, '${safeEsc(r.storeImage)}')"/>
-          <figcaption class="photo-meta"><strong>음식점 입구</strong></figcaption>
+        <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(r.storeImage)}', '${safeEsc(r.name + " 외관")}')">
+          <span class="photo-badge">${entBadge}</span>
+          <img src="${r.storeImage}" alt="${safeEsc(r.name)} 외관" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this, '${safeEsc(r.storeImage)}')"/>
+          <figcaption class="photo-meta"><strong>${entLabel}</strong></figcaption>
         </figure>
         ${(r.dishes || []).map(d => `
           <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(d.image)}', '${safeEsc(r.name + " · " + d.name)}')">
-            <span class="photo-badge food">🍽️ 대표 음식</span>
+            <span class="photo-badge food">${menuBadge}</span>
             <img src="${d.image}" alt="${safeEsc(d.name)}" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this, '${safeEsc(d.image)}')"/>
             <figcaption class="photo-meta"><strong>${d.name}</strong></figcaption>
           </figure>
         `).join("")}
       </div>
     ` : "";
+    const extraLinksHtml = (r.extraLinks || []).map(el => `<a href="${el.url}" target="_blank" rel="noopener">${el.text} →</a>`).join("");
     return `
       <div class="card rest">
         <div class="rest-head-row">
@@ -1149,11 +1158,15 @@ function renderFoodAndBudget(fb) {
         <p>${r.desc}</p>
         <div class="rest-actions">
           <a href="${r.url}" target="_blank" rel="noopener">📍 구글맵에서 보기 →</a>
+          ${extraLinksHtml}
           ${resv && resv.url ? `<a class="resv-link-btn" href="${resv.url}" target="_blank" rel="noopener">${resv.urlLabel || "🗓️ 공식 예약하기 →"}</a>` : ""}
         </div>
       </div>
     `;
-  }).join("");
+  };
+
+  const cafesHtml = (fb.cafes || []).map(c => renderDiningCard(c, true)).join("");
+  const restsHtml = (fb.restaurants || []).map(r => renderDiningCard(r, false)).join("");
 
   const resvSummaryHtml = fb.reservationTimeline ? `
     <div class="card" style="margin-bottom:16px">
@@ -1197,6 +1210,11 @@ function renderFoodAndBudget(fb) {
   }).join("");
 
   panel.innerHTML = `
+    ${cafesHtml ? `
+      <h2>${fb.cafesTitle || "🥐 파리 · 바르셀로나 필수 베이커리 & 카페 도감"}</h2>
+      <p class="sub">${fb.cafesSubtitle || ""}</p>
+      <div class="grid">${cafesHtml}</div>
+    ` : ""}
     <h2>${fb.restaurantsTitle}</h2>
     <p class="sub">${fb.restaurantsSubtitle}</p>
     ${resvSummaryHtml}
@@ -1240,35 +1258,46 @@ function renderShopping(shopping) {
   if (!panel || !shopping) return;
 
   const safeEsc = s => String(s || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  const renderShopSpot = sp => `
+    <div class="card rest">
+      <div class="area">${sp.area}</div>
+      <h3>${sp.name}</h3>
+      <div class="rest-card-photos" style="grid-template-columns:1fr 1fr">
+        <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(sp.storeImage)}', '${safeEsc(sp.name + " 외관")}')">
+          <span class="photo-badge">🏬 거리 · 매장 외관</span>
+          <img src="${sp.storeImage}" alt="${safeEsc(sp.name)} 외관" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this, '${safeEsc(sp.storeImage)}')"/>
+          <figcaption class="photo-meta"><strong>거리 · 매장 외관</strong></figcaption>
+        </figure>
+        <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(sp.itemImage)}', '${safeEsc(sp.itemName)}')">
+          <span class="photo-badge food">🛍️ 추천 쇼핑템</span>
+          <img src="${sp.itemImage}" alt="${safeEsc(sp.itemName)}" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this, '${safeEsc(sp.itemImage)}')"/>
+          <figcaption class="photo-meta"><strong>${sp.itemName}</strong></figcaption>
+        </figure>
+      </div>
+      <p>${sp.desc}</p>
+      <div class="rest-actions">
+        <a href="${sp.url}" target="_blank" rel="noopener">📍 구글맵에서 보기 →</a>
+        ${(sp.extraLinks || []).map(el => `<a href="${el.url}" target="_blank" rel="noopener">${el.text} →</a>`).join("")}
+      </div>
+    </div>
+  `;
+
+  const parisSpots = (shopping.paris.spots || []).map(renderShopSpot).join("");
   const parisItems = (shopping.paris.items || []).map(item => {
     const linkHtml = item.link ? ` <a class="mapbtn" href="${item.link.url}" target="_blank" rel="noopener">${item.link.text}</a>` : "";
     return `<li>${item.text}${linkHtml}</li>`;
   }).join("");
 
-  const bcnSpots = (shopping.barcelona.spots || []).map(sp => `
-    <div class="card rest">
-      <div class="area">${sp.area}</div>
-      <h3>${sp.name}</h3>
-      <div class="rest-card-photos" style="grid-template-columns:1fr 1fr">
-        <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(sp.storeImage)}', '${safeEsc(sp.name + " 매장 입구")}')">
-          <span class="photo-badge">🏪 매장 입구</span>
-          <img src="${sp.storeImage}" alt="${safeEsc(sp.name)} 매장 입구" referrerpolicy="no-referrer" loading="lazy"/>
-          <figcaption class="photo-meta"><strong>매장 외관 · 입구</strong></figcaption>
-        </figure>
-        <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(sp.itemImage)}', '${safeEsc(sp.itemName)}')">
-          <span class="photo-badge food">🛍️ 추천 상품</span>
-          <img src="${sp.itemImage}" alt="${safeEsc(sp.itemName)}" referrerpolicy="no-referrer" loading="lazy"/>
-          <figcaption class="photo-meta"><strong>${sp.itemName}</strong></figcaption>
-        </figure>
-      </div>
-      <p>${sp.desc}</p>
-      <a href="${sp.url}" target="_blank" rel="noopener">구글맵에서 보기 →</a>
-    </div>
-  `).join("");
+  const bcnSpots = (shopping.barcelona.spots || []).map(renderShopSpot).join("");
+  const bcnItems = (shopping.barcelona.items || []).map(item => {
+    const linkHtml = item.link ? ` <a class="mapbtn" href="${item.link.url}" target="_blank" rel="noopener">${item.link.text}</a>` : "";
+    return `<li>${item.text}${linkHtml}</li>`;
+  }).join("");
 
   panel.innerHTML = `
     <h2>${shopping.paris.title}</h2>
     <p class="sub">${shopping.paris.subtitle}</p>
+    ${parisSpots ? `<div class="grid">${parisSpots}</div>` : ""}
     <div class="card">
       <h3>${shopping.paris.cardTitle}</h3>
       <ul class="check">${parisItems}</ul>
@@ -1278,8 +1307,8 @@ function renderShopping(shopping) {
     <p class="sub">${shopping.barcelona.desc}</p>
     ${bcnSpots ? `<div class="grid">${bcnSpots}</div>` : ""}
     <div class="card">
-      <h3>그라시아 거리 & 고딕 지구 부티크</h3>
-      <p>그라시아 거리(Passeig de Gràcia)에 주요 명품·SPA 브랜드가 몰려 있고, 고딕 지구·엘 보른엔 현지 디자이너 숍이 많습니다.</p>
+      <h3>${shopping.barcelona.cardTitle || "바르셀로나 쇼핑거리 & 택스리펀 요약"}</h3>
+      ${bcnItems ? `<ul class="check">${bcnItems}</ul>` : `<p>그라시아 거리(Passeig de Gràcia)에 주요 명품·SPA 브랜드가 몰려 있고, 포르탈 데 란젤과 고딕 지구·엘 보른엔 백화점과 현지 디자이너 숍이 이어집니다.</p>`}
       <a href="${shopping.barcelona.link.url}" target="_blank" rel="noopener">${shopping.barcelona.link.text}</a>
     </div>
   `;

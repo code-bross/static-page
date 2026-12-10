@@ -2,7 +2,7 @@
   "meta": {
     "route": "Paris → Barcelona · 2027.02.06 – 02.14",
     "title": "파리·바르셀로나 9일 여행 일정",
-    "description": "파리 4박 · 바르셀로나 3박의 4인 여행. 확정 항공·호텔은 유지하고 파리 시내 산책과 바르셀로나 지역별 코스를 묶었어요. 날짜별 지도에서 장소를 누르고, 각 일정의 사진·설명과 참고 링크를 펼쳐보세요.",
+    "description": "파리 4박 · 바르셀로나 3박의 4인 가족 여행. 파리 유튜브 가이드 8편의 구역별 무역행 동선, 1등 바게트·디저트 카페, 6대 핵심 쇼핑거리를 모두 반영했어요.",
     "facts": [
       {
         "icon": "✈️",
@@ -155,7 +155,7 @@
   ],
   "itinerary": {
     "title": "날짜별 일정 — 상세 버전",
-    "subtitle": "루브르 2/7(일) · 파리 시내 2/8(월) · 베르사유 2/9(화) → 바르셀로나 2/10~13. 항공편 외 시각은 추천안이며 현지 시각 기준입니다. 2027년 운영시간·예약 가능 여부는 공식 안내에서 재확인하세요.",
+    "subtitle": "파리 구역별 동선 최적화! 루브르·라파예트·몽마르트 2/7(일) · 시테섬·마레·생제르맹·샹젤리제 2/8(월) · 베르사유·봉마르셰(버터 진공포장) 2/9(화) → 바르셀로나 2/10~13.",
     "days": [
       {
         "dayNum": "DAY 1",
@@ -163,7 +163,7 @@
           "2027-02-06"
         ],
         "flight": "OZ501",
-        "title": "2/6 (토) 인천 → 파리 도착 · 에펠탑 야경",
+        "title": "2/6 (토) 인천 → 파리 도착 · 코메르스 거리 · 화이트 에펠",
         "city": "파리",
         "image": "images/day1_eiffel_night.jpg",
         "imageAlt": "밤에 황금빛 조명이 켜진 에펠탑",
@@ -222,17 +222,22 @@
           },
           {
             "time": "18:00",
-            "title": "Citadines Tour Eiffel 체크인",
-            "tags": [],
-            "desc": "에펠탑 도보권 레지던스형 호텔. 방 배정 후 짐 풀고 가볍게 샤워·환복. 호텔 주변에 빵집·마트가 있어 다음날 아침 준비물 사기 좋습니다.",
+            "title": "Citadines Tour Eiffel 체크인 · 코메르스 쇼핑거리 확인",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "15구 로컬 쇼핑거리"
+              }
+            ],
+            "desc": "에펠탑 도보권 아파트형 레지던스(냉장고·전자레인지 완비) 체크인! 바로 뒤편 15구 로컬 쇼핑거리 '코메르스 거리(Rue du Commerce · 모노프리 마트·약국·부티크 밀집)'에서 생수·과일을 챙기기 좋습니다.",
             "links": [
               {
                 "url": "https://www.google.com/maps/search/?api=1&query=Citadines+Tour+Eiffel+Paris",
                 "text": "📍 호텔 구글맵"
               },
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Eiffel+Tower+Paris",
-                "text": "📍 에펠탑 구글맵"
+                "url": "https://www.google.com/maps/search/?api=1&query=Rue+du+Commerce+75015+Paris",
+                "text": "🛍️ 코메르스 쇼핑거리"
               }
             ],
             "id": "day-1-stop-4",
@@ -300,9 +305,14 @@
           },
           {
             "time": "20:30",
-            "title": "샹드마르스 공원 → 에펠탑 야경 산책",
-            "tags": [],
-            "desc": "정각마다 반짝이는 에펠탑 조명을 가장 가까이서 보는 코스. 강변 쪽으로 내려가면 세느강 야경까지 한 번에 보입니다. 어머니와 함께 천천히 40분 정도 산책 권장.",
+            "title": "샹드마르스 · 트로카데로 → 정각 '화이트 에펠' 야경 산책",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "정각 5분 스파클링"
+              }
+            ],
+            "desc": "일몰 후 매시 정각마다 5분간 다이아몬드처럼 반짝이는 에펠탑(21:00 정각 추천 · 새벽 화이트 에펠보다 안전하고 화려한 정각 스파클링!). 트로카데로 광장(Carette 카페 인근) 또는 호텔 도보권 샹드마르스에서 감상합니다.",
             "links": [
               {
                 "url": "https://www.google.com/maps/search/?api=1&query=Champ+de+Mars+Paris",
@@ -368,46 +378,57 @@
             "detail": "야간 에펠탑 산책 후 복귀 시 대로변 모퉁이 Citadines 간판이 밝게 켜져 있어 길 찾기가 안전하고 편리합니다."
           }
         ],
-        "tip": "💡 첫날 팁: 장거리 비행 후라 무리한 일정은 피했어요. 야경 산책만 해도 파리 도착 실감이 납니다. 2월 파리 일몰은 18시 전후라 도착 직후부터 야경을 보기 좋습니다.",
-        "route": "CDG → 호텔 → 저녁 → 에펠탑 → 호텔. 장거리 비행 후 산책은 컨디션에 따라 생략."
+        "tip": "💡 첫날 팁: 호텔 바로 옆 코메르스 쇼핑거리(Rue du Commerce) 모노프리에서 물·간식을 사고, 21:00 정각 에펠탑 스파클링만 가볍게 보고 일찍 쉬세요.",
+        "route": "CDG → Citadines 호텔(코메르스 거리) → Le Café du Commerce 저녁 → 21:00 정각 에펠탑 야경 → 호텔."
       },
       {
         "dayNum": "DAY 2",
         "dates": [
           "2027-02-07"
         ],
-        "title": "2/7 (일) 루브르 박물관 · 튈르리 · 몽마르트",
+        "title": "2/7 (일) 루브르 · 팔레루아얄 · 안젤리나 · 라파예트 백화점 · 몽마르트 빵지순례",
         "city": "파리",
         "image": "images/day2_louvre_pyramid.jpg",
         "imageAlt": "루브르 박물관 유리 피라미드와 안뜰",
         "timeline": [
           {
             "time": "08:00",
-            "title": "호텔 조식 · 출발 준비",
-            "tags": [],
-            "desc": "호텔에서 루브르까지 대중교통 또는 택시로 이동합니다. 도보 20분으로 잡지 말고 이동·입장 대기 여유를 두세요.",
+            "title": "15구 아침 블랑제리 — L'Artisan des Gourmands & 루브르 출발",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "유튜브 추천 빵집"
+              }
+            ],
+            "desc": "호텔에서 도보 7분 거리의 15구 현지인 사랑방 블랑제리 L'Artisan des Gourmands(유튜버 조이 추천)에서 갓 구운 버터 크루아상·뺑오쇼콜라로 아침을 열고 메트로 8·1호선 또는 우버로 루브르로 이동합니다.",
             "links": [
+              {
+                "url": "https://maps.app.goo.gl/6z8f8FhcspGH1sVE7",
+                "text": "🥐 L'Artisan des Gourmands"
+              },
               {
                 "url": "https://www.google.com/maps/search/?api=1&query=Citadines%20Tour%20Eiffel%20Paris",
                 "text": "📍 파리 호텔 구글맵"
               }
             ],
             "id": "day-2-stop-1",
-            "lat": 48.849,
-            "lng": 2.295,
-            "photoQuery": "Citadines Tour Eiffel Paris",
-            "photoLabel": "파리 호텔 조식 라운지",
-            "isHotel": true,
-            "hotelName": "Citadines Tour Eiffel Paris (호텔 건물 외관 & 객실·조식당 내부)",
-            "exteriorImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODAxMzBfMjY1%2FMDAxNTE3MzIxODQzNTg4.kbg1p6tZZYpnqoUTgX0IKboREyE7eY-0_RKHi5_cpj8g.SPHzcJiCSJwv3B3F_bCbbd2DTDat2_fvHaWAGztfX3Mg.JPEG.chobbo1004%2Fa8e3e6c800cae5f21cfb862f126169d3.jpg&type=sc960_832",
-            "exteriorAlt": "아침 햇살을 받는 Citadines Tour Eiffel 흰색 오스만 건물 외관",
-            "roomImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA1MjRfMjg3%2FMDAxNzE2NTM3MjQ0OTg0.G_KAkoySANDRUqOfHL9BLhZ-obEQ_5FPPsqYWJH9mDIg.Bk_BWm8QadhGTj9gFZ2UMg8i7w6Yb1SaZyQtY88NUW8g.JPEG%2FIMG_8882.jpg&type=sc960_832",
-            "roomAlt": "Citadines Tour Eiffel Paris 객실 내부",
-            "facilityBadge": "조식 라운지 내부",
-            "facilityTitle": "1층 조식 다이닝 라운지 내부",
-            "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMDVfMjQ1%2FMDAxNzkxMTg0OTQ0OTk3.q93z689nIv8n8C74yG-fyljjiaaA-bAQitWob5Ymr7cg.BnwI6Xs-XefvfL8SbXy_yRNPlFhuNefDlTXl4P4ej-gg.PNG%2F%25BD%25C3%25C5%25B8%25B5%25F2_%25C5%25F5%25B8%25A3_%25BF%25A1%25C6%25E7_%25C6%25C4%25B8%25AE5.png&type=sc960_832",
-            "facilityAlt": "Citadines Tour Eiffel 실제 조식 다이닝 라운지 내부",
-            "detail": "1층 조식 라운지 또는 호텔 바로 옆 파리 블랑제리(빵집) 크루아상으로 아침 식사 후 루브르로 출발합니다."
+            "lat": 48.8427,
+            "lng": 2.2974,
+            "photoQuery": "L'Artisan des Gourmands Paris",
+            "photoLabel": "L'Artisan des Gourmands",
+            "isRestaurant": true,
+            "spotKind": "cafe",
+            "restaurantName": "L'Artisan des Gourmands (15구 호텔 도보권 · 수제 크루아상·타르트 맛집)",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MjdfMjQ1%2FMDAxNzg3ODEwMzk5NTgw.ciIPrfDK9hO2ik6uwbwJl_eBfBtPJa80X85rGyQ1VCMg.DEZeudOAv4BDEGCN5VzmRKKLKogPT_1a2PVaKSkvS9Ig.JPEG%2FIMG%25A3%25DF1775.jpg&type=sc960_832",
+            "storeAlt": "15구 L'Artisan des Gourmands 블랑제리 진열대 외관",
+            "dishes": [
+              {
+                "name": "이즈니 버터 크루아상 & 뺑 오 쇼콜라",
+                "desc": "겹겹이 바삭한 페이스트리 결과 진한 프랑스 버터 풍미의 모닝 빵",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MjdfMjcg%2FMDAxNzg3ODEwNDQwMTEy.e9DQ24TXGX21OV1m8F_4uYCZj9dBZrzB0iVlfqis53Ug.zGoSOTQu5ZitJu4CWmnOJD26D41EYG-4knhVoapNAFQg.JPEG%2FIMG%25A3%25DF0828.jpg&type=sc960_832"
+              }
+            ],
+            "detail": "일요일 휴무 여부는 방문 전 구글맵 영업시간을 확인하고, 휴무 시 호텔 바로 앞 코메르스·그르넬 거리 동네 블랑제리에서 갓 구운 바게트와 크루아상을 즐기세요."
           },
           {
             "time": "09:00",
@@ -587,79 +608,171 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fshop1.phinf.naver.net%2F20231211_165%2F1702290243815IQOQa_JPEG%2F103426023460406417_485292209.JPG&type=sc960_832"
               }
             ],
-            "detail": "박물관 내부 카페를 제외하고 루브르 밖 도보권에서 평점과 가성비가 검증된 식당들로 구성했습니다."
+            "detail": "박물관 내부 카페를 제외하고 루브르 밖 팔레 루아얄 도보권에서 평점과 가성비가 검증된 식당들로 구성했습니다."
           },
           {
-            "time": "14:00",
-            "title": "튈르리 정원 산책 → 콩코르드 광장",
-            "tags": [],
-            "desc": "루브르를 나와 바로 연결되는 정원. 분수대 의자에 앉아 쉬면서 사진 찍기 좋은 구간. 정원을 가로지르면 콩코르드 광장과 샹젤리제 시작점이 보입니다.",
+            "time": "13:30",
+            "title": "팔레 루아얄 정원(뷔렌의 기둥) · 리볼리 디저트 카페 (Angelina / Café Nuances)",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "1구 정원 · 디저트 살롱"
+              }
+            ],
+            "desc": "강을 건너지 않고 강북 1구 동선으로 직결! 루브르 바로 위 팔레 루아얄 정원(스트라이프 기둥 포토스팟 & Café Kitsuné)을 산책한 뒤, 튈르리 정원 맞은편 리볼리 아케이드의 1903년 전통 살롱 Angelina(몽블랑 & 핫쇼콜라) 또는 생토노레 거울 인테리어 스페셜티 카페 Café Nuances(로즈·바닐라 라떼)에서 따뜻하게 쉬어갑니다.",
             "links": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Tuileries+Garden+Paris",
-                "text": "📍 튈르리 정원 구글맵"
+                "url": "https://maps.app.goo.gl/TGjHyHrxo3fzEXE49",
+                "text": "🌿 팔레 루아얄 정원"
               },
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Place+de+la+Concorde+Paris",
-                "text": "📍 콩코르드 광장 구글맵"
+                "url": "https://www.google.com/maps/search/?api=1&query=Angelina+226+Rue+de+Rivoli+Paris",
+                "text": "🌰 Angelina 리볼리 본점"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Cafe+Nuances+Danielle+Casanova+Paris",
+                "text": "☕ Café Nuances (생토노레)"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Tuileries+Garden+Paris",
+                "text": "📍 튈르리 정원"
               }
             ],
             "id": "day-2-stop-6",
-            "lat": 48.8635,
-            "lng": 2.3275,
-            "photoQuery": "Jardin des Tuileries Paris",
-            "photoLabel": "튈르리 정원",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjA2MjdfMjI4%2FMDAxNjU2Mjg4NTUyNTY3.d-RUWtO97YZG0LLd3fxRzPXqDKD3sEFzDb8IUhIp8-Mg.8rFEy0hcLjEbH69hhpmXbWe5Bvpke-u_xKsw39avrFMg.JPEG.tjdahdo%2FIMG_4789.jpg&type=sc960_832",
-            "imageAlt": "파리 튈르리 정원 원형 분수대와 산책로",
-            "entrance_fee": "무료 (공립 역사 정원)",
-            "docent_topic": "카트린 드 메디치 왕비의 기와 공장 터에서 완성된 프랑스식 정원의 원형",
-            "docent_guide": "'튈르리(Tuileries)'라는 이름은 과거 이곳에 붉은 **기왓장(Tuile)을 굽던 가마터**가 있었던 데서 유래했습니다. 1564년 남편 앙리 2세를 잃은 **카트린 드 메디치 왕비**가 고향 피렌체를 그리워하며 이곳에 궁전과 이탈리아식 정원을 세웠고, 100년 뒤 루이 14세의 천재 조경가 **앙드레 르 노트르**가 완벽한 좌우 대칭의 프랑스식 기하학 정원으로 재탄생시켰습니다.\n\n### 🧭 8km 일직선 '파리 역사 축(Axe historique)'\n정원 중앙 산책로에 서서 앞뒤를 바라보세요! 등 뒤의 **루브르 피라미드 → 카루젤 개선문 → 튈르리 정원 → 콩코르드 오벨리스크 → 샹젤리제 대로 → 에투알 개선문 → 저 멀리 신도시 라데팡스의 그랑드 아르슈**까지 무려 8km가 자로 잰 듯 일직선으로 관통하는 파리 도시계획의 백미를 한눈에 확인할 수 있습니다. 분수대 주변에 놓인 파리지앵의 상징 초록색 철제 의자에 앉아 잠시 다리를 쉬어가세요.",
-            "masterpieces": [
+            "lat": 48.8652,
+            "lng": 2.3284,
+            "photoQuery": "Angelina Paris Mont Blanc Cafe Nuances",
+            "photoLabel": "안젤리나 · 카페 뉘앙스",
+            "isRestaurant": true,
+            "spotKind": "cafe",
+            "restaurantName": "Angelina 리볼리 본점 (몽블랑·핫쇼콜라) & Café Nuances · 팔레 루아얄",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjhfMjgw%2FMDAxNzkwNjAxMDk0NTAy.a1_7obE1rULdaasSjJ48peN02ozadzZUHDjQeLTjYZQg.kc2_7BVjrYgfjJs82ITHyZzOkkoCKKjeqQfaj_DSaWAg.JPEG%2FIMG%25A3%25DF0941.jpg&type=sc960_832",
+            "storeAlt": "튈르리 정원 맞은편 리볼리 아케이드의 Angelina Paris 본점 입구",
+            "dishes": [
               {
-                "title": "튈르리 대분수 & 파리 역사 축선 (1664 조경)",
-                "artist": "앙드레 르 노트르 (André Le Nôtre)",
-                "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjA2MjdfMjI4%2FMDAxNjU2Mjg4NTUyNTY3.d-RUWtO97YZG0LLd3fxRzPXqDKD3sEFzDb8IUhIp8-Mg.8rFEy0hcLjEbH69hhpmXbWe5Bvpke-u_xKsw39avrFMg.JPEG.tjdahdo%2FIMG_4789.jpg&type=sc960_832",
-                "desc": "베르사유 정원의 전신이 된 프랑스식 기하학 정원이며 마욜·로댕 등 근현대 야외 조각상들이 정원 곳곳을 수놓고 있습니다."
+                "name": "안젤리나 시그니처 몽블랑 & 아프리칸 핫쇼콜라",
+                "desc": "코코 샤넬이 사랑한 진한 밤 크림 머랭 디저트와 걸쭉한 수제 핫초코 (테이크아웃 줄이 훨씬 빠름!)",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAzMDZfMjQw%2FMDAxNzQxMjY2NDk5OTQ1.q25rfKOrqKlQJSCahZWP6icWhqWftW6BQvgdKXmq_Hgg.IqfzVaVImyrWKYuWvioY4p6WC8cetBqGJfx75e3RnA4g.JPEG%2FIMG_4258.JPG&type=sc960_832"
+              },
+              {
+                "name": "팔레 루아얄 '뷔렌의 기둥' & Café Nuances 라떼",
+                "desc": "흑백 스트라이프 원기둥 포토존과 생토노레 오렌지·거울 감성 스페셜티 커피",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAxMzBfMTg3%2FMDAxNzY5Nzg0NzY4MzQw.qAqWmvWj6eWfDIa1FnBSCpBRn0KYKiUxLPqfId-7fuQg.bxCog94eNyUIw56HURkvUmLz5CZgOLW9gzSaIElCpVgg.JPEG%2FIMG%25A3%25DF4347.jpg&type=sc960_832"
               }
             ],
-            "detail": "튈르리 정원 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "entrance_fee": "팔레 루아얄·튈르리 정원 무료",
+            "docent_topic": "리슐리외 추기경의 팔레 루아얄 회랑과 코코 샤넬의 단골 살롱 리볼리 아케이드",
+            "docent_guide": "루브르 바로 북쪽 **팔레 루아얄(Palais-Royal)**은 현대미술가 다니엘 뷔렌의 260개 흑백 줄무늬 기둥과 파리 최초의 명품 쇼핑 아케이드가 어우러진 숨은 보석입니다. 이어지는 **리볼리 거리(Rue de Rivoli)** 회랑은 나폴레옹이 비 오는 날에도 시민들이 우산 없이 산책·쇼핑하도록 설계한 아케이드 거리로, 1903년 문을 연 **안젤리나(Angelina)** 10번 테이블은 디자이너 코코 샤넬이 매일 핫쇼콜라와 몽블랑을 즐기던 전설적 명소입니다.",
+            "masterpieces": [
+              {
+                "title": "팔레 루아얄 정원 & 다니엘 뷔렌 <두 개의 고원(뷔렌의 기둥)>",
+                "artist": "다니엘 뷔렌 (Daniel Buren, 1986)",
+                "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMDlfMjYg%2FMDAxNzk0MTk4MDU2OTkw.UY1z9aPy5mBcAtq3OrWBlqcZ1KvWVFsm4-34He-y_e0g.iXvr4QAShn5WDerpPlgYv-ivRu8V7xhQpQwU9rSjbAwg.JPEG%2F%25C8%25AD%25B8%25E9_%25C4%25B8%25C3%25B3_2026-11-09_132043.jpg&type=sc960_832",
+                "desc": "고전적인 17세기 궁전 중정에 높이 다른 260개의 줄무늬 대리석 원기둥을 배치한 파리지앵 최고의 감성 산책로."
+              }
+            ],
+            "detail": "안젤리나 살롱 착석 대기가 길 경우 입구 왼편 부티크 테이크아웃 카운터를 이용하면 대기 시간을 크게 아낄 수 있습니다."
           },
           {
-            "time": "15:30",
-            "title": "세느강변 산책 · 오르세 미술관 외관",
-            "tags": [],
-            "desc": "강 건너 오르세 미술관은 외관만 보고 사진 촬영. 시간이 여유 있으면 내부 30분만 들러도 인상파 작품을 볼 수 있지만, 이날은 체력 우선으로 외관만 권장.",
+            "time": "15:00",
+            "title": "오페라 · 오스만 쇼핑거리 — 갤러리 라파예트 백화점 & 무료 루프탑 전망대",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "쇼핑거리 · 무료전망대"
+              }
+            ],
+            "desc": "팔레 루아얄·생토노레에서 오페라 대로를 따라 9구 오스만 백화점 쇼핑거리로 북상합니다(일요일 정상 영업!). 갤러리 라파예트 본관의 화려한 아르누보 유리 돔과 구르메(Gourmet) 식품관을 구경하고, 본관 8층 무료 루프탑 테라스에서 오페라 가르니에와 에펠탑 파노라마를 한눈에 담으세요.",
             "links": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e+d%27Orsay+Paris",
-                "text": "📍 오르세 구글맵"
+                "url": "https://www.google.com/maps/search/?api=1&query=Galeries+Lafayette+Haussmann+Paris",
+                "text": "🛍️ 갤러리 라파예트 오스만"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Lafayette+Gourmet+Paris",
+                "text": "🧈 라파예트 구르메 식품관"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Printemps+Haussmann+Paris",
+                "text": "🏬 바로 옆 프렝탕 백화점"
               }
             ],
             "id": "day-2-stop-7",
-            "lat": 48.86,
-            "lng": 2.3266,
-            "photoQuery": "Musee d'Orsay Paris exterior",
-            "photoLabel": "오르세 미술관",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA1MTlfNDkg%2FMDAxNzQ3NjUxNTM2MjEw.qFT8sjaC65J_5o_LKJjPWKUtN3_sXs-oue-IZs5SLyQg.r4xZx0dXShaHfsbPR2FlkN9wGAMw0JI1DJKLHFe55lIg.JPEG%2F20240527_140907.jpg&type=sc960_832",
-            "imageAlt": "세느강변에서 바라본 오르세 미술관 외관",
-            "entrance_fee": "세느강변 외관 감상 무료 (내부 입장 시 성인 €16)",
-            "docent_topic": "1900년 만국박람회의 폐기차역이 인상주의 예술의 성전으로 부활하다",
-            "docent_guide": "세느강 건너편 우아한 돔과 두 개의 대형 시계탑이 돋보이는 **오르세 미술관(Musée d'Orsay)**은 세계에서 가장 성공적인 근대 건축 재생 사례로 꼽힙니다!\n\n### 🚂 기차역에서 모네·고흐의 집으로\n원래 이 건물은 **1900년 파리 만국박람회** 방문객들을 도심 한복판으로 실어 나르기 위해 건축가 빅토르 랄루가 세운 **오르세 기차역과 호텔**이었습니다. 그러나 열차가 길어지고 고속화되면서 플랫폼이 짧아져 1939년 이후 폐역이 되었고, 1970년대에는 철거 후 현대식 호텔을 지을 뻔했죠. 시민들의 보존 운동 끝에 이탈리아 여성 건축가 가에 아울렌티가 기차역의 아치형 유리 천장과 대형 시계를 그대로 살려 **1986년 인상주의 미술관**으로 개관했습니다.\n\n### 🕰️ 루브르와 퐁피두를 잇는 시대의 다리\n파리의 국립 미술관은 시대별로 역할을 나눕니다: **루브르(~1848년 고전)** → **오르세(1848~1914년 인상주의·후기인상주의: 마네, 모네, 르누아르, 반 고흐)** → **퐁피두 센터(1914년~ 현대미술)**. 튈르리 강변 산책로에서 바라보는 옛 기차역 외관 자체가 한 폭의 그림입니다.",
-            "masterpieces": [
+            "lat": 48.8738,
+            "lng": 2.332,
+            "photoQuery": "Galeries Lafayette Haussmann Dome Rooftop",
+            "photoLabel": "갤러리 라파예트 · 오스만",
+            "isRestaurant": true,
+            "spotKind": "shop",
+            "restaurantName": "Galeries Lafayette Haussmann (본관 유리 돔 · 구르메 식품관 · 무료 루프탑)",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MTBfMTcg%2FMDAxNzg2MzYwOTg2OTc0.EeZOAVMRaPjttIwTyTRPYzfRFR_zoFAak8dxN2-IEKEg.ybQLiS4NyvLGrK6vs037XFhMMjON-216Y75sdAlYTZAg.JPEG%2FIMG%25A3%25DF9158.jpg&type=sc960_832",
+            "storeAlt": "갤러리 라파예트 오스만 본관 1912년 아르누보 스테인드글라스 돔",
+            "dishes": [
               {
-                "title": "오르세 옛 기차역 보자르 파사드 & 대형 시계탑 (1900)",
-                "artist": "빅토르 랄루 (Victor Laloux) 설계",
-                "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA1MTlfNDkg%2FMDAxNzQ3NjUxNTM2MjEw.qFT8sjaC65J_5o_LKJjPWKUtN3_sXs-oue-IZs5SLyQg.r4xZx0dXShaHfsbPR2FlkN9wGAMw0JI1DJKLHFe55lIg.JPEG%2F20240527_140907.jpg&type=sc960_832",
-                "desc": "철골 기차역 구조를 석조 보자르 외벽으로 감싸 루브르 궁전과의 경관 조화를 이룬 1900년 파리 벨 에포크 건축의 상징."
+                "name": "본관 8층 무료 루프탑 에펠탑·오페라 전망대",
+                "desc": "입장료 없이 엘리베이터·에스컬레이터로 편하게 오르는 파리 도심 최고 뷰포인트",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAxMjNfMTY1%2FMDAxNzM3NjA0NDUxMTcw.coR3AruhYQcGoDRV7_RHeUNHXp1TTDrlBVKkUxMdgmIg.eax6jr_mc1KlcG7YFe-I2lqalomuEDrFRWyhMDGualog.JPEG%2FIMG_7551.JPG&type=sc960_832"
               }
             ],
-            "detail": "오르세 외관과 강변 산책 참고 사진입니다. 이후 몽마르트까지는 대중교통이나 택시로 이동하세요."
+            "detail": "많은 파리 상점이 일요일에 쉬지만 오스만 대로의 대형 백화점(갤러리 라파예트·프렝탕)은 일요일에도 영업해 2/7(일) 동선 효율이 최고입니다. 여권 원본(또는 사본 규정 확인) 지참 시 당일 합산 €100.01 이상 택스리펀 서류 발급 가능!"
           },
           {
-            "time": "17:00",
-            "title": "몽마르트 언덕 · 사크레쾨르 대성당",
+            "time": "16:30",
+            "title": "몽마르트 사랑해벽 & 1등 바게트·슈크림 성지 — Le Grenier à Pain · Mamiche",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "바게트 대상 · 핫플 빵집"
+              }
+            ],
+            "desc": "라파예트에서 북쪽으로 10분이면 닿는 몽마르트 초입(아베스·마르티르 거리)! 한국어 '사랑해'가 적힌 사랑해벽에서 사진을 찍고, 도보 2분 거리의 파리 바게트 그랑프리 2회 우승(대통령궁 납품!) 빵집 Le Grenier à Pain의 1등 바게트와 파리 최고 인기 베이커리 Mamiche의 바닐라 슈크림빵(Choux à la crème)을 맛봅니다.",
+            "links": [
+              {
+                "url": "https://maps.app.goo.gl/wgUt5RRScbW6kaca7",
+                "text": "🥖 Le Grenier à Pain (1등 바게트)"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Mamiche+45+Rue+Condorcet+Paris",
+                "text": "🥐 Mamiche (슈크림·시나몬롤)"
+              },
+              {
+                "url": "https://maps.app.goo.gl/bXXhmhrp2mubbcHY7",
+                "text": "💙 사랑해벽 (아베스역)"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Tranche+Rochechouart+Paris",
+                "text": "🍞 Tranché (사워도우)"
+              }
+            ],
+            "id": "day-2-stop-7b",
+            "lat": 48.8845,
+            "lng": 2.3385,
+            "photoQuery": "Le Grenier a Pain Abbesses Mamiche Paris",
+            "photoLabel": "사랑해벽 · 그르니에 아 팽 · 마미슈",
+            "isRestaurant": true,
+            "spotKind": "cafe",
+            "restaurantName": "Le Grenier à Pain Abbesses (파리 1등 바게트) & Mamiche (바닐라 슈크림)",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDAzMjlfOTkg%2FMDAxNTg1NDY1OTcyNDE3.Dps27V00hQZUr_8RM9gMsrbM3xFYawObZUVO7dOPP_Ig.rRVBIdm_lFlo4EBqHf-XRe2OfI1iNIyuIma9ywk96rog.JPEG.jjk870808%2F20200329_155136.jpg&type=sc960_832",
+            "storeAlt": "몽마르트 아베스 거리의 파리 바게트 대상 수상 블랑제리 Le Grenier à Pain 외관",
+            "dishes": [
+              {
+                "name": "파리 그랑프리 1등 전통 바게트 (Le Grenier à Pain)",
+                "desc": "겉은 크러스트가 살아있고 속은 쫄깃고소해 엘리제궁에 1년간 납품된 우승 바게트",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjlfMTcy%2FMDAxNzk1OTI2NTA1Mjgw.FFKBPuapJc413LVEIPs6IuLJ3TRDKKvU-18p1n_wFiMg.lJG9RSok38JOS35Ux6gyoXNKmxy3KJoXrAR7upa8XPYg.JPEG%2FIMG%25A3%25DF3297.jpg&type=sc960_832"
+              },
+              {
+                "name": "마미슈 바닐라 슈 아 라 크렘 (Mamiche)",
+                "desc": "론지 브이로그 강추! 바닐라빈 크림이 터질 듯 가득 찬 슈크림과 시나몬 브리오슈 (일·월 휴무 시 Tranché 대체)",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjZfMTM5%2FMDAxNzk1NjkyODA0NjIw.drfVei_FKMjTBhH9yJQCU3P0DExlaKQgNMVNssk2qH0g.9g8XVlMAUFq6KANAnWgBRAhYbsmw3zw2199HqWqpw_0g.JPEG%2FKakaoTalk_20261125_160422413_10.jpg&type=sc960_832"
+              }
+            ],
+            "detail": "※ 주의: Mamiche는 일·월 정기휴무이므로 일요일(2/7)에는 아베스 거리의 Le Grenier à Pain(일요일 영업!)과 바로 아래 미식 상점가 마르티르 거리(Rue des Martyrs · Tranché 등)를 공략하세요!"
+          },
+          {
+            "time": "17:20",
+            "title": "몽마르트 언덕 · 사크레쾨르 대성당 · 테르트르 광장",
             "tags": [],
-            "desc": "메트로로 이동 후 푸니쿨라로 언덕 정상까지. 대성당 앞 계단에서 파리 전경을 보고, 테르트르 광장의 화가 거리 산책. 일몰 타이밍이 가장 예쁩니다.",
+            "desc": "아베스 골목에서 푸니쿨라(케이블카)를 타고 계단 부담 없이 언덕 정상까지! 대성당 앞 파리 노을 전경을 보고 테르트르 광장 화가 거리를 산책합니다.",
             "links": [
               {
                 "url": "https://www.google.com/maps/search/?api=1&query=Sacre-Coeur+Montmartre+Paris",
@@ -677,6 +790,12 @@
             "photoLabel": "몽마르트 · 사크레쾨르",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODA0MjRfMTQ5%2FMDAxNTI0NTU1MTM1ODI5.7KjYphUeOmtTMIMtvYT_YujDksFWlMVg-UbLaNOGY0Ug.V4WnSXTnqiJh8aDYmKelSmNpoqn2yYB70g5NvQp8XD8g.JPEG.jwtour365%2F20160804_185931.jpg&type=sc960_832",
             "imageAlt": "몽마르트 언덕 사크레쾨르 대성당 외관",
+            "extraImages": [
+              {
+                "url": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA1MjdfMjU3%2FMDAxNjg1MTkyODY5NTQ0.1d3P7J5oeJMi-8fJwfguJb8UVw0tiZBbAjIsA-l-rfog.EwwxolOcLHQRbMKEJK5HRz78JLZaTg4lf72xEEY9mdkg.JPEG.jihun4402%2FIMG_3992.jpg&type=sc960_832",
+                "caption": "몽마르트 아베스역 옆 250개 언어로 적힌 사랑해벽(Mur des Je t'aime)"
+              }
+            ],
             "entrance_fee": "대성당 본당 입장 무료 (푸니쿨라 케이블카는 메트로 티켓 동일 사용)",
             "docent_topic": "비가 올수록 더 하얗게 빛나는 백색 성전과 고흐·피카소가 사랑한 예술가 언덕",
             "docent_guide": "해발 130m, 파리에서 가장 높은 자연 언덕 **몽마르트(Montmartre)**에 오르셨습니다! 이름은 로마 시대 파리 초대 주교 생 드니가 이곳에서 순교하며 잘린 머리를 두 손으로 들고 걸어갔다는 전설에서 유래한 **'순교자의 산(Mont des Martyrs)'**입니다.\n\n### ⛪ 비가 올수록 하얘지는 사크레쾨르의 비밀\n1870년 보불전쟁 패배와 파리 코뮌의 내전으로 상처 입은 프랑스 국민의 마음을 위로하고자 시민 성금으로 지어진 **사크레쾨르(성심) 대성당**입니다. 100년이 넘도록 매연 속에서도 눈부신 순백색을 유지하는 비결은 건축에 쓰인 **샤토-랑동(Château-Landon) 석회암** 덕분인데요, 빗물이 닿을 때마다 돌 표면에서 하얀 방해석(Calcite) 성분이 배어 나와 스스로 때를 씻어내기 때문입니다!\n\n### 🎨 테르트르 광장과 가난한 천재 화가들\n19세기 말 파리 도심 집값이 치솟자 아직 파리 시 외곽 시골 마을이었던 몽마르트로 **반 고흐, 르누아르, 툴루즈 로트레크, 그리고 청년 피카소**가 모여들었습니다(피카소가 입체주의의 효시 <아비뇽의 처녀들>을 그린 작업실 '세탁선'이 바로 이 언덕 아래에 있습니다!). 대성당 뒤편 **테르트르 광장(Place du Tertre)**에서 지금도 캔버스를 펼친 초상화 화가들의 낭만을 느껴보세요.",
@@ -688,35 +807,44 @@
                 "desc": "본당 천장을 가득 채운 475㎡ 규모의 <영광의 그리스도> 황금 모자이크는 세계 최대 규모 중 하나로 꼽힙니다."
               }
             ],
-            "detail": "몽마르트 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "아베스역 하차 시 나선형 계단이 매우 깊으니 어머니와 함께 반드시 엘리베이터를 이용하세요!"
           },
           {
-            "time": "19:00",
-            "title": "몽마르트 저녁 — Bouillon Pigalle / Pink Mamma (★4.7)",
-            "tags": [],
-            "desc": "몽마르트 언덕 아래 피갈(Pigalle) 구역 인기 투톱! 저렴하고 든든한 프렌치 가정식(비프 부르기뇽)을 원하면 Bouillon Pigalle, 초록 온실 인테리어 사진과 진한 트러플 파스타를 모두 잡고 싶다면 도보 4분 거리의 Pink Mamma를 선택하세요.",
+            "time": "18:50",
+            "title": "몽마르트 · 마르티르 거리 저녁 — Bouillon Pigalle / Pink Mamma / Peppe Pizzeria",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "유튜브 3대 맛집"
+              }
+            ],
+            "desc": "몽마르트 아래 피갈·마르티르 거리 대표 3선! ① 가성비 프렌치 가정식(비프 부르기뇽) Bouillon Pigalle(론지 추천), ② 초록 온실 인테리어·트러플 파스타 Pink Mamma(현진 추천 ★4.7), ③ 유럽 챔피언 화덕피자 맛집 Peppe Pizzeria Martyrs(조이 추천) 중 취향대로 골라보세요.",
             "links": [
               {
                 "url": "https://maps.google.com?q=Bouillon%20Pigalle,%2022%20Bd%20de%20Clichy,%2075018%20Paris&ftid=0x47e66e45c7d2be55:0x6c3d2c3b62dc00e6",
-                "text": "📍 Bouillon Pigalle 구글맵"
+                "text": "📍 Bouillon Pigalle"
               },
               {
                 "url": "https://maps.google.com?ftid=0x47e66e4f52148269:0xc26d9bf3451087c",
                 "text": "🍝 Pink Mamma (트러플 파스타)"
+              },
+              {
+                "url": "https://maps.app.goo.gl/p7GSWmhoLMphYeXGA",
+                "text": "🍕 Peppe Pizzeria Martyrs"
               }
             ],
             "id": "day-2-stop-9",
             "lat": 48.8841,
             "lng": 2.3387,
-            "photoQuery": "Bouillon Pigalle Montmartre Paris",
-            "photoLabel": "몽마르트 식당",
+            "photoQuery": "Bouillon Pigalle Pink Mamma Montmartre Paris",
+            "photoLabel": "몽마르트 식당 3선",
             "isRestaurant": true,
-            "restaurantName": "Bouillon Pigalle (프렌치 가정식) & Pink Mamma (★4.7 트러플 파스타)",
+            "restaurantName": "Bouillon Pigalle · Pink Mamma (트러플 파스타) · Peppe Pizzeria Martyrs",
             "reservation": {
               "status": "required",
               "badge": "📅 예약 필요 (또는 오픈 15분 전 대기)",
               "when": "출발 2~4주 전 (2027년 1월 중순 슬롯 오픈 시)",
-              "tip": "20:30 세느강 유람선 일정이 이어지므로 Bouillon Pigalle 온라인 사전 예약 필수! (Pink Mamma를 워크인으로 갈 경우 저녁 오픈 15~20분 전 대기가 가장 빠릅니다)",
+              "tip": "20:30 세느강 유람선 일정이 이어지므로 Bouillon Pigalle 또는 Pink Mamma 온라인 사전 예약 필수! (워크인 시 저녁 오픈 15~20분 전 대기가 가장 빠릅니다)",
               "url": "https://bouillonlesite.com/en/",
               "urlLabel": "🗓️ Bouillon 예약"
             },
@@ -734,13 +862,18 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA4MTNfMzgg%2FMDAxNTk3MzE2MjY0OTY2.L-nZQnk7WF4sjrNqCyT1T5J2pa8OwZSYCd2Pg3_JFs0g.spwgVTPWSgcfjrYypbgfxYS6A_-wKG-hYtoeZ9fNodYg.JPEG.obonparis%2FDSC02204.jpg&type=sc960_832"
               }
             ],
-            "detail": "지도는 몽마르트 아베스·피갈역 주변 참고 위치입니다. Bouillon Pigalle은 온라인 예약이 가능해 대기 줄을 줄이기 좋습니다."
+            "detail": "마르티르 거리(Rue des Martyrs)는 파리지앵이 주말 장을 보는 미식 골목이라 저녁 식사 전후 구경하기에도 매력적입니다."
           },
           {
             "time": "20:30",
-            "title": "세느강 유람선 (바토무슈/바토 파리지앵)",
-            "tags": [],
-            "desc": "패키지 포함 유람선. 바토무슈와 바토 파리지앵은 선착장이 다르므로 바우처에서 업체·선착장·탑승 시간을 확인하세요. 지도에는 임의의 선착장을 표시하지 않았습니다.",
+            "title": "세느강 유람선 (바토 파리지앵 / 바토무슈 · 야경 & 화이트 에펠)",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "패키지 포함"
+              }
+            ],
+            "desc": "패키지 포함 유람선(바우처 QR코드로 티켓 교환 없이 바로 탑승 가능 여부 확인!). 2월 기준 일몰(17:50경) 이후 정각 스파클링 시간에 맞춰 승선하면 강물 위에서 반짝이는 화이트 에펠과 파리 야경을 가장 로맨틱하게 감상할 수 있습니다.",
             "links": [],
             "id": "day-2-stop-10",
             "photoQuery": "세느강 유람선 (바토무슈/바토 파리지앵)",
@@ -755,25 +888,24 @@
                 "title": "파리 세느강변 건축군 & 알렉상드르 3세 다리 야경",
                 "artist": "1991 유네스코 세계문화유산 등재 구간",
                 "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTExMjlfMzUg%2FMDAxNTc1MDE5MzgxODc3.AyF4nI8lRNx02LSsdmGh7D58Rg_LOBMZf4zaqF_Y5dIg.ousYv9q1nB9KusacEf5f7OM7gVrC7vdX6XvRYY07ikEg.JPEG.myrealtrip%2F%25B9%25D9%25C5%25E4%25B9%25AB%25BD%25B4_%25BC%25BE%25B0%25AD_%25C0%25AF%25B6%25F7%25BC%25B1_%25285%2529.jpg&type=sc960_832",
-                "desc": "에펠탑, 앵발리드, 오르세, 루브르, 시테섬 노트르담 대성당까지 파리 핵심 명소를 한눈에 훑는 파노라마 물길."
+                "desc": "에펠탑, 앵발리드, 루브르, 시테섬 노트르담 대성당까지 파리 핵심 명소를 한눈에 훑는 파노라마 물길."
               }
             ],
-            "detail": "세느강 유람선 참고 사진입니다. 실제 선박과 선착장은 확정 바우처를 우선하세요."
+            "detail": "바토 파리지앵은 에펠탑 바로 앞 선착장에서 출발해 Citadines 호텔 복귀가 도보 12분으로 매우 가깝습니다(바우처 업체명 확인)."
           }
         ],
-        "tip": "💡 루브르 동선 팁: 전체를 다 보려면 3일도 부족해요. 이날은 드농관 핵심 작품 위주로 보고, 나머지는 정원·몽마르트에 시간을 쓰는 것이 4인 모두 지치지 않는 방법입니다.",
-        "route": "호텔 → 루브르 → 튈르리 → 몽마르트. 유람선은 확정된 선착장·바우처 시간을 우선하세요."
+        "tip": "💡 강북 일직선 동선 팁: [루브르(1구) → 팔레 루아얄·안젤리나/뉘앙스(1구) → 오페라·라파예트 백화점(9구) → 몽마르트 1등 바게트·사크레쾨르(18구)]로 강을 건너지 않고 북상하도록 설계해 어머니 체력을 크게 아꼈습니다!",
+        "route": "L'Artisan 빵집 → 루브르 → 팔레 루아얄·점심 → 안젤리나/Café Nuances → 갤러리 라파예트(루프탑) → 몽마르트(사랑해벽·1등 바게트·사크레쾨르) → 저녁 → 세느강 유람선."
       },
       {
         "dayNum": "DAY 3",
         "dates": [
           "2027-02-08"
         ],
-        "title": "2/8 (월) 시테섬 · 생제르맹 · 샹젤리제",
+        "title": "2/8 (월) 시테섬 · LV DREAM · 마레 쇼핑거리(메르시·보쥬) · 생제르맹 · 샹젤리제(라뒤레) · 개선문",
         "city": "파리",
         "image": "images/day5_champs_elysees.jpg",
         "imageAlt": "파리 쇼핑 참고 사진 — 샤넬 부티크 외관",
-        "route": "호텔 → 시테섬 → 생제르맹 점심 → 콩코르드 → 샹젤리제 → 개선문. 오전은 강변·골목 산책, 오후는 서쪽으로 이동하는 쇼핑 코스입니다.",
         "timeline": [
           {
             "time": "09:00",
@@ -882,16 +1014,107 @@
                 "desc": "석조 벽을 극도로 얇은 기둥으로 대체해 총면적 600㎡ 이상을 색유리로 채운 중세 스테인드글라스 예술의 최고봉."
               }
             ],
-            "detail": "생트샤펠 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "생트샤펠은 사전 시간예약 시에만 내부 입장을 추천하며, 생략할 경우 바로 퐁뇌프 다리를 건너 루이비통 드림(LV DREAM) 카페로 여유롭게 이어갑니다."
           },
           {
-            "time": "12:30",
-            "title": "오르세 · 생제르맹 점심 — Les Antiquaires (★4.6) / CINQ-MARS (★4.4)",
-            "desc": "기존 점심 예약 불가 식당 대신, 시테섬에서 콩코르드 광장으로 가는 길목(오르세·생제르맹 경계)의 고평점 예약 가능 맛집으로 상향했습니다! 부르고뉴 출신 프랑스인도 인정한 비프 부르기뇽 맛집 Les Antiquaires(★4.6 · 리뷰 1.3만+) 또는 후추소스 스테이크·씨배스(농어구이)가 일품인 Restaurant CINQ-MARS(★4.4) 중 선택하세요.",
+            "time": "10:45",
+            "title": "퐁뇌프 · 루이비통 카페 & 초콜릿 (LV DREAM) · 사마리텐 백화점",
+            "desc": "시테섬 퐁뇌프 다리 건너 도보 3분! 무료 루이비통 헤리티지 전시와 함께 세계 최고 파티시에 막심 프레데릭의 모노그램 케이크·초콜릿을 만나는 LV DREAM 카페(유튜버 인세인 추천 · 워크인 가능)와 아르누보 명품 백화점 사마리텐을 둘러봅니다.",
             "tags": [
               {
                 "type": "incl",
-                "text": "평점 ★4.6 상향 반영"
+                "text": "루이비통 카페 · 기념품"
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=LV+DREAM+Maxime+Frederic+at+Louis+Vuitton+Paris",
+                "text": "☕ LV DREAM 루이비통 카페"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=La+Samaritaine+Paris",
+                "text": "🏬 사마리텐 백화점"
+              }
+            ],
+            "id": "day-3-stop-3b",
+            "lat": 48.8588,
+            "lng": 2.3422,
+            "photoQuery": "LV DREAM Louis Vuitton Cafe Paris",
+            "photoLabel": "LV DREAM · 사마리텐",
+            "isRestaurant": true,
+            "spotKind": "cafe",
+            "restaurantName": "Maxime Frédéric at Louis Vuitton (LV DREAM 카페·초콜릿 & 사마리텐 백화점)",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA0MDlfMTQ0%2FMDAxNzQ0MTk1OTcxMjk1.WgLYXzUrVVpoAnYEVr_Dpr5OaRdArhDwcZzPbXH7qLog.Z5Nh2YYncO694tD27JzexfJLyXJsZvb4U-FBr1NUcDsg.JPEG%2FIMG_7102.jpg&type=sc960_832",
+            "storeAlt": "퐁뇌프 옆 루이비통 드림(LV DREAM) 외관 및 기프트 부티크",
+            "dishes": [
+              {
+                "name": "막심 프레데릭 루이비통 모노그램 파티스리 & 초콜릿",
+                "desc": "루이비통 꽃무늬 디저트와 고급 초콜릿 바(선물용 인기!) 및 라떼",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjhfNDcg%2FMDAxNzk1ODQ4NzI1NzIy.YrKJIYc4pbk_DtVpVFOayEHWGBdSrMELeDUVKghQ-Qcg.x9J6qxvt9r7GsVl4jIXFDTTWd01tTYZtt2X8rr9RxKsg.JPEG%2FIMG_3786.jpeg&type=sc960_832"
+              }
+            ],
+            "detail": "1층 무료 전시는 루이비통 공식 웹에서 무료 타임슬롯을 예약할 수 있으며, 2층 카페와 초콜릿 샵은 전시 예약 없이도 바로 입장 가능합니다(11:00 오픈 확인)."
+          },
+          {
+            "time": "11:35",
+            "title": "마레 지구 쇼핑거리(프랑 부르주아) · 메르시(Merci) · 보쥬 광장 & Carette",
+            "desc": "파리에서 가장 트렌디한 3·4구 마레 지구 쇼핑 & 카페 산책! 딥티크·아페쎄·산드로·불리 1803이 모인 프랑 부르주아 쇼핑거리(Rue des Francs-Bourgeois)와 빨간 자동차 포토존 메르시(Merci · 에코백·팔찌)를 구경하고, 파리 최초의 붉은 벽돌 광장 '보쥬 광장' 아케이드 아래 Carette에서 생크림 쇼콜라 쇼(핫초코)를 맛봅니다.",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "마레 쇼핑거리 · 카페"
+              }
+            ],
+            "links": [
+              {
+                "url": "https://maps.app.goo.gl/dqCHTaHYcv87vryp8",
+                "text": "🏛️ 보쥬 광장 구글맵"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Carette+Place+des+Vosges+Paris",
+                "text": "☕ Carette (보쥬광장 핫초코)"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Merci+111+Boulevard+Beaumarchais+Paris",
+                "text": "🛍️ Merci 메르시 편집샵"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Rue+des+Francs-Bourgeois+Paris",
+                "text": "🛍️ 프랑 부르주아 쇼핑거리"
+              }
+            ],
+            "id": "day-3-stop-3c",
+            "lat": 48.8556,
+            "lng": 2.3655,
+            "photoQuery": "Place des Vosges Merci Carette Paris",
+            "photoLabel": "보쥬 광장 · 메르시 · 까레뜨",
+            "isRestaurant": true,
+            "spotKind": "shop",
+            "restaurantName": "마레 프랑 부르주아 쇼핑거리 · Merci 편집샵 · 보쥬 광장 Carette",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjhfMjE0%2FMDAxNzkwNTk2NjU2NzA2.pl_mCqJIhIB2co4cdfUirquFzkwSjjUWZ7gijYlYVAAg.MYxEjSRe1IOoJvewVlbEwH0Hv9bZkZmSskjveQatissg.JPEG%2F900_20260923_142722.jpg&type=sc960_832",
+            "storeAlt": "마레 지구 랜드마크 Merci 편집샵 중정 빨간 피아트 포토존",
+            "dishes": [
+              {
+                "name": "보쥬 광장 회랑 & Carette 샹티이 생크림 핫초코",
+                "desc": "론지 추천! 산더미 같은 수제 샹티이 생크림을 찍어 먹는 파리 3대 쇼콜라 쇼",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMDZfODIg%2FMDAxNzkzOTY3NDUwOTY5.rGLyWtUD7Q3qIB_Da9y0Ar-jEB9mG29yTqGCxd1uMk0g.i_RXoDZD9BytmyZh96YT-cEo0Sn8NE0O7rdl23ty6Osg.JPEG%2FIMG_5304.JPEG&type=sc960_832"
+              },
+              {
+                "name": "보쥬 광장(Place des Vosges) 붉은 벽돌 아케이드",
+                "desc": "1612년 앙리 4세가 세운 완벽한 정사각형 광장 · 빅토르 위고의 집 박물관(무료) 위치",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAxMThfMTQ5%2FMDAxNzY4NzI1OTYyNjIx._qrX33Jxhfy8w8l7qTIrNjMo3FcXEzpQgDChPI-i19kg.qo3LJJxqoXukT3gB5BDRy6cODjxC2zzMYR7O0X9FB38g.JPEG%2FDSC04148.JPG&type=sc960_832"
+              }
+            ],
+            "detail": "마레 지구는 골목이 평탄하고 아기자기한 편집샵·향수 공방·카페(Sevenly Heart, Partisan Café 등)가 밀집해 가족 모두 걷기 즐거운 구역입니다."
+          },
+          {
+            "time": "13:00",
+            "title": "생제르맹데프레 / 마레 점심 — Les Antiquaires (★4.6) · CINQ-MARS · Chez Janou",
+            "desc": "점심 맛집과 생제르맹 노천카페 감성에 집중하는 여유 코스! ① 생제르맹으로 건너가 정통 뵈프 부르기뇽 맛집 Les Antiquaires(★4.6 · 리뷰 1.3만+) / 후추스테이크 CINQ-MARS(★4.4) + 문학 카페(카페 드 플로르·레 되 마고)를 즐기거나, ② 보쥬 광장 바로 옆 Chez Janou(론지 추천 프로방스 요리 & 무제한급 볼 초콜릿 무스!)에서 식사하세요.",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "평점 ★4.6 맛집 · 노천카페"
               }
             ],
             "links": [
@@ -901,68 +1124,86 @@
               },
               {
                 "url": "https://maps.app.goo.gl/hEg8Ngua1foWUhjJ9",
-                "text": "📍 Restaurant CINQ-MARS (후추스테이크)"
+                "text": "📍 CINQ-MARS (후추스테이크)"
               },
               {
-                "url": "https://maps.app.goo.gl/RmqRZ9M7tvWbmp4B7",
-                "text": "☕ TRAM 서점카페 (인생 크로크무슈)"
+                "url": "https://www.google.com/maps/search/?api=1&query=Chez+Janou+Paris",
+                "text": "🍫 Chez Janou (마레·초코무스)"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Cafe+de+Flore+Saint+Germain+Paris",
+                "text": "☕ Café de Flore (생제르맹 카페)"
               }
             ],
             "id": "day-3-stop-4",
             "lat": 48.8576,
             "lng": 2.3278,
             "photoQuery": "Les Antiquaires Rue du Bac Paris",
-            "photoLabel": "Les Antiquaires · Cinq-Mars",
+            "photoLabel": "Les Antiquaires · Chez Janou",
             "isRestaurant": true,
-            "restaurantName": "Les Antiquaires (★4.6 · 리뷰 1.3만+) & Restaurant CINQ-MARS (★4.4)",
+            "restaurantName": "Les Antiquaires (★4.6) · CINQ-MARS (★4.4) · Chez Janou (초코무스)",
             "reservation": {
               "status": "required",
               "badge": "📅 예약 필요",
               "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
-              "tip": "두 곳 모두 워크인 시 풀북으로 돌아가는 경우가 잦으므로 4인 가족 점심 테이블을 안전하게 사전 예약하세요!",
+              "tip": "세 곳 모두 인기 맛집이라 4인 가족 점심 테이블을 안전하게 온라인·전화로 사전 예약하세요!",
               "url": "https://lesantiquaires.net/?lang=en",
               "urlLabel": "🗓️ Les Antiquaires 예약"
             },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA5MTJfMTQx%2FMDAxNjk0NTI5NTAwNDMz.ntBIJkZcM1aHUSJXzYoO1PKlGDBG1C8S5qZumnHa-D8g.IJqcJNYsUVdb41LVpIgwx81RsUrAbV-o5rGe3SD-m3Ug.JPEG.von23626%2FIMG_9346.jpg&type=sc960_832",
-            "storeAlt": "오르세·생제르맹 인근 Les Antiquaires 브라세리 입구 외관",
+            "storeAlt": "생제르맹 백 거리(Rue du Bac) Les Antiquaires 브라세리 입구 외관",
             "dishes": [
-              {
-                "name": "후추소스 스테이크 & 씨배스 생선구이 (CINQ-MARS)",
-                "desc": "한국인 입맛에도 직관적으로 감칠맛 나는 후추크림 스테이크와 농어 구이",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F469%2F2019%2F01%2F25%2F0000359936_003_20190809185839573.jpg&type=sc960_832"
-              },
               {
                 "name": "오리 콩피 & 정통 뵈프 부르기뇽 (Les Antiquaires)",
                 "desc": "프랑스 현지인도 인정한 깊은 와인 풍미의 부르기뇽과 바삭한 오리 콩피",
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MjhfMjM3%2FMDAxNzc5OTMzODY1MTEy._MU0FlnIF8_kxgtnTt27zA5MZ0bJDNmS4X4WY5BV-8Eg.Po1N2qH0vyRzmCaUy32GDRwr3FFiUkkBZc9PtrDufLEg.JPEG%2FCA64E909-B50F-409B-BB75-FEBF64DE1AF5_4_5005_c.jpeg&type=sc960_832"
+              },
+              {
+                "name": "후추소스 스테이크 (CINQ-MARS) & 초코무스 (Chez Janou)",
+                "desc": "감칠맛 폭발 후추크림 스테이크 또는 커다란 도자기 볼에서 퍼주는 수제 초코무스",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMDNfMzEg%2FMDAxNzk2Mjk5MDk5NTA0.o-L0UmpiOqnpf9h4gPQGFLDRgKz78j_Lgy0Svll2T8sg.7h__mBtR0d2Np43K5XGAc8d1EJMJ2VrBUiaih-QC7Nwg.JPEG%2F00_%25B4%25EB%25C7%25A5_%25BD%25E6%25B3%25D7%25C0%25CF.jpg&type=sc960_832"
               }
             ],
-            "detail": "식사 후 세느강 로얄 다리(Pont Royal)만 건너면 바로 오후 코스 시작점인 콩코르드 광장(14:30)이라 동선이 훨씬 짧아집니다!"
+            "detail": "식사 후 세느강 로얄 다리(Pont Royal) 또는 메트로 1·12호선을 타면 바로 오후 쇼핑 시작점인 콩코르드·생토노레 거리로 이어집니다."
           },
           {
-            "time": "14:30",
-            "title": "콩코르드 광장",
-            "desc": "생제르맹에서 대중교통 또는 택시로 이동한 뒤 광장 주변부터 산책을 시작합니다. 추우면 야외 체류를 줄이세요.",
+            "time": "14:40",
+            "title": "콩코르드 광장(오텔 드 라 마린) → 생토노레 쇼핑거리(Sabre 커틀러리)",
+            "desc": "콩코르드 광장과 오텔 드 라 마린 회랑을 지나 파리 최고급 부티크 거리인 생토노레 거리(Rue Saint-Honoré · 샤넬 캄봉 본점·에르메스·고야드)와 알록달록 커틀러리 선물 성지 Sabre(사브르 파리 · 론지 추천 버터나이프!)를 구경합니다.",
             "tags": [
               {
                 "type": "incl",
-                "text": "추천 일정"
+                "text": "생토노레 쇼핑거리"
               }
             ],
             "links": [
               {
                 "url": "https://www.google.com/maps/search/?api=1&query=Place%20de%20la%20Concorde%20Paris",
-                "text": "📍 콩코르드 광장 구글맵"
+                "text": "📍 콩코르드 광장"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Rue+Saint-Honore+Paris",
+                "text": "🛍️ 생토노레 쇼핑거리"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Sabre+Paris+Saint+Honore",
+                "text": "🍴 Sabre 사브르 커틀러리"
               }
             ],
             "id": "day-3-stop-5",
             "lat": 48.8656,
             "lng": 2.3212,
-            "photoQuery": "Place de la Concorde Paris",
-            "photoLabel": "콩코르드 광장",
+            "photoQuery": "Place de la Concorde Rue Saint Honore Paris",
+            "photoLabel": "콩코르드 · 생토노레",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fimage.nmv.naver.net%2Fblog_2025_08_16_645%2FnqCWzbDS6d_03.jpg&type=sc960_832",
             "imageAlt": "룩소르 오벨리스크와 분수가 서 있는 콩코르드 광장",
-            "entrance_fee": "무료 (공공 광장)",
+            "extraImages": [
+              {
+                "url": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MThfNTkg%2FMDAxNzc5MDQxNzcxMzY0.pZnRefN-XCp0Y2qQ2UWdcoNitj13UhVhOXtEzuzrx2Yg.RtskWbmc-IXp4um4wXecdjhNjXonNHpfJo2AbaV3tlog.JPEG%2FIMG%25A3%25DF3143.jpg&type=sc960_832",
+                "caption": "생토노레·파리 기념품 인기 1순위 Sabre Paris 비스트로 커틀러리·버터나이프"
+              }
+            ],
+            "entrance_fee": "무료 (공공 광장 · 쇼핑거리)",
             "docent_topic": "루이 16세와 마리 앙투아네트의 단두대 광장에서 '화합(Concorde)'과 이집트 오벨리스크의 광장으로",
             "docent_guide": "파리에서 가장 넓은 광장인 **콩코르드 광장(Place de la Concorde)**은 화려한 분수와 달리 가장 피비린내 나는 역사를 품은 곳입니다.\n\n### ⚔️ 혁명 광장의 기요틴에서 '화합'으로\n원래 루이 15세 기마상이 있던 왕실 광장이었으나, 1789년 프랑스 대혁명 후 '혁명 광장'으로 바뀌며 중앙에 단두대(기요틴)가 설치되었습니다. **루이 16세와 마리 앙투아네트 왕비**, 그리고 혁명을 주도했던 당통과 로베스피에르까지 약 1,100여 명이 이곳에서 처형되었죠. 공포정치가 끝난 1795년, 피의 역사를 용서하고 화해하자는 뜻에서 **'콩코르드(화합)'**라는 새 이름을 붙였습니다.\n\n### 🇪🇬 왜 파리 한복판에 3,300년 된 이집트 오벨리스크가?\n왕정파와 공화파 누구에게도 치우치지 않는 중립적 기념비를 고민하던 중, 1836년 이집트 총독 무함마드 알리가 선물한 **룩소르 신전의 람세스 2세 오벨리스크(기원전 13세기, 무게 230톤)**를 중앙에 세웠습니다(프랑스는 답례로 카이로에 대형 시계탑을 보냈는데 고장 난 채 도착했다는 웃지 못할 일화가 전해집니다!). 양옆의 아름다운 청동 분수는 영화 『악마는 프라다를 입는다』의 마지막 장면에서 앤 해서웨이가 휴대폰을 던져 넣던 바로 그 분수입니다!",
             "masterpieces": [
@@ -973,40 +1214,61 @@
                 "desc": "파리에서 가장 오래된 야외 유물(약 3,300년 전 제작)로 꼭대기 피라미디온이 순금박으로 빛납니다."
               }
             ],
-            "detail": "콩코르드 광장 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "콩코르드 북쪽 석조 궁전 '오텔 드 라 마린(Hôtel de la Marine)' 안뜰에는 스페셜티 카페 Kawa Coffee와 Café Lapérouse도 자리해 있습니다."
           },
           {
-            "time": "15:00",
-            "title": "샹젤리제 산책 · 쇼핑",
-            "desc": "콩코르드에서 개선문 방향으로 이동하며 필요한 매장만 골라 방문합니다. 이동일에 못 하는 파리 쇼핑을 이 시간에 배치했어요.",
+            "time": "15:30",
+            "title": "샹젤리제 · 몽테뉴 쇼핑거리 & 라뒤레(Ladurée) · 피에르 에르메 마카롱",
+            "desc": "루이비통 본점·디올(몽테뉴 거리)·자라홈·세포라가 이어지는 샹젤리제 대로를 걸으며 쇼핑하고, 민트빛 살롱 Ladurée 샹젤리제 본점(솔티드카라멜·피스타치오 마카롱 & 프렌치토스트)과 록시땅 콜라보 매장 86Champs Pierre Hermé(이스파한 마카롱)에서 달콤한 티타임을 즐깁니다.",
             "tags": [
               {
                 "type": "incl",
-                "text": "추천 일정"
+                "text": "쇼핑거리 · 마카롱 성지"
               }
             ],
             "links": [
               {
                 "url": "https://www.google.com/maps/search/?api=1&query=Champs%20Elysees%20Paris",
-                "text": "📍 샹젤리제 구글맵"
+                "text": "🛍️ 샹젤리제 거리"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Laduree+75+Avenue+des+Champs-Elysees+Paris",
+                "text": "🍬 Ladurée 샹젤리제 본점"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=86Champs+L'Occitane+Pierre+Herme+Paris",
+                "text": "🌹 Pierre Hermé 샹젤리제"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Avenue+Montaigne+Paris",
+                "text": "✨ 몽테뉴 명품거리"
               }
             ],
             "id": "day-3-stop-6",
-            "lat": 48.8698,
-            "lng": 2.3078,
-            "photoQuery": "Champs Elysees Paris",
-            "photoLabel": "샹젤리제 거리",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20140608_89%2Fdeuxmy_1402216025012O7JKk_JPEG%2FDSC_0707.JPG&type=sc960_832",
-            "imageAlt": "개선문까지 시원하게 뻗은 파리 샹젤리제 대로",
-            "extraImages": [
+            "lat": 48.8707,
+            "lng": 2.3033,
+            "photoQuery": "Laduree Champs Elysees Macaron Paris",
+            "photoLabel": "샹젤리제 · 라뒤레 · 피에르 에르메",
+            "isRestaurant": true,
+            "spotKind": "cafe",
+            "restaurantName": "Ladurée 샹젤리제 본점 & 86Champs Pierre Hermé (샹젤리제·몽테뉴 쇼핑거리)",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAxMDRfMTg1%2FMDAxNzY3NDkyMTI2MjY2.Ius3TE64L2q2AiTSgPmIws12BsaGgEiwdoJqGYwP7rgg.xAKbEqQ0Ar8cAMQFUwiaDFQBI0AbZkz4OU6LInm_BvMg.JPEG%2F900%25A3%25DF20251231%25A3%25DF105509.jpg&type=sc960_832",
+            "storeAlt": "파스텔 그린 차양이 상징적인 샹젤리제 Ladurée 본점 외관",
+            "dishes": [
               {
-                "url": "images/day5_champs_elysees.jpg",
-                "caption": "파리 부티크 쇼핑 거리 외관"
+                "name": "라뒤레 마카롱(솔티드카라멜·피스타치오) & 프렌치토스트",
+                "desc": "론지·톤미 공통 추천! 바삭쫀득한 파리 원조 마카롱과 폭신한 브리오슈 프렌치토스트",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA4MDFfMjkx%2FMDAxNzU0MDI4MDI4MTcw.PqKOeS7JWbnps5VZ_rVIb9QwrzfuPGMGoQc0fRJCBuIg.gTNwgUS5h9In2_NQYp2gE5ao_NK_l_8dy9fcUpNQZ28g.JPEG%2Foutput%25A3%25DF2433734418.jpg&type=sc960_832"
+              },
+              {
+                "name": "피에르 에르메 '이스파한(Ispahan)' 장미·리치·산딸기 마카롱",
+                "desc": "'디저트계의 피카소' 피에르 에르메의 부동의 1위 시그니처 디저트",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MTNfMTg2%2FMDAxNzg5MjYxODQ3MjA5.EpSnwdolmRWHKOYbrUM9ijTN-brODLM30bgbjxRpzXog.Y6Jhg9Zi4OJ5I1PSXGJg3YPCbHdiYQgEcyZndzSgfaUg.JPEG%2FIMG%25A3%25DF4436.jpg&type=sc960_832"
               }
             ],
-            "entrance_fee": "무료",
+            "entrance_fee": "거리 산책 무료",
             "docent_topic": "그리스 신화 속 영웅들의 낙원 '엘리시온 들판'을 걷는 세계에서 가장 아름다운 대로",
-            "docent_guide": "조 다생의 샹송 *\"오~ 샹젤리제!\"*로 전 세계인의 귓가에 친숙한 **샹젤리제(Avenue des Champs-Élysées)**는 콩코르드 광장에서 개선문까지 폭 70m, 길이 1.9km로 뻗은 파리의 대표 대로입니다.\n\n### 🌿 늪지대에서 '엘리시온의 들판'으로\n17세기 초까지만 해도 오리 사냥터와 채소밭이던 습지를 1667년 조경가 르 노트르가 튈르리 정원의 시선을 연장해 가로수길로 닦았고, 그리스 신화에서 축복받은 영혼들이 머무는 극락정토 **'엘리시온 들판(Champs-Élysées)'**이라는 낭만적인 이름을 얻었습니다. 초입 구간은 마로니에 정원과 그랑 팔레·프티 팔레 미술관이, 상단 구간은 루이비통 본점·디올·라뒤레 마카롱 살롱 등 화려한 부티크가 이어지며 매년 7월 14일 프랑스 혁명기념일 군사 퍼레이드와 투르 드 프랑스 사이클 대회의 영광스러운 결승선이 됩니다.",
+            "docent_guide": "조 다생의 샹송 *\"오~ 샹젤리제!\"*로 전 세계인의 귓가에 친숙한 **샹젤리제(Avenue des Champs-Élysées)**는 콩코르드 광장에서 개선문까지 폭 70m, 길이 1.9km로 뻗은 파리의 대표 대로입니다.\n\n### 🌿 늪지대에서 '엘리시온의 들판'으로\n17세기 초까지만 해도 오리 사냥터와 채소밭이던 습지를 1667년 조경가 르 노트르가 튈르리 정원의 시선을 연장해 가로수길로 닦았고, 그리스 신화에서 축복받은 영혼들이 머무는 극락정토 **'엘리시온 들판(Champs-Élysées)'**이라는 낭만적인 이름을 얻었습니다. 초입 구간은 마로니에 정원과 그랑 팔레·프티 팔레 미술관이, 상단 구간은 루이비통 본점·디올·라뒤레 마카롱 살롱과 몽테뉴 명품거리가 이어집니다.",
             "masterpieces": [
               {
                 "title": "샹젤리제 오스만 양식 대로 & 개선문 조망축",
@@ -1015,29 +1277,37 @@
                 "desc": "정교하게 다듬어진 플라타너스 가로수길 너머 정중앙에 에투알 개선문이 액자처럼 걸리는 완벽한 도시 경관."
               }
             ],
-            "detail": "샹젤리제 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "1.9km 전 구간을 다 걸으면 다리가 아플 수 있으니 콩코르드에서 메트로 1호선을 2정거장(Franklin D. Roosevelt역) 타서 핵심 상점 구간만 걷는 것도 꿀팁입니다!"
           },
           {
-            "time": "17:00",
-            "title": "개선문 외관 · 기념사진",
-            "desc": "오후 코스를 개선문에서 마무리합니다. 광장 중앙으로 갈 때는 지하 보행 통로를 이용하고, 전망대 입장은 체력과 예약 상황에 따라 선택하세요.",
+            "time": "17:15",
+            "title": "에투알 개선문 · 무명용사의 묘 → 트로카데로 광장 뷰포인트",
+            "desc": "샹젤리제 끝 개선문 외관과 무명용사의 묘(매일 18:30 불꽃 점화 추도식!)를 본 뒤, 호텔로 가는 메트로 6호선을 타고 트로카데로역(Trocadéro · 에펠탑 정면 최고 사진 명소 & Carette 본점)을 잠깐 들러 노을빛 에펠탑 가족사진을 남깁니다.",
             "tags": [
               {
                 "type": "incl",
-                "text": "추천 일정"
+                "text": "개선문 · 트로카데로 뷰"
               }
             ],
             "links": [
               {
                 "url": "https://www.google.com/maps/search/?api=1&query=Arc%20de%20Triomphe%20Paris",
                 "text": "📍 개선문 구글맵"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Place+du+Trocadero+Paris",
+                "text": "📸 트로카데로 에펠탑 뷰"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Carette+Trocadero+Paris",
+                "text": "☕ Carette 트로카데로점"
               }
             ],
             "id": "day-3-stop-7",
             "lat": 48.8738,
             "lng": 2.295,
             "photoQuery": "Arc de Triomphe Paris",
-            "photoLabel": "파리 개선문",
+            "photoLabel": "개선문 · 트로카데로",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20121201_59%2Fhan_chang_1354362107662NmzvG_JPEG%2FDSC01256.JPG&type=sc960_832",
             "imageAlt": "샤를 드골 광장의 웅장한 파리 에투알 개선문",
             "entrance_fee": "외관·무명용사의 묘 무료 (옥상 전망대 선택 시 성인 €16 · 284계단 주의)",
@@ -1051,78 +1321,92 @@
                 "desc": "프랑스 국가 '라 마르세예즈'의 별칭으로 불리는 오른편 기둥 대부조와 아치 내벽에 새겨진 660명의 장군 이름이 핵심 감상 포인트."
               }
             ],
-            "detail": "개선문 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "개선문(Charles de Gaulle–Étoile역)에서 메트로 6호선을 타면 트로카데로역(3정거장) → 비르아켐 다리(지상철 에펠탑 뷰 명장면!) → 호텔 앞 La Motte-Picquet역까지 한 번에 연결됩니다!"
           },
           {
             "time": "18:30",
-            "title": "호텔 근처 저녁 · 휴식",
-            "desc": "다음날 베르사유 방문을 위해 일찍 호텔 주변(브르타뉴 갈레트 맛집 Breizh Café 등)에서 식사하고 돌아옵니다. 구매 영수증과 환급 서류를 정리하세요.",
+            "title": "저녁 식사 — Breizh Café (메밀 갈레트) 또는 Le Relais de l'Entrecôte (비밀소스 스테이크)",
+            "desc": "담백한 브르타뉴 유기농 메밀 갈레트 맛집 Breizh Café(예약 가능) 또는 샹젤리제 인근 단일 메뉴 비밀 허브버터 소스 등심 스테이크 & 감자튀김 리필 맛집 Le Relais de l'Entrecôte(론지 추천 · 워크인 전용, 18:15 오픈런 추천) 중 선택해 저녁 식사 후 호텔로 복귀합니다.",
             "tags": [
               {
                 "type": "incl",
-                "text": "추천 일정"
+                "text": "갈레트 or 스테이크"
               }
             ],
             "links": [
               {
                 "url": "https://www.google.com/maps/search/?api=1&query=Breizh+Cafe+Paris",
-                "text": "📍 Breizh Café 구글맵"
+                "text": "🥞 Breizh Café 구글맵"
               },
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Citadines%20Tour%20Eiffel%20Paris",
-                "text": "📍 파리 호텔 구글맵"
+                "url": "https://www.google.com/maps/search/?api=1&query=Le+Relais+de+l'Entrecote+Marbeuf+Paris",
+                "text": "🥩 Le Relais de l'Entrecôte"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Au+P'tit+Grec+Paris",
+                "text": "🌯 Au P'tit Grec (가성비 크레페)"
               }
             ],
             "id": "day-3-stop-8",
             "lat": 48.849,
             "lng": 2.295,
-            "photoQuery": "Breizh Cafe Paris",
-            "photoLabel": "호텔 인근 크레페리",
+            "photoQuery": "Breizh Cafe Le Relais de l'Entrecote Paris",
+            "photoLabel": "Breizh Café · 앙트르꼬뜨",
             "isRestaurant": true,
-            "restaurantName": "Breizh Café (브르타뉴 메밀 갈레트 & 크레페 전문점 후보)",
+            "restaurantName": "Breizh Café (메밀 갈레트) & Le Relais de l'Entrecôte (비밀소스 스테이크)",
             "reservation": {
               "status": "required",
-              "badge": "📅 예약 필요",
-              "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
-              "tip": "매장 좌석이 아담해 저녁 시간 4인 테이블은 방문 지점(오데옹·마레 등) 확정 후 온라인 사전 예약 필수",
+              "badge": "📅 Breizh 예약 / Entrecôte 워크인",
+              "when": "출발 2~3주 전 (Breizh Café 온라인 예약 · Entrecôte는 18:15 오픈런)",
+              "tip": "Breizh Café는 4인 사전 예약 가능하며, 예약을 받지 않는 Le Relais de l'Entrecôte(마르뵈프점·생제르맹점)는 디너 오픈 15~20분 전에 가면 1회전으로 바로 입장합니다",
               "url": "https://en.breizhcafe.com/reservation",
-              "urlLabel": "🗓️ 지점별 예약 페이지"
+              "urlLabel": "🗓️ Breizh 예약 페이지"
             },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEwMTVfMjY2%2FMDAxNzI4OTg2NjAxODI1.THzfLCx_IYIA1AKJFfJ8eScS1pfSzaHBjSlU2z8mtJkg.VE3TBEXBnS35lxGzOQlQwiLeTCCrhqYKw7Joh9IQ4H4g.JPEG%2FIMG_4222.JPG&type=sc960_832",
             "storeAlt": "Breizh Café 매장 입구 및 메뉴 보드",
             "dishes": [
               {
-                "name": "메밀 갈레트 콤플레트 (Galette Complète)",
-                "desc": "유기농 메밀 반죽에 달걀·햄·치즈를 넣어 구운 담백한 식사 갈레트",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MDZfMjI0%2FMDAxNzg4NjYwMDU3NzQ3.aZTWNhrOAzTeekm-dHmFrL12p0C04PKUkpKRhSi3LuAg.m_R4TQuLYl56ZwFodIMQG8PWVZ9duJdpvRtExszJwfEg.PNG%2F4b1c5c9f-2441-4ae4-a7f1-0adf4c39f8d9.png&type=sc960_832"
+                "name": "비밀 허브버터 소스 스테이크 & 감자튀김 2회 서빙 (Entrecôte)",
+                "desc": "굽기만 고르면 호두 샐러드 뒤 따뜻한 스테이크를 두 번에 나눠 서빙해 주는 파리 명물",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMjlfMTQy%2FMDAxNzkzMjY3MTA4NDgw.oKzFZN-earl559nECRgxlOIHRRwr2a8my2HKJOCsZkEg.2Q-diM3rL6pp-T0YUY8vh9TW3qGp6Hg_TdyuRDbrUBMg.JPEG%2F900_20260131_201340.jpg&type=sc960_832"
               },
               {
-                "name": "버터 설탕 크레페 & 사과주 시드르",
-                "desc": "이즈니 발효버터 크레페와 브르타뉴 전통 스파클링 사과주",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20151228_291%2Fchez_sophie_1451270256588MFV4L_JPEG%2FIMG_9224.jpg&type=sc960_832"
+                "name": "메밀 갈레트 콤플레트 & 사과주 시드르 (Breizh Café)",
+                "desc": "유기농 메밀 반죽에 달걀·햄·치즈를 넣어 구운 고소한 브르타뉴 식사 크레페",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MDZfMjI0%2FMDAxNzg4NjYwMDU3NzQ3.aZTWNhrOAzTeekm-dHmFrL12p0C04PKUkpKRhSi3LuAg.m_R4TQuLYl56ZwFodIMQG8PWVZ9duJdpvRtExszJwfEg.PNG%2F4b1c5c9f-2441-4ae4-a7f1-0adf4c39f8d9.png&type=sc960_832"
               }
             ],
-            "detail": "식당 탭 후보인 Breizh Café(파리 시내 지점 다수) 또는 호텔 주변 비스트로 저녁 식사 참고 사진입니다."
+            "detail": "식사 후 다음날 베르사유 일정을 위해 일찍 호텔에서 휴식합니다."
           }
         ],
-        "tip": "추천 이동시간은 대기·날씨에 따라 달라집니다. 생트샤펠을 생략하면 오전을 더 여유 있게 보낼 수 있어요. 시테섬·생제르맹과 쇼핑 구간 사이에는 교통수단을 이용하세요."
+        "tip": "💡 쇼핑거리 & 카페 황금비율: 무리한 박물관 연타를 피하고 오전엔 [마레 지구 쇼핑거리·메르시·보쥬광장 Carette], 오후엔 [생토노레·샹젤리제 쇼핑거리·라뒤레]를 조급함 없이 모두 누릴 수 있습니다!",
+        "route": "시테섬 → 퐁뇌프 LV DREAM → 마레(프랑 부르주아·메르시·보쥬광장) → 생제르맹 점심 → 콩코르드·생토노레 → 샹젤리제·라뒤레 → 개선문·트로카데로 → 저녁."
       },
       {
         "dayNum": "DAY 4",
         "dates": [
           "2027-02-09"
         ],
-        "title": "2/9 (화) 베르사유 궁전 종일 관람",
+        "title": "2/9 (화) Merci Jérôme 빵집 · 베르사유 궁전 · 르 봉 마르셰(버터 진공포장) & 불리 1803",
         "city": "베르사유 · 파리",
         "image": "images/day4_versailles_hall_of_mirrors.jpg",
         "imageAlt": "베르사유 궁전 거울의 방",
         "timeline": [
           {
             "time": "08:00",
-            "title": "호텔 출발 · 베르사유 이동",
-            "tags": [],
-            "desc": "RER C선 또는 투어 차량 이용. 파리 시내에서 약 40~60분. 예약 시간 30분 전 도착이 안전합니다.",
+            "title": "아침 빵집 픽업 — Merci Jérôme (잠봉뵈르·크루아상) 후 베르사유 출발",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "베르사유 모닝 빵집"
+              }
+            ],
+            "desc": "유튜버 조이의 베르사유 루틴 반영! 파리 인기 블랑제리 Merci Jérôme에서 바삭한 잠봉뵈르 바게트 샌드위치와 버터 크루아상을 픽업해 아침을 챙기고 RER C선 또는 투어 차량으로 베르사유 궁전으로 이동합니다(예약 30분 전 도착 권장).",
             "links": [
+              {
+                "url": "https://maps.app.goo.gl/NpvbChaFpLvaAoiH7",
+                "text": "🥖 Merci Jérôme 빵집"
+              },
               {
                 "url": "https://www.google.com/maps/search/?api=1&query=Palace+of+Versailles",
                 "text": "📍 베르사유 궁전 구글맵"
@@ -1131,11 +1415,21 @@
             "id": "day-4-stop-1",
             "lat": 48.849,
             "lng": 2.295,
-            "photoQuery": "Versailles Louis XIV Statue Plaza",
-            "photoLabel": "베르사유 출발",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMDVfNjEg%2FMDAxNzkxMTQ2ODY2ODMx.ACJ_sZt5aY_OK9GDXJPTCPPzzLYdA-stN0ljT5lmPWgg.v-t3byz5EYbfKaugkM6WT9LvyNpu8_DObEjYBan710sg.PNG%2FDesigner_%252841%2529.png&type=sc960_832",
-            "imageAlt": "베르사유 궁전 앞 광장과 루이 14세 기마상",
-            "detail": "파리 시내에서 베르사유 궁전 입구 광장까지 이동하는 구간입니다."
+            "photoQuery": "Merci Jerome Boulangerie Jambon Beurre Paris",
+            "photoLabel": "Merci Jérôme · 베르사유 출발",
+            "isRestaurant": true,
+            "spotKind": "cafe",
+            "restaurantName": "Merci Jérôme (잠봉뵈르 바게트 샌드위치 & 크루아상 모닝 픽업)",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjdfMjgx%2FMDAxNzkwNDYwMTkyMTc4.hKjeTQ6B2Bx6EBNpDCmznI39nsUHFq8P7DbnsuKcBSQg.C7oaGpGj1s-EH5ZB4YTFJeV2EBu53ilJCBZRiMTbsdYg.JPEG%2FKakaoTalk_20260922_181129889.jpg&type=sc960_832",
+            "storeAlt": "파리 블랑제리 Merci Jérôme 매장 진열대와 외관",
+            "dishes": [
+              {
+                "name": "프렌치 잠봉뵈르(Jambon-Beurre) & 크루아상",
+                "desc": "바삭한 바게트 사이에 고소한 발효버터와 햄을 아낌없이 채운 파리지앵 소울 샌드위치",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjdfMTgz%2FMDAxNzkwNDYwMTk2NzQ5.0GykVXSnDjpVUA_s4GYOAc9tqKBCaFlYqIUzk5VkS3Ug.BEdO3k4PmcdMMLBYIha3PHPRNESgXqcxeg-QMtVmT0Eg.JPEG%2FKakaoTalk_20260922_181129889_12.jpg&type=sc960_832"
+              }
+            ],
+            "detail": "투어 버스 미팅 시각이 이를 경우 호텔 바로 앞 그르넬·코메르스 거리 블랑제리(07:00 오픈)를 이용하면 지각 걱정 없이 편리합니다."
           },
           {
             "time": "09:00",
@@ -1337,27 +1631,55 @@
           },
           {
             "time": "16:30",
-            "title": "베르사유 출발 · 파리 귀환",
-            "tags": [],
-            "desc": "연계 투어를 이용하면 상품별 귀환 시각이 달라집니다. 개별 이동이면 RER C선으로 호텔까지 약 1시간.",
+            "title": "파리 귀환 → 르 봉 마르셰 백화점(보르디에 버터 진공포장) & 생제르맹(불리 1803·시티파르마)",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "버터 진공포장 · 쇼핑성지"
+              }
+            ],
+            "desc": "출국 전날 오후가 버터 쇼핑 최적 타이밍! 베르사유에서 돌아와 호텔에서 메트로 10호선 환승 없이 4분 거리인 르 봉 마르셰 백화점 & 라 그랑드 에피세리 식품관(조이·론지·인세인 공통 1위!)에서 보르디에·이즈니 버터를 유료 진공포장하고, 생제르맹 거리의 불리 1803(각인 립밤)·피에르 에르메 본점·시티파르마(최저가 약국)를 들러 호텔 냉장고에 먼저 넣어둡니다.",
             "links": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Palace%20of%20Versailles",
-                "text": "📍 베르사유 궁전 구글맵"
+                "url": "https://maps.app.goo.gl/bfDS657EvcwSDS168",
+                "text": "🏬 르 봉 마르셰 백화점"
               },
               {
-                "url": "https://en.chateauversailles.fr/",
-                "text": "공식 관람 안내"
+                "url": "https://www.google.com/maps/search/?api=1&query=La+Grande+Epicerie+de+Paris+Rue+de+Sevres",
+                "text": "🧈 라 그랑드 에피세리 (버터 진공포장)"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Officine+Universelle+Buly+6+Rue+Bonaparte+Paris",
+                "text": "💄 불리 1803 본점 (각인 립밤)"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Citypharma+26+Rue+du+Four+Paris",
+                "text": "💊 시티파르마 약국"
               }
             ],
             "id": "day-4-stop-8",
-            "lat": 48.8049,
-            "lng": 2.1204,
-            "photoQuery": "Palace of Versailles Gardens",
-            "photoLabel": "베르사유 전경",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDAyMThfMTg0%2FMDAxNTgxOTc2NzQxODk1.atrLC1O6zADcek60Dy224zWTO-iitvE1WnpYzd4Ra1Ag.qaI8z7O2NQeaq4Ah6t6m-d8SlUgTuUZ9pbypt03LVUMg.JPEG.algogaja%2Fversailles-01-910.jpg&type=sc960_832",
-            "imageAlt": "베르사유 궁전 본관과 정원 전경",
-            "detail": "베르사유 궁전 관람을 마치고 파리 시내로 복귀하는 구간입니다."
+            "lat": 48.8511,
+            "lng": 2.3245,
+            "photoQuery": "Le Bon Marche La Grande Epicerie Bordier Butter Paris",
+            "photoLabel": "르 봉 마르셰 · 불리 1803",
+            "isRestaurant": true,
+            "spotKind": "shop",
+            "restaurantName": "르 봉 마르셰 & 라 그랑드 에피세리 식품관 · 불리 1803 · 시티파르마",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MTFfMTY5%2FMDAxNzg2NDMyOTg5MDQ5.fIr2vW0VqX7-Ll4AbcAmkBapDDfPgAw459SO9B_NIzkg.y2h6guVt7yC0R9pjllrpHYFP4_B7BRnPi6WwI85rlvgg.JPEG%2FIMG_4922.JPG&type=sc960_832",
+            "storeAlt": "기하학적 격자 에스컬레이터로 유명한 세계 최초 백화점 르 봉 마르셰 내부",
+            "dishes": [
+              {
+                "name": "보르디에(Bordier)·이즈니 버터 유료 진공포장 (식품관)",
+                "desc": "유자·해초·바닐라·가염 보르디에 버터를 진공포장 후 호텔 객실 냉장고 보관 → 위탁수하물!",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjBfMTgw%2FMDAxNzg5ODkwNjU4OTM0.wFXLNuDVV6WiJz6_Lyhn1pRHj_-VF5kj-UWI9uC-1uUg.qdbHkQfbzzgoEKDqMkp7_dOLCHL_22QoeA5Y6TD5F7sg.JPEG%2FIMG_2539.JPG&type=sc960_832"
+              },
+              {
+                "name": "불리 1803 이니셜 각인 립밤 & 핸드크림 (생제르맹)",
+                "desc": "벨벳 케이스 색상 선택 + 캘리그라피 이름 각인으로 최고의 파리 감성 선물",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAyMjVfMTYg%2FMDAxNzcxOTg3MzcwNTY5.tcrAnjLP4dp7jfgoGuOKLMAXo8xPaTz5GbJAdDe_cO4g.3mO1rjbGmgoCwb96-OvH-USsKKaYQNG0o6q5nS0J6w8g.JPEG%2FIMG%25A3%25DF1161.JPG&type=sc960_832"
+              }
+            ],
+            "detail": "Sèvres-Babylone역에서 우리 숙소(La Motte-Picquet역)까지 메트로 10호선 3정거장(4분)이라 무거운 버터·약국 쇼핑백을 객실 냉장고에 내려놓고 저녁 먹으러 나가기 완벽합니다!"
           },
           {
             "time": "18:45",
@@ -1423,8 +1745,8 @@
             "detail": "식사 후 가볍게 와인 한 잔 더 하고 싶다면 마레 중심 테라스 와인바 Le Barav(https://maps.app.goo.gl/FCL5jNETEGo6i7kJ8)도 가까이 있습니다. 귀가 후에는 다음날 바르셀로나 이동을 위해 캐리어를 90% 싸두세요."
           }
         ],
-        "tip": null,
-        "route": "호텔 → 베르사유 본궁 → 정원 → 트리아농 → 호텔. 넓은 정원은 도보만 고집하지 말고 운영 중인 현지 이동수단을 확인하세요."
+        "tip": "💡 버터 진공포장 타이밍 팁: 파리 마지막 전날 오후 르 봉 마르셰 식품관(La Grande Épicerie)에서 진공포장 후 Citadines 객실 냉장고에 하루 얼리듯 냉장해 두었다가 다음날 위탁 수하물에 넣으면 신선하게 바르셀로나·한국까지 가져갈 수 있습니다!",
+        "route": "Merci Jérôme 빵집 → 베르사유 본궁·정원·트리아농 → 파리 귀환 → 르 봉 마르셰(버터 진공포장)·불리 1803 → 호텔 짐 보관 → 저녁 만찬."
       },
       {
         "dayNum": "DAY 5",
@@ -2045,6 +2367,7 @@
             "photoQuery": "La Chinata Barcelona Eixample",
             "photoLabel": "La Chinata 올리브 쇼핑",
             "isRestaurant": true,
+            "spotKind": "shop",
             "restaurantName": "La Chinata Eixample (스페인 올리브오일 · 올리브 코스메틱 쇼핑 성지)",
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzA3MDZfMTM0%2FMDAxNDk5MjcxMDMwMjA3.tBmJlyDNsXbx_Zgsygm0zfDRp7FRZaB59QiRVyngO6sg.YJA180XWneTjhTejC94Rrx8CkYP4hOwzCTtgzeb_TN0g.PNG.hk5495%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA-%25BF%25C3%25B8%25AE%25BA%25EA-%25B6%25F3%25C4%25A1%25B3%25AA%25C5%25B8%2528LACHINATA%2529-%25C4%25DE%25B8%25B6%25C6%25AE%25B7%25A1%25BA%25ED-18.png&type=sc960_832",
             "storeAlt": "La Chinata Eixample 매장 입구 외관 (Carrer de la Diputació, 262)",
@@ -2163,6 +2486,7 @@
             "photoQuery": "Forn Mistral Ensaimada Barcelona",
             "photoLabel": "Forn Mistral 엔사이마다",
             "isRestaurant": true,
+            "spotKind": "cafe",
             "restaurantName": "Forn Mistral (1879년 전통 · 엔사이마다 빵 맛집)",
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA0MjVfMjE3%2FMDAxNTU2MTQzNzcwNDM2.WLd1bYOwp5hZwYrLMq3oEjA2hOTfqfTvTrcJk-Hdf8cg.3vD0ulcULrp_YwF14KCn8dPpdBYktHCWBDVKVeCnDb8g.JPEG.sey3615%2F8.JPG&type=sc960_832",
             "storeAlt": "1879년 개업한 Forn Mistral 베이커리 매장 입구 외관",
@@ -2375,6 +2699,7 @@
             "photoQuery": "Pastisseria Hofmann Barcelona",
             "photoLabel": "호프만 베이커리 · 노마드 커피",
             "isRestaurant": true,
+            "spotKind": "cafe",
             "restaurantName": "Hofmann Bakery (★4.6) & Nomad Coffee Bar (El Born)",
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA2MTZfNCAg%2FMDAxNzgxNTkyNTUyMTcy.iJopJVRq8zRgxvh5qqQimoMJkw2mScpSajVC-_UMNo0g.PGV7z-gLx0xQ3I6JdVQ9yaMqKi-YCD1LCzuUy-n2OqEg.JPEG%2FIMG%25A3%25DF6692.JPG&type=sc960_832",
             "storeAlt": "엘 보른 골목 Pastisseria Hofmann(호프만 베이커리) 입구 외관",
@@ -2632,6 +2957,7 @@
             "photoQuery": "Syra Coffee Born Barcelona",
             "photoLabel": "Syra Coffee",
             "isRestaurant": true,
+            "spotKind": "cafe",
             "restaurantName": "Syra Coffee - Born (카탈루냐 음악당 도보 1분 · 평점 ★4.7)",
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEyMDVfNjkg%2FMDAxNzY0OTE0MDk5MDg1.qqGUUufhfZ-OkJRX7UHIs-jW3VcAFGzDXQ9NdYHtYlsg.H8j52criU3Z-s62_uHabP_FzPOhsRh2sylpC_MDl6HUg.JPEG%2FIMG%25A3%25DF1324.JPG&type=sc960_832",
             "storeAlt": "엘 보른 골목의 감각적인 우드톤 Syra Coffee 매장 입구",
@@ -3138,7 +3464,185 @@
     ]
   },
   "foodAndBudget": {
-    "restaurantsTitle": "파리 · 바르셀로나 엄선 맛집 & 베이커리 도감 (예약 시기 & 구글맵 연결)",
+    "cafesTitle": "🥐 파리 · 바르셀로나 필수 베이커리 & 디저트 카페 도감 (유튜브 8편 엄선)",
+    "cafesSubtitle": "아무 동네 빵집 대신 파리 바게트 그랑프리 우승 블랑제리와 시그니처 디저트 살롱만 동선에 맞춰 골라 담았습니다. 대부분 예약 없이 워크인·테이크아웃으로 이용할 수 있어요.",
+    "cafes": [
+      {
+        "area": "PARIS 18구 · 몽마르트 아베스 (2/7 일 16:30)",
+        "name": "🥖 Le Grenier à Pain Abbesses & Mamiche",
+        "reservation": {
+          "status": "none",
+          "badge": "🥐 워크인 · 테이크아웃",
+          "when": "Le Grenier à Pain 일요일 영업! (※ Mamiche는 일·월 휴무 주의)",
+          "tip": "엘리제궁(대통령궁)에 납품한 파리 그랑프리 1등 바게트는 갓 구워 나온 따뜻한 바게트를 반으로 쪼개 맛보세요!"
+        },
+        "desc": "파리 바게트 대회 2회 우승에 빛나는 Le Grenier à Pain(조이·뿅글이 추천)과 바닐라빈 슈크림빵(Choux à la crème)·시나몬롤로 현지 줄 서는 Mamiche(론지 추천 · 화~토 영업), 사워도우 맛집 Tranché.",
+        "url": "https://maps.app.goo.gl/wgUt5RRScbW6kaca7",
+        "extraLinks": [
+          {
+            "text": "🥐 Mamiche 구글맵",
+            "url": "https://www.google.com/maps/search/?api=1&query=Mamiche+45+Rue+Condorcet+Paris"
+          }
+        ],
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDAzMjlfOTkg%2FMDAxNTg1NDY1OTcyNDE3.Dps27V00hQZUr_8RM9gMsrbM3xFYawObZUVO7dOPP_Ig.rRVBIdm_lFlo4EBqHf-XRe2OfI1iNIyuIma9ywk96rog.JPEG.jjk870808%2F20200329_155136.jpg&type=sc960_832",
+        "dishes": [
+          {
+            "name": "파리 그랑프리 1등 바게트",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjlfMTcy%2FMDAxNzk1OTI2NTA1Mjgw.FFKBPuapJc413LVEIPs6IuLJ3TRDKKvU-18p1n_wFiMg.lJG9RSok38JOS35Ux6gyoXNKmxy3KJoXrAR7upa8XPYg.JPEG%2FIMG%25A3%25DF3297.jpg&type=sc960_832"
+          },
+          {
+            "name": "Mamiche 바닐라 슈 아 라 크렘",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjZfMTM5%2FMDAxNzk1NjkyODA0NjIw.drfVei_FKMjTBhH9yJQCU3P0DExlaKQgNMVNssk2qH0g.9g8XVlMAUFq6KANAnWgBRAhYbsmw3zw2199HqWqpw_0g.JPEG%2FKakaoTalk_20261125_160422413_10.jpg&type=sc960_832"
+          }
+        ]
+      },
+      {
+        "area": "PARIS 1구 · 리볼리 & 생토노레 (2/7 일 13:30)",
+        "name": "🌰 Angelina 리볼리 본점 & Café Nuances",
+        "reservation": {
+          "status": "walkin",
+          "badge": "☕ 살롱 워크인 · 부티크 포장",
+          "when": "살롱 줄이 길면 왼편 테이크아웃 카운터 이용 시 5분 컷!",
+          "tip": "안젤리나 몽블랑+핫쇼콜라 세트는 꽤 달콤하므로 4인이 2세트 + 아메리카노로 나눠 먹으면 딱 좋습니다(톤미 꿀팁)"
+        },
+        "desc": "튈르리 맞은편 1903년 개업 살롱 Angelina(밤 페이스트 '몽블랑' & 진한 쇼콜라 쇼)와 오렌지 거울 인테리어·로즈 라떼로 핫한 스페셜티 카페 Café Nuances(론지 추천), 팔레 루아얄 Café Kitsuné.",
+        "url": "https://www.google.com/maps/search/?api=1&query=Angelina+226+Rue+de+Rivoli+Paris",
+        "extraLinks": [
+          {
+            "text": "☕ Café Nuances",
+            "url": "https://www.google.com/maps/search/?api=1&query=Cafe+Nuances+Danielle+Casanova+Paris"
+          }
+        ],
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjhfMjgw%2FMDAxNzkwNjAxMDk0NTAy.a1_7obE1rULdaasSjJ48peN02ozadzZUHDjQeLTjYZQg.kc2_7BVjrYgfjJs82ITHyZzOkkoCKKjeqQfaj_DSaWAg.JPEG%2FIMG%25A3%25DF0941.jpg&type=sc960_832",
+        "dishes": [
+          {
+            "name": "안젤리나 몽블랑 & 핫쇼콜라",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAzMDZfMjQw%2FMDAxNzQxMjY2NDk5OTQ1.q25rfKOrqKlQJSCahZWP6icWhqWftW6BQvgdKXmq_Hgg.IqfzVaVImyrWKYuWvioY4p6WC8cetBqGJfx75e3RnA4g.JPEG%2FIMG_4258.JPG&type=sc960_832"
+          },
+          {
+            "name": "Café Nuances 스페셜티 라떼",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAzMDdfNjEg%2FMDAxNzcyODQyMDQ5NDQx.2IkJCTCERJa2jYMn8XDSKj765XhfSUrqKLGBgjujpIkg.9tUYD-JinZPYgWOj78HbSfbz5o5casC052nfP3qLWrsg.JPEG%2FIMG%25A3%25DF9500.jpg&type=sc960_832"
+          }
+        ]
+      },
+      {
+        "area": "PARIS 8구 · 샹젤리제 쇼핑거리 (2/8 월 15:30)",
+        "name": "🍬 Ladurée 샹젤리제 본점 & Pierre Hermé",
+        "reservation": {
+          "status": "walkin",
+          "badge": "🍬 티룸 or 마카롱 픽업",
+          "when": "티룸 착석은 온라인 예약 가능 · 마카롱 박스는 줄 없이 구매",
+          "tip": "톤미·론지 공통 픽! 라뒤레는 솔티드카라멜·피스타치오·마리앙투아네트 홍차 맛, 피에르 에르메는 '이스파한(장미·리치·산딸기)' 필수!"
+        },
+        "desc": "파리 마카롱 양대 산맥을 샹젤리제 거리에서 한 번에! 고풍스러운 민트빛 티룸에서 브리오슈 프렌치토스트까지 맛볼 수 있는 Ladurée 본점과 록시땅 콜라보 카페 86Champs Pierre Hermé.",
+        "url": "https://www.google.com/maps/search/?api=1&query=Laduree+75+Avenue+des+Champs-Elysees+Paris",
+        "extraLinks": [
+          {
+            "text": "🌹 86Champs Pierre Hermé",
+            "url": "https://www.google.com/maps/search/?api=1&query=86Champs+L'Occitane+Pierre+Herme+Paris"
+          }
+        ],
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAxMDRfMTg1%2FMDAxNzY3NDkyMTI2MjY2.Ius3TE64L2q2AiTSgPmIws12BsaGgEiwdoJqGYwP7rgg.xAKbEqQ0Ar8cAMQFUwiaDFQBI0AbZkz4OU6LInm_BvMg.JPEG%2F900%25A3%25DF20251231%25A3%25DF105509.jpg&type=sc960_832",
+        "dishes": [
+          {
+            "name": "라뒤레 마카롱 & 프렌치토스트",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA4MDFfMjkx%2FMDAxNzU0MDI4MDI4MTcw.PqKOeS7JWbnps5VZ_rVIb9QwrzfuPGMGoQc0fRJCBuIg.gTNwgUS5h9In2_NQYp2gE5ao_NK_l_8dy9fcUpNQZ28g.JPEG%2Foutput%25A3%25DF2433734418.jpg&type=sc960_832"
+          },
+          {
+            "name": "피에르 에르메 이스파한 마카롱",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MTNfMTg2%2FMDAxNzg5MjYxODQ3MjA5.EpSnwdolmRWHKOYbrUM9ijTN-brODLM30bgbjxRpzXog.Y6Jhg9Zi4OJ5I1PSXGJg3YPCbHdiYQgEcyZndzSgfaUg.JPEG%2FIMG%25A3%25DF4436.jpg&type=sc960_832"
+          }
+        ]
+      },
+      {
+        "area": "PARIS 1·4구 · 퐁뇌프 & 보쥬 광장 (2/8 월 오전)",
+        "name": "☕ LV DREAM (루이비통 카페) & Carette (까레뜨)",
+        "reservation": {
+          "status": "walkin",
+          "badge": "☕ 워크인 가능",
+          "when": "LV DREAM 11:00 오픈 직후 한산 · Carette는 보쥬광장점이 트로카데로점보다 여유!",
+          "tip": "LV DREAM 1층 루이비통 초콜릿 샵은 선물용으로 인기가 높고, Carette에서는 'Chocolat Chaud avec Crème Chantilly(생크림 추가)'로 주문하세요"
+        },
+        "desc": "인세인 강추 세느강 뷰 루이비통 카페(Maxime Frédéric at Louis Vuitton)의 모노그램 케이크·초콜릿과 론지 강추 보쥬 광장 회랑 아래 Carette의 산더미 샹티이 생크림 핫쇼콜라.",
+        "url": "https://www.google.com/maps/search/?api=1&query=LV+DREAM+Maxime+Frederic+at+Louis+Vuitton+Paris",
+        "extraLinks": [
+          {
+            "text": "☕ Carette 보쥬광장점",
+            "url": "https://www.google.com/maps/search/?api=1&query=Carette+Place+des+Vosges+Paris"
+          }
+        ],
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA0MDlfMTQ0%2FMDAxNzQ0MTk1OTcxMjk1.WgLYXzUrVVpoAnYEVr_Dpr5OaRdArhDwcZzPbXH7qLog.Z5Nh2YYncO694tD27JzexfJLyXJsZvb4U-FBr1NUcDsg.JPEG%2FIMG_7102.jpg&type=sc960_832",
+        "dishes": [
+          {
+            "name": "루이비통 모노그램 디저트 (LV DREAM)",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjhfNDcg%2FMDAxNzk1ODQ4NzI1NzIy.YrKJIYc4pbk_DtVpVFOayEHWGBdSrMELeDUVKghQ-Qcg.x9J6qxvt9r7GsVl4jIXFDTTWd01tTYZtt2X8rr9RxKsg.JPEG%2FIMG_3786.jpeg&type=sc960_832"
+          },
+          {
+            "name": "Carette 샹티이 생크림 핫초코",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMDZfODIg%2FMDAxNzkzOTY3NDUwOTY5.rGLyWtUD7Q3qIB_Da9y0Ar-jEB9mG29yTqGCxd1uMk0g.i_RXoDZD9BytmyZh96YT-cEo0Sn8NE0O7rdl23ty6Osg.JPEG%2FIMG_5304.JPEG&type=sc960_832"
+          }
+        ]
+      },
+      {
+        "area": "PARIS 15구 호텔 주변 & 베르사유 모닝 (2/7 · 2/9 아침)",
+        "name": "🥐 L'Artisan des Gourmands & Merci Jérôme",
+        "reservation": {
+          "status": "none",
+          "badge": "🥐 아침 오픈런 테이크아웃",
+          "when": "오전 07:30~08:00 갓 구운 크루아상·잠봉뵈르 픽업",
+          "tip": "유튜버 조이가 파리에서 아침마다 찾은 로컬 블랑제리 2선! 호텔 객실 커피머신과 함께 즐기기 최고입니다"
+        },
+        "desc": "Citadines 호텔 도보 7분 거리의 15구 수제 페이스트리 명소 L'Artisan des Gourmands(크루아상·플랑)와 베르사유 가는 날 아침 든든한 잠봉뵈르 바게트 샌드위치 맛집 Merci Jérôme.",
+        "url": "https://maps.app.goo.gl/6z8f8FhcspGH1sVE7",
+        "extraLinks": [
+          {
+            "text": "🥖 Merci Jérôme 구글맵",
+            "url": "https://maps.app.goo.gl/NpvbChaFpLvaAoiH7"
+          }
+        ],
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MjdfMjQ1%2FMDAxNzg3ODEwMzk5NTgw.ciIPrfDK9hO2ik6uwbwJl_eBfBtPJa80X85rGyQ1VCMg.DEZeudOAv4BDEGCN5VzmRKKLKogPT_1a2PVaKSkvS9Ig.JPEG%2FIMG%25A3%25DF1775.jpg&type=sc960_832",
+        "dishes": [
+          {
+            "name": "이즈니 버터 크루아상 (L'Artisan)",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MjdfMjcg%2FMDAxNzg3ODEwNDQwMTEy.e9DQ24TXGX21OV1m8F_4uYCZj9dBZrzB0iVlfqis53Ug.zGoSOTQu5ZitJu4CWmnOJD26D41EYG-4knhVoapNAFQg.JPEG%2FIMG%25A3%25DF0828.jpg&type=sc960_832"
+          },
+          {
+            "name": "잠봉뵈르 바게트 샌드위치 (Merci Jérôme)",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjdfMTgz%2FMDAxNzkwNDYwMTk2NzQ5.0GykVXSnDjpVUA_s4GYOAc9tqKBCaFlYqIUzk5VkS3Ug.BEdO3k4PmcdMMLBYIha3PHPRNESgXqcxeg-QMtVmT0Eg.JPEG%2FKakaoTalk_20260922_181129889_12.jpg&type=sc960_832"
+          }
+        ]
+      },
+      {
+        "area": "BARCELONA · 엘 보른 & 산 안토니 (2/12 · 2/13)",
+        "name": "🥐 Hofmann Bakery · Forn Mistral · Syra & Nomad Coffee",
+        "reservation": {
+          "status": "none",
+          "badge": "🥐 테이크아웃 · 상시 방문",
+          "when": "호프만 베이커리만 오후 브레이크타임(14:00~15:30경) 피하기!",
+          "tip": "엘 보른 피카소 미술관 옆 Pastisseria Brunells(2020 스페인 최고 크루아상 수상)와 고딕 지구 Petritxol 초콜릿·추로스 거리도 바로 근처입니다"
+        },
+        "desc": "마스카포네 크림 크루아상 성지 Hofmann(★4.6), 1879년 전통 엔사이마다 빵집 Forn Mistral, 화덕 바게트 Baluard, 그리고 바르셀로나 스페셜티 커피 양대 산맥 Syra Coffee & Nomad Coffee.",
+        "url": "https://maps.app.goo.gl/Ywwqqcx5J63qpE2J9",
+        "extraLinks": [
+          {
+            "text": "☕ Syra Coffee (음악당 옆)",
+            "url": "https://maps.app.goo.gl/mjLtczdfUBr6GpL16"
+          }
+        ],
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA2MTZfNCAg%2FMDAxNzgxNTkyNTUyMTcy.iJopJVRq8zRgxvh5qqQimoMJkw2mScpSajVC-_UMNo0g.PGV7z-gLx0xQ3I6JdVQ9yaMqKi-YCD1LCzuUy-n2OqEg.JPEG%2FIMG%25A3%25DF6692.JPG&type=sc960_832",
+        "dishes": [
+          {
+            "name": "호프만 마스카포네 크루아상",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA3MjRfMjg3%2FMDAxNzIxODA2Mjc3NDA1.k_tKJv01DThyTPVxOzsx09xF_EtD7ndRfXF70BrblkYg.QbxjmJ8Ljk7NLgT2RZjqdwcdFc7R8zd2YXNr8uhCEF8g.JPEG%2FIMG_0356.jpg&type=sc960_832"
+          },
+          {
+            "name": "Forn Mistral 달팽이빵 엔사이마다",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA2MTZfODYg%2FMDAxNTkyMzA1ODMzMTI5.P6IkVCDu5FMqDoMdipGmud0GONaI_fSyLyLPK7m5E7sg.me__m35StKx01RFCv2TQ40fBYMVZ48OFoIj-I7_ihQsg.JPEG.songyh0624%2F20200612_%25BD%25BA%25C6%25E4%25C0%25CE_%25B4%25DE%25C6%25D8%25C0%25CC%25BB%25A7__%25BF%25A3%25BB%25E7%25C0%25CC%25B8%25B6%25B4%25D9__Ensa%253Fmada_%2528ensaimada%2529__001.jpg&type=sc960_832"
+          }
+        ]
+      }
+    ],
+    "restaurantsTitle": "🍽️ 파리 · 바르셀로나 엄선 식사 맛집 도감 (예약 시기 & 구글맵 연결)",
     "restaurantsSubtitle": "4인 가족 기준 예약이 꼭 필요한 식당에는 '📅 예약 필요' 배지와 최적 예약 시기를 표시했습니다. 예약 불가(워크인 전용) 맛집은 대기 없는 방문 골든타임을 함께 확인하세요.",
     "reservationTimeline": {
       "title": "📅 추천 식당 사전 예약 타임라인 요약 (2027년 1월 중 예약 권장)",
@@ -3167,24 +3671,24 @@
         },
         {
           "date": "2/8 (월) 점심",
-          "name": "🇫🇷 Les Antiquaires (★4.6) / CINQ-MARS (★4.4)",
+          "name": "🇫🇷 Les Antiquaires (★4.6) / CINQ-MARS / Chez Janou",
           "status": "required",
           "badge": "📅 예약 필요",
-          "when": "출발 2~3주 전 (1월 중순~하순) · 오르세·생제르맹 인기 맛집 풀북 방지"
+          "when": "출발 2~3주 전 (1월 중순~하순) · 생제르맹·마레 인기 맛집 풀북 방지"
         },
         {
           "date": "2/7 (일) 점심",
           "name": "🇫🇷 Le Mesturet (★4.4) / Bistrot Richelieu",
           "status": "required",
           "badge": "📅 예약 필요 (Mesturet)",
-          "when": "출발 2~3주 전 (1월 중순~하순) · 루브르 밖 도보 4분 (Richelieu는 12:00 워크인)"
+          "when": "출발 2~3주 전 (1월 중순~하순) · 루브르·팔레루아얄 도보 4분 (Richelieu는 12:00 워크인)"
         },
         {
           "date": "2/7 (일) 저녁",
-          "name": "🇫🇷 Bouillon Pigalle / Pink Mamma (몽마르트)",
+          "name": "🇫🇷 Bouillon Pigalle / Pink Mamma / Peppe Pizzeria",
           "status": "required",
           "badge": "📅 예약 필요",
-          "when": "출발 2~4주 전 (1월 중순) · 20:30 유람선 전 대기 방지 (Pink Mamma는 오픈 15분 전 대기)"
+          "when": "출발 2~4주 전 (1월 중순) · 20:30 유람선 전 대기 방지 (워크인 시 오픈 15분 전 대기)"
         },
         {
           "date": "2/10 (수) 저녁",
@@ -3202,10 +3706,10 @@
         },
         {
           "date": "2/6 (토) · 2/8 (월) 저녁",
-          "name": "🇫🇷 Le Café du Commerce · Breizh Café",
+          "name": "🇫🇷 Le Café du Commerce · Breizh Café (or Entrecôte 오픈런)",
           "status": "required",
           "badge": "📅 예약 필요",
-          "when": "출발 2~3주 전 (1월 중순~하순) · 4인 가족 저녁 테이블 사전 예약 권장"
+          "when": "출발 2~3주 전 (1월 중순~하순) · Le Relais de l'Entrecôte 선택 시 18:15 워크인"
         },
         {
           "date": "2/11 저녁 · 한식/국물 대안",
@@ -3412,18 +3916,24 @@
         ]
       },
       {
-        "area": "PARIS · 오르세 / 생제르맹 (2/8 점심 · ★4.6)",
-        "name": "Les Antiquaires (★4.6) & Restaurant CINQ-MARS (★4.4)",
+        "area": "PARIS · 생제르맹데프레 & 마레 (2/8 점심 · ★4.6)",
+        "name": "Les Antiquaires (★4.6) · CINQ-MARS (★4.4) · Chez Janou",
         "reservation": {
           "status": "required",
           "badge": "📅 예약 필요",
           "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
-          "tip": "CINQ-MARS는 풀북으로 워크인 실패 사례가 많고 Les Antiquaires도 식사시간 웨이팅이 있어 사전 예약을 추천합니다",
+          "tip": "세 곳 모두 현지인과 여행객에게 인기가 높아 점심 피크 전 사전 예약을 추천합니다",
           "url": "https://lesantiquaires.net/?lang=en",
           "urlLabel": "🗓️ Les Antiquaires 예약 →"
         },
-        "desc": "부르고뉴 출신 프랑스인도 인정한 비프 부르기뇽 맛집 Les Antiquaires(리뷰 1.3만+)와 후추소스 스테이크·씨배스 생선구이로 유명한 프랑스 입문자 맞춤 맛집 CINQ-MARS.",
+        "desc": "생제르맹 대표 비프 부르기뇽 맛집 Les Antiquaires(리뷰 1.3만+), 후추소스 스테이크·농어구이 맛집 CINQ-MARS, 그리고 보쥬 광장 옆 커다란 도자기 볼 초코무스로 유명한 Chez Janou(론지 추천).",
         "url": "https://maps.app.goo.gl/EexsrGFdVg28ww3n9",
+        "extraLinks": [
+          {
+            "text": "🍫 Chez Janou 구글맵",
+            "url": "https://www.google.com/maps/search/?api=1&query=Chez+Janou+Paris"
+          }
+        ],
         "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA5MTJfMTQx%2FMDAxNjk0NTI5NTAwNDMz.ntBIJkZcM1aHUSJXzYoO1PKlGDBG1C8S5qZumnHa-D8g.IJqcJNYsUVdb41LVpIgwx81RsUrAbV-o5rGe3SD-m3Ug.JPEG.von23626%2FIMG_9346.jpg&type=sc960_832",
         "dishes": [
           {
@@ -3437,7 +3947,7 @@
         ]
       },
       {
-        "area": "PARIS · 루브르 밖 도보 3~6분 (2/7 일 점심)",
+        "area": "PARIS · 루브르 · 팔레 루아얄 도보 4분 (2/7 일 점심)",
         "name": "Le Mesturet (★4.4 코스) · Bistrot Richelieu (★4.4) · Le Musset",
         "reservation": {
           "status": "required",
@@ -3447,7 +3957,7 @@
           "url": "https://www.lemesturet.com/en/",
           "urlLabel": "🗓️ Le Mesturet 예약 →"
         },
-        "desc": "박물관 내부 카페 대신 루브르 밖으로 나와 제대로 즐기는 점심 후보군. 파리브레스트 디저트 강추 Le Mesturet, 홈메이드 양파수프·크림브륄레 맛집 Bistrot Richelieu, 친절한 Le Musset, 음식 빠른 Café de la Régence.",
+        "desc": "박물관 내부 카페 대신 루브르 밖으로 나와 팔레 루아얄 가는 길에 즐기는 점심 후보군. 파리브레스트 디저트 강추 Le Mesturet, 홈메이드 양파수프·크림브륄레 맛집 Bistrot Richelieu.",
         "url": "https://maps.app.goo.gl/okBCsfCztDs3gnYq6",
         "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEyMjlfMjA3%2FMDAxNzM1NDgxNjI0NTU3.IXz_f1FICm3MMUoOIQzF7KKbyMf3t6Vt9mquDj6ODwog.mlAFNsCnE2aMFWKM49hFjIBHSISisBWYwibpZxdxUwgg.JPEG%2F20230919_174147.jpg&type=sc960_832",
         "dishes": [
@@ -3462,18 +3972,24 @@
         ]
       },
       {
-        "area": "PARIS · 몽마르트 입구 (2/7 일 저녁)",
-        "name": "Bouillon Pigalle (프렌치 가정식) & Pink Mamma (트러플 파스타)",
+        "area": "PARIS · 몽마르트 · 마르티르 거리 (2/7 일 저녁)",
+        "name": "Bouillon Pigalle · Pink Mamma (트러플파스타) · Peppe Pizzeria",
         "reservation": {
           "status": "required",
           "badge": "📅 예약 필요",
           "when": "출발 2~4주 전 (2027년 1월 중순 슬롯 오픈 시)",
-          "tip": "Bouillon Pigalle은 20:30 세느강 유람선 전 대기 방지를 위해 온라인 예약 필수! Pink Mamma 워크인 시에는 오픈 15~20분 전 줄서기가 가장 빠릅니다",
+          "tip": "Bouillon Pigalle·Pink Mamma는 20:30 세느강 유람선 전 대기 방지를 위해 온라인 예약 권장! 화덕피자 우승 맛집 Peppe Pizzeria Martyrs도 마르티르 거리 바로 아래입니다",
           "url": "https://bouillonlesite.com/en/",
           "urlLabel": "🗓️ Bouillon 예약하기 →"
         },
-        "desc": "몽마르트 저녁 대표 2선 — 비프 부르기뇽 등 가성비 프렌치 가정식 Bouillon Pigalle과 위층 온실 인테리어·트러플 파스타로 유명한 이탈리안 Pink Mamma.",
+        "desc": "몽마르트 저녁 3대장 — 가성비 프렌치 가정식 Bouillon Pigalle(론지), 온실 인테리어·트러플 파스타 Pink Mamma(현진), 유럽 피자 챔피언 Peppe Pizzeria Martyrs(조이).",
         "url": "https://maps.google.com?q=Bouillon%20Pigalle,%2022%20Bd%20de%20Clichy,%2075018%20Paris&ftid=0x47e66e45c7d2be55:0x6c3d2c3b62dc00e6",
+        "extraLinks": [
+          {
+            "text": "🍕 Peppe Pizzeria 구글맵",
+            "url": "https://maps.app.goo.gl/p7GSWmhoLMphYeXGA"
+          }
+        ],
         "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA4MDdfMjI0%2FMDAxNzIzMDA5NDU3Mjc3.iURsZ9_rPZ1QD_XniZNDYDQMJfErXkldeRbjpGTvqKIg.FF0AcMEqUkF_0vGQ3FZlhfc2qRKUokQBpTh9xXd_6skg.JPEG%2FIMG_7934.JPG&type=sc960_832",
         "dishes": [
           {
@@ -3487,23 +4003,27 @@
         ]
       },
       {
-        "area": "PARIS · 15구 호텔 도보권 & 크레페리 (2/6 · 2/8 저녁)",
-        "name": "Le Café du Commerce & Breizh Café (메밀 갈레트)",
+        "area": "PARIS · 15구 호텔 도보권 & 스테이크·크레페리 (2/6 · 2/8 저녁)",
+        "name": "Le Café du Commerce · Breizh Café · Le Relais de l'Entrecôte",
         "reservation": {
           "status": "required",
-          "badge": "📅 예약 필요",
-          "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
-          "tip": "첫날 토요일 저녁(2/6) Commerce와 2/8(월) 저녁 Breizh Café 모두 4인 가족 좌석은 사전 온라인 예약 권장",
-          "url": "https://www.sevenrooms.com/reservations/cafeducommerce",
-          "urlLabel": "🗓️ Commerce 예약 →"
+          "badge": "📅 예약 필요 (Entrecôte는 워크인)",
+          "when": "출발 2~3주 전 (Commerce·Breizh 예약 / Entrecôte는 18:15 오픈런)",
+          "tip": "단일 메뉴 비밀 허브버터 스테이크 맛집 Le Relais de l'Entrecôte(론지 강추)는 예약 불가이므로 저녁 오픈 15분 전 방문 시 1회전으로 바로 입장합니다"
         },
-        "desc": "파리 숙소(Citadines) 도보권 100년 전통 3층 정원 브라세리 Le Café du Commerce(스테이크·어니언수프)와 브르타뉴 유기농 메밀 갈레트 전문점 Breizh Café.",
+        "desc": "파리 숙소(Citadines) 도보권 100년 정원 브라세리 Le Café du Commerce, 유기농 메밀 갈레트 Breizh Café, 그리고 두 번 나눠 서빙해 주는 비밀소스 스테이크 Le Relais de l'Entrecôte.",
         "url": "https://www.google.com/maps/search/?api=1&query=Le+Cafe+du+Commerce+Paris",
+        "extraLinks": [
+          {
+            "text": "🥩 Le Relais de l'Entrecôte",
+            "url": "https://www.google.com/maps/search/?api=1&query=Le+Relais+de+l'Entrecote+Marbeuf+Paris"
+          }
+        ],
         "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20160310_176%2Feverafter21_14575938794683xmMc_JPEG%2FIMG_0873.JPG&type=sc960_832",
         "dishes": [
           {
-            "name": "스테이크 프리트 (Commerce)",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjhfMTky%2FMDAxNzkwNTU5NzE5NDI1.wTKqgcX1Y43hriwwUO_RfUr6-Mayv8uHwCY3r7BpjAUg.AwxVKcJexWf5uV91fjcoqt0dum0O4BWuOPChTPxrwnsg.JPEG%2FbAi0idc8E1nsOrdgDqMNttpt2ZTMlwWDTREN1BtXTF7lmA6AaS4TeK3KLabZEUd8NEdnugvP3krr.jpg&type=sc960_832"
+            "name": "비밀 허브버터 소스 스테이크 (Entrecôte)",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMjlfMTQy%2FMDAxNzkzMjY3MTA4NDgw.oKzFZN-earl559nECRgxlOIHRRwr2a8my2HKJOCsZkEg.2Q-diM3rL6pp-T0YUY8vh9TW3qGp6Hg_TdyuRDbrUBMg.JPEG%2F900_20260131_201340.jpg&type=sc960_832"
           },
           {
             "name": "메밀 갈레트 콤플레트 (Breizh)",
@@ -3703,60 +4223,208 @@
   },
   "shopping": {
     "paris": {
-      "title": "파리 쇼핑 메모",
-      "subtitle": "프랑스 명품은 파리 현지 부티크 가격이 한국보다 유리한 경우가 많고, 비EU 거주자는 세금 환급(Tax Refund, 통상 12% 내외)을 받을 수 있어요. 환율과 매장 재고는 변동이 크니, 출국 직전에 브랜드 공식 사이트에서 현지 가격을 한 번 더 확인하세요.",
-      "cardTitle": "쇼핑 동선",
+      "title": "🇫🇷 파리 6대 핵심 쇼핑거리 & 백화점 완벽 도감 (유튜브 8편 반영)",
+      "subtitle": "구역별 일정에 자연스럽게 녹여낸 파리 대표 쇼핑거리 6곳입니다. 비EU 거주자는 동일 매장 당일 합산 €100.01 이상 구매 시 세금 환급(Tax Refund, 약 12%) 서류를 발급받을 수 있어요.",
+      "spots": [
+        {
+          "area": "9구 · 오스만 백화점 쇼핑거리 (2/7 일 15:00)",
+          "name": "🏬 오스만 대로 — 갤러리 라파예트 & 프렝탕 백화점",
+          "desc": "일요일에도 정상 영업하는 파리 최대 백화점 거리! 본관 아르누보 유리 돔 아래 명품관을 한 번에 비교하고, 구르메 식품관과 본관 8층 무료 에펠탑 루프탑 전망대까지 즐깁니다.",
+          "url": "https://www.google.com/maps/search/?api=1&query=Galeries+Lafayette+Haussmann+Paris",
+          "extraLinks": [
+            {
+              "text": "🏬 프렝탕 백화점",
+              "url": "https://www.google.com/maps/search/?api=1&query=Printemps+Haussmann+Paris"
+            }
+          ],
+          "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MTBfMTcg%2FMDAxNzg2MzYwOTg2OTc0.EeZOAVMRaPjttIwTyTRPYzfRFR_zoFAak8dxN2-IEKEg.ybQLiS4NyvLGrK6vs037XFhMMjON-216Y75sdAlYTZAg.JPEG%2FIMG%25A3%25DF9158.jpg&type=sc960_832",
+          "itemImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAxMjNfMTY1%2FMDAxNzM3NjA0NDUxMTcw.coR3AruhYQcGoDRV7_RHeUNHXp1TTDrlBVKkUxMdgmIg.eax6jr_mc1KlcG7YFe-I2lqalomuEDrFRWyhMDGualog.JPEG%2FIMG_7551.JPG&type=sc960_832",
+          "itemName": "백화점 당일 합산 택스리펀 & 8층 무료 루프탑 뷰"
+        },
+        {
+          "area": "3·4구 · 마레 지구 쇼핑거리 (2/8 월 11:35)",
+          "name": "🛍️ 프랑 부르주아 거리 & 메르시(Merci) 편집샵",
+          "desc": "아페쎄(A.P.C.)·산드로·마쥬·딥티크·프라고나르가 이어지는 프랑 부르주아 거리(Rue des Francs-Bourgeois)와 빨간 자동차 중정으로 유명한 편집샵 메르시(리넨 에코백·팔찌 선물 인기!).",
+          "url": "https://www.google.com/maps/search/?api=1&query=Merci+111+Boulevard+Beaumarchais+Paris",
+          "extraLinks": [
+            {
+              "text": "🛍️ 프랑 부르주아 거리",
+              "url": "https://www.google.com/maps/search/?api=1&query=Rue+des+Francs-Bourgeois+Paris"
+            }
+          ],
+          "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjhfMjE0%2FMDAxNzkwNTk2NjU2NzA2.pl_mCqJIhIB2co4cdfUirquFzkwSjjUWZ7gijYlYVAAg.MYxEjSRe1IOoJvewVlbEwH0Hv9bZkZmSskjveQatissg.JPEG%2F900_20260923_142722.jpg&type=sc960_832",
+          "itemImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjhfMjgw%2FMDAxNzkwNTk2OTAzMTk1.qJhzD7kRYa6w-cLp0PR4WJ6DUTM0Qh44w9cPCykPlVwg.EvXJPDd0VuvjhJQMD5f0PpnsNQMLNTLFwfj24gbZsCog.JPEG%2F900_20260923_144629.jpg&type=sc960_832",
+          "itemName": "Merci 리넨 에코백 · 매듭 팔찌 & 마레 감성 소품"
+        },
+        {
+          "area": "1·8구 · 생토노레 & 샹젤리제·몽테뉴 거리 (2/8 월 오후)",
+          "name": "✨ 생토노레 거리(Sabre) · 샹젤리제 · 몽테뉴 명품거리",
+          "desc": "샤넬 캄봉 본점·에르메스·고야드가 모인 생토노레 거리와 Sabre Paris 커틀러리(버터나이프·티스푼 선물 1위!), 그리고 루이비통 본점·디올·자라홈·세포라가 펼쳐진 샹젤리제 대로.",
+          "url": "https://www.google.com/maps/search/?api=1&query=Rue+Saint-Honore+Paris",
+          "extraLinks": [
+            {
+              "text": "🍴 Sabre 사브르 매장",
+              "url": "https://www.google.com/maps/search/?api=1&query=Sabre+Paris+Saint+Honore"
+            }
+          ],
+          "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA2MjZfMjM0%2FMDAxNzUwOTQ4NTA5MDY4.ZTqNpauXvq1_GwdSTYTpqXrRNP-XABPvVV_d3pqtkhog.rF2BNzF7VxuJHf_AlX64MQ0kep1XwmXdsvbWkzBSBkog.PNG%2F1_.png&type=sc960_832",
+          "itemImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MThfNTkg%2FMDAxNzc5MDQxNzcxMzY0.pZnRefN-XCp0Y2qQ2UWdcoNitj13UhVhOXtEzuzrx2Yg.RtskWbmc-IXp4um4wXecdjhNjXonNHpfJo2AbaV3tlog.JPEG%2FIMG%25A3%25DF3143.jpg&type=sc960_832",
+          "itemName": "Sabre 비스트로 커틀러리 · 버터나이프 & 하이엔드 부티크"
+        },
+        {
+          "area": "7구 · 출국 전날 오후 필수 코스 (2/9 화 16:30)",
+          "name": "🧈 르 봉 마르셰 백화점 & 라 그랑드 에피세리 식품관",
+          "desc": "조이·론지·인세인 만장일치 추천! 북적이지 않고 쾌적한 세계 최초 백화점과 별관 프리미엄 식품관에서 보르디에(유자·해초·바닐라)·이즈니 버터 유료 진공포장 서비스를 받으세요(숙소까지 10호선 4분!).",
+          "url": "https://maps.app.goo.gl/bfDS657EvcwSDS168",
+          "extraLinks": [
+            {
+              "text": "🧈 라 그랑드 에피세리 식품관",
+              "url": "https://www.google.com/maps/search/?api=1&query=La+Grande+Epicerie+de+Paris+Rue+de+Sevres"
+            }
+          ],
+          "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MTFfMTY5%2FMDAxNzg2NDMyOTg5MDQ5.fIr2vW0VqX7-Ll4AbcAmkBapDDfPgAw459SO9B_NIzkg.y2h6guVt7yC0R9pjllrpHYFP4_B7BRnPi6WwI85rlvgg.JPEG%2FIMG_4922.JPG&type=sc960_832",
+          "itemImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjBfMTgw%2FMDAxNzg5ODkwNjU4OTM0.wFXLNuDVV6WiJz6_Lyhn1pRHj_-VF5kj-UWI9uC-1uUg.qdbHkQfbzzgoEKDqMkp7_dOLCHL_22QoeA5Y6TD5F7sg.JPEG%2FIMG_2539.JPG&type=sc960_832",
+          "itemName": "보르디에·이즈니 버터 유료 진공포장 & 트러플 소금·잼"
+        },
+        {
+          "area": "6구 · 생제르맹데프레 쇼핑거리 (2/8 · 2/9 연계)",
+          "name": "💄 불리 1803 본점(각인 립밤) & 시티파르마 약국",
+          "desc": "19세기 고전 약국 인테리어의 오피신 유니버설 불리(벨벳 케이스 + 캘리그라피 이니셜 각인 립밤·핸드크림)와 프랑스 약국 화장품(꼬달리·라로슈포제·비오더마·유리아쥬) 최저가 성지 시티파르마.",
+          "url": "https://www.google.com/maps/search/?api=1&query=Officine+Universelle+Buly+6+Rue+Bonaparte+Paris",
+          "extraLinks": [
+            {
+              "text": "💊 시티파르마 구글맵",
+              "url": "https://www.google.com/maps/search/?api=1&query=Citypharma+26+Rue+du+Four+Paris"
+            }
+          ],
+          "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAyMjVfODYg%2FMDAxNzcxOTg3Mzg1NDAx.vNMXNS1IbrpfEejueXfmw5lFY3T-DvSs82g_gwLyJ7Ig.GFqs9Vii3hGnsQyvaLOw3SOZKHIcXUlUJWOCayWHBMgg.JPEG%2FIMG%25A3%25DF1176.JPG&type=sc960_832",
+          "itemImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAyMjVfMTYg%2FMDAxNzcxOTg3MzcwNTY5.tcrAnjLP4dp7jfgoGuOKLMAXo8xPaTz5GbJAdDe_cO4g.3mO1rjbGmgoCwb96-OvH-USsKKaYQNG0o6q5nS0J6w8g.JPEG%2FIMG%25A3%25DF1161.JPG&type=sc960_832",
+          "itemName": "불리 1803 이니셜 각인 립밤 & 프랑스 약국 화장품"
+        },
+        {
+          "area": "15구 · 우리 호텔(Citadines) 도보 3분 로컬 상점가",
+          "name": "🥖 코메르스 쇼핑거리 (Rue du Commerce · 모노프리)",
+          "desc": "관광객 바가지 없이 파리지앵 일상 쇼핑을 즐기는 15구 대표 보행자 상점가! 대형 마트 모노프리(Monoprix · 에코백·본마망 타르트·초콜릿)와 동네 약국·세포라·자라가 호텔 코앞에 모여 있습니다.",
+          "url": "https://www.google.com/maps/search/?api=1&query=Rue+du+Commerce+75015+Paris",
+          "extraLinks": [
+            {
+              "text": "💊 파리 몽쥬약국 참고",
+              "url": "https://www.google.com/maps/search/?api=1&query=Pharmacie+Monge+Notre+Dame+Paris"
+            }
+          ],
+          "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjNfMTcz%2FMDAxNzk1NDIzMTkwMTkz.77LRsNW7bnF1T3SaCWYCNvLsAZGMz4las8L0AMyJUmYg.4dhrgpfyvFhQYUcgOGppwtnzeIYmIo2A0EK0wIC3j0cg.JPEG%2FR0004089.JPG&type=sc960_832",
+          "itemImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTZfMTY5%2FMDAxNzk0ODE2Mzk3Njkw.hg_VgIrLLUSN87xZnAtqcJ-dN_q6oVSNXsW-gPkWys8g.CvYBisGq7L-YNBL13eNOTaJkIViJKEsLcbaKq2G5Y4Ag.PNG%2Fmed_a075379317ec9710.png&type=sc960_832",
+          "itemName": "모노프리 패턴 에코백 · 마트 간식 & 약국 필수템"
+        }
+      ],
+      "cardTitle": "📌 날짜별 파리 쇼핑 동선 & 택스리펀 체크리스트",
       "items": [
         {
-          "text": "2/8(월) 오후 — 콩코르드에서 샹젤리제·개선문 방향으로 쇼핑. 2/10 출발일 오전에는 넣지 않습니다.",
+          "text": "<b>2/6(토) 저녁</b> — 호텔 옆 <b>코메르스 쇼핑거리(Rue du Commerce)</b> 모노프리 마트에서 생수·간식·패턴 에코백 가볍게 쇼핑",
+          "link": {
+            "url": "https://www.google.com/maps/search/?api=1&query=Rue+du+Commerce+75015+Paris",
+            "text": "📍 구글맵"
+          }
+        },
+        {
+          "text": "<b>2/7(일) 오후</b> — 일요일 정상 영업하는 <b>갤러리 라파예트 · 프렝탕 오스만 백화점</b> 명품·기념품 합산 택스리펀 & 8층 무료 전망대",
+          "link": {
+            "url": "https://www.google.com/maps/search/?api=1&query=Galeries+Lafayette+Haussmann+Paris",
+            "text": "📍 구글맵"
+          }
+        },
+        {
+          "text": "<b>2/8(월) 오전·오후</b> — 오전 <b>퐁뇌프 사마리텐·LV DREAM → 마레 프랑 부르주아 거리·메르시</b>, 오후 <b>생토노레(Sabre 커틀러리) → 샹젤리제·몽테뉴 거리</b>",
           "link": {
             "url": "https://www.google.com/maps/search/?api=1&query=Champs-Elysees+Paris",
             "text": "📍 구글맵"
           }
         },
         {
-          "text": "여유 시 — 생토노레 거리 부티크",
+          "text": "<b>2/9(화) 늦은 오후</b> — <b>르 봉 마르셰 식품관(보르디에 버터 유료 진공포장!) · 불리 1803 · 시티파르마</b> 쇼핑 후 호텔 객실 냉장고 직행 보관",
           "link": {
-            "url": "https://www.google.com/maps/search/?api=1&query=Rue+Saint-Honore+Paris",
+            "url": "https://maps.app.goo.gl/bfDS657EvcwSDS168",
             "text": "📍 구글맵"
           }
         },
         {
-          "text": "면세 한도: 1인 미화 800달러 (입국 시 신고 기준 확인)",
+          "text": "<b>세금 환급(Tax Refund) 핵심</b> — 여권 원본 지참 필수! 파리 구매분 서류도 <b>최종 EU 출국 공항인 바르셀로나(BCN) 세관</b>에서 바르셀로나 쇼핑분과 함께 스탬프·DIVA 처리 (버터·액체류는 위탁수하물, 고가 명품은 세관 확인 대비 기내 지참)",
           "link": null
         },
         {
-          "text": "세금 환급 서류는 최종 EU 출국 공항인 바르셀로나(BCN)에서 스탬프 처리 (파리 구매분 포함)",
-          "link": null
-        },
-        {
-          "text": "여권 원본 지참해야 환급 서류 발급 가능",
+          "text": "<b>참고한 파리 유튜브 가이드 8편</b> — ① 현진(4일 핵심코스·핑크맘마) · ② 트립콤파니(파리 5대 구역 동선) · ③ 똑프(파리 필수 10가지·백화점 전망대) · ④ Daily Joy조이(1등 바게트·봉마르셰·보쥬광장) · ⑤ Lonzi론지(겨울 베이커리·사브르·불리·보르디에) · ⑥ 뿅글이(그랑프리 바게트·부키니스트) · ⑦ 톤미(2월 안젤리나·라뒤레·유람선 팁) · ⑧ 인세인(LV DREAM·봉마르셰 버터 진공포장)",
           "link": null
         }
       ],
-      "note": "특정 상품의 현지 가격·한국 가격 비교는 출국 직전 시점 가격으로 다시 확인하는 게 정확해요. 이 탭에는 가격을 고정해 적지 않았습니다."
+      "note": "특정 브랜드의 현지 가격·재고는 출국 직전 공식 홈페이지(프랑스 설정)에서 한 번 더 확인하세요. 1인 면세 한도는 미화 800달러입니다."
     },
     "barcelona": {
-      "title": "바르셀로나 쇼핑 성지 & 선물 리스트",
-      "desc": "2/11(목) 오후 카사 밀라 → 카사 바트요 → 비니투스 도보 동선에 위치한 핵심 쇼핑 성지 2곳과 그라시아 거리입니다. 오일·화장품 등 액체류는 반드시 귀국 위탁 수하물에 넣으세요.",
+      "title": "🇪🇸 바르셀로나 쇼핑거리 & 선물 성지 도감",
+      "desc": "Hotel Denit 숙소에서 도보 3~10분 내에 바르셀로나 3대 쇼핑거리(그라시아 명품거리 · 포르탈 데 란젤 보행자 쇼핑거리 · 엘 보른 디자이너 부티크 골목)가 모두 이어집니다! 스페인은 영수증 금액 제한 없이 소액도 Tax Free(DIVA) 발급이 가능해요.",
+      "cardTitle": "📌 바르셀로나 3대 쇼핑거리 & 택스리펀 팁",
+      "items": [
+        {
+          "text": "<b>그라시아 거리 (Passeig de Gràcia)</b> — 카사 밀라·카사 바트요를 따라 샤넬·루이비통·로에베(스페인 본고장 브랜드!)·자라·망고 플래그십이 늘어선 메인 쇼핑 대로",
+          "link": {
+            "url": "https://www.google.com/maps/search/?api=1&query=Passeig+de+Gracia+Barcelona",
+            "text": "📍 구글맵"
+          }
+        },
+        {
+          "text": "<b>포르탈 데 란젤 (Portal de l'Àngel) & 엘 코르테 잉글레스</b> — Hotel Denit 바로 옆 차 없는 보행자 쇼핑거리 & 카탈루냐 광장 백화점 지하 식품관(이베리코 하몽·국화차 혼니만스·감자칩)",
+          "link": {
+            "url": "https://www.google.com/maps/search/?api=1&query=El+Corte+Ingles+Placa+Catalunya+Barcelona",
+            "text": "📍 구글맵"
+          }
+        },
+        {
+          "text": "<b>고딕 지구 · 엘 보른 감성 상점가</b> — 수제 에스파드리유 신발(La Manual Alpargatera), 초콜릿·추로스 거리(Carrer de Petritxol), 가죽·도자기 공방 밀집",
+          "link": {
+            "url": "https://www.google.com/maps/search/?api=1&query=El+Born+Shopping+Barcelona",
+            "text": "📍 구글맵"
+          }
+        },
+        {
+          "text": "<b>스페인 DIVA 무인 택스리펀</b> — 스페인은 최소 구매 금액 제한이 없어 자라·마시모두띠·백화점 소액 구매도 여권 제시 후 'DIVA Tax Free' 영수증을 모아 BCN 공항 키오스크에서 바코드 스캔 한 번에 환급!",
+          "link": null
+        }
+      ],
       "link": {
-        "text": "그라시아 거리 구글맵 →",
+        "text": "📍 바르셀로나 그라시아 쇼핑거리 구글맵 →",
         "url": "https://www.google.com/maps/search/?api=1&query=Passeig+de+Gracia+Barcelona"
       },
       "spots": [
         {
-          "area": "EIXAMPLE · 카사 바트요 도보 3분",
+          "area": "EIXAMPLE · 2/11(목) 오후 가우디 투어 직결",
+          "name": "🛍️ 그라시아 명품·SPA 쇼핑거리 (Passeig de Gràcia)",
+          "desc": "스페인 대표 명품 로에베(Casa Loewe 본점급 플래그십)부터 자라·마시모두띠·자라홈 대형 매장이 카사 밀라~카탈루냐 광장까지 일직선으로 이어집니다.",
+          "url": "https://www.google.com/maps/search/?api=1&query=Passeig+de+Gracia+Barcelona",
+          "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA2MjFfMTkw%2FMDAxNzgyMDQ2ODgzMjg5.MC6Pyn_FnkKxbxl-9Z7h4eT7xifiYwrAcaerYPV2saQg.lUaCxWKUDe4DOmL6MG6CH1TFD0LlvUDndrnLEzwa1A0g.JPEG%2FIMG%25A3%25DF9435.jpg&type=sc960_832",
+          "itemImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA2MjFfMTU4%2FMDAxNzgyMDQ2MDAzMTE3.DnxHCWmPay0luJCzJdqgXi6qVwI50962fUMaJl_9SJ8g.BO1KN7bH50ObqU46_2QQYYoG6-xFUP5QY2gH7r3Wphkg.JPEG%2FIMG%25A3%25DF9310.jpg&type=sc960_832",
+          "itemName": "로에베(Loewe) · 마시모두띠 · 자라홈 스페인 본토가 쇼핑"
+        },
+        {
+          "area": "PLAÇA CATALUNYA · Hotel Denit 도보 3분",
+          "name": "🏬 엘 코르테 잉글레스 백화점 & 포르탈 데 란젤 거리",
+          "desc": "숙소 코앞 스페인 최대 백화점! 외국인 10% 리워드 카드 혜택 확인 및 지하 마트·식품관에서 꿀국화차(Manzanilla con Miel), 보네르 트러플 감자칩, 진공 하몽 쇼핑에 최적입니다.",
+          "url": "https://www.google.com/maps/search/?api=1&query=El+Corte+Ingles+Placa+Catalunya+Barcelona",
+          "storeImage": "https://search.pstatic.net/common/?src=https%3A%2F%2Fpup-post-phinf.pstatic.net%2FMjAyNjEwMDlfOTgg%2FMDAxNzkxNTU1MjY4Mzcx.R8Pn4WgVkKA5vRACLJyDlNpteoAld-DHU75wOI-Vyj8g.XfYH398Ru9kc0OvIFCBfHcdruqxIq1Gy5g_w-ac2MYIg.JPEG%2FPOST_IMAGE_ENC_20261009_231412_473.jpg&type=sc960_832",
+          "itemImage": "https://search.pstatic.net/common/?src=https%3A%2F%2Fpup-post-phinf.pstatic.net%2FMjAyNjA3MDFfMTQg%2FMDAxNzgyOTE0MTE4MzUz._r_aujgW4Xr5kUqmyLhWxR3AHV7Qx_Dh4mAesvOrdmgg.IMx-Ll0jmrLfOdCXRgg255iHEnnJReHEFeMNKXTwi9Ug.JPEG%2FPOST_IMAGE_ENC_20260701_225438_877.jpg&type=sc960_832",
+          "itemName": "꿀국화차 · 이베리코 하몽 · 스페인 마트 선물템"
+        },
+        {
+          "area": "EIXAMPLE · 카사 바트요 도보 3분 (2/11 18:05)",
           "name": "🫒 La Chinata (라 치나타 · 올리브 쇼핑 성지)",
-          "desc": "품질 좋은 엑스트라버진·트러플 올리브오일, 올리브 핸드크림·립밤 등 가성비 최고의 스페인 대표 선물 성지 (2/11 18:05 일정 반영).",
+          "desc": "품질 좋은 엑스트라버진·화이트 트러플 올리브오일, 올리브 핸드크림·립밤 등 가성비 최고의 스페인 대표 선물 성지 (비니투스 저녁 직전 동선).",
           "url": "https://maps.app.goo.gl/nUidEqhBwSU4RTHz6",
           "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzA3MDZfMTM0%2FMDAxNDk5MjcxMDMwMjA3.tBmJlyDNsXbx_Zgsygm0zfDRp7FRZaB59QiRVyngO6sg.YJA180XWneTjhTejC94Rrx8CkYP4hOwzCTtgzeb_TN0g.PNG.hk5495%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA-%25BF%25C3%25B8%25AE%25BA%25EA-%25B6%25F3%25C4%25A1%25B3%25AA%25C5%25B8%2528LACHINATA%2529-%25C4%25DE%25B8%25B6%25C6%25AE%25B7%25A1%25BA%25ED-18.png&type=sc960_832",
           "itemImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA0MDZfMTQw%2FMDAxNzQzOTQ5MzI3MDcx.9L6qK5RI2UdTKaNJjjJJJwGxMVnMAVq4PgN0g7AoM_Ag.o3Asb9gOCMuPKbWiU_w9jbKgVt4FGJwAr1Hg4CnmgUcg.JPEG%2FIMG_1249.jpg&type=sc960_832",
           "itemName": "트러플 올리브오일 · 올리브 립밤 & 핸드크림"
         },
         {
-          "area": "DIAGONAL · 카사 밀라 바로 건너편",
+          "area": "DIAGONAL & EL BORN · 카사 밀라 맞은편 (2/11 16:30)",
           "name": "🍬 Torrons Vicens (비센스 투론 · 전통 견과류 간식)",
-          "desc": "엿·누가 느낌의 고소한 스페인 전통 견과류 간식 '투론(Turrón)' 전문점. 시식이 자유로워 취향에 맞는 맛을 고르기 좋습니다 (2/11 16:30 일정 반영).",
+          "desc": "엿·누가 느낌의 고소한 스페인 전통 견과류 간식 '투론(Turrón)' 전문점. 시식이 자유로워 어르신·지인 선물 맛을 직접 고르기 좋습니다.",
           "url": "https://maps.app.goo.gl/ehNb5zzzobvWGs4S8",
           "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA2MjBfNTAg%2FMDAxNzUwMzk1MDQwNjA1.QBaa_jVv7GVBLo_jTMtebfiuW3icq0Rpj34wN0h3cWYg.c5pxtAEC-XUKNuMBVKSwPsIrR9Xn6PuMkxbq8SOMOCkg.PNG%2Fimage.png&type=sc960_832",
           "itemImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA3MDZfMTM0%2FMDAxNjg4NjQ2ODc4Njk0.PBFC74kfXPvpshKECKX53SuWRd1mkWfxwr3l75wrrHIg.WCFJUxAuKcAV_IXdM5lDuBftYDnymD3onpES7NyHC5Eg.JPEG.vitaveler%2Fbatch_KakaoTalk_20230706_210959925_21.jpg&type=sc960_832",
