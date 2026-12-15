@@ -940,7 +940,7 @@
         "dates": [
           "2027-02-08"
         ],
-        "title": "2/8 (월) 시테섬 · LV DREAM · 마레 쇼핑거리(메르시·보쥬) · 생제르맹 · 샹젤리제(라뒤레) · 개선문",
+        "title": "2/8 (월) 시테섬 · LV DREAM · 스투시 파리 · 마레(메르시·보쥬) · 생제르맹 · 샹젤리제 · 개선문",
         "city": "파리",
         "image": "images/day5_champs_elysees.jpg",
         "imageAlt": "파리 쇼핑 참고 사진 — 샤넬 부티크 외관",
@@ -1094,7 +1094,42 @@
             "detail": "1층 무료 전시는 루이비통 공식 웹에서 무료 타임슬롯을 예약할 수 있으며, 2층 카페와 초콜릿 샵은 전시 예약 없이도 바로 입장 가능합니다(11:00 오픈 확인)."
           },
           {
-            "time": "11:35",
+            "time": "11:20",
+            "title": "마레 스트릿 쇼핑 — 스투시 파리 챕터 (Stüssy Paris Chapter)",
+            "desc": "퐁뇌프·사마리텐에서 마레 지구로 걸어가는 정중앙 길목(44 Rue du Temple, 도보 8분)! 월요일 11:00 오픈 직후라 주말보다 웨이팅이 짧고 사이즈 재고가 넉넉합니다. 파리 매장에서만 구할 수 있는 'STÜSSY PARIS' 챕터 한정 후드·맨투맨·반팔티를 노려보세요(€100.01 이상 구매 시 여권 제시 후 택스리펀 발급!).",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "파리 한정 의류 쇼핑"
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Stussy+Paris+Chapter+44+Rue+du+Temple+Paris",
+                "text": "👕 Stüssy Paris Chapter 구글맵"
+              }
+            ],
+            "id": "day-3-stop-3b2",
+            "lat": 48.8594,
+            "lng": 2.3532,
+            "photoQuery": "Stussy Paris Chapter 44 Rue du Temple",
+            "photoLabel": "스투시 파리 챕터 매장",
+            "isRestaurant": true,
+            "spotKind": "shop",
+            "restaurantName": "Stüssy Paris Chapter (44 Rue du Temple · 월~토 11:00~19:30)",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjAyMTlfNDgg%2FMDAxNjQ1MjYzMTg1NTMw.Vvb-vQhA3lQgYsHDFmamp1xpNN9zRZ8ORNb9lEgmIHwg.aSdRnYTX-URWvFLt1LkjjZC1HQgctyaofGi41MWYxvEg.JPEG.loointhelook%2FStussy-Paris-Chapter-2_720x.jpg&type=sc960_832",
+            "storeAlt": "파리 마레 지구 44 Rue du Temple의 Stüssy Paris Chapter 매장 외관",
+            "dishes": [
+              {
+                "name": "스투시 파리 챕터 한정 후드 · 맨투맨 · 티셔츠",
+                "desc": "등판 'PARIS' 레터링이 새겨진 파리 챕터 단독 의류 & 비니·볼캡 (11시 오픈 직후 사이즈 확보 유리)",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjA0MTZfMTM1%2FMDAxNjUwMDQ5MTgzNjY0.MCbsqNs6tSr7pstPADL9XZYBuygzcVK7o7P7jw9jfNQg.4TWr7tvnQKg6l2A9CjjpM5lDwRg7OnDkMxVbQ5ow2zgg.JPEG.jb0679%2FIMG_6414.JPG&type=sc960_832"
+              }
+            ],
+            "detail": "마레 프랑 부르주아 거리까지 도보 5분 거리라 동선 우회가 전혀 없으며, 파리 챕터 한정판은 오전 입고 직후(11시~12시) 방문이 가장 유리합니다."
+          },
+          {
+            "time": "11:55",
             "title": "마레 지구 쇼핑거리(프랑 부르주아) · 메르시(Merci) · 보쥬 광장 & Carette",
             "desc": "파리에서 가장 트렌디한 3·4구 마레 지구 쇼핑 & 카페 산책! 딥티크·아페쎄·산드로·불리 1803이 모인 프랑 부르주아 쇼핑거리(Rue des Francs-Bourgeois)와 빨간 자동차 포토존 메르시(Merci · 에코백·팔찌)를 구경하고, 파리 최초의 붉은 벽돌 광장 '보쥬 광장' 아케이드 아래 Carette에서 생크림 쇼콜라 쇼(핫초코)를 맛봅니다.",
             "tags": [
@@ -1451,7 +1486,7 @@
           }
         ],
         "tip": "💡 쇼핑거리 & 카페 황금비율: 무리한 박물관 연타를 피하고 오전엔 [마레 지구 쇼핑거리·메르시·보쥬광장 Carette], 오후엔 [생토노레·샹젤리제 쇼핑거리·라뒤레]를 즐긴 뒤 20:20 일찍 숙소로 복귀합니다!",
-        "route": "시테섬 → 퐁뇌프 LV DREAM → 마레(프랑 부르주아·메르시·보쥬광장) → 생제르맹 점심 → 콩코르드·생토노레 → 샹젤리제·라뒤레 → 개선문·트로카데로 → 18:30 저녁 → 20:20 Citadines 숙소 복귀."
+        "route": "시테섬 → 퐁뇌프 LV DREAM → 11:20 스투시 파리 → 마레(프랑 부르주아·메르시·보쥬광장) → 생제르맹 점심 → 콩코르드·생토노레 → 샹젤리제·라뒤레 → 개선문·트로카데로 → 18:30 저녁 → 20:20 Citadines 숙소 복귀."
       },
       {
         "dayNum": "DAY 4",
@@ -2057,12 +2092,60 @@
                 "desc": "카탈루냐 주청사와 대통령 관저를 공중으로 잇는 네오고딕 아치교로, 하단 정중앙의 해골 조각 찾기가 필수 재미입니다."
               }
             ],
-            "detail": "산 자우메 광장 바로 옆 골목에 Right Side Coffee Bar(Carrer de l'Arc de Sant Ramon del Call, 11)가 위치해 동선 이탈 없이 들르기 좋습니다."
+            "detail": "산 자우메 광장 바로 옆 골목에 Right Side Coffee Bar(Carrer de l'Arc de Sant Ramon del Call, 11)가 위치하며, 대성당 바로 옆 카가너 인형 샵(Caganer.com)과 추로스 골목으로 자연스럽게 이어집니다."
           },
           {
-            "time": "18:15",
-            "title": "저녁 — 2월 제철 깔솟(대파구이) & 카탈루냐 화덕요리 (El Glop / Mussol Casp)",
-            "desc": "2월 바르셀로나에서만 맛볼 수 있는 겨울 제철 특미 '깔솟(Calçots·참숯 통대파구이+로메스코 소스)' 필수 코스! 숙소(Hotel Denit)에서 도보 3분 거리에 El Glop(카탈루냐광장점)과 현지인 화덕구이 맛집 Mussol Casp(★4.1·리뷰 1,940+)가 나란히 있어 첫날 저녁 동선으로 최적입니다.",
+            "time": "17:30",
+            "title": "고딕 지구 추로스 & 카가너 기념품 — La Pallaresa · Granja M. Viader · Caganer",
+            "desc": "유튜브 3편 공통 강추 코스! 대성당 옆 카탈루냐 행운 인형 샵 Caganer.com(소유기 추천)을 구경하고, 고딕 지구 추로스 거리(Carrer de Petritxol)의 담백한 추로스 맛집 La Pallaresa(문무농 추천) 또는 1870년 개업 수이사 생크림 핫초코·추로스 원조 Granja M. Viader(론지 추천 · 숙소 도보 6분)에서 따뜻하게 당을 충전합니다.",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "추로스 성지 · 카가너"
+              }
+            ],
+            "links": [
+              {
+                "url": "https://maps.app.goo.gl/mW2PzRLotRUXRYhZ8",
+                "text": "🥨 La Pallaresa (추로스)"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Granja+M+Viader+Barcelona",
+                "text": "☕ Granja M. Viader (1870 원조)"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Caganer.com+Gothic+Quarter+Barcelona",
+                "text": "🎁 Caganer.com (카가너 기념품)"
+              }
+            ],
+            "id": "day-5-stop-8b",
+            "lat": 41.3827,
+            "lng": 2.1734,
+            "photoQuery": "Granja M Viader La Pallaresa Churros Barcelona",
+            "photoLabel": "La Pallaresa · Granja M. Viader",
+            "isRestaurant": true,
+            "spotKind": "cafe",
+            "restaurantName": "La Pallaresa (추로스 거리) · Granja M. Viader (1870 수이사 핫초코) · Caganer",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMjVfNzAg%2FMDAxNzkyOTI2NTY3OTk5.s1a_pSc1HtedpYXg-mxeGXmZeqDkbtXy1wmyeJXdxwIg.0_-nrbY8Ff5G3vCeFDtVe8L6WOR_5dOUxhqGk_eXx-8g.JPEG%2F20260910_101151.jpg&type=sc960_832",
+            "storeAlt": "1870년 개업한 바르셀로나 원조 추로스·수이사 핫초코 명소 Granja M. Viader 외관",
+            "dishes": [
+              {
+                "name": "수이사(Suís) 생크림 핫초코 & 갓 튀긴 추로스",
+                "desc": "진하고 꾸덕한 스페인 핫초코에 생크림을 올려 바삭한 추로스를 찍어 먹는 2월 최고의 겨울 간식",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20140108_161%2Fapple5768_1389130653016w5Fc6_JPEG%2F102.jpg&type=sc960_832"
+              },
+              {
+                "name": "카탈루냐 전통 행운 인형 '카가너(Caganer)' 기념품",
+                "desc": "축구선수·유명인 캐릭터가 변을 보는 유쾌한 모습으로 풍요와 행운을 기원하는 바르셀로나 특색 선물",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAyMTFfMzgg%2FMDAxNzcwNzY0ODEyNzA3.FjZ1qDfKYpjCoNetnhQ5nKIiPuhtHoUJWyJqiwlOe_4g.pEASwzW9Utmf9PqVMJs_dBECVvPpnecw6Ett2KIcMFIg.JPEG%2F900%25A3%25DF20260210%25A3%25DF101646.jpg&type=sc960_832"
+              }
+            ],
+            "detail": "La Pallaresa와 Granja M. Viader 모두 Hotel Denit 숙소에서 도보 5~6분 거리의 고딕·람블라스 중심 골목이라 동선 이탈이 전혀 없습니다."
+          },
+          {
+            "time": "18:30",
+            "title": "저녁 — 2월 제철 깔솟(대파구이) & 화덕요리 (El Glop · Mussol Casp · 3 Focs)",
+            "desc": "2월 바르셀로나에서만 맛볼 수 있는 겨울 제철 특미 '깔솟(Calçots·참숯 통대파구이+로메스코 소스)' 필수 코스! 숙소(Hotel Denit) 도보 3분 거리의 El Glop(문무농 추천)·Mussol Casp(★4.1) 또는 소유기 브이로그에서 극찬한 현지 칼솟·빠에야 맛집 3 Focs(에이샴플레 · 숙소 도보 12분) 중 선택하세요.",
             "tags": [
               {
                 "type": "incl",
@@ -2076,16 +2159,20 @@
               },
               {
                 "url": "https://www.google.com/maps/search/?api=1&query=Mussol+Casp+Barcelona",
-                "text": "📍 바로 옆 Mussol Casp (화덕 깔솟)"
+                "text": "📍 Mussol Casp (화덕 깔솟)"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=3+Focs+Barcelona",
+                "text": "🌱 3 Focs (소유기 추천 칼솟·빠에야)"
               }
             ],
             "id": "day-5-stop-9",
             "lat": 41.3895,
             "lng": 2.1725,
-            "photoQuery": "El Glop Calcots Barcelona",
-            "photoLabel": "깔솟(대파구이) · El Glop",
+            "photoQuery": "El Glop 3 Focs Calcots Barcelona",
+            "photoLabel": "깔솟(대파구이) · El Glop · 3 Focs",
             "isRestaurant": true,
-            "restaurantName": "El Glop (Plaça Catalunya점) & 바로 옆 Mussol Casp · 2월 제철 깔솟 전문",
+            "restaurantName": "El Glop · Mussol Casp (숙소 도보 3분) & 3 Focs (소유기 추천 칼솟·빠에야)",
             "reservation": {
               "status": "required",
               "badge": "📅 예약 필요",
@@ -2506,15 +2593,23 @@
               {
                 "url": "https://maps.app.goo.gl/jwhKPprWG7ti44xM8",
                 "text": "📍 Vinitus 비니투스 구글맵"
+              },
+              {
+                "url": "https://maps.app.goo.gl/zx3VYmpP5Zfkh4yZ7",
+                "text": "🥩 Pirineu En Boca (가성비 스테이크)"
+              },
+              {
+                "url": "https://maps.app.goo.gl/pzfcRnmV4sR5uq797",
+                "text": "🍷 Anxoita Bodega (감각적 타파스)"
               }
             ],
             "id": "day-6-stop-8",
             "lat": 41.3901,
             "lng": 2.1645,
             "photoQuery": "Vinitus Barcelona",
-            "photoLabel": "Vinitus 비니투스",
+            "photoLabel": "Vinitus · Pirineu En Boca",
             "isRestaurant": true,
-            "restaurantName": "Vinitus 비니투스 (Eixample · 평점 ★4.5 타파스 명소)",
+            "restaurantName": "Vinitus 비니투스 (★4.5 타파스) · 대안: Pirineu En Boca (스테이크) / Anxoita",
             "reservation": {
               "status": "walkin",
               "badge": "🚶 예약 불가 · 워크인",
@@ -2656,7 +2751,51 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzA3MDlfMTkz%2FMDAxNDk5NTcyMTc3NjM1.bmZAUZxOnmyNmhOqMHA2l0mIdVwBqlWdWPfEwSaqoP0g.0XwRttenl4AQat7uS04s8GiJLHAOb50hvQCekN8OPxUg.JPEG.cindysbb%2FIMG_7176.JPG&type=sc960_832"
               }
             ],
-            "detail": "보케리아 시장 입구 간판과 대표 먹거리 참고 사진입니다. 소매치기 예방을 위해 가방은 앞으로 메세요."
+            "detail": "보케리아 시장 입구 간판과 대표 먹거리 참고 사진입니다. 소매치기 예방(토모 트래블 강조: 람블라스·보케리아·메트로에서 가방 앞메기·휴대폰 스트랩 필수)에 유의하세요."
+          },
+          {
+            "time": "10:45",
+            "title": "고딕→엘 보른 길목 — 츄레리아 라이에따나 (Xurreria Laietana) & Londji 선물샵",
+            "desc": "보케리아에서 피카소 미술관으로 걸어가는 Via Laietana 직선 동선에 딱 걸리는 유튜브 추천 스팟! 소유기 브이로그에 나온 현지인 줄 서는 갓 튀긴 추로스 맛집 Xurreria Laietana에서 바삭한 추로스를 맛보고, 피카소 미술관 도보 2분 거리의 바르셀로나 감성 퍼즐·장난감 샵 Londji(문무농 추천 · 조카/아이 선물 성지)를 구경합니다.",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "유튜브 추천 · 동선 직결"
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Xurreria+Laietana+Barcelona",
+                "text": "🥨 츄레리아 라이에따나 구글맵"
+              },
+              {
+                "url": "https://maps.app.goo.gl/vZgEZWg9HtQLEuR38",
+                "text": "🧩 Londji (엘 보른 감성 선물)"
+              }
+            ],
+            "id": "day-7-stop-2b",
+            "lat": 41.3847,
+            "lng": 2.1774,
+            "photoQuery": "Xurreria Laietana Londji Barcelona",
+            "photoLabel": "라이에따나 추로스 · Londji",
+            "isRestaurant": true,
+            "spotKind": "cafe",
+            "restaurantName": "Xurreria Laietana (갓 튀긴 추로스) & Londji (엘 보른 감성 퍼즐·선물)",
+            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA4MThfNjEg%2FMDAxNzIzOTA5NjQ4NzM2._9SnQ7jaLcpUh8gjALpkWgFfeXjIFDoUz5hMXQ7PZjUg.IhSwcVbemPiDtamSn0ronQkYbdIPSl_vtVdkPY75oT8g.JPEG%2FIMG_3333.jpg&type=sc960_832",
+            "storeAlt": "Via Laietana 거리의 현지 인기 추로스 맛집 Xurreria Laietana 외관",
+            "dishes": [
+              {
+                "name": "갓 튀긴 바삭한 추로스 & 초콜릿 딥 (Xurreria Laietana)",
+                "desc": "테이크아웃 위주의 로컬 노포 스타일로 가성비 좋고 기름기 없이 바삭한 추로스",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA4MThfMzcg%2FMDAxNzIzOTA5NjQ3NTc1.w22hvD63hk0AqSYeaHLPlSSgLEZiqwaKeIfZSRcxlrMg.2jAESR-QGe9eHTM12TQAV0nTy1yajqcoBWGRpZ161c0g.JPEG%2FIMG_3307.jpg&type=sc960_832"
+              },
+              {
+                "name": "바르셀로나 디자인 퍼즐·보드게임 (Londji)",
+                "desc": "엘 보른 골목의 독창적인 일러스트 퍼즐·만화경 등 아이·조카·디자인 선물 추천",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODA1MTBfMTYz%2FMDAxNTI1OTU5MDU1Njkx.GQtsyX9TP_rghMawwubTfuXc5iUo-iuGMP8ngrNKAWMg.fAHKdmzhC0JuZLaQJlkrvLHMtmJWkIfBcD46CdPZRVIg.JPEG.kjo0223%2F20180510_143107.jpg&type=sc960_832"
+              }
+            ],
+            "detail": "보케리아 → 라이에따나 → 피카소 미술관·Londji가 우회 없이 한 직선 도보 12분 코스입니다."
           },
           {
             "time": "11:30",
@@ -3787,6 +3926,39 @@
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA2MTZfODYg%2FMDAxNTkyMzA1ODMzMTI5.P6IkVCDu5FMqDoMdipGmud0GONaI_fSyLyLPK7m5E7sg.me__m35StKx01RFCv2TQ40fBYMVZ48OFoIj-I7_ihQsg.JPEG.songyh0624%2F20200612_%25BD%25BA%25C6%25E4%25C0%25CE_%25B4%25DE%25C6%25D8%25C0%25CC%25BB%25A7__%25BF%25A3%25BB%25E7%25C0%25CC%25B8%25B6%25B4%25D9__Ensa%253Fmada_%2528ensaimada%2529__001.jpg&type=sc960_832"
           }
         ]
+      },
+      {
+        "area": "BARCELONA · 고딕 지구 & 라이에따나 (2/10 · 2/12)",
+        "name": "🥨 바르셀로나 3대 추로스 성지 — Granja M. Viader · La Pallaresa · Xurreria Laietana",
+        "reservation": {
+          "status": "walkin",
+          "badge": "🥨 워크인 · 상시 방문",
+          "when": "오후 티타임(16:30~18:00) 또는 오전 간식으로 추천",
+          "tip": "론지(Granja M. Viader)·문무농(La Pallaresa)·소유기(Xurreria Laietana)가 각각 꼽은 3대 추로스 명소! 모두 Hotel Denit 도보 5~8분 거리입니다"
+        },
+        "desc": "1870년 개업 수이사(생크림 핫초코) 원조 Granja M. Viader, 달지 않고 담백한 고딕 Petritxol 거리 La Pallaresa, 갓 튀긴 바삭한 테이크아웃 추로스 Xurreria Laietana.",
+        "url": "https://maps.app.goo.gl/mW2PzRLotRUXRYhZ8",
+        "extraLinks": [
+          {
+            "text": "☕ Granja M. Viader",
+            "url": "https://www.google.com/maps/search/?api=1&query=Granja+M+Viader+Barcelona"
+          },
+          {
+            "text": "🥨 Xurreria Laietana",
+            "url": "https://www.google.com/maps/search/?api=1&query=Xurreria+Laietana+Barcelona"
+          }
+        ],
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMjVfNzAg%2FMDAxNzkyOTI2NTY3OTk5.s1a_pSc1HtedpYXg-mxeGXmZeqDkbtXy1wmyeJXdxwIg.0_-nrbY8Ff5G3vCeFDtVe8L6WOR_5dOUxhqGk_eXx-8g.JPEG%2F20260910_101151.jpg&type=sc960_832",
+        "dishes": [
+          {
+            "name": "수이사 생크림 핫초코 & 추로스 (La Pallaresa / Viader)",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20140108_161%2Fapple5768_1389130653016w5Fc6_JPEG%2F102.jpg&type=sc960_832"
+          },
+          {
+            "name": "갓 튀긴 로컬 추로스 (Xurreria Laietana)",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA4MThfMzcg%2FMDAxNzIzOTA5NjQ3NTc1.w22hvD63hk0AqSYeaHLPlSSgLEZiqwaKeIfZSRcxlrMg.2jAESR-QGe9eHTM12TQAV0nTy1yajqcoBWGRpZ161c0g.JPEG%2FIMG_3307.jpg&type=sc960_832"
+          }
+        ]
       }
     ],
     "restaurantsTitle": "🍽️ 파리 · 바르셀로나 엄선 식사 맛집 도감 (예약 시기 & 구글맵 연결)",
@@ -3869,18 +4041,24 @@
     },
     "restaurants": [
       {
-        "area": "BARCELONA · 카탈루냐 광장 (2/10 저녁 · 도보 3분)",
-        "name": "El Glop (Plaça Catalunya) & Mussol Casp — 🔥2월 제철 깔솟 필수",
+        "area": "BARCELONA · 카탈루냐 광장 & 에이샴플레 (2/10 저녁)",
+        "name": "El Glop · Mussol Casp · 3 Focs — 🔥2월 제철 깔솟 필수 3선",
         "reservation": {
           "status": "required",
           "badge": "📅 예약 필요",
           "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
-          "tip": "2월은 겨울 깔솟타다(대파구이) 제철이라 저녁 4인석은 구글맵(El Glop) 또는 공식 웹(Mussol Casp) 사전 예약 필수",
+          "tip": "2월은 겨울 깔솟타다(대파구이) 제철이라 저녁 4인석은 구글맵(El Glop·3 Focs) 또는 공식 웹(Mussol Casp) 사전 예약 필수",
           "url": "https://mussolrestaurant.com/en/reservations/mussol-casp-catalan-grill/",
           "urlLabel": "🗓️ Mussol 공식 예약 →"
         },
-        "desc": "11~3월 겨울 한정 별미인 참숯 대파구이 '깔솟(Calçots)+로메스코 소스' 전문점! 꿀대구·맛조개·파타타스 브라바스·고추구이까지 한 번에 즐기기 좋으며, 바로 옆집 Mussol Casp(★4.1)도 화덕 깔솟으로 유명합니다.",
+        "desc": "11~3월 겨울 한정 별미 참숯 대파구이 '깔솟(Calçots)+로메스코 소스' 전문점! 숙소 도보 3분 El Glop(문무농 추천)·Mussol Casp(★4.1), 그리고 소유기 브이로그 추천 칼솟·빠에야 맛집 3 Focs까지 동선과 취향에 맞춰 선택하세요.",
         "url": "https://maps.app.goo.gl/usSqN1f8GxqXgufh9",
+        "extraLinks": [
+          {
+            "text": "🌱 3 Focs (소유기 추천)",
+            "url": "https://www.google.com/maps/search/?api=1&query=3+Focs+Barcelona"
+          }
+        ],
         "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEyMTJfMTc1%2FMDAxNzAyMzgzNjkyOTQ3.LaOoGbO2q70VjQfHTus-8MTiCj9eH1v9BjT_MBaFaS0g.3nhB3_S9_P-si0oh-SukRSdugWADmOkSmLGQ3Vd2aKQg.JPEG.pulitzerhotels%2F1212_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25BF%25A9%25C7%25E0_%25BC%25F7%25BC%25D2_%25C3%25DF%25C3%25B5___%25C5%25D7%25B6%25F3%25BD%25BA_%25C0%25D6%25B4%25C2_%25B0%25B4%25BD%25C7.jpg&type=sc960_832",
         "dishes": [
           {
@@ -3888,8 +4066,8 @@
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzAzMDlfMjE3%2FMDAxNjc4MzYyMzcxMTQx.lqoD9wIVRmLSr8IccHnLXcsxCktWusWsdK4ESEJcmegg.je08fyvX_miF_iwgPqkVp3xoUmX_LKqeqRzjX6Dv4lgg.JPEG.ickyj0628%2FIMG_1190.jpg&type=sc960_832"
           },
           {
-            "name": "파타타스 브라바스 & 고추구이",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjZfMjQz%2FMDAxNzkwMzkyMTI0OTI0.OH982fSXhnbgklasKo_tAqqv0q8VoPeWle78ruF-FoQg.VatJlJ5o-IPMGRZUOV42cQFtv0T9xjsbTCh-ezI5C08g.JPEG%2FGNOkKIjgo9ykZkavpttkuOomNynzUImlpKDLmgCwdd28t5N-sufq3nwAEuv6QcffXMpcToO2g2wF.jpg&type=sc960_832"
+            "name": "3 Focs 화덕 깔솟 & 해산물 빠에야",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEyMjVfMTg5%2FMDAxNzAzNDM4NTk1ODMy.dH7CHd_OpsxeWy-91idBn1A9nRHOLr6vICV1YF9vjy4g.M9dsZ16hQhs8G85iIvKIbF9xBxBq07LHariAZ1DFZGMg.JPEG.saymiss002%2F20231224%25A3%25DF133713.jpg&type=sc960_832"
           }
         ]
       },
@@ -3920,24 +4098,34 @@
       },
       {
         "area": "BARCELONA · 에이샴플레 (2/11 저녁 · ★4.5)",
-        "name": "Vinitus 비니투스",
+        "name": "Vinitus 비니투스 · 대안: Pirineu En Boca (스테이크) / Anxoita Bodega",
         "reservation": {
           "status": "walkin",
-          "badge": "🚶 예약 불가 · 워크인",
-          "when": "사전 예약 미운영 (전 좌석 현장 선착순)",
-          "tip": "예약을 받지 않는 식당입니다. 현지 저녁 피크 전인 18:30~19:00경 방문하면 긴 줄 없이 입장 가능!"
+          "badge": "🚶 Vinitus 워크인 / 스테이크 예약",
+          "when": "Vinitus 18:30~19:00 방문 추천 (Pirineu En Boca·Anxoita는 사전 예약 가능)",
+          "tip": "타파스 대표 Vinitus 외에도 고기가 당긴다면 문무농 추천 정육식당 스타일 가성비 스테이크 Pirineu En Boca나 감각적 소량 타파스 Anxoita Bodega가 바로 에이샴플레 동선입니다!"
         },
-        "desc": "카사 바트요 도보 2분! 인근 Txapela(★3.3)보다 압도적으로 높은 평점(★4.5 · 리뷰 4,400+)의 타파스 명소. 꿀대구·맛조개·파타타스 브라바스·고추구이 필수 주문!",
+        "desc": "카사 바트요 도보 2분 Vinitus(꿀대구·맛조개·고추구이 ★4.5)와 에이샴플레 가성비 스테이크 Pirineu En Boca, 감각적인 타파스 바 Anxoita Bodega.",
         "url": "https://maps.app.goo.gl/jwhKPprWG7ti44xM8",
+        "extraLinks": [
+          {
+            "text": "🥩 Pirineu En Boca",
+            "url": "https://maps.app.goo.gl/zx3VYmpP5Zfkh4yZ7"
+          },
+          {
+            "text": "🍷 Anxoita Bodega",
+            "url": "https://maps.app.goo.gl/pzfcRnmV4sR5uq797"
+          }
+        ],
         "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAxMDdfMTc0%2FMDAxNzA0NTY0Mzk5NzI3.eSUXzircwRqrliMIw94yLy4xi-V1-hQXCOwVKZ9GLkkg._CpgnwVimewmFHDFso1FemKfrh_RquIf8davJl_noPMg.JPEG.bla_blah%2FIMG_5031.jpg&type=sc960_832",
         "dishes": [
           {
-            "name": "꿀대구 구이 (Bacalao)",
+            "name": "꿀대구 구이 (Vinitus)",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTAyMTlfMjg5%2FMDAxNTUwNTYzODM4NTY5.8CxmbwZPNwYzVuUhisEa1Lu3Bs6AXpieQXNRyLybdEog.7pTOIslCg3puQ6xYZiCghQEUOhALrvsjlNWnu_ac50Ig.JPEG.fromrei8%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C5%25B8%25C6%25C4%25BD%25BA_%25B8%25C0%25C1%25FD_%25BA%25F1%25B1%25B3_%25B2%25DC%25B4%25EB%25B1%25B8%25B7%25CE_%25C0%25AF%25B8%25ED%25C7%25D1_%25BA%25F1%25B4%25CF%25C5%25F5%25BD%25BA_%25BD%25C3%25BF%25EC%25B4%25D9%25B5%25E5%25C4%25DC%25B4%25DE_%25287%2529.JPG&type=sc960_832"
           },
           {
-            "name": "맛조개 & 파드론 고추구이",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA2MDJfMjUz%2FMDAxNzQ4ODczODkwNTkz.KwuN9QpA_-VZR91UT10QeQ30HWQ7wm1uFyWWL5mgAlwg.iLkGyZ2KcalmPvWPz28iNguf00zvHwBGikjvNEJYp7Qg.JPEG%2F%25C6%25C4%25B5%25E5%25B7%25D0-14.jpg&type=sc960_832"
+            "name": "정육식당 가성비 스테이크 (Pirineu En Boca)",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA0MThfMjQ1%2FMDAxNzEzNDI2MjY1Nzcy.D-r3roKIKZ04mx9YnDhFrtsOmU1LCTTuhheJ8uVC3IQg.QpQ9r3Fg47Zf3bQtEaOHuFAmi2jJJQYP58RRawxAPWEg.JPEG%2FIMG_8200.jpg&type=sc960_832"
           }
         ]
       },
@@ -4389,19 +4577,23 @@
           "itemName": "백화점 당일 합산 택스리펀 & 8층 무료 루프탑 뷰"
         },
         {
-          "area": "3·4구 · 마레 지구 쇼핑거리 (2/8 월 11:35)",
-          "name": "🛍️ 프랑 부르주아 거리 & 메르시(Merci) 편집샵",
-          "desc": "아페쎄(A.P.C.)·산드로·마쥬·딥티크·프라고나르가 이어지는 프랑 부르주아 거리(Rue des Francs-Bourgeois)와 빨간 자동차 중정으로 유명한 편집샵 메르시(리넨 에코백·팔찌 선물 인기!).",
-          "url": "https://www.google.com/maps/search/?api=1&query=Merci+111+Boulevard+Beaumarchais+Paris",
+          "area": "3·4구 · 마레 지구 쇼핑거리 (2/8 월 11:20~12:50)",
+          "name": "🛍️ 스투시 파리(Stüssy) · 프랑 부르주아 거리 · 메르시(Merci)",
+          "desc": "파리 챕터 한정 후드·티셔츠 성지 스투시 파리(44 Rue du Temple · 11시 오픈런 추천!)와 아페쎄·산드로·마쥬·딥티크가 이어지는 프랑 부르주아 거리, 빨간 자동차 중정 메르시 편집샵.",
+          "url": "https://www.google.com/maps/search/?api=1&query=Stussy+Paris+Chapter+44+Rue+du+Temple+Paris",
           "extraLinks": [
+            {
+              "text": "🛍️ Merci 메르시",
+              "url": "https://www.google.com/maps/search/?api=1&query=Merci+111+Boulevard+Beaumarchais+Paris"
+            },
             {
               "text": "🛍️ 프랑 부르주아 거리",
               "url": "https://www.google.com/maps/search/?api=1&query=Rue+des+Francs-Bourgeois+Paris"
             }
           ],
-          "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjhfMjE0%2FMDAxNzkwNTk2NjU2NzA2.pl_mCqJIhIB2co4cdfUirquFzkwSjjUWZ7gijYlYVAAg.MYxEjSRe1IOoJvewVlbEwH0Hv9bZkZmSskjveQatissg.JPEG%2F900_20260923_142722.jpg&type=sc960_832",
-          "itemImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjhfMjgw%2FMDAxNzkwNTk2OTAzMTk1.qJhzD7kRYa6w-cLp0PR4WJ6DUTM0Qh44w9cPCykPlVwg.EvXJPDd0VuvjhJQMD5f0PpnsNQMLNTLFwfj24gbZsCog.JPEG%2F900_20260923_144629.jpg&type=sc960_832",
-          "itemName": "Merci 리넨 에코백 · 매듭 팔찌 & 마레 감성 소품"
+          "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjAyMTlfNDgg%2FMDAxNjQ1MjYzMTg1NTMw.Vvb-vQhA3lQgYsHDFmamp1xpNN9zRZ8ORNb9lEgmIHwg.aSdRnYTX-URWvFLt1LkjjZC1HQgctyaofGi41MWYxvEg.JPEG.loointhelook%2FStussy-Paris-Chapter-2_720x.jpg&type=sc960_832",
+          "itemImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjA0MTZfMTM1%2FMDAxNjUwMDQ5MTgzNjY0.MCbsqNs6tSr7pstPADL9XZYBuygzcVK7o7P7jw9jfNQg.4TWr7tvnQKg6l2A9CjjpM5lDwRg7OnDkMxVbQ5ow2zgg.JPEG.jb0679%2FIMG_6414.JPG&type=sc960_832",
+          "itemName": "스투시 파리 챕터 한정 후드·티셔츠 & Merci 리넨 에코백"
         },
         {
           "area": "1·8구 · 생토노레 & 샹젤리제·몽테뉴 거리 (2/8 월 오후)",
@@ -4481,10 +4673,10 @@
           }
         },
         {
-          "text": "<b>2/8(월) 오전·오후</b> — 오전 <b>퐁뇌프 사마리텐·LV DREAM → 마레 프랑 부르주아 거리·메르시</b>, 오후 <b>생토노레(Sabre 커틀러리) → 샹젤리제·몽테뉴 거리</b>",
+          "text": "<b>2/8(월) 오전·오후</b> — 오전 <b>퐁뇌프 사마리텐·LV DREAM → 11:20 스투시 파리 챕터(44 Rue du Temple) → 마레 프랑 부르주아 거리·메르시</b>, 오후 <b>생토노레(Sabre 커틀러리) → 샹젤리제·몽테뉴 거리</b>",
           "link": {
-            "url": "https://www.google.com/maps/search/?api=1&query=Champs-Elysees+Paris",
-            "text": "📍 구글맵"
+            "url": "https://www.google.com/maps/search/?api=1&query=Stussy+Paris+Chapter+44+Rue+du+Temple+Paris",
+            "text": "📍 스투시 파리 구글맵"
           }
         },
         {
@@ -4534,6 +4726,14 @@
         {
           "text": "<b>스페인 DIVA 무인 택스리펀</b> — 스페인은 최소 구매 금액 제한이 없어 자라·마시모두띠·백화점 소액 구매도 여권 제시 후 'DIVA Tax Free' 영수증을 모아 BCN 공항 키오스크에서 바코드 스캔 한 번에 환급!",
           "link": null
+        },
+        {
+          "text": "<b>치안 · 소매치기 체크 (토모 트래블 강조)</b> — 람블라스 거리·보케리아 시장·메트로 탑승 시 가방은 반드시 앞으로 메고, 스마트폰 스트랩 사용 및 카페 야외 테이블에 폰 올려두기 금지!",
+          "link": null
+        },
+        {
+          "text": "<b>참고한 바르셀로나 유튜브 가이드 8편</b> — ① 문무농(명소·La Pallaresa·Pirineu En Boca·Anxoita·Outlet de Vins·Londji) · ② 소유기(3 Focs 칼솟·츄레리아 라이에따나·카가너) · ③ Lonzi론지(감성 카페·Granja M. Viader 추로스) · ④ 토모 트래블(구역·숙소·치안) · ⑤ 여니버스(핵심 여행코스) · ⑥⑦ 바르셀로나 사는 콤마(3~4일 효율 동선 · TOP 10) · ⑧ 서재로36(바르셀로나 매력 총정리)",
+          "link": null
         }
       ],
       "link": {
@@ -4576,6 +4776,30 @@
           "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA2MjBfNTAg%2FMDAxNzUwMzk1MDQwNjA1.QBaa_jVv7GVBLo_jTMtebfiuW3icq0Rpj34wN0h3cWYg.c5pxtAEC-XUKNuMBVKSwPsIrR9Xn6PuMkxbq8SOMOCkg.PNG%2Fimage.png&type=sc960_832",
           "itemImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA3MDZfMTM0%2FMDAxNjg4NjQ2ODc4Njk0.PBFC74kfXPvpshKECKX53SuWRd1mkWfxwr3l75wrrHIg.WCFJUxAuKcAV_IXdM5lDuBftYDnymD3onpES7NyHC5Eg.JPEG.vitaveler%2Fbatch_KakaoTalk_20230706_210959925_21.jpg&type=sc960_832",
           "itemName": "아몬드·피스타치오 수제 투론 선물세트"
+        },
+        {
+          "area": "EIXAMPLE · 문무농 추천 스페인 와인 아울렛",
+          "name": "🍷 Outlet de Vins (아울렛 데 빈스 · 가성비 와인 쇼핑)",
+          "desc": "리오하·리베라 델 두에로 레드와인과 카탈루냐 스파클링 와인 '카바(Cava)'를 현지 아울렛가로 구매할 수 있는 와인 샵(귀국 시 완충 포장 후 위탁 수하물 보관).",
+          "url": "https://maps.app.goo.gl/UvzgoA3DRqHPdxw18",
+          "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA0MjlfMTYz%2FMDAxNzE0MzYzMTgxNjMw.KOPxufRhs_smb_8D4uaTTjk6y2I0pw7U2FE-UuCffpUg.-NVu9_iFcNjwPtPB_hKhWO5T2GWzvQaKAdXqS-qe5Csg.JPEG%2F20240424%25A3%25DF174809.jpg&type=sc960_832",
+          "itemImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA0MjlfMjYg%2FMDAxNzE0MzYzMjA5NDc5._xwaYSeFV4Y26CJEOfaM5V-Ip8xvvphq7ZhhvQM5XN4g.cjAcT6H_xFG3IC6QbHxDiWfX4fwxjWUlMzrLFGeAwp0g.JPEG%2F20240424%25A3%25DF175110.jpg&type=sc960_832",
+          "itemName": "스페인 리오하 레드와인 & 카탈루냐 카바(Cava)"
+        },
+        {
+          "area": "GOTHIC & EL BORN · 소유기 · 문무농 추천 특색 기념품",
+          "name": "🎁 Caganer.com (카가너 행운 인형) & Londji (엘 보른 감성 퍼즐)",
+          "desc": "고딕 대성당 옆 카탈루냐 전통 행운 피규어 Caganer.com(2/10 동선)과 피카소 미술관 도보 2분 거리의 감각적인 일러스트 퍼즐·장난감 샵 Londji(2/12 동선).",
+          "url": "https://maps.app.goo.gl/vZgEZWg9HtQLEuR38",
+          "extraLinks": [
+            {
+              "text": "🎁 Caganer.com 구글맵",
+              "url": "https://www.google.com/maps/search/?api=1&query=Caganer.com+Gothic+Quarter+Barcelona"
+            }
+          ],
+          "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAyMTFfMjYx%2FMDAxNzcwNzY0ODE1MTk5.ml-c3d9-o1tvfBkSRgApknUZ-61Zvt7PF4kQ0v4LBekg.3a47rCYYctt0h3j_tifC0VjhPmksUXG6CtgIiYmS6Ngg.JPEG%2F900%25A3%25DF20260210%25A3%25DF101552.jpg&type=sc960_832",
+          "itemImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MTRfMjc0%2FMDAxNzg5MzY4MjMyNDU1.JgUfMIsSDdhPtwz_ZFMcvBxUW86xwOLbjKIepUIo-zYg.stt1WhtYHirpWqJwT203B7ZEiVpr6cLxS0r77E5EcVUg.JPEG%2Foutput%25A3%25DF3022037759.jpg&type=sc960_832",
+          "itemName": "카탈루냐 행운 인형 카가너 & Londji 일러스트 퍼즐"
         }
       ]
     }
