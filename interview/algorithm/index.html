@@ -158,11 +158,93 @@
     .print-entry:last-child { border-bottom: 0; padding-bottom: 0; }
     .print-meta { display: block; color: var(--amber); font-size: .73rem; margin-bottom: 2px; }
     .process-strip {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px;
-      margin-bottom: 14px; padding: 10px 14px; border-radius: 12px; background: var(--stage); color: var(--surface);
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px;
+      margin-bottom: 12px; padding: 10px 14px; border-radius: 12px; background: var(--stage); color: var(--surface);
       font-size: .82rem;
     }
-    .process-strip strong { color: var(--stage-text); display: block; font-size: .75rem; }
+    .process-strip strong { color: var(--stage-text); display: block; font-size: .76rem; }
+    .study-guide { margin-bottom: 14px; padding: 0; overflow: hidden; }
+    .study-guide > summary {
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+      width: 100%; border: 0; border-radius: 0; padding: 12px 16px; background: var(--surface);
+      font-size: .92rem; color: var(--deep);
+    }
+    .study-guide > summary:hover { background: var(--tint); }
+    .study-guide-summary-meta { display: inline-flex; flex-wrap: wrap; gap: 6px; font-size: .76rem; font-weight: 700; }
+    .study-guide-body { padding: 0 16px 16px; border-top: 1px solid var(--line); }
+    .guide-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+    .guide-tabs button { min-height: 34px; padding: 5px 12px; border-radius: 999px; font-size: .8rem; }
+    .guide-tabs button[aria-selected="true"] { background: var(--deep); color: var(--surface); border-color: var(--deep); }
+    .roadmap-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 10px; }
+    .phase-card {
+      padding: 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg);
+      display: grid; gap: 8px; align-content: start;
+    }
+    .phase-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+    .phase-head strong { font-size: .88rem; color: var(--deep); }
+    .phase-head span { font-size: .75rem; font-weight: 750; color: var(--muted); }
+    .phase-sub { font-size: .78rem; color: var(--muted); }
+    .phase-items { display: grid; gap: 5px; }
+    .phase-item-btn {
+      display: flex; justify-content: space-between; align-items: center; gap: 6px;
+      width: 100%; min-height: 34px; padding: 6px 9px; border-radius: 8px;
+      font-size: .8rem; text-align: left; background: var(--surface);
+    }
+    .phase-item-btn[aria-current="true"] { border-color: var(--primary); background: var(--tint); color: var(--deep); }
+    .routine-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+    .routine-card {
+      padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg);
+      font-size: .84rem;
+    }
+    .routine-card h3 { font-size: .88rem; color: var(--deep); margin-bottom: 6px; }
+    .routine-card ul { margin: 0; padding-inline-start: 18px; display: grid; gap: 4px; color: var(--muted); }
+    .routine-card code {
+      font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .78rem;
+      padding: 1px 5px; border-radius: 5px; background: var(--tint); color: var(--deep);
+    }
+    .notes-collection { display: grid; gap: 8px; }
+    .note-summary-card {
+      display: flex; justify-content: space-between; align-items: start; flex-wrap: wrap; gap: 8px;
+      padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); font-size: .84rem;
+    }
+    .note-summary-main { flex: 1; min-width: 220px; display: grid; gap: 4px; }
+    .note-summary-top { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+    .reason-pill {
+      display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 999px;
+      font-size: .73rem; font-weight: 750; background: #fef3c7; color: #92400e;
+    }
+    .review-pill {
+      display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 999px;
+      font-size: .73rem; font-weight: 750; background: var(--wrong-bg); color: var(--wrong);
+    }
+    .mode-switch { display: flex; gap: 4px; margin-bottom: 8px; padding: 3px; border-radius: 10px; background: var(--tint); }
+    .mode-switch button {
+      flex: 1; min-height: 30px; padding: 4px 6px; border: 0; border-radius: 8px;
+      background: transparent; font-size: .76rem; color: var(--muted);
+    }
+    .mode-switch button[aria-pressed="true"] { background: var(--surface); color: var(--deep); box-shadow: 0 1px 4px rgba(16,44,43,.1); }
+    .phase-divider {
+      font-size: .72rem; font-weight: 800; letter-spacing: .04em; color: var(--deep);
+      margin-top: 6px; padding: 3px 6px; border-radius: 6px; background: var(--tint);
+    }
+    .phase-divider:first-child { margin-top: 0; }
+    .note-mark { font-size: .74rem; }
+    .mistake-box {
+      margin-top: 14px; padding: 12px 13px; border-radius: 12px;
+      border: 1px solid var(--line); background: var(--bg); display: grid; gap: 8px;
+    }
+    .mistake-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; }
+    .mistake-head strong { font-size: .84rem; color: var(--deep); }
+    .mistake-status { font-size: .75rem; color: var(--muted); }
+    .reason-chips { display: flex; flex-wrap: wrap; gap: 5px; }
+    .reason-chips button { min-height: 28px; padding: 3px 9px; border-radius: 999px; font-size: .75rem; }
+    .reason-chips button[aria-pressed="true"] { background: var(--amber); border-color: var(--amber); color: #1f1600; }
+    .mistake-input {
+      width: 100%; min-height: 62px; padding: 8px 10px; border-radius: 9px;
+      border: 1px solid var(--line); background: var(--surface); font-size: .84rem; resize: vertical;
+    }
+    .mistake-foot { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; font-size: .8rem; }
+    .review-check { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; font-weight: 650; color: var(--ink); }
     .recap-strip { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 18px; font-size: .84rem; }
     @media (min-width: 1080px) {
       .lesson-shell { grid-template-columns: minmax(220px, .72fr) minmax(0, 1.15fr) minmax(0, 1.35fr); }
@@ -192,15 +274,76 @@
       </div>
     </header>
     <div class="process-strip" aria-label="라이브 코딩 진행 순서">
-      <div><strong>1. 요구사항 분석</strong>입력 범위, 반환 형식, 예외 조건 확인</div>
-      <div><strong>2. 전략 구두 설명</strong>자료구조 선택과 시간·공간 복잡도 예상</div>
-      <div><strong>3. 읽기 쉬운 구현</strong>명확한 변수명과 함수 분리, println 디버깅</div>
-      <div><strong>4. 경계 조건 검증</strong>빈 입력, 중복, 음수, 단일 원소 케이스 테스트</div>
+      <div><strong>1. 제약·엣지 분석 (5분)</strong>입력 크기(N)·복잡도 확정, 빈 입력/오버플로우 메모</div>
+      <div><strong>2. 설계·손풀이 (10분)</strong>자료구조 선택·작은 예제 추적 (15~20분 막히면 힌트)</div>
+      <div><strong>3. 구현·반례 검증 (20분)</strong>디버거 없이 Kotlin 구현, 경계값 직접 대입</div>
+      <div><strong>4. 복기·실수 노트 (10분)</strong>모범 답안 비교, 막힌 원인 1줄 기록</div>
     </div>
+    <details class="panel study-guide" id="study-guide">
+      <summary>
+        <span>📘 실전 45분 루틴 · 4단계 학습 로드맵 · 실수 노트 모아보기</span>
+        <span class="study-guide-summary-meta">
+          <span class="chip" id="roadmap-progress-chip">로드맵 0 / 20</span>
+          <span class="chip" id="notes-count-chip">실수 노트 0건</span>
+        </span>
+      </summary>
+      <div class="study-guide-body">
+        <div class="guide-tabs" role="tablist" aria-label="학습 가이드 탭">
+          <button type="button" role="tab" aria-selected="true" data-guide-tab="roadmap">🧭 4단계 학습 순서 (Phase 1~4)</button>
+          <button type="button" role="tab" aria-selected="false" data-guide-tab="routine">⏱️ 45분 루틴 · Kotlin 체크리스트</button>
+          <button type="button" role="tab" aria-selected="false" data-guide-tab="notes" id="notes-tab-btn">📝 실수 노트 모아보기</button>
+        </div>
+        <div id="guide-panel-roadmap" role="tabpanel">
+          <div class="roadmap-grid" id="roadmap-grid"></div>
+        </div>
+        <div id="guide-panel-routine" role="tabpanel" hidden>
+          <div class="routine-grid">
+            <div class="routine-card">
+              <h3>⏱️ 1문제 45분 실전 루틴</h3>
+              <ul>
+                <li><strong>0~5분</strong>: 목표 복잡도(<code>O(n)</code>, <code>O(log n)</code> 등)와 엣지케이스 3줄 메모</li>
+                <li><strong>5~15분</strong>: 자료구조 결정 후 작은 예제 손풀이 검증</li>
+                <li><strong>15~20분 원칙</strong>: 아이디어가 막히면 <strong>접근 힌트만</strong> 열고 직접 구현</li>
+                <li><strong>15~35분</strong>: 웹 에디터 구현 + <code>println</code>으로 상태 검증</li>
+                <li><strong>35~45분</strong>: 모범 답안 비교 후 아래 <strong>1줄 실수 노트</strong> 저장</li>
+              </ul>
+            </div>
+            <div class="routine-card">
+              <h3>🧰 Kotlin 표준 라이브러리 고정 세트</h3>
+              <ul>
+                <li>스택·큐 통일: <code>ArrayDeque&lt;T&gt;()</code> (<code>addLast</code>, <code>removeLast</code>, <code>removeFirst</code>)</li>
+                <li>우선순위 큐: <code>PriorityQueue(compareBy { ... })</code></li>
+                <li>빈도·그룹화: <code>getOrDefault(k, 0) + 1</code>, <code>getOrPut(k) { ... }</code></li>
+                <li>알파벳 빈도: <code>IntArray(26)</code> (<code>c - 'a'</code>)</li>
+                <li>LRU 캐시: <code>HashMap + 이중 연결 리스트</code> 또는 <code>LinkedHashMap(accessOrder = true)</code></li>
+              </ul>
+            </div>
+            <div class="routine-card">
+              <h3>⚠️ 단골 5대 경계 실수 &amp; 2회독 법칙</h3>
+              <ul>
+                <li>이분 탐색: <code>mid = l + (r - l) / 2</code>, <code>l &lt;= r</code> 경계 통일</li>
+                <li>DP 초기화: <code>Int.MAX_VALUE + 1</code> 오버플로우 주의 (<code>amount + 1</code> 사용)</li>
+                <li>슬라이딩 윈도우: <code>left = maxOf(left, prev + 1)</code> 역행 방지</li>
+                <li>BFS 방문 체크: 큐에서 뺄 때가 아니라 <strong>큐에 넣을 때</strong> 방문 표시</li>
+                <li><strong>2회독 스피드런</strong>: 사이드바 <strong>복습 대상</strong> 필터로 힌트 본 문제만 30분 컷 재도전</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div id="guide-panel-notes" role="tabpanel" hidden>
+          <div class="notes-collection" id="notes-collection"></div>
+        </div>
+      </div>
+    </details>
     <noscript><p>라이브 코딩 테스트를 실행하려면 브라우저에서 JavaScript를 켜 주세요.</p></noscript>
     <div class="lesson-shell">
       <nav class="panel step-rail" aria-labelledby="rail-title">
         <h2 id="rail-title">알고리즘 문제</h2>
+        <div class="mode-switch" id="rail-mode" role="group" aria-label="목록 보기 방식">
+          <button type="button" data-mode="roadmap" aria-pressed="true">학습 순서</button>
+          <button type="button" data-mode="category" aria-pressed="false">유형별</button>
+          <button type="button" data-mode="review" aria-pressed="false">복습 대상</button>
+        </div>
         <div class="cat-filter" id="cat-filter"></div>
         <div class="problem-list" id="problem-list"></div>
       </nav>
@@ -209,6 +352,7 @@
           <span class="chip" id="problem-cat"></span>
           <span class="chip diff" id="problem-diff"></span>
           <span class="chip" id="problem-target"></span>
+          <span class="chip" id="problem-phase"></span>
         </div>
         <h2 class="problem-title" id="problem-title" tabindex="-1"></h2>
         <p class="problem-desc" id="problem-desc"></p>
@@ -230,6 +374,21 @@
             </div>
           </div>
         </details>
+        <div class="mistake-box" aria-label="문제별 1줄 실수 노트">
+          <div class="mistake-head">
+            <strong>📝 1줄 복기 · 실수 노트</strong>
+            <span class="mistake-status" id="mistake-status">브라우저 자동 저장</span>
+          </div>
+          <div class="reason-chips" id="reason-chips" role="group" aria-label="막힌 원인 분류"></div>
+          <textarea class="mistake-input" id="mistake-input" aria-label="1줄 복기 및 실수 노트 입력" placeholder="예: 이분 탐색에서 left <= right 경계 놓침 / BFS 큐 삽입 시점에 visited 체크 필요"></textarea>
+          <div class="mistake-foot">
+            <label class="review-check">
+              <input type="checkbox" id="needs-review-check">
+              🔁 2회독 복습 대상 (힌트 참고 · 시간 초과)
+            </label>
+            <button type="button" id="clear-note-btn" style="min-height:30px;padding:3px 9px;font-size:.75rem">노트 비우기</button>
+          </div>
+        </div>
       </section>
       <main class="panel lesson-stage check-yourself" aria-labelledby="editor-heading">
         <div class="editor-head">
@@ -263,7 +422,7 @@
     </div>
     <footer class="recap-strip">
       <a href="../quiz/index.html">안드로이드 · Java · Kotlin 면접 퀴즈로 이동</a>
-      <span id="storage-status" role="status">풀이 코드와 해결 기록은 이 브라우저에 저장됩니다.</span>
+      <span id="storage-status" role="status">풀이 코드, 해결 기록, 실수 노트는 이 브라우저에 자동 저장됩니다.</span>
     </footer>
   </div>
   <script>
@@ -1501,24 +1660,56 @@ fun topKFrequent(nums: IntArray, k: Int): IntArray {
       ];
 
       const categories = ['전체', ...new Set(problems.map(p => p.category))];
+      const STUDY_PHASES = [
+        {
+          id: 'phase-1',
+          name: 'Phase 1 · 감각 회복 (해시·투포인터·스택)',
+          targetTime: '목표 25~35분/문제',
+          ids: ['two-sum', 'best-time-stock', 'valid-parentheses', 'two-sum-ii', 'merge-intervals']
+        },
+        {
+          id: 'phase-2',
+          name: 'Phase 2 · 슬라이딩 윈도우 · 문자열 · 이분 탐색',
+          targetTime: '목표 35~45분/문제',
+          ids: ['longest-unique-substr', 'find-anagrams', 'longest-palindrome', 'search-rotated']
+        },
+        {
+          id: 'phase-3',
+          name: 'Phase 3 · 연결 리스트 · 트리 · 그래프 · 힙',
+          targetTime: '목표 35~50분/문제',
+          ids: ['reverse-linked-list', 'max-depth', 'balanced-tree', 'number-of-islands', 'top-k-frequent', 'merge-k-lists']
+        },
+        {
+          id: 'phase-4',
+          name: 'Phase 4 · DP & 모바일 실무 시스템 설계',
+          targetTime: '목표 45~60분/문제',
+          ids: ['climbing-stairs', 'coin-change', 'debounce', 'rate-limiter', 'lru-cache']
+        }
+      ];
+      const MISTAKE_REASONS = ['아이디어', '경계조건', '복잡도', 'Kotlin API', '실수 없음'];
       const STORAGE_KEY = 'mobile-algo-lab-kt-v1';
       const $ = id => document.getElementById(id);
+      const problemById = id => problems.find(p => p.id === id);
+      const phaseOfProblem = id => STUDY_PHASES.find(ph => ph.ids.includes(id));
 
       let storageOk = true;
       function loadState() {
         try {
           const raw = localStorage.getItem(STORAGE_KEY);
-          if (!raw) return { currentId: problems[0].id, category: '전체', codes: {}, solved: {} };
+          if (!raw) return { currentId: problems[0].id, category: '전체', railMode: 'roadmap', codes: {}, solved: {}, notes: {} };
           const parsed = JSON.parse(raw);
+          const validModes = ['roadmap', 'category', 'review'];
           return {
             currentId: problems.some(p => p.id === parsed.currentId) ? parsed.currentId : problems[0].id,
             category: categories.includes(parsed.category) ? parsed.category : '전체',
+            railMode: validModes.includes(parsed.railMode) ? parsed.railMode : 'roadmap',
             codes: parsed.codes && typeof parsed.codes === 'object' ? parsed.codes : {},
-            solved: parsed.solved && typeof parsed.solved === 'object' ? parsed.solved : {}
+            solved: parsed.solved && typeof parsed.solved === 'object' ? parsed.solved : {},
+            notes: parsed.notes && typeof parsed.notes === 'object' ? parsed.notes : {}
           };
         } catch {
           storageOk = false;
-          return { currentId: problems[0].id, category: '전체', codes: {}, solved: {} };
+          return { currentId: problems[0].id, category: '전체', railMode: 'roadmap', codes: {}, solved: {}, notes: {} };
         }
       }
 
@@ -1528,60 +1719,267 @@ fun topKFrequent(nums: IntArray, k: Int): IntArray {
         try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch { storageOk = false; }
       }
 
-      const currentProblem = () => problems.find(p => p.id === state.currentId) || problems[0];
+      const currentProblem = () => problemById(state.currentId) || problems[0];
+      const hasNote = id => {
+        const n = state.notes[id];
+        return Boolean(n && (n.text && n.text.trim() || n.reason || n.needsReview));
+      };
+      const isReviewTarget = id => {
+        const n = state.notes[id];
+        return Boolean(n && (n.needsReview || (n.text && n.text.trim()) || (n.reason && n.reason !== '실수 없음')));
+      };
+
+      function buildProblemButton(p, orderPrefix = '') {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.setAttribute('aria-pressed', String(p.id === state.currentId));
+        const name = document.createElement('span');
+        name.className = 'problem-name';
+        name.textContent = orderPrefix ? `${orderPrefix}. ${p.title}` : p.title;
+        const meta = document.createElement('span');
+        meta.className = 'problem-meta';
+        const note = state.notes[p.id];
+        if (note && note.needsReview) {
+          const rev = document.createElement('span');
+          rev.className = 'note-mark';
+          rev.textContent = '🔁';
+          rev.title = '2회독 복습 대상';
+          meta.append(rev);
+        } else if (hasNote(p.id)) {
+          const nm = document.createElement('span');
+          nm.className = 'note-mark';
+          nm.textContent = '📝';
+          nm.title = '실수 노트 기록됨';
+          meta.append(nm);
+        }
+        if (state.solved[p.id]) {
+          const mark = document.createElement('span');
+          mark.className = 'solved-mark';
+          mark.textContent = '✓';
+          mark.title = '해결 완료';
+          meta.append(mark);
+        }
+        const diff = document.createElement('span');
+        diff.className = 'diff';
+        diff.dataset.level = p.diff;
+        diff.textContent = p.diff;
+        meta.append(diff);
+        btn.append(name, meta);
+        btn.addEventListener('click', () => {
+          state.currentId = p.id;
+          persist();
+          renderAll();
+          $('problem-title').focus();
+        });
+        return btn;
+      }
 
       function renderSidebar() {
         const solvedCount = problems.filter(p => state.solved[p.id]).length;
         $('solved-badge').textContent = `${solvedCount} / ${problems.length} 해결`;
 
-        $('cat-filter').replaceChildren(...categories.map(cat => {
-          const btn = document.createElement('button');
-          btn.type = 'button';
-          btn.textContent = cat;
-          btn.setAttribute('aria-pressed', String(state.category === cat));
-          btn.addEventListener('click', () => {
-            state.category = cat;
-            const visible = problems.filter(p => cat === '전체' || p.category === cat);
-            if (!visible.some(p => p.id === state.currentId) && visible.length) {
-              state.currentId = visible[0].id;
+        document.querySelectorAll('#rail-mode button').forEach(btn => {
+          btn.setAttribute('aria-pressed', String(btn.dataset.mode === state.railMode));
+        });
+
+        const showCats = state.railMode === 'category';
+        $('cat-filter').hidden = !showCats;
+        if (showCats) {
+          $('cat-filter').replaceChildren(...categories.map(cat => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.textContent = cat;
+            btn.setAttribute('aria-pressed', String(state.category === cat));
+            btn.addEventListener('click', () => {
+              state.category = cat;
+              const visible = problems.filter(p => cat === '전체' || p.category === cat);
+              if (!visible.some(p => p.id === state.currentId) && visible.length) {
+                state.currentId = visible[0].id;
+              }
+              persist();
+              renderAll();
+            });
+            return btn;
+          }));
+        }
+
+        const listEl = $('problem-list');
+        if (state.railMode === 'roadmap') {
+          const nodes = [];
+          let seq = 1;
+          for (const ph of STUDY_PHASES) {
+            const div = document.createElement('div');
+            div.className = 'phase-divider';
+            const phSolved = ph.ids.filter(id => state.solved[id]).length;
+            div.textContent = `${ph.name.split('(')[0].trim()} (${phSolved}/${ph.ids.length})`;
+            nodes.push(div);
+            for (const id of ph.ids) {
+              const p = problemById(id);
+              if (p) nodes.push(buildProblemButton(p, String(seq++)));
             }
-            persist();
-            renderAll();
-          });
-          return btn;
+          }
+          listEl.replaceChildren(...nodes);
+        } else if (state.railMode === 'review') {
+          const orderedIds = STUDY_PHASES.flatMap(ph => ph.ids);
+          const targets = orderedIds.map(problemById).filter(p => p && isReviewTarget(p.id));
+          if (!targets.length) {
+            const empty = document.createElement('p');
+            empty.className = 'muted';
+            empty.style.fontSize = '.82rem';
+            empty.textContent = '아직 복습 대상이 없습니다. 풀이 후 1줄 실수 노트를 적거나 "2회독 복습 대상"에 체크해 보세요.';
+            listEl.replaceChildren(empty);
+          } else {
+            listEl.replaceChildren(...targets.map(p => buildProblemButton(p)));
+          }
+        } else {
+          const visible = problems.filter(p => state.category === '전체' || p.category === state.category);
+          listEl.replaceChildren(...visible.map(p => buildProblemButton(p)));
+        }
+      }
+
+      function renderStudyGuide() {
+        const solvedCount = problems.filter(p => state.solved[p.id]).length;
+        const notedList = STUDY_PHASES.flatMap(ph => ph.ids)
+          .map(problemById)
+          .filter(p => p && hasNote(p.id));
+        $('roadmap-progress-chip').textContent = `로드맵 ${solvedCount} / ${problems.length}`;
+        $('notes-count-chip').textContent = `실수 노트 ${notedList.length}건`;
+        $('notes-tab-btn').textContent = `📝 실수 노트 모아보기 (${notedList.length})`;
+
+        let seq = 1;
+        $('roadmap-grid').replaceChildren(...STUDY_PHASES.map(ph => {
+          const card = document.createElement('div');
+          card.className = 'phase-card';
+          const phSolved = ph.ids.filter(id => state.solved[id]).length;
+          const head = document.createElement('div');
+          head.className = 'phase-head';
+          const title = document.createElement('strong');
+          title.textContent = ph.name;
+          const prog = document.createElement('span');
+          prog.textContent = `${phSolved} / ${ph.ids.length} 완료`;
+          head.append(title, prog);
+          const sub = document.createElement('div');
+          sub.className = 'phase-sub';
+          sub.textContent = ph.targetTime;
+          const items = document.createElement('div');
+          items.className = 'phase-items';
+          for (const id of ph.ids) {
+            const p = problemById(id);
+            if (!p) continue;
+            const idx = seq++;
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'phase-item-btn';
+            btn.setAttribute('aria-current', String(p.id === state.currentId));
+            const left = document.createElement('span');
+            left.textContent = `${idx}. ${p.title}`;
+            const right = document.createElement('span');
+            right.className = 'problem-meta';
+            if (state.notes[p.id]?.needsReview) right.append('🔁');
+            else if (hasNote(p.id)) right.append('📝');
+            if (state.solved[p.id]) {
+              const ok = document.createElement('span');
+              ok.className = 'solved-mark';
+              ok.textContent = '✓';
+              right.append(ok);
+            }
+            const d = document.createElement('span');
+            d.className = 'diff';
+            d.dataset.level = p.diff;
+            d.textContent = p.diff;
+            right.append(d);
+            btn.append(left, right);
+            btn.addEventListener('click', () => {
+              state.currentId = p.id;
+              persist();
+              renderAll();
+              $('study-guide').open = false;
+              $('problem-title').focus();
+            });
+            items.append(btn);
+          }
+          card.append(head, sub, items);
+          return card;
         }));
 
-        const visible = problems.filter(p => state.category === '전체' || p.category === state.category);
-        $('problem-list').replaceChildren(...visible.map(p => {
+        const notesEl = $('notes-collection');
+        if (!notedList.length) {
+          const empty = document.createElement('p');
+          empty.className = 'muted';
+          empty.style.fontSize = '.86rem';
+          empty.textContent = '아직 저장된 실수 노트가 없습니다. 각 문제 하단의 "📝 1줄 복기 · 실수 노트"에 막힌 원인을 기록하면 여기에 자동으로 모아집니다.';
+          notesEl.replaceChildren(empty);
+        } else {
+          notesEl.replaceChildren(...notedList.map(p => {
+            const n = state.notes[p.id] || {};
+            const row = document.createElement('div');
+            row.className = 'note-summary-card';
+            const main = document.createElement('div');
+            main.className = 'note-summary-main';
+            const top = document.createElement('div');
+            top.className = 'note-summary-top';
+            const title = document.createElement('strong');
+            title.textContent = p.title;
+            top.append(title);
+            if (n.reason) {
+              const pill = document.createElement('span');
+              pill.className = 'reason-pill';
+              pill.textContent = n.reason;
+              top.append(pill);
+            }
+            if (n.needsReview) {
+              const rev = document.createElement('span');
+              rev.className = 'review-pill';
+              rev.textContent = '🔁 2회독 복습';
+              top.append(rev);
+            }
+            const text = document.createElement('p');
+            text.className = 'muted';
+            text.textContent = (n.text && n.text.trim()) || '(1줄 메모 미입력)';
+            main.append(top, text);
+
+            const goBtn = document.createElement('button');
+            goBtn.type = 'button';
+            goBtn.textContent = '다시 풀기 →';
+            goBtn.style.minHeight = '32px';
+            goBtn.style.fontSize = '.78rem';
+            goBtn.addEventListener('click', () => {
+              state.currentId = p.id;
+              persist();
+              renderAll();
+              $('study-guide').open = false;
+              $('problem-title').focus();
+            });
+            row.append(main, goBtn);
+            return row;
+          }));
+        }
+      }
+
+      function renderMistakeBox() {
+        const p = currentProblem();
+        const note = state.notes[p.id] || { reason: '', text: '', needsReview: false };
+        $('reason-chips').replaceChildren(...MISTAKE_REASONS.map(r => {
           const btn = document.createElement('button');
           btn.type = 'button';
-          btn.setAttribute('aria-pressed', String(p.id === state.currentId));
-          const name = document.createElement('span');
-          name.className = 'problem-name';
-          name.textContent = p.title;
-          const meta = document.createElement('span');
-          meta.className = 'problem-meta';
-          if (state.solved[p.id]) {
-            const mark = document.createElement('span');
-            mark.className = 'solved-mark';
-            mark.textContent = '✓';
-            mark.title = '해결 완료';
-            meta.append(mark);
-          }
-          const diff = document.createElement('span');
-          diff.className = 'diff';
-          diff.dataset.level = p.diff;
-          diff.textContent = p.diff;
-          meta.append(diff);
-          btn.append(name, meta);
+          btn.textContent = r;
+          btn.setAttribute('aria-pressed', String(note.reason === r));
           btn.addEventListener('click', () => {
-            state.currentId = p.id;
+            const cur = state.notes[p.id] || { reason: '', text: '', needsReview: false };
+            cur.reason = cur.reason === r ? '' : r;
+            cur.updatedAt = new Date().toISOString();
+            state.notes[p.id] = cur;
             persist();
-            renderAll();
-            $('problem-title').focus();
+            $('mistake-status').textContent = '실수 노트 저장됨';
+            renderMistakeBox();
+            renderSidebar();
+            renderStudyGuide();
           });
           return btn;
         }));
+        $('mistake-input').value = note.text || '';
+        $('needs-review-check').checked = Boolean(note.needsReview);
+        $('mistake-status').textContent = hasNote(p.id) ? '실수 노트 저장됨' : '브라우저 자동 저장';
       }
 
       let monacoEditor = null;
@@ -1810,6 +2208,9 @@ fun topKFrequent(nums: IntArray, k: Int): IntArray {
         $('problem-diff').textContent = p.diff;
         $('problem-diff').dataset.level = p.diff;
         $('problem-target').textContent = p.target;
+        const ph = phaseOfProblem(p.id);
+        $('problem-phase').textContent = ph ? ph.name.split('·')[0].trim() : '';
+        $('problem-phase').hidden = !ph;
         $('problem-title').textContent = p.title;
         $('problem-desc').textContent = p.desc;
 
@@ -1832,6 +2233,7 @@ fun topKFrequent(nums: IntArray, k: Int): IntArray {
         $('solution-explain').textContent = p.explain;
         $('solution-code').textContent = p.solution;
         colorizeSolutionCode();
+        renderMistakeBox();
 
         setCode(state.codes[p.id] ?? p.starter);
         clearEditorMarkers();
@@ -1844,6 +2246,7 @@ fun topKFrequent(nums: IntArray, k: Int): IntArray {
 
       function renderAll() {
         renderSidebar();
+        renderStudyGuide();
         renderProblem();
       }
 
@@ -1958,6 +2361,7 @@ fun topKFrequent(nums: IntArray, k: Int): IntArray {
             state.solved[p.id] = true;
             persist();
             renderSidebar();
+            renderStudyGuide();
           }
         } catch (err) {
           $('run-summary').dataset.state = 'fail';
@@ -2060,6 +2464,60 @@ fun topKFrequent(nums: IntArray, k: Int): IntArray {
         remainingSec = 45 * 60;
         updateTimer();
         $('timer-toggle').textContent = '시작';
+      });
+
+      // 사이드바 보기 모드 & 상단 학습 가이드 탭 & 실수 노트 이벤트
+      document.querySelectorAll('#rail-mode button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.railMode = btn.dataset.mode;
+          persist();
+          renderSidebar();
+        });
+      });
+
+      document.querySelectorAll('[data-guide-tab]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const target = btn.dataset.guideTab;
+          document.querySelectorAll('[data-guide-tab]').forEach(b => {
+            b.setAttribute('aria-selected', String(b === btn));
+          });
+          ['roadmap', 'routine', 'notes'].forEach(name => {
+            $(`guide-panel-${name}`).hidden = name !== target;
+          });
+        });
+      });
+
+      $('mistake-input').addEventListener('input', () => {
+        const p = currentProblem();
+        const cur = state.notes[p.id] || { reason: '', text: '', needsReview: false };
+        cur.text = $('mistake-input').value;
+        cur.updatedAt = new Date().toISOString();
+        state.notes[p.id] = cur;
+        persist();
+        $('mistake-status').textContent = '실수 노트 저장됨';
+        renderSidebar();
+        renderStudyGuide();
+      });
+
+      $('needs-review-check').addEventListener('change', () => {
+        const p = currentProblem();
+        const cur = state.notes[p.id] || { reason: '', text: '', needsReview: false };
+        cur.needsReview = $('needs-review-check').checked;
+        cur.updatedAt = new Date().toISOString();
+        state.notes[p.id] = cur;
+        persist();
+        $('mistake-status').textContent = cur.needsReview ? '2회독 복습 대상 등록됨' : '실수 노트 저장됨';
+        renderSidebar();
+        renderStudyGuide();
+      });
+
+      $('clear-note-btn').addEventListener('click', () => {
+        const p = currentProblem();
+        delete state.notes[p.id];
+        persist();
+        renderMistakeBox();
+        renderSidebar();
+        renderStudyGuide();
       });
 
       renderAll();
