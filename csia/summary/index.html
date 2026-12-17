@@ -871,6 +871,13 @@
       });
 
       renderChapters();
+
+      const chapterParam = new URLSearchParams(window.location.search).get('chapter');
+      const targetId = chapterParam ? `ch-${chapterParam}` : (window.location.hash ? window.location.hash.slice(1) : '');
+      if (targetId) {
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
     });
   </script>
 </body>

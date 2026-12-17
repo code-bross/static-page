@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="680" viewBox="0 0 720 680" role="img" aria-labelledby="title desc">
+  <title id="title">표준투자권유준칙 투자권유·판매 절차 흐름도</title>
+  <desc id="desc">방문목적과 일반·전문투자자 확인 후, 투자권유 희망 여부에 따라 적합성·적정성 원칙, 설명의무와 특칙, 계약서류 교부 및 자료보존 절차로 이어지는 흐름도.</desc>
+  <rect width="720" height="680" rx="24" fill="#f4f7fc"/>
+  <g font-family="sans-serif" fill="#172b4d">
+    <text x="36" y="48" font-size="15" font-weight="700" fill="#2563eb">KOFIA / 표준투자권유준칙 (제1조~제24조)</text>
+    <text x="36" y="84" font-size="28" font-weight="700">투자권유·판매 절차 4단계 핵심 흐름</text>
+
+    <!-- Step 1 -->
+    <rect x="36" y="108" width="648" height="96" rx="16" fill="#dbeafe"/>
+    <text x="58" y="142" font-size="21" font-weight="700">1. 방문목적 &amp; 투자자 구분 (제4조·제5조)</text>
+    <text x="58" y="172" font-size="17">일반·전문투자자 확인 · 주권상장법인 장외파생은 원칙적 일반투자자</text>
+    <text x="58" y="194" font-size="15" fill="#1e40af">전문투자자의 일반투자자 전환 서면통지 → 정당한 사유 없으면 동의 의무</text>
+
+    <path d="M200 206v26m-8-8 8 8 8-8" stroke="#2563eb" stroke-width="3" fill="none"/>
+    <path d="M520 206v26m-8-8 8 8 8-8" stroke="#0d9488" stroke-width="3" fill="none"/>
+
+    <!-- Step 2 Left: 권유 불원 -->
+    <rect x="36" y="236" width="312" height="156" rx="16" fill="#fef3c7"/>
+    <text x="54" y="268" font-size="19" font-weight="700" fill="#92400e">2-A. 권유 불원 / 정보 미제공</text>
+    <text x="54" y="296" font-size="16">• 불원확인서 징구 (투자권유 불가)</text>
+    <text x="54" y="320" font-size="16">• 일임·비지정형 금전신탁은 불가</text>
+    <text x="54" y="344" font-size="16" font-weight="700" fill="#b45309">• 파생상품등 → 적정성원칙 필수</text>
+    <text x="54" y="368" font-size="15" fill="#78350f">  정보 미제공 시 거래 제한 고지</text>
+
+    <!-- Step 2 Right: 권유 희망 -->
+    <rect x="372" y="236" width="312" height="156" rx="16" fill="#ccfbf1"/>
+    <text x="390" y="268" font-size="19" font-weight="700" fill="#0f766e">2-B. 투자권유 희망 (적합성)</text>
+    <text x="390" y="296" font-size="16">• 투자자정보 확인 (유효 12~24개월)</text>
+    <text x="390" y="320" font-size="16">• 일임·신탁: 연1회 확인·분기 통지</text>
+    <text x="390" y="344" font-size="16" font-weight="700" fill="#0f766e">• 신규·고령자 ELS/DLS 등</text>
+    <text x="390" y="368" font-size="15" fill="#115e59">  → 계약 전 적합성보고서 교부</text>
+
+    <path d="M360 396v26m-8-8 8 8 8-8" stroke="#2563eb" stroke-width="3" fill="none"/>
+
+    <!-- Step 3 -->
+    <rect x="36" y="426" width="648" height="104" rx="16" fill="#e0e7ff"/>
+    <text x="58" y="458" font-size="21" font-weight="700">3. 설명의무 &amp; 상품별 특칙 (제12조~제16조)</text>
+    <text x="58" y="486" font-size="16">• 단순확인 불가 → 자필·육성 진술 / 중요단어 2pt 이상 강조 / 위험도 적·황·녹 3색</text>
+    <text x="58" y="512" font-size="16">• 장외파생(위험회피 목적만) · 외화증권(환위험) · 조건부자본증권(상각·전환·순위)</text>
+
+    <path d="M360 534v26m-8-8 8 8 8-8" stroke="#2563eb" stroke-width="3" fill="none"/>
+
+    <!-- Step 4 -->
+    <rect x="36" y="564" width="648" height="84" rx="16" fill="#ede9fe"/>
+    <text x="58" y="596" font-size="20" font-weight="700" fill="#5b21b6">4. 계약서류 교부·금지행위·자료제공 (제17조~제24조)</text>
+    <text x="58" y="624" font-size="16">• 자문계약 7일 내 해제 고지 · 로보어드바이저 변경 사전고지 · 자료 요청 시 6영업일 내 제공</text>
+
+    <text x="36" y="668" font-size="14" fill="#475569">근거: 금융투자협회 표준투자권유준칙 (자본시장법 제50조 제1항)</text>
+  </g>
+</svg>
