@@ -2144,42 +2144,42 @@
           },
           {
             "time": "18:30",
-            "title": "저녁 — 2월 제철 깔솟(대파구이) & 화덕요리 (El Glop · Mussol Casp · 3 Focs)",
-            "desc": "2월 바르셀로나에서만 맛볼 수 있는 겨울 제철 특미 '깔솟(Calçots·참숯 통대파구이+로메스코 소스)' 필수 코스! 숙소(Hotel Denit) 도보 3분 거리의 El Glop(문무농 추천)·Mussol Casp(★4.1) 또는 소유기 브이로그에서 극찬한 현지 칼솟·빠에야 맛집 3 Focs(에이샴플레 · 숙소 도보 12분) 중 선택하세요.",
+            "title": "저녁 — 2월 제철 깔솟(대파구이) & 빠에야 (El Glop · 3 Focs)",
+            "desc": "2월 바르셀로나 겨울 제철 특미 '깔솟(Calçots·참숯 통대파구이+로메스코 소스)'과 스페인 대표 메뉴 '해산물·먹물 빠에야'를 한 번에 즐기는 필수 코스! 숙소(Hotel Denit) 도보 3분 거리의 화덕·빠에야 전문점 El Glop(문무농 추천) 또는 소유기 브이로그에서 극찬한 칼솟·빠에야 맛집 3 Focs(에이샴플레 · 숙소 도보 12분) 중 선택하세요.",
             "tags": [
               {
                 "type": "incl",
-                "text": "2월 제철 필수 · 깔솟"
+                "text": "2월 제철 깔솟 · 빠에야"
               }
             ],
             "links": [
               {
                 "url": "https://maps.app.goo.gl/usSqN1f8GxqXgufh9",
-                "text": "📍 El Glop (Plaça Catalunya)"
-              },
-              {
-                "url": "https://www.google.com/maps/search/?api=1&query=Mussol+Casp+Barcelona",
-                "text": "📍 Mussol Casp (화덕 깔솟)"
+                "text": "📍 El Glop (숙소 3분 · 깔솟·빠에야)"
               },
               {
                 "url": "https://www.google.com/maps/search/?api=1&query=3+Focs+Barcelona",
-                "text": "🌱 3 Focs (소유기 추천 칼솟·빠에야)"
+                "text": "🌱 3 Focs (소유기 추천 깔솟·빠에야)"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Mussol+Casp+Barcelona",
+                "text": "📍 Mussol Casp (대안 · 화덕 깔솟)"
               }
             ],
             "id": "day-5-stop-9",
             "lat": 41.3895,
             "lng": 2.1725,
-            "photoQuery": "El Glop 3 Focs Calcots Barcelona",
-            "photoLabel": "깔솟(대파구이) · El Glop · 3 Focs",
+            "photoQuery": "El Glop 3 Focs Calcots Paella Barcelona",
+            "photoLabel": "깔솟(대파구이) & 빠에야 · El Glop · 3 Focs",
             "isRestaurant": true,
-            "restaurantName": "El Glop · Mussol Casp (숙소 도보 3분) & 3 Focs (소유기 추천 칼솟·빠에야)",
+            "restaurantName": "El Glop (숙소 도보 3분) & 3 Focs (소유기 추천) — 깔솟 & 빠에야",
             "reservation": {
               "status": "required",
               "badge": "📅 예약 필요",
               "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
-              "tip": "2월은 겨울 대파구이 '깔솟(Calçots)' 제철 성수기이므로 구글맵 예약(El Glop) 또는 공식 웹(Mussol Casp)으로 4인석 사전 예약 필수!",
-              "url": "https://mussolrestaurant.com/en/reservations/mussol-casp-catalan-grill/",
-              "urlLabel": "🗓️ Mussol 공식 예약"
+              "tip": "2월은 깔솟(Calçots) 제철 성수기입니다. 깔솟과 빠에야를 함께 즐기려면 El Glop(구글맵 예약) 또는 3 Focs(구글맵 예약) 4인석을 미리 확보하세요!",
+              "url": "https://maps.app.goo.gl/usSqN1f8GxqXgufh9",
+              "urlLabel": "🗓️ El Glop 구글맵 예약"
             },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEyMTJfMTc1%2FMDAxNzAyMzgzNjkyOTQ3.LaOoGbO2q70VjQfHTus-8MTiCj9eH1v9BjT_MBaFaS0g.3nhB3_S9_P-si0oh-SukRSdugWADmOkSmLGQ3Vd2aKQg.JPEG.pulitzerhotels%2F1212_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25BF%25A9%25C7%25E0_%25BC%25F7%25BC%25D2_%25C3%25DF%25C3%25B5___%25C5%25D7%25B6%25F3%25BD%25BA_%25C0%25D6%25B4%25C2_%25B0%25B4%25BD%25C7.jpg&type=sc960_832",
             "storeAlt": "카탈루냐 광장·숙소 도보 3분 거리의 Braseria El Glop 입구 외관",
@@ -2190,12 +2190,12 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzAzMDlfMjE3%2FMDAxNjc4MzYyMzcxMTQx.lqoD9wIVRmLSr8IccHnLXcsxCktWusWsdK4ESEJcmegg.je08fyvX_miF_iwgPqkVp3xoUmX_LKqeqRzjX6Dv4lgg.JPEG.ickyj0628%2FIMG_1190.jpg&type=sc960_832"
               },
               {
-                "name": "파타타스 브라바스 · 고추구이 · 꿀대구 · 맛조개",
-                "desc": "문어·감자 브라바스, 짭조름한 파드론 고추구이, 맛조개와 꿀대구까지 한 번에 맛보기 좋습니다",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjZfMjQz%2FMDAxNzkwMzkyMTI0OTI0.OH982fSXhnbgklasKo_tAqqv0q8VoPeWle78ruF-FoQg.VatJlJ5o-IPMGRZUOV42cQFtv0T9xjsbTCh-ezI5C08g.JPEG%2FGNOkKIjgo9ykZkavpttkuOomNynzUImlpKDLmgCwdd28t5N-sufq3nwAEuv6QcffXMpcToO2g2wF.jpg&type=sc960_832"
+                "name": "해산물 빠에야 & 오징어 먹물 빠에야 (Paella · Arròs Negre)",
+                "desc": "El Glop(화덕·빠에야 전문)과 3 Focs의 인기 메뉴! 깔솟을 애피타이저로 즐긴 뒤 진한 해산물·먹물 빠에야로 든든하게 마무리",
+                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAxMjJfMTEg%2FMDAxNzY5MDE3MTA3NzA0.hgHf9Ymx6k-ZntS2zv2WQ1Wn7UfWbUPipOecfpWrJTYg.oIRCGvFVUoJGcMnE4sGpEeFFzk8b2t4XoMJc98Pm0jcg.JPEG%2Foutput%25A3%25DF144623228.jpg&type=sc960_832"
               }
             ],
-            "detail": "Txapela(핀초스 체인·평점 3.3)보다 정통 참숯 화덕구이 전문점인 El Glop(Casp 21)과 바로 옆집 Mussol Casp(Casp 19, ★4.1)에서 훨씬 제대로 된 기와장 숯불 깔솟타다(Calçotada)를 맛볼 수 있으며, 식사 후 숙소(Hotel Denit)까지 도보 3분이면 도착합니다."
+            "detail": "숙소(Hotel Denit) 도보 3분 거리의 El Glop(Casp 21)과 에이샴플레 3 Focs 모두 기와장 숯불 깔솟타다(Calçotada)와 정통 빠에야(해산물·먹물)를 함께 주문할 수 있어, 2/12 점심(Arcano 스테이크)·저녁(Bar Cañete 까라비네로)과 겹치지 않으면서 스페인 필수 메뉴를 완벽하게 채울 수 있습니다."
           },
           {
             "time": "20:00",
@@ -2231,8 +2231,8 @@
             "detail": "식당에서 숙소까지 밝은 큰길로 도보 3분이라 항공 이동일 저녁 피로 부담이 전혀 없습니다."
           }
         ],
-        "tip": "💡 이동일 & 깔솟 팁: 2월은 바르셀로나 겨울 대파구이 '깔솟(Calçots)' 제철입니다! 숙소 도보 3분 거리의 El Glop / Mussol Casp에서 맛있게 드신 뒤 20:00 숙소로 바로 복귀해 휴식하세요.",
-        "route": "파리 체크아웃 → ORY 공항 → BCN 공항 → Hotel Denit 체크인 → 대성당·비스베 다리·Right Side Coffee → 18:15 깔솟 저녁 → 20:00 Hotel Denit 숙소 복귀."
+        "tip": "💡 이동일 & 깔솟·빠에야 팁: 2월 제철 대파구이 '깔솟(Calçots)'과 정통 '빠에야'를 함께 맛볼 수 있는 El Glop(숙소 도보 3분) 또는 3 Focs에서 저녁을 즐긴 뒤 20:00 숙소로 복귀해 휴식하세요.",
+        "route": "파리 체크아웃 → ORY 공항 → BCN 공항 → Hotel Denit 체크인 → 대성당·비스베 다리·Right Side Coffee → 18:30 깔솟 & 빠에야 저녁 → 20:00 Hotel Denit 숙소 복귀."
       },
       {
         "dayNum": "DAY 6",
@@ -3728,7 +3728,7 @@
         "done": false
       },
       {
-        "text": "<b>식당 사전 예약 (출발 2~4주 전 · 2027년 1월 초~하순)</b> — Bar Cañete(2/12 까라비네로 만찬 · 3~4주 전) → Arcano(2/12 점심)·JJ Beaumarchais(★4.8)·Les Antiquaires(★4.6)·Le Mesturet·Bouillon Pigalle·El Glop(깔솟)·Mercader·Breizh Café(2~3주 전)",
+        "text": "<b>식당 사전 예약 (출발 2~4주 전 · 2027년 1월 초~하순)</b> — Bar Cañete(2/12 까라비네로 만찬 · 3~4주 전) → Arcano(2/12 점심)·JJ Beaumarchais(★4.8)·Les Antiquaires(★4.6)·Le Mesturet·Bouillon Pigalle·El Glop/3 Focs(깔솟·빠에야)·Mercader·Breizh Café(2~3주 전)",
         "done": false
       },
       {
@@ -4015,10 +4015,10 @@
         },
         {
           "date": "2/10 (수) 저녁",
-          "name": "🇪🇸 El Glop / Mussol Casp (🔥깔솟)",
+          "name": "🇪🇸 El Glop / 3 Focs (🔥깔솟 & 빠에야)",
           "status": "required",
           "badge": "📅 예약 필요",
-          "when": "출발 2~3주 전 (1월 중순~하순) · 2월 깔솟(대파구이) 제철 성수기 4인석 확보"
+          "when": "출발 2~3주 전 (1월 중순~하순) · 2월 깔솟(대파구이) & 빠에야 4인석 확보"
         },
         {
           "date": "2/11 (목) 점심",
@@ -4046,16 +4046,16 @@
     "restaurants": [
       {
         "area": "BARCELONA · 카탈루냐 광장 & 에이샴플레 (2/10 저녁)",
-        "name": "El Glop · Mussol Casp · 3 Focs — 🔥2월 제철 깔솟 필수 3선",
+        "name": "El Glop · 3 Focs — 🔥2월 제철 깔솟 & 빠에야",
         "reservation": {
           "status": "required",
           "badge": "📅 예약 필요",
           "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
-          "tip": "2월은 겨울 깔솟타다(대파구이) 제철이라 저녁 4인석은 구글맵(El Glop·3 Focs) 또는 공식 웹(Mussol Casp) 사전 예약 필수",
-          "url": "https://mussolrestaurant.com/en/reservations/mussol-casp-catalan-grill/",
-          "urlLabel": "🗓️ Mussol 공식 예약 →"
+          "tip": "2월 깔솟 제철 성수기이므로 깔솟과 빠에야를 함께 즐길 수 있는 El Glop(숙소 3분) 또는 3 Focs 4인석 사전 예약 필수",
+          "url": "https://maps.app.goo.gl/usSqN1f8GxqXgufh9",
+          "urlLabel": "🗓️ El Glop 구글맵 예약 →"
         },
-        "desc": "11~3월 겨울 한정 별미 참숯 대파구이 '깔솟(Calçots)+로메스코 소스' 전문점! 숙소 도보 3분 El Glop(문무농 추천)·Mussol Casp(★4.1), 그리고 소유기 브이로그 추천 칼솟·빠에야 맛집 3 Focs까지 동선과 취향에 맞춰 선택하세요.",
+        "desc": "11~3월 겨울 한정 별미 참숯 대파구이 '깔솟(Calçots)+로메스코 소스'와 정통 '해산물·먹물 빠에야'를 한 자리에서 즐기는 코스! 숙소 도보 3분 El Glop(문무농 추천)과 소유기 브이로그 추천 3 Focs 중 선택하세요.",
         "url": "https://maps.app.goo.gl/usSqN1f8GxqXgufh9",
         "extraLinks": [
           {
