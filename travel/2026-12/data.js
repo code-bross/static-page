@@ -227,6 +227,14 @@ window.QINGDAO_TRIP_DATA = {
         "summary": "MZ 선물 1위 강소백 과일 고량주, 차차 해바라기씨, 해산물 건어물, 한정판 오레오·레이즈 감자칩 총정리",
         "appliedTo": "3일차 따룬파 마트 & 🛍️ 쇼핑 탭 체크리스트 전면 반영",
         "url": "https://www.instagram.com/p/DYir2QAE6mC/"
+      },
+      {
+        "badge": "📝 네이버 블로그 야경 바",
+        "author": "햄찌 (lucetebaek)",
+        "title": "칭다오 레이저쇼가 보이는 칵테일바 · FIFTY-TWO 펜트하우스 바(52号顶楼酒吧) 추천",
+        "summary": "동하이시루 52호 30층 환승 펜트하우스 바! 통창·야외테라스에서 동절기 레이저쇼(18:30~21:00)와 21시 라이브 공연 감상, 포도 맥플러리·편지 칵테일 추천",
+        "appliedTo": "1일차 20:00 크리스마스 이브 야경 칵테일바 정식 편성",
+        "url": "https://m.blog.naver.com/lucetebaek/224494415126"
       }
     ],
     "footer": "칭다오 크리스마스 부부 여행 가이드 (2026.12.24 – 12.27 · 3박 4일) · 중국 현지 이동 시 고덕지도(Amap) 한자 복사 버튼과 알리페이 DiDi 택시를 활용하세요."
@@ -236,13 +244,13 @@ window.QINGDAO_TRIP_DATA = {
       "date": "12.24",
       "isoDate": "2026-12-24",
       "dayNum": "DAY 1",
-      "title": "12/24 (목) 크리스마스 이브 — 도착 · 루위 · 에그타르트 · 눈 내리는 트리 · 5·4광장 야경",
+      "title": "12/24 (목) 크리스마스 이브 — 도착 · 루위 · 에그타르트 · 눈 내리는 트리 · 5·4광장 · 52펜트하우스바",
       "city": "인천 → 칭다오 신도심",
       "flight": "MU 5022",
       "banner": "./assets/mayfourth.webp",
       "bannerAlt": "칭다오 5·4광장 오월의 바람과 마천루 야경",
-      "route": "인천공항(14:20) → 자오둥공항(15:05) → 숙소 체크인 → 완샹청 루위(저녁) → 에그타르트·나이피즈 요거트 픽업 → 19:00 완샹청 눈 내리는 트리 → 5·4광장 라이트쇼 → 스위트룸 파티",
-      "tip": "💡 크리스마스 이브 골든타임: 완샹청 에그타르트 포장 후 19:00 정각에 '1번 게이트 동남광장'으로 나가면 15분간 눈이 펑펑 내리는 대형 크리스마스 트리를 무료로 본 뒤 바로 5·4광장 라이트쇼(~20:00)로 이어갈 수 있습니다!"
+      "route": "인천공항(14:20) → 자오둥공항(15:05) → 숙소 체크인 → 완샹청 루위(저녁) → 에그타르트·나이피즈 요거트 픽업 → 19:00 눈 내리는 트리 → 5·4광장 야경 → 숙소 짐·디저트 보관(5분) → 20:00 52펜트하우스바(레이저쇼 칵테일) → 21:30 스위트룸 파티",
+      "tip": "💡 크리스마스 이브 골든타임(서→동 일직선 동선): 완샹청 19:00 눈 내리는 트리 → 5·4광장 야경 산책 → 길목에 있는 숙소(동하이시루 29호)에 포장한 케이크·요거트·원장맥주를 냉장 보관한 뒤 바로 동쪽 52펜트하우스바(동하이시루 52호, 디디 3분)로 이동하면 따뜻한 통창에서 21:00까지 레이저쇼 + 21:00 라이브 공연까지 깔끔하게 즐길 수 있습니다!"
     },
     {
       "date": "12.25",
@@ -505,14 +513,14 @@ window.QINGDAO_TRIP_DATA = {
       "emoji": "🌃",
       "category": "관광",
       "ytBadge": "🎥 봄비 추천 야경 명소",
-      "desc": "붉은 조형물 '5월의 바람'과 49개 고층 마천루 레이저 라이트쇼 산책 (숙소까지 해안 도보 8분)",
-      "entrance_fee": "무료 (동절기 라이트쇼 18:40~20:00 상영 · 월요일 휴무, 목요일 정상 운영!)",
+      "desc": "붉은 조형물 '5월의 바람'과 49개 고층 마천루 레이저 라이트쇼 산책 (숙소 경유 후 52펜트하우스바로 이동)",
+      "entrance_fee": "무료 (동절기 10/9~4/15 레이저쇼 18:30~21:00 상영 · 목요일 정상 운영!)",
       "imgs": [
         "./assets/mayfourth.webp",
         "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA4MDlfNDkg%2FMDAxNjkxNTczNTE5ODY0.OX7Dt268k_DPHrZjvyAT7Ia3NFVy59Hza6KOHizwUBsg.EVwGnopaoHXqsPJPNZOZKuxlFkBVRn7xTcts9InwJ7cg.JPEG.gayeonk%2F20230804%25A3%25DF201604.jpg&type=sc960_832"
       ],
-      "details": "칭다오 신도심 해안의 상징 5·4광장입니다. 크리스마스 이브인 목요일 저녁에는 푸산만 해안선을 감싼 마천루 전체가 거대한 연결 스크린으로 변하는 동절기 미디어 파사드 쇼가 정상 상영됩니다.",
-      "guide": "완샹청에서 남쪽으로 도보 10분 / 감상 후 동쪽 해안 산책로를 따라 도보 8분이면 바로 숙소(하이 인터내셔널) 도착!",
+      "details": "칭다오 신도심 해안의 상징 5·4광장입니다. 크리스마스 이브인 목요일 저녁에는 푸산만 해안선을 감싼 마천루 전체가 거대한 연결 스크린으로 변하는 동절기 미디어 파사드 쇼가 정상 상영됩니다. 추운 겨울 바깥에서는 15~20분 정도 인증샷만 가볍게 남기고 따뜻한 52펜트하우스바로 이동해 이어서 감상합니다.",
+      "guide": "완샹청에서 남쪽으로 도보 8~10분 / 감상 후 동쪽 숙소(도보 6~8분)에 잠깐 들러 포장한 디저트·원장맥주를 냉장고에 보관한 뒤 가벼운 몸으로 52펜트하우스바(디디 3분 · 도보 12분)로 출발!",
       "amapQuery": "五四广场",
       "gmapQuery": "May Fourth Square, Qingdao",
       "lat": 36.0609,
@@ -529,10 +537,59 @@ window.QINGDAO_TRIP_DATA = {
       ]
     },
     {
+      "id": "d1-fiftytwo",
+      "date": "12.24",
+      "dayLabel": "1일차 · 크리스마스 이브",
+      "time": "20:00",
+      "place": "FIFTY-TWO 펜트하우스 바 (52号顶楼酒吧 · 레이저쇼 야경 칵테일바)",
+      "cnName": "52号顶楼酒吧",
+      "country_flag": "🇨🇳",
+      "emoji": "🍸",
+      "category": "맛집",
+      "ytBadge": "📝 네이버 블로그 레이저쇼 야경 바 추천",
+      "blogUrl": "https://m.blog.naver.com/lucetebaek/224494415126",
+      "desc": "따뜻한 고층 통창 & 야외 테라스에서 푸산만 레이저쇼(~21:00)와 라이브 공연을 보며 즐기는 크리스마스 이브 칵테일",
+      "isRestaurant": true,
+      "reservation": {
+        "status": "walkin",
+        "badge": "🚶 현장 입장 · 19:50~20:00 권장",
+        "when": "크리스마스 이브 저녁이라 21:00 레이저쇼 종료 전(19:50~20:00) 입장하면 창가·바 좌석 확보와 라이브 공연(21:00~)까지 한 번에 즐기기 좋습니다",
+        "tip": "고덕지도 '52号顶楼酒吧'(동하이시루 52호) 도착 → 칵테일바 전용 엘리베이터로 30층에서 내리면 직원이 32~33층 펜트하우스 환승 엘리베이터를 안내해 줍니다"
+      },
+      "koreanReviewsNote": "한국어 메뉴판 완비! 겨울 칭다오 바닷바람을 피해 따뜻한 통창 너머로 레이저쇼를 내려다볼 수 있는 최고의 야경 바입니다. 기본 안주(팝콘 등)가 제공되며 21시경 바이올린 등 라이브 공연도 열립니다.",
+      "orderTipCn": "请给我一份韩文菜单。我要一杯葡萄麦炫酷和一杯信。(한국어 메뉴판 부탁드려요. 포도 맥플러리 1잔과 편지 1잔 주세요)",
+      "storeImg": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjdfMjYg/MDAxNzk1NzQ3OTMyODY1.Itbqiw-vuSN9CNrk0obTSfsNfWIrQqgHrHDzAbnOkyQg.bUwu1BY86NEmabAY1NYavnbKX8lmtR-FnG617eZUTpcg.JPEG/IMG%EF%BC%BF9165.jpg?type=w800",
+      "storeAlt": "FIFTY-TWO 펜트하우스 바 통창 너머로 펼쳐진 칭다오 푸산만 레이저쇼 야경",
+      "imgs": [
+        "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjdfMjYg/MDAxNzk1NzQ3OTMyODY1.Itbqiw-vuSN9CNrk0obTSfsNfWIrQqgHrHDzAbnOkyQg.bUwu1BY86NEmabAY1NYavnbKX8lmtR-FnG617eZUTpcg.JPEG/IMG%EF%BC%BF9165.jpg?type=w800",
+        "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjdfMTk5/MDAxNzk1NzQ4MDAyNjA4.atvgtT6Kys4P0V7aHVhHEiAOjUdP5mgZbAj5tq_uBZYg.pptQpL4GmI2dDx-79LMtx4IMF8F7BOiAiMtpgSa6gFog.JPEG/IMG%EF%BC%BF9192.jpg?type=w800"
+      ],
+      "details": "숙소(동하이시루 29호)와 같은 해안 도로인 동하이시루 52호(兴源大厦) 최상층에 자리한 루프탑·펜트하우스 칵테일바입니다. 바 카운터 뒤편 유리 통창과 야외 테라스에서 푸산만 마천루 레이저쇼(10/9~4/15 기준 18:30~21:00)를 한눈에 내려다볼 수 있어 추운 겨울 크리스마스 이브 코스로 완벽합니다.\n\n• 🛗 입장 방법: 건물 1층에서 바 전용 엘리베이터 탑승 → 30층 하차 → 직원 안내에 따라 펜트하우스 전용 엘리베이터 환승\n• 🎻 분위기 포인트: 21:00경 바이올린 등 라이브 공연 진행 · 야외 테라스 야경 포토존 필수 방문",
+      "guide": "숙소에서 디디 3분(또는 해안 도보 12분) · 21:00까지 레이저쇼 + 21:00 라이브 공연 살짝 즐긴 뒤 21:15~20경 숙소 복귀(디디 3분)하면 스위트룸 2차 파티로 자연스럽게 이어집니다!",
+      "amapQuery": "52号顶楼酒吧",
+      "gmapQuery": "52 Donghai West Rd, Shinan District, Qingdao, China",
+      "lat": 36.0604,
+      "lng": 120.3981,
+      "menus": [
+        {
+          "name": "포도 맥플러리 (葡萄麦炫酷 · 도수 12%)",
+          "price": "추천 1위 시그니처",
+          "desc": "레드와인·포도주스·말리부·휘핑크림 조합! 술맛이 덜하고 달달한 디저트 상그리아 느낌",
+          "img": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjdfMTk5/MDAxNzk1NzQ4MDAyNjA4.atvgtT6Kys4P0V7aHVhHEiAOjUdP5mgZbAj5tq_uBZYg.pptQpL4GmI2dDx-79LMtx4IMF8F7BOiAiMtpgSa6gFog.JPEG/IMG%EF%BC%BF9192.jpg?type=w800"
+        },
+        {
+          "name": "편지 (信 · The Letter · 도수 14%) / 유자의 바다 (柚子海 · 18%)",
+          "price": "상큼·청량 칵테일",
+          "desc": "화이트럼·파인애플·엘더플라워의 깔끔한 산미(편지) 또는 청포도 토핑의 청량한 유자 칵테일(유자의 바다)",
+          "img": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjdfMjYg/MDAxNzk1NzQ3OTMyODY1.Itbqiw-vuSN9CNrk0obTSfsNfWIrQqgHrHDzAbnOkyQg.bUwu1BY86NEmabAY1NYavnbKX8lmtR-FnG617eZUTpcg.JPEG/IMG%EF%BC%BF9165.jpg?type=w800"
+        }
+      ]
+    },
+    {
       "id": "d1-evenight",
       "date": "12.24",
       "dayLabel": "1일차 · 크리스마스 이브",
-      "time": "20:30",
+      "time": "21:30",
       "place": "스위트룸 크리스마스 이브 나이트 (에그타르트 · 홀리랜드 & 원장맥주)",
       "cnName": "海逸国际酒店公寓 · 好利来 & 青岛原浆",
       "country_flag": "🇨🇳",
@@ -1707,4 +1764,3 @@ window.QINGDAO_TRIP_DATA = {
     }
   ]
 };
-window.TRAVEL_DATA = window.QINGDAO_TRIP_DATA;
