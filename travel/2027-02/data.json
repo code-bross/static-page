@@ -2847,54 +2847,54 @@
           },
           {
             "time": "13:15",
-            "title": "엘 보른 점심",
-            "desc": "미술관 근처(전통 빠에야 명가 7 Portes 등)에서 점심과 휴식을 확보합니다. 빠에야는 조리 시간이 걸릴 수 있으니 오후 일정을 촘촘하게 예약하지 마세요.",
+            "title": "엘 보른 점심 — Arcano (숯불 스테이크 & 지중해 그릴 · ★4.6)",
+            "desc": "피카소 미술관 도보 3분 · 산타 마리아 델 마르 도보 4분! 17세기 석조 아치 실내 공간에서 숯불 소고기 스테이크·이베리코 그릴·부라타 샐러드·파스타를 즐깁니다. 저녁 Bar Cañete(까라비네로·해산물)와 겹치지 않는 육류·그릴 중심 점심입니다.",
             "tags": [
               {
-                "type": "incl",
-                "text": "추천 일정"
+                "type": "book",
+                "text": "📅 사전 온라인 예약 권장"
               }
             ],
             "links": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=7+Portes+Barcelona",
-                "text": "📍 7 Portes 구글맵"
+                "url": "https://www.google.com/maps/search/?api=1&query=Arcano+Carrer+dels+Mercaders+10+Barcelona",
+                "text": "📍 Arcano 구글맵"
               },
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=El%20Born%20Barcelona",
-                "text": "📍 엘 보른 구글맵"
+                "url": "https://www.arcanobarcelona.com/",
+                "text": "🗓️ Arcano 공식 예약"
               }
             ],
             "id": "day-7-stop-4",
-            "lat": 41.3822,
-            "lng": 2.1833,
-            "photoQuery": "7 Portes Paella Barcelona",
-            "photoLabel": "엘 보른 빠에야 점심",
+            "lat": 41.3853,
+            "lng": 2.1782,
+            "photoQuery": "Arcano Restaurant Barcelona",
+            "photoLabel": "엘 보른 Arcano 그릴 점심",
             "isRestaurant": true,
-            "restaurantName": "7 Portes (엘 보른·포트 벨 인접 1836년 전통 빠에야 명가 후보)",
+            "restaurantName": "Arcano (아르카노 · ★4.6 엘 보른 17세기 석조 아치 숯불 스테이크·지중해 그릴)",
             "reservation": {
               "status": "required",
               "badge": "📅 예약 필요",
-              "when": "출발 3~4주 전 (2027년 1월 초~중순)",
-              "tip": "1836년 개업 전통 명가로 금요일 점심은 현지인과 여행객 모두 몰리므로 4인 테이블 온라인 사전 예약 필수!",
-              "url": "https://7portes.com/en/",
+              "when": "출발 2~3주 전 (2027년 1월 중순)",
+              "tip": "피카소 미술관 바로 옆 인기 레스토랑으로 금요일 점심 4인 테이블은 공식 사이트(arcanobarcelona.com) 사전 예약을 권장합니다",
+              "url": "https://www.arcanobarcelona.com/",
               "urlLabel": "🗓️ 공식 예약 페이지"
             },
-            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20130222_218%2Fcaridad_lon_1361476588361sLjbr_JPEG%2FDSC09481.JPG&type=sc960_832",
-            "storeAlt": "바르셀로나 7 Portes 레스토랑 아케이드 입구 외관",
+            "storeImage": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjhfMyAg/MDAxNzk1ODQ2NjA1MjUy.mzmS3m6ETxgc5QHWfLBOUXKjwwhtOra6e9TqFCqFfF4g.ieVYJT4BDQezfbiUyyg8qfg4iHKdvR4u3sE6U5dwg4og.JPEG/900_20261104_182930.jpg?type=w800",
+            "storeAlt": "엘 보른 17세기 석조 아치 동굴 실내 분위기의 Arcano 레스토랑",
             "dishes": [
               {
-                "name": "해산물 빠에야 & 오징어 먹물 빠에야",
-                "desc": "진한 갑각류·생선 육수로 볶아낸 바르셀로나 정통 해산물·먹물 빠에야",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAxMjJfMTEg%2FMDAxNzY5MDE3MTA3NzA0.hgHf9Ymx6k-ZntS2zv2WQ1Wn7UfWbUPipOecfpWrJTYg.oIRCGvFVUoJGcMnE4sGpEeFFzk8b2t4XoMJc98Pm0jcg.JPEG%2Foutput%25A3%25DF144623228.jpg&type=sc960_832"
+                "name": "이베리코 숯불 스테이크 & 고구마 웨지",
+                "desc": "Josper 숯불 화덕에서 육즙 가득 구워낸 시그니처 이베리코·소고기 스테이크 (저녁 해산물 만찬과 완벽 대비)",
+                "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjhfMjM5/MDAxNzk1ODQ2NjA3ODgy.OYHYqpPwOFweIbW8OYyTLbcycpCtO7eOpeMihGpmJPsg.EFv9E1nUWRqkwwQpHds-NYmy0g1pKeLudEms98GUfTIg.JPEG/900_20261104_192210.jpg?type=w800"
               },
               {
-                "name": "과일 상그리아 & 바삭한 칼라마리",
-                "desc": "빠에야와 함께 곁들이기 좋은 수제 레드 상그리아와 오징어링 튀김",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEwMTBfMjQ1%2FMDAxNzYwMDQwMjc4OTMz.d9_aaST2ZOmf3stoWWW31KKueyYeCA89JQ29o2Z5_eEg.vvS4gbbX3RDqu6tIN5Zx4tLc9pPGa5dor7FasQWq36cg.JPEG%2FIMG%25A3%25DF1749.JPG&type=sc960_832"
+                "name": "트러플 소볼살 라비올리 (Raviolis de Carrillera)",
+                "desc": "부드럽게 조린 소볼살을 채운 수제 생면 라비올리와 진한 트러플 크림 소스",
+                "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjhfNTkg/MDAxNzk1ODQ2NjA2NzYz.5e0A_eyQGDy08IWA4mDAlSNd-3LMurKdA-Vmapq7pdog.Ym2wn827IysSY0febQqyhSa3EkZ9r9Lp1HvSC2xpqVsg.JPEG/900_20261104_190040.jpg?type=w800"
               }
             ],
-            "detail": "엘 보른·포트 벨 경계의 전통 빠에야 전문점 7 Portes 입구 및 대표 요리 참고 사진입니다."
+            "detail": "피카소 미술관 도보 3분(Carrer dels Mercaders, 10) 거리의 고평점(★4.6) 그릴 레스토랑입니다. 따뜻한 실내에서 점심은 육류·그릴, 저녁(Bar Cañete)은 까라비네로·해산물로 완벽하게 나눠 즐깁니다."
           },
           {
             "time": "14:20",
@@ -3079,63 +3079,67 @@
             "facilityTitle": "1층 DE NIT 통창 티 라운지 내부",
             "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA1MjBfMTA0%2FMDAxNTg5OTA1Mjk1MTg3.wY2CLyeNG8CiVRQsfnf79G_B7U64iDw0Y_rRxbV3OuMg.dKfZaYGeerWqSl4t1TTki7b00spK4qzi6wszpcO5ZSsg.JPEG.majestichotelgroup%2F%25B0%25A1%25BC%25BA%25BA%25F1_%25C1%25C1%25C0%25BA_%25C8%25A3%25C5%25DA_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA.jpg&type=sc960_832",
             "facilityAlt": "DE NIT 로고 유리창 옆 아늑한 화이트 라운지 좌석",
-            "detail": "해변 산책 후 저녁 만찬(Can Culleretes 도보 8분) 전 호텔에서 잠시 체력을 충전하는 구간입니다."
+            "detail": "해변 산책 후 저녁 만찬(Bar Cañete 도보 12분 · 택시 4분) 전 호텔에서 잠시 체력을 충전하는 구간입니다."
           },
           {
             "time": "19:30",
-            "title": "고딕 지구 마지막 만찬",
-            "desc": "1786년 개업한 Can Culleretes를 만찬 후보로 두되 실제 영업·예약을 확인하세요. 식당이 확정되면 지도와 이동 시각도 그 식당 기준으로 바꿔야 합니다.",
+            "title": "바르셀로나 마지막 만찬 — Bar Cañete (까라비네로 & 해산물 타파스 · ★4.6)",
+            "desc": "보케리아 시장 도보 5분! 바르셀로나 최상위 평점(★4.6) 해산물 타파스 명가 Bar Cañete에서 황제새우 '까라비네로 그릴'과 제철 해산물로 마지막 밤을 장식합니다. 실내가 따뜻하고 쾌적해 2월 4인 가족 만찬에 최적입니다.",
             "tags": [
               {
                 "type": "book",
-                "text": "선택 · 예약 확인"
+                "text": "📅 사전 온라인 예약 필수"
               }
             ],
             "links": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Can%20Culleretes%20Barcelona",
-                "text": "📍 Can Culleretes 구글맵"
+                "url": "https://www.google.com/maps/search/?api=1&query=Bar+Ca%C3%B1ete+Carrer+de+la+Uni%C3%B3+17+Barcelona",
+                "text": "📍 Bar Cañete 구글맵"
+              },
+              {
+                "url": "https://barcanete.com/en/bookings/",
+                "text": "🗓️ Bar Cañete 공식 예약"
               }
             ],
             "id": "day-7-stop-9",
-            "lat": 41.3806,
-            "lng": 2.1745,
-            "photoQuery": "Can Culleretes Barcelona",
-            "photoLabel": "Can Culleretes",
+            "lat": 41.3792,
+            "lng": 2.1731,
+            "photoQuery": "Bar Canete Barcelona",
+            "photoLabel": "Bar Cañete (까라비네로 만찬)",
             "isRestaurant": true,
-            "restaurantName": "Can Culleretes (1786년 개업 바르셀로나 최고령 카탈루냐 전통 식당)",
+            "restaurantName": "Bar Cañete (바르 카녜테 · ★4.6 보케리아 인근 해산물 타파스·까라비네로 명가)",
             "reservation": {
               "status": "required",
               "badge": "📅 예약 필요 (1순위!)",
               "when": "출발 3~4주 전 (2027년 1월 초~중순 · 가장 먼저 예약!)",
-              "tip": "금요일 저녁 타임은 조기 만석되어 워크인이 거의 불가합니다. 식당 중 1순위로 예약하세요 (저녁 오픈 시각 20:00 전후 확인)",
-              "url": "https://www.google.com/maps/search/?api=1&query=Can+Culleretes+Carrer+d%27en+Quintana+5+Barcelona",
+              "tip": "금요일 저녁 4인 테이블은 조기 만석됩니다. 공식 예약 페이지(barcanete.com)에서 1순위로 19:30 슬롯을 예약하세요 (바 좌석 대신 'Table' 선택 권장)",
+              "url": "https://barcanete.com/en/bookings/",
               "urlLabel": "🗓️ 공식 예약 페이지"
             },
-            "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2F20110929_112%2Fhellokne_1317305918467IJS49_jpg%2F%25BB%25E7%25C1%25F8_384_hellokne.jpg&type=sc960_832",
-            "storeAlt": "고딕 지구 골목의 Can Culleretes 고풍스러운 나무 간판 입구",
+            "storeImage": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDdfMjkz/MDAxNzk2NjUyMzE3MTY0.uRb1Wxa0q4rT46_LcJ7a7qEhf16KYe-VAOjhVZbSH2og.HndnwVGiF4RGNLQyVBZDBlvjhHm0kTfldbYtIWZSHMAg.JPEG/IMG%EF%BC%BF8640.jpg?type=w800",
+            "storeAlt": "바르셀로나 보케리아 인근 Bar Cañete 매장 외관과 입구 간판",
             "dishes": [
               {
-                "name": "카탈루냐 전통 카넬로니 (Canelons)",
-                "desc": "다진 고기와 트러플·베샤멜 소스를 채워 구워낸 230년 전통 시그니처 요리",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEyMjZfMzUg%2FMDAxNzY2NzA0OTUxODI1.tFEvlf7o8b1fGfJmPtgAh-6T5tbyi7XjSachyp-skwYg.BEwBSLtP4cY-ViynMqJKg0PbOA8A5q1Q27vUZ_fdFzcg.JPEG%2F5K7A4850.JPG&type=sc960_832"
+                "name": "황제새우 까라비네로 그릴 (Carabineros a la plancha)",
+                "desc": "단새우의 단맛과 랍스터의 진한 내장 풍미를 합친 스페인 최고급 심해 새우 철판 구이",
+                "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTRfMjI1/MDAxNzg2NjM1Njc2NDc4.840b3DM5_q71vHkr3bzCVOy46ZsqAbM3iHNwvULXVRAg.nRYdBv49UenqwI1BVCkBM--1vo9KoVZ_L9IauieY66sg.JPEG/carabinero-prawns-cooked.jpg?type=w800"
               },
               {
-                "name": "크레마 카탈라나 (Crema Catalana)",
-                "desc": "바삭하게 캐러멜라이즈한 설탕 층 아래 시트러스 향 커스터드 크림 디저트",
-                "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzAzMjhfMjM1%2FMDAxNDkwNjc0Nzc5MTU3.gdG_NkLbWhkYbDKQnfY-ikImA1oowQE0cJHlBhHJ_Bwg.HDJhrCuIiqRxQQGTSzIn9nBglhGBgH8vIs8J_nR4ScMg.JPEG.kimboramoo%2Fcrema-catalana-9.jpg&type=sc960_832"
+                "name": "지중해 제철 해산물 타파스 (감바스 · 뽈뽀 · 오징어 샌드위치)",
+                "desc": "카탈루냐 산지 직송 해산물과 셰리 와인·카바를 곁들이는 바르셀로나 1티어 타파스",
+                "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTBfMiAg/MDAxNzk2ODcxMjg1MzA0.T8lEwtmWq9FZewNXdJ1YGOfzq1G0juWl1V5M6qJ6ilIg.IMD8u8nD3R8tuunG9zb9ByYEVkQ-JlWltpyqYLlKPo8g.JPEG/SE-3D34D0C3-5239-4E62-9FE0-C9B5E856E0B3.jpg?type=w800"
               }
             ],
-            "detail": "Can Culleretes 입구와 대표 코스 요리 사진입니다. 가족 만찬으로 인기가 높으니 출발 전 온라인 예약을 권장합니다."
+            "detail": "보케리아 시장 도보 5분(Carrer de la Unió, 17)에 위치한 바르셀로나 최상위 평점(★4.6) 해산물 타파스 명가입니다. 따뜻한 실내에서 4인 가족이 편안하게 까라비네로와 해산물 타파스를 즐길 수 있습니다."
           },
           {
             "time": "21:20",
             "title": "Hotel Denit 숙소 복귀 · 세금환급 서류 & 귀국 짐 정리",
-            "desc": "Can Culleretes 만찬을 마치고 고딕 지구 골목(도보 8분)을 걸어 21:20경 Hotel Denit 숙소로 복귀합니다. 파리·바르셀로나 세금 환급(Tax Refund) 서류를 여권 지갑에 한데 모으고 귀국 위탁 수하물을 최종 패킹하세요.",
+            "desc": "Bar Cañete 만찬을 마치고 람블라스·카탈루냐 광장 방면(도보 12분 · 택시 4분)으로 이동해 21:20경 Hotel Denit 숙소에 복귀합니다. 파리·바르셀로나 세금 환급(Tax Refund) 서류를 여권 지갑에 한데 모으고 귀국 위탁 수하물을 최종 패킹하세요.",
             "tags": [
               {
                 "type": "incl",
-                "text": "숙소 복귀 · 도보 8분"
+                "text": "숙소 복귀 · 도보 12분 / 택시 4분"
               }
             ],
             "links": [
@@ -3162,8 +3166,8 @@
             "detail": "출국 전날 밤 세금 환급(Tax Refund) 영수증과 수하물을 정리하고 다음날 아침 프런트 짐 보관을 요청하세요."
           }
         ],
-        "tip": "피카소 미술관을 선택 예약으로 추가했습니다. 관심이 적으면 미술관 시간은 엘 보른 카페로 바꾸세요. 만찬 후 21:20 도보 8분 거리인 숙소로 복귀해 귀국 짐을 여유롭게 정리합니다.",
-        "route": "Hotel Denit → Forn Mistral·보케리아 → 피카소 미술관 → 7 Portes 점심 → 산타 마리아 델 마르·호프만 → 해변·포트 벨 → 17:30 숙소 휴식 → 19:30 만찬 → 21:20 Hotel Denit 숙소 복귀."
+        "tip": "피카소 미술관을 선택 예약으로 추가했습니다. 관심이 적으면 미술관 시간은 엘 보른 카페로 바꾸세요. 19:30 Bar Cañete 까라비네로 만찬 후 21:20 숙소(도보 12분 · 택시 4분)로 복귀해 귀국 짐을 여유롭게 정리합니다.",
+        "route": "Hotel Denit → Forn Mistral·보케리아 → 피카소 미술관 → Arcano 스테이크·그릴 점심 → 산타 마리아 델 마르·호프만 → 해변·포트 벨 → 17:30 숙소 휴식 → 19:30 Bar Cañete 까라비네로 만찬 → 21:20 Hotel Denit 숙소 복귀."
       },
       {
         "dayNum": "DAY 8–9",
@@ -3724,7 +3728,7 @@
         "done": false
       },
       {
-        "text": "<b>식당 사전 예약 (출발 2~4주 전 · 2027년 1월 초~하순)</b> — Can Culleretes(2/12 만찬)·7 Portes(3~4주 전) → JJ Beaumarchais(★4.8)·Les Antiquaires(★4.6)·Le Mesturet·Bouillon Pigalle·El Glop(깔솟)·Mercader·Breizh Café(2~3주 전)",
+        "text": "<b>식당 사전 예약 (출발 2~4주 전 · 2027년 1월 초~하순)</b> — Bar Cañete(2/12 까라비네로 만찬 · 3~4주 전) → Arcano(2/12 점심)·JJ Beaumarchais(★4.8)·Les Antiquaires(★4.6)·Le Mesturet·Bouillon Pigalle·El Glop(깔솟)·Mercader·Breizh Café(2~3주 전)",
         "done": false
       },
       {
@@ -3969,17 +3973,17 @@
       "rows": [
         {
           "date": "2/12 (금) 저녁",
-          "name": "🇪🇸 Can Culleretes (1786년 만찬)",
+          "name": "🇪🇸 Bar Cañete (★4.6 까라비네로 만찬)",
           "status": "required",
           "badge": "📅 예약 필요 (1순위)",
-          "when": "출발 3~4주 전 (1월 초~중순) · 금요일 저녁 조기 마감 주의 (20:00 오픈 확인)"
+          "when": "출발 3~4주 전 (1월 초~중순) · 금요일 저녁 4인 테이블 조기 마감 주의 (barcanete.com)"
         },
         {
           "date": "2/12 (금) 점심",
-          "name": "🇪🇸 7 Portes (전통 빠에야)",
+          "name": "🇪🇸 Arcano (★4.6 숯불 스테이크·그릴)",
           "status": "required",
           "badge": "📅 예약 필요",
-          "when": "출발 3~4주 전 (1월 초~중순) · 금요일 점심 4인석 온라인 예약 필수"
+          "when": "출발 2~3주 전 (1월 중순) · 피카소 미술관 도보 3분 · 금요일 점심 4인석 온라인 예약 권장"
         },
         {
           "date": "2/9 (화) 저녁",
@@ -4130,52 +4134,52 @@
         ]
       },
       {
-        "area": "BARCELONA · 엘 보른 / 포트 벨 (2/12 점심 · 전통 빠에야)",
-        "name": "7 Portes (시체 포르테스 · 1836년 개업)",
+        "area": "BARCELONA · 엘 보른 (2/12 점심 · 피카소 미술관 도보 3분)",
+        "name": "Arcano (아르카노 · ★4.6 숯불 스테이크·그릴)",
         "reservation": {
           "status": "required",
           "badge": "📅 예약 필요",
-          "when": "출발 3~4주 전 (2027년 1월 초~중순)",
-          "tip": "피카소·달리도 찾던 190년 전통 빠에야 명가로 금요일 점심 4인 테이블은 온라인 사전 예약 필수!",
-          "url": "https://7portes.com/en/",
+          "when": "출발 2~3주 전 (2027년 1월 중순)",
+          "tip": "피카소 미술관 관람 직후 도보 3분! 저녁 까라비네로(해산물)와 겹치지 않는 육류·그릴 점심으로 4인석 사전 예약 권장",
+          "url": "https://www.arcanobarcelona.com/",
           "urlLabel": "🗓️ 공식 예약하기 →"
         },
-        "desc": "피카소 미술관 관람 직후 들르는 1836년 개업 전통 빠에야 명가. 진한 해산물 빠에야와 먹물 빠에야를 클래식한 실내 홀에서 편안히 즐길 수 있습니다.",
-        "url": "https://www.google.com/maps/search/?api=1&query=7+Portes+Barcelona",
-        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20130222_218%2Fcaridad_lon_1361476588361sLjbr_JPEG%2FDSC09481.JPG&type=sc960_832",
+        "desc": "17세기 석조 아치 실내 공간에서 Josper 숯불 스테이크, 이베리코 그릴, 부라타 샐러드, 파스타를 즐길 수 있는 엘 보른 고평점(★4.6) 레스토랑입니다.",
+        "url": "https://www.google.com/maps/search/?api=1&query=Arcano+Carrer+dels+Mercaders+10+Barcelona",
+        "storeImage": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjhfMyAg/MDAxNzk1ODQ2NjA1MjUy.mzmS3m6ETxgc5QHWfLBOUXKjwwhtOra6e9TqFCqFfF4g.ieVYJT4BDQezfbiUyyg8qfg4iHKdvR4u3sE6U5dwg4og.JPEG/900_20261104_182930.jpg?type=w800",
         "dishes": [
           {
-            "name": "해산물 & 먹물 빠에야",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAxMjJfMTEg%2FMDAxNzY5MDE3MTA3NzA0.hgHf9Ymx6k-ZntS2zv2WQ1Wn7UfWbUPipOecfpWrJTYg.oIRCGvFVUoJGcMnE4sGpEeFFzk8b2t4XoMJc98Pm0jcg.JPEG%2Foutput%25A3%25DF144623228.jpg&type=sc960_832"
+            "name": "이베리코 숯불 스테이크",
+            "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjhfMjM5/MDAxNzk1ODQ2NjA3ODgy.OYHYqpPwOFweIbW8OYyTLbcycpCtO7eOpeMihGpmJPsg.EFv9E1nUWRqkwwQpHds-NYmy0g1pKeLudEms98GUfTIg.JPEG/900_20261104_192210.jpg?type=w800"
           },
           {
-            "name": "바삭한 칼라마리 & 상그리아",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEwMTBfMjQ1%2FMDAxNzYwMDQwMjc4OTMz.d9_aaST2ZOmf3stoWWW31KKueyYeCA89JQ29o2Z5_eEg.vvS4gbbX3RDqu6tIN5Zx4tLc9pPGa5dor7FasQWq36cg.JPEG%2FIMG%25A3%25DF1749.JPG&type=sc960_832"
+            "name": "트러플 소볼살 라비올리",
+            "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjhfNTkg/MDAxNzk1ODQ2NjA2NzYz.5e0A_eyQGDy08IWA4mDAlSNd-3LMurKdA-Vmapq7pdog.Ym2wn827IysSY0febQqyhSa3EkZ9r9Lp1HvSC2xpqVsg.JPEG/900_20261104_190040.jpg?type=w800"
           }
         ]
       },
       {
-        "area": "BARCELONA · 고딕 지구 (2/12 마지막 만찬)",
-        "name": "Can Culleretes (칸 쿠예레테스 · 1786년 최고령)",
+        "area": "BARCELONA · 보케리아 도보 5분 (2/12 마지막 만찬)",
+        "name": "Bar Cañete (바르 카녜테 · ★4.6 까라비네로 명가)",
         "reservation": {
           "status": "required",
           "badge": "📅 예약 필요 (1순위!)",
           "when": "출발 3~4주 전 (2027년 1월 초~중순 · 가장 먼저 예약!)",
-          "tip": "금요일 저녁 만찬 타임은 현지인 예약으로 가장 빨리 마감됩니다. 전 일정 식당 중 1순위로 예약하세요!",
-          "url": "https://www.google.com/maps/search/?api=1&query=Can+Culleretes+Carrer+d%27en+Quintana+5+Barcelona",
+          "tip": "금요일 저녁 4인 테이블은 가장 빨리 마감됩니다. 공식 사이트(barcanete.com)에서 1순위로 19:30 테이블을 예약하세요!",
+          "url": "https://barcanete.com/en/bookings/",
           "urlLabel": "🗓️ 공식 예약하기 →"
         },
-        "desc": "1786년 개업, 바르셀로나에서 가장 오래된 식당 중 하나. 카탈루냐 전통 카넬로니와 크레마 카탈라나가 대표 메뉴입니다.",
-        "url": "https://www.google.com/maps/search/?api=1&query=Can+Culleretes+Barcelona",
-        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2F20110929_112%2Fhellokne_1317305918467IJS49_jpg%2F%25BB%25E7%25C1%25F8_384_hellokne.jpg&type=sc960_832",
+        "desc": "보케리아 도보 5분(Carrer de la Unió, 17). 바르셀로나 최상위 평점(★4.6) 해산물 타파스 명가로, 황제새우 까라비네로 그릴과 제철 해산물 퀄리티가 압도적입니다. 실내가 따뜻하고 깔끔해 2월 4인 가족 만찬에 최적입니다.",
+        "url": "https://www.google.com/maps/search/?api=1&query=Bar+Ca%C3%B1ete+Carrer+de+la+Uni%C3%B3+17+Barcelona",
+        "storeImage": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDdfMjkz/MDAxNzk2NjUyMzE3MTY0.uRb1Wxa0q4rT46_LcJ7a7qEhf16KYe-VAOjhVZbSH2og.HndnwVGiF4RGNLQyVBZDBlvjhHm0kTfldbYtIWZSHMAg.JPEG/IMG%EF%BC%BF8640.jpg?type=w800",
         "dishes": [
           {
-            "name": "카탈루냐 전통 카넬로니",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEyMjZfMzUg%2FMDAxNzY2NzA0OTUxODI1.tFEvlf7o8b1fGfJmPtgAh-6T5tbyi7XjSachyp-skwYg.BEwBSLtP4cY-ViynMqJKg0PbOA8A5q1Q27vUZ_fdFzcg.JPEG%2F5K7A4850.JPG&type=sc960_832"
+            "name": "황제새우 까라비네로 그릴",
+            "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTRfMjI1/MDAxNzg2NjM1Njc2NDc4.840b3DM5_q71vHkr3bzCVOy46ZsqAbM3iHNwvULXVRAg.nRYdBv49UenqwI1BVCkBM--1vo9KoVZ_L9IauieY66sg.JPEG/carabinero-prawns-cooked.jpg?type=w800"
           },
           {
-            "name": "크레마 카탈라나",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzAzMjhfMjM1%2FMDAxNDkwNjc0Nzc5MTU3.gdG_NkLbWhkYbDKQnfY-ikImA1oowQE0cJHlBhHJ_Bwg.HDJhrCuIiqRxQQGTSzIn9nBglhGBgH8vIs8J_nR4ScMg.JPEG.kimboramoo%2Fcrema-catalana-9.jpg&type=sc960_832"
+            "name": "지중해 제철 해산물 타파스",
+            "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTBfMiAg/MDAxNzk2ODcxMjg1MzA0.T8lEwtmWq9FZewNXdJ1YGOfzq1G0juWl1V5M6qJ6ilIg.IMD8u8nD3R8tuunG9zb9ByYEVkQ-JlWltpyqYLlKPo8g.JPEG/SE-3D34D0C3-5239-4E62-9FE0-C9B5E856E0B3.jpg?type=w800"
           }
         ]
       },
