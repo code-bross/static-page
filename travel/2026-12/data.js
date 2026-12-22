@@ -1820,5 +1820,283 @@ window.QINGDAO_TRIP_DATA = {
       "title": "방풍 롱패딩/코트, 장갑, 목도리, 핫팩, 휴대용 티슈·물티슈 챙기기",
       "tip": "12월 칭다오 해안 바람 체감온도가 낮고 일부 공중화장실에 화장지가 비치되지 않음"
     }
-  ]
+  ],
+  "travelPhrases": {
+    "title": "🗣️ 칭다오 여행 중국어 회화",
+    "subtitle": "현지 식당·택시·쇼핑·호텔에서 바로 보여주고, 스피커 버튼(🔊)을 눌러 중국어 원문 발음을 들을 수 있는 상황별 카드입니다.",
+    "languages": [
+      {
+        "code": "zh-CN",
+        "label": "🇨🇳 중국어 (칭다오)"
+      }
+    ],
+    "categories": [
+      {
+        "id": "basic",
+        "label": "👋 인사 · 기본"
+      },
+      {
+        "id": "food",
+        "label": "🍽️ 식당 · 주문"
+      },
+      {
+        "id": "shop",
+        "label": "🛍️ 쇼핑 · 결제"
+      },
+      {
+        "id": "move",
+        "label": "🚕 택시 · 이동"
+      },
+      {
+        "id": "hotel",
+        "label": "🏨 호텔 · 숙소"
+      },
+      {
+        "id": "help",
+        "label": "🚨 긴급 · 도움"
+      }
+    ],
+    "items": [
+      {
+        "cat": "basic",
+        "lang": "zh-CN",
+        "ko": "안녕하세요",
+        "original": "你好",
+        "pronunciation": "니 하오",
+        "sub": "Nǐ hǎo"
+      },
+      {
+        "cat": "basic",
+        "lang": "zh-CN",
+        "ko": "감사합니다",
+        "original": "谢谢",
+        "pronunciation": "씨에씨에",
+        "sub": "Xièxie"
+      },
+      {
+        "cat": "basic",
+        "lang": "zh-CN",
+        "ko": "실례합니다 / 저기요",
+        "original": "不好意思",
+        "pronunciation": "부하오 이스",
+        "sub": "Bù hǎo yìsi"
+      },
+      {
+        "cat": "basic",
+        "lang": "zh-CN",
+        "ko": "괜찮습니다",
+        "original": "没关系",
+        "pronunciation": "메이 관시",
+        "sub": "Méi guānxi"
+      },
+      {
+        "cat": "basic",
+        "lang": "zh-CN",
+        "ko": "잠시만 기다려 주세요",
+        "original": "请等一下",
+        "pronunciation": "칭 덩 이샤",
+        "sub": "Qǐng děng yīxià"
+      },
+      {
+        "cat": "basic",
+        "lang": "zh-CN",
+        "ko": "중국어를 잘 못해요",
+        "original": "我不太会说中文",
+        "pronunciation": "워 부타이 훼이 슈어 중원",
+        "sub": "Wǒ bù tài huì shuō Zhōngwén"
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "2명 자리 있나요?",
+        "original": "两位，有座位吗？",
+        "pronunciation": "량웨이, 여우 쭤웨이 마?",
+        "sub": "Liǎng wèi, yǒu zuòwèi ma?"
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "메뉴판 좀 주세요",
+        "original": "请给我菜单",
+        "pronunciation": "칭 게이 워 차이단",
+        "sub": "Qǐng gěi wǒ càidān"
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "고수 빼주세요",
+        "original": "不要香菜",
+        "pronunciation": "부야오 샹차이",
+        "sub": "Bù yào xiāngcài"
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "덜 맵게 해주세요",
+        "original": "请做微辣",
+        "pronunciation": "칭 쭤 웨이라",
+        "sub": "Qǐng zuò wēilà"
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "안 맵게 해주세요",
+        "original": "不要辣",
+        "pronunciation": "부야오 라",
+        "sub": "Bù yào là"
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "칭다오 생맥주 주세요",
+        "original": "请给我青岛生啤",
+        "pronunciation": "칭 게이 워 칭다오 성피",
+        "sub": "Qǐng gěi wǒ Qīngdǎo shēngpí"
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "시원한 물(얼음) 주세요",
+        "original": "请给我冰水",
+        "pronunciation": "칭 게이 워 빙슈이",
+        "sub": "Qǐng gěi wǒ bīngshuǐ"
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "포장해 주세요",
+        "original": "请帮我打包",
+        "pronunciation": "칭 방 워 다바오",
+        "sub": "Qǐng bāng wǒ dǎbāo"
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "계산해 주세요",
+        "original": "买单",
+        "pronunciation": "마이단",
+        "sub": "Mǎidān"
+      },
+      {
+        "cat": "shop",
+        "lang": "zh-CN",
+        "ko": "이거 얼마예요?",
+        "original": "这个多少钱？",
+        "pronunciation": "쩌거 뚜어샤오 치엔?",
+        "sub": "Zhège duōshǎo qián?"
+      },
+      {
+        "cat": "shop",
+        "lang": "zh-CN",
+        "ko": "알리페이로 결제할게요",
+        "original": "我用支付宝付款",
+        "pronunciation": "워 융 즈푸바오 푸콴",
+        "sub": "Wǒ yòng Zhīfùbǎo fùkuǎn"
+      },
+      {
+        "cat": "shop",
+        "lang": "zh-CN",
+        "ko": "나눠서 결제할게요 (200위안 먼저)",
+        "original": "分开付，先刷200元",
+        "pronunciation": "펀카이 푸, 시엔 슈아 얼바이 위안",
+        "sub": "Fēnkāi fù, xiān shuā 200 yuán"
+      },
+      {
+        "cat": "shop",
+        "lang": "zh-CN",
+        "ko": "봉투 하나 주세요",
+        "original": "请给我一个袋子",
+        "pronunciation": "칭 게이 워 이거 다이즈",
+        "sub": "Qǐng gěi wǒ yīgè dàizi"
+      },
+      {
+        "cat": "shop",
+        "lang": "zh-CN",
+        "ko": "이거 하나 주세요",
+        "original": "我要一个这个",
+        "pronunciation": "워 야오 이거 쩌거",
+        "sub": "Wǒ yào yīgè zhège"
+      },
+      {
+        "cat": "move",
+        "lang": "zh-CN",
+        "ko": "여기 주소로 가주세요",
+        "original": "请去这个地址",
+        "pronunciation": "칭 취 쩌거 띠즈",
+        "sub": "Qǐng qù zhège dìzhǐ"
+      },
+      {
+        "cat": "move",
+        "lang": "zh-CN",
+        "ko": "여기서 내려주세요",
+        "original": "请在这里停一下",
+        "pronunciation": "칭 짜이 쩌리 팅 이샤",
+        "sub": "Qǐng zài zhèlǐ tíng yīxià"
+      },
+      {
+        "cat": "move",
+        "lang": "zh-CN",
+        "ko": "트렁크 좀 열어주세요",
+        "original": "请开一下后备箱",
+        "pronunciation": "칭 카이 이샤 허우베이샹",
+        "sub": "Qǐng kāi yīxià hòubèixiāng"
+      },
+      {
+        "cat": "move",
+        "lang": "zh-CN",
+        "ko": "화장실이 어디예요?",
+        "original": "洗手间在哪里？",
+        "pronunciation": "시셔우지엔 짜이 나리?",
+        "sub": "Xǐshǒujiān zài nǎlǐ?"
+      },
+      {
+        "cat": "hotel",
+        "lang": "zh-CN",
+        "ko": "체크인 부탁합니다",
+        "original": "我要办理入住",
+        "pronunciation": "워 야오 반리 루주",
+        "sub": "Wǒ yào bànlǐ rùzhù"
+      },
+      {
+        "cat": "hotel",
+        "lang": "zh-CN",
+        "ko": "짐을 잠시 맡길 수 있나요?",
+        "original": "可以寄存行李吗？",
+        "pronunciation": "커이 지춘 싱리 마?",
+        "sub": "Kěyǐ jìcún xínglǐ ma?"
+      },
+      {
+        "cat": "hotel",
+        "lang": "zh-CN",
+        "ko": "수건 좀 더 주세요",
+        "original": "请多给我几条毛巾",
+        "pronunciation": "칭 뚜어 게이 워 지탸오 마오진",
+        "sub": "Qǐng duō gěi wǒ jǐ tiáo máojīn"
+      },
+      {
+        "cat": "hotel",
+        "lang": "zh-CN",
+        "ko": "와이파이 비밀번호가 뭐예요?",
+        "original": "Wi-Fi密码是多少？",
+        "pronunciation": "와이파이 미마 스 뚜어샤오?",
+        "sub": "Wi-Fi mìmǎ shì duōshǎo?"
+      },
+      {
+        "cat": "help",
+        "lang": "zh-CN",
+        "ko": "도와주세요!",
+        "original": "请帮帮我！",
+        "pronunciation": "칭 방방 워!",
+        "sub": "Qǐng bāngbang wǒ!"
+      },
+      {
+        "cat": "help",
+        "lang": "zh-CN",
+        "ko": "병원(약국)이 어디인가요?",
+        "original": "附近的医院在哪里？",
+        "pronunciation": "푸진 더 이위안 짜이 나리?",
+        "sub": "Fùjìn de yīyuàn zài nǎlǐ?"
+      }
+    ]
+  }
 };

@@ -120,6 +120,27 @@ button.mapbtn{font-family:inherit;line-height:inherit;text-align:left;cursor:poi
 .shortsbtn:hover{background:#ffe4e6;transform:translateY(-1px)}
 .rest-actions .shortsbtn{margin-top:0;font-size:13.5px;padding:4px 11px}
 @media (prefers-color-scheme: dark){.shortsbtn{background:#3b1219;border-color:#881337;color:#fda4af!important}.shortsbtn:hover{background:#4c1520}}
+.lang-controls{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}
+.lang-chip{appearance:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:13.5px;font-weight:700;padding:7px 13px;border-radius:999px;cursor:pointer;transition:background .15s ease,border-color .15s ease}
+.lang-chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.phrase-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.phrase-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:15px 16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px}
+.phrase-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.phrase-ko{font-size:15px;font-weight:800;color:var(--ink);line-height:1.4}
+.phrase-badges{display:flex;gap:5px;flex-wrap:wrap;flex-shrink:0}
+.phrase-badge{font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
+.phrase-box{background:var(--surface2);border:1px solid var(--line);border-radius:11px;padding:11px 13px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.phrase-text-wrap{min-width:0;flex:1}
+.phrase-orig{font-size:18px;font-weight:800;color:var(--navy);line-height:1.4;word-break:keep-all}
+.phrase-pron{font-size:14px;font-weight:700;color:var(--accent);margin-top:4px;line-height:1.45}
+.phrase-sub{font-size:12px;color:var(--muted);margin-top:2px}
+.phrase-actions{display:flex;flex-direction:column;gap:6px;flex-shrink:0}
+.speak-btn{appearance:none;width:42px;height:42px;border-radius:50%;border:1.5px solid var(--accent);background:var(--surface);color:var(--accent);font-size:19px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .12s ease,background .15s ease}
+.speak-btn:hover{background:var(--chip);transform:scale(1.05)}
+.speak-btn.playing{background:#dc2626;border-color:#dc2626;color:#fff}
+.copy-mini-btn{appearance:none;border:1px solid var(--line);background:var(--surface);color:var(--muted);font:inherit;font-size:11.5px;font-weight:700;padding:3px 7px;border-radius:999px;cursor:pointer}
+.copy-mini-btn:hover{background:var(--chip);color:var(--navy)}
+@media (prefers-color-scheme: dark){.lang-chip[aria-pressed="true"]{background:#326a94;border-color:#326a94}.phrase-orig{color:#dbeafe}}
 .place-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .daytip{font-size:13.5px;color:var(--muted);background:var(--surface2);border-radius:10px;padding:9px 12px;margin-top:10px}
 .flight-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
@@ -311,6 +332,7 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
   <button role="tab" aria-selected="false" data-tab="booking">🎟️ 예약·후보</button>
   <button role="tab" aria-selected="false" data-tab="food">🍽️ 식당·예산</button>
   <button role="tab" aria-selected="false" data-tab="shopping">🛍️ 쇼핑</button>
+  <button role="tab" aria-selected="false" data-tab="language">🗣️ 여행 언어</button>
   <button role="tab" aria-selected="false" data-tab="timetable">📋 타임테이블 표</button>
 </nav>
 
@@ -359,7 +381,10 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
 <!-- 4. 쇼핑 -->
 <section class="panel" id="panel-shopping" role="tabpanel"></section>
 
-<!-- 5. 타임테이블 표 -->
+<!-- 5. 여행 언어 -->
+<section class="panel" id="panel-language" role="tabpanel"></section>
+
+<!-- 6. 타임테이블 표 -->
 <section class="panel" id="panel-timetable" role="tabpanel"></section>
 
 <footer id="app-footer"></footer>
@@ -2164,6 +2189,146 @@ document.addEventListener("keydown", e => {
   }
 });
 
+let activePhraseCat = "all";
+let activePhraseLang = "all";
+let activeSpeakBtn = null;
+
+function stopPhraseSpeech() {
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  if (activeSpeakBtn) {
+    activeSpeakBtn.classList.remove("playing");
+    activeSpeakBtn.textContent = "🔊";
+    activeSpeakBtn.setAttribute("aria-label", "원문 발음 듣기");
+    activeSpeakBtn = null;
+  }
+}
+
+function speakPhrase(text, lang, btnEl) {
+  if (!("speechSynthesis" in window)) {
+    alert("이 브라우저는 음성 읽기(TTS)를 지원하지 않습니다.");
+    return;
+  }
+  const wasSame = activeSpeakBtn === btnEl && window.speechSynthesis.speaking;
+  if (typeof stopDocentTTS === "function") stopDocentTTS();
+  stopPhraseSpeech();
+  if (wasSame) return;
+
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = lang || "zh-CN";
+  u.rate = 0.9;
+  const voices = window.speechSynthesis.getVoices() || [];
+  const prefix = (lang || "zh-CN").toLowerCase().split("-")[0];
+  const exact = voices.find(v => v.lang.toLowerCase() === (lang || "").toLowerCase());
+  const match = exact || voices.find(v => v.lang.toLowerCase().startsWith(prefix));
+  if (match) u.voice = match;
+
+  if (btnEl) {
+    activeSpeakBtn = btnEl;
+    btnEl.classList.add("playing");
+    btnEl.textContent = "⏹";
+    btnEl.setAttribute("aria-label", "발음 중지");
+  }
+  u.onend = () => stopPhraseSpeech();
+  u.onerror = () => stopPhraseSpeech();
+  window.speechSynthesis.speak(u);
+}
+
+function copyPhraseText(text, btnEl) {
+  if (typeof copyText === "function") {
+    copyText(text, "원문 표현");
+    return;
+  }
+  if (navigator.clipboard) navigator.clipboard.writeText(text).catch(() => {});
+  if (btnEl) {
+    const prev = btnEl.textContent;
+    btnEl.textContent = "✓ 복사됨";
+    setTimeout(() => { btnEl.textContent = prev; }, 1200);
+  }
+}
+
+function renderLanguageTab() {
+  const panel = document.getElementById("panel-language");
+  const tp = travelData && travelData.travelPhrases;
+  if (!panel || !tp) return;
+
+  const catMap = Object.fromEntries((tp.categories || []).map(c => [c.id, c.label]));
+  const langMap = Object.fromEntries((tp.languages || []).map(l => [l.code, l.label]));
+  const showLangFilter = (tp.languages || []).length > 1;
+
+  const filtered = (tp.items || []).filter(item => {
+    if (showLangFilter && activePhraseLang !== "all" && item.lang !== activePhraseLang) return false;
+    if (activePhraseCat !== "all" && item.cat !== activePhraseCat) return false;
+    return true;
+  });
+
+  const langChipsHtml = showLangFilter ? `
+    <div class="lang-controls" role="group" aria-label="언어 필터">
+      ${tp.languages.map(l => `<button type="button" class="lang-chip" data-phrase-lang="${l.code}" aria-pressed="${activePhraseLang === l.code}">${l.label}</button>`).join("")}
+    </div>
+  ` : "";
+
+  const catChipsHtml = `
+    <div class="lang-controls" role="group" aria-label="상황별 필터">
+      <button type="button" class="lang-chip" data-phrase-cat="all" aria-pressed="${activePhraseCat === "all"}">✨ 전체 (${(tp.items || []).filter(i => !showLangFilter || activePhraseLang === "all" || i.lang === activePhraseLang).length})</button>
+      ${(tp.categories || []).map(c => `<button type="button" class="lang-chip" data-phrase-cat="${c.id}" aria-pressed="${activePhraseCat === c.id}">${c.label}</button>`).join("")}
+    </div>
+  `;
+
+  const cardsHtml = filtered.map(item => `
+    <article class="phrase-card">
+      <div class="phrase-top">
+        <div class="phrase-ko">${item.ko}</div>
+        <div class="phrase-badges">
+          ${showLangFilter ? `<span class="phrase-badge">${item.lang === "fr-FR" ? "🇫🇷 프랑스어" : item.lang === "es-ES" ? "🇪🇸 스페인어" : langMap[item.lang] || item.lang}</span>` : ""}
+          <span class="phrase-badge">${catMap[item.cat] || item.cat}</span>
+        </div>
+      </div>
+      <div class="phrase-box">
+        <div class="phrase-text-wrap">
+          <div class="phrase-orig">${item.original}</div>
+          <div class="phrase-pron">${item.pronunciation}</div>
+          ${item.sub ? `<div class="phrase-sub">${item.sub}</div>` : ""}
+        </div>
+        <div class="phrase-actions">
+          <button type="button" class="speak-btn" aria-label="원문 발음 듣기" title="원문 발음 듣기" data-speak-text="${safeEsc(item.original)}" data-speak-lang="${safeEsc(item.lang)}">🔊</button>
+          <button type="button" class="copy-mini-btn" data-copy-text="${safeEsc(item.original)}">복사</button>
+        </div>
+      </div>
+    </article>
+  `).join("");
+
+  panel.innerHTML = `
+    <h2>${tp.title}</h2>
+    <p class="sub">${tp.subtitle}</p>
+    ${langChipsHtml}
+    ${catChipsHtml}
+    <div class="phrase-grid">${cardsHtml}</div>
+  `;
+
+  panel.querySelectorAll("[data-phrase-lang]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      activePhraseLang = btn.dataset.phraseLang;
+      renderLanguageTab();
+    });
+  });
+  panel.querySelectorAll("[data-phrase-cat]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      activePhraseCat = btn.dataset.phraseCat;
+      renderLanguageTab();
+    });
+  });
+  panel.querySelectorAll("[data-speak-text]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      speakPhrase(btn.dataset.speakText, btn.dataset.speakLang, btn);
+    });
+  });
+  panel.querySelectorAll("[data-copy-text]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      copyPhraseText(btn.dataset.copyText, btn);
+    });
+  });
+}
+
 async function loadTripData() {
   try {
     const res = await fetch("data.json");
@@ -2184,6 +2349,7 @@ window.onload = function() {
       renderBookings();
       renderFoodAndBudget();
       renderShopping();
+      renderLanguageTab();
       renderTimetable();
       renderCompletedSchedule();
       document.getElementById("app-footer").innerHTML = travelData.meta.footer || "";
