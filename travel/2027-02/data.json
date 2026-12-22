@@ -347,7 +347,11 @@
                 "desc": "18,038개의 연철 부재를 250만 개의 리벳으로 조립한 근대 공학의 걸작. 일몰 후 매시 정각 5분간 펼쳐지는 은빛 스파클링이 압권입니다."
               }
             ],
-            "detail": "에펠탑 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "에펠탑 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "shortsUrl": "https://www.youtube.com/shorts/pznP0TcRuKo",
+            "shortsTitle": "에펠탑 엘리베이터는 왜 비스듬히 올라갈까? | 1900년 파리",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "21:40",
@@ -468,7 +472,11 @@
                 "desc": "이집트 기자의 대피라미드와 동일한 51도 경사각으로 설계된 루브르의 중앙 출입구이자 현대 건축과 고전 왕궁의 완벽한 조화."
               }
             ],
-            "detail": "루브르 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "루브르 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "shortsUrl": "https://www.youtube.com/shorts/8APrhfjbLO4",
+            "shortsTitle": "루브르박물관 # 루브르박물관",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "09:15",
@@ -515,7 +523,11 @@
                 "desc": "사라진 두 팔의 포즈가 영원한 미스터리로 남은 고대 그리스 황금비율 조각의 대명사 (쉴리관 346호)."
               }
             ],
-            "detail": "드농관 핵심 작품 관람 구간입니다. 모나리자 관람실은 입장 직후 가장 먼저 방문하는 것이 대기 시간을 줄여줍니다."
+            "detail": "드농관 핵심 작품 관람 구간입니다. 모나리자 관람실은 입장 직후 가장 먼저 방문하는 것이 대기 시간을 줄여줍니다.",
+            "shortsUrl": "https://www.youtube.com/shorts/W2mwYuMn_Uw",
+            "shortsTitle": "루브르 박물관에서 유일하게 모나리자",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "11:30",
@@ -676,7 +688,11 @@
                 "desc": "고전적인 17세기 궁전 중정에 높이 다른 260개의 줄무늬 대리석 원기둥을 배치한 파리지앵 최고의 감성 산책로."
               }
             ],
-            "detail": "안젤리나 살롱 착석 대기가 길 경우 입구 왼편 부티크 테이크아웃 카운터를 이용하면 대기 시간을 크게 아낄 수 있습니다."
+            "detail": "안젤리나 살롱 착석 대기가 길 경우 입구 왼편 부티크 테이크아웃 카운터를 이용하면 대기 시간을 크게 아낄 수 있습니다.",
+            "shortsUrl": "https://www.youtube.com/shorts/v-YCyv48fao",
+            "shortsTitle": "프랑스 파리 몽블랑 디저트 #프랑스여행",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "15:00",
@@ -719,7 +735,11 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAxMjNfMTY1%2FMDAxNzM3NjA0NDUxMTcw.coR3AruhYQcGoDRV7_RHeUNHXp1TTDrlBVKkUxMdgmIg.eax6jr_mc1KlcG7YFe-I2lqalomuEDrFRWyhMDGualog.JPEG%2FIMG_7551.JPG&type=sc960_832"
               }
             ],
-            "detail": "많은 파리 상점이 일요일에 쉬지만 오스만 대로의 대형 백화점(갤러리 라파예트·프렝탕)은 일요일에도 영업해 2/7(일) 동선 효율이 최고입니다. 여권 원본(또는 사본 규정 확인) 지참 시 당일 합산 €100.01 이상 택스리펀 서류 발급 가능!"
+            "detail": "많은 파리 상점이 일요일에 쉬지만 오스만 대로의 대형 백화점(갤러리 라파예트·프렝탕)은 일요일에도 영업해 2/7(일) 동선 효율이 최고입니다. 여권 원본(또는 사본 규정 확인) 지참 시 당일 합산 €100.01 이상 택스리펀 서류 발급 가능!",
+            "shortsUrl": "https://www.youtube.com/shorts/WblZKLAvN1w",
+            "shortsTitle": "프랑스 파리 라파예트 백화점 쇼핑 구경",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "16:30",
@@ -812,7 +832,11 @@
                 "desc": "본당 천장을 가득 채운 475㎡ 규모의 <영광의 그리스도> 황금 모자이크는 세계 최대 규모 중 하나로 꼽힙니다."
               }
             ],
-            "detail": "아베스역 하차 시 나선형 계단이 매우 깊으니 어머니와 함께 반드시 엘리베이터를 이용하세요!"
+            "detail": "아베스역 하차 시 나선형 계단이 매우 깊으니 어머니와 함께 반드시 엘리베이터를 이용하세요!",
+            "shortsUrl": "https://www.youtube.com/shorts/rQ6p_yjUHnk",
+            "shortsTitle": "(여행)10년전 몽마르트언덕 에 모였던 사람들(The people who gathered on Montmartre Hill 10 years ago)#몽마르뜨 #travel #여행",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "18:50",
@@ -896,7 +920,11 @@
                 "desc": "에펠탑, 앵발리드, 루브르, 시테섬 노트르담 대성당까지 파리 핵심 명소를 한눈에 훑는 파노라마 물길."
               }
             ],
-            "detail": "바토 파리지앵은 에펠탑 바로 앞 선착장에서 출발해 하선 후 숙소 복귀가 매우 가깝습니다(바우처 업체명 확인)."
+            "detail": "바토 파리지앵은 에펠탑 바로 앞 선착장에서 출발해 하선 후 숙소 복귀가 매우 가깝습니다(바우처 업체명 확인).",
+            "shortsUrl": "https://www.youtube.com/shorts/BZVFYlJACBc",
+            "shortsTitle": "센강유람선 바토무슈 #",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "21:50",
@@ -1008,7 +1036,11 @@
                 "desc": "완벽한 수직·수평 비례의 쌍탑과 지름 13m의 남·북 장미창 스테인드글라스(화재 속에서도 기적적으로 무사 보존!)가 핵심입니다."
               }
             ],
-            "detail": "노트르담 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "노트르담 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "shortsUrl": "https://www.youtube.com/shorts/yQDDotoowmI",
+            "shortsTitle": "노트르담대성당 # 파리",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "11:00",
@@ -1052,7 +1084,11 @@
                 "desc": "석조 벽을 극도로 얇은 기둥으로 대체해 총면적 600㎡ 이상을 색유리로 채운 중세 스테인드글라스 예술의 최고봉."
               }
             ],
-            "detail": "생트샤펠은 사전 시간예약 시에만 내부 입장을 추천하며, 생략할 경우 바로 퐁뇌프 다리를 건너 루이비통 드림(LV DREAM) 카페로 여유롭게 이어갑니다."
+            "detail": "생트샤펠은 사전 시간예약 시에만 내부 입장을 추천하며, 생략할 경우 바로 퐁뇌프 다리를 건너 루이비통 드림(LV DREAM) 카페로 여유롭게 이어갑니다.",
+            "shortsUrl": "https://www.youtube.com/shorts/FNFqKqXiYao",
+            "shortsTitle": "생트샤펠 # 파리",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "10:45",
@@ -1091,7 +1127,11 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjhfNDcg%2FMDAxNzk1ODQ4NzI1NzIy.YrKJIYc4pbk_DtVpVFOayEHWGBdSrMELeDUVKghQ-Qcg.x9J6qxvt9r7GsVl4jIXFDTTWd01tTYZtt2X8rr9RxKsg.JPEG%2FIMG_3786.jpeg&type=sc960_832"
               }
             ],
-            "detail": "1층 무료 전시는 루이비통 공식 웹에서 무료 타임슬롯을 예약할 수 있으며, 2층 카페와 초콜릿 샵은 전시 예약 없이도 바로 입장 가능합니다(11:00 오픈 확인)."
+            "detail": "1층 무료 전시는 루이비통 공식 웹에서 무료 타임슬롯을 예약할 수 있으며, 2층 카페와 초콜릿 샵은 전시 예약 없이도 바로 입장 가능합니다(11:00 오픈 확인).",
+            "shortsUrl": "https://www.youtube.com/shorts/UpgoCL7La9g",
+            "shortsTitle": "도시를 여행하는 새로운 방식, 바 보야져 | 르 카페 루이 비통",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "11:20",
@@ -1178,7 +1218,11 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAxMThfMTQ5%2FMDAxNzY4NzI1OTYyNjIx._qrX33Jxhfy8w8l7qTIrNjMo3FcXEzpQgDChPI-i19kg.qo3LJJxqoXukT3gB5BDRy6cODjxC2zzMYR7O0X9FB38g.JPEG%2FDSC04148.JPG&type=sc960_832"
               }
             ],
-            "detail": "마레 지구는 골목이 평탄하고 아기자기한 편집샵·향수 공방·카페(Sevenly Heart, Partisan Café 등)가 밀집해 가족 모두 걷기 즐거운 구역입니다."
+            "detail": "마레 지구는 골목이 평탄하고 아기자기한 편집샵·향수 공방·카페(Sevenly Heart, Partisan Café 등)가 밀집해 가족 모두 걷기 즐거운 구역입니다.",
+            "shortsUrl": "https://www.youtube.com/shorts/fGkQq99PBCI",
+            "shortsTitle": "파리 마레 지구 분위기",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "13:00",
@@ -1350,7 +1394,11 @@
                 "desc": "정교하게 다듬어진 플라타너스 가로수길 너머 정중앙에 에투알 개선문이 액자처럼 걸리는 완벽한 도시 경관."
               }
             ],
-            "detail": "1.9km 전 구간을 다 걸으면 다리가 아플 수 있으니 콩코르드에서 메트로 1호선을 2정거장(Franklin D. Roosevelt역) 타서 핵심 상점 구간만 걷는 것도 꿀팁입니다!"
+            "detail": "1.9km 전 구간을 다 걸으면 다리가 아플 수 있으니 콩코르드에서 메트로 1호선을 2정거장(Franklin D. Roosevelt역) 타서 핵심 상점 구간만 걷는 것도 꿀팁입니다!",
+            "shortsUrl": "https://www.youtube.com/shorts/pV1Twgdx65o",
+            "shortsTitle": "라뒤레 마카롱, 경사로 있는 파리",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "17:15",
@@ -1394,7 +1442,11 @@
                 "desc": "프랑스 국가 '라 마르세예즈'의 별칭으로 불리는 오른편 기둥 대부조와 아치 내벽에 새겨진 660명의 장군 이름이 핵심 감상 포인트."
               }
             ],
-            "detail": "개선문(Charles de Gaulle–Étoile역)에서 메트로 6호선을 타면 트로카데로역(3정거장) → 비르아켐 다리(지상철 에펠탑 뷰 명장면!) → 호텔 앞 La Motte-Picquet역까지 한 번에 연결됩니다!"
+            "detail": "개선문(Charles de Gaulle–Étoile역)에서 메트로 6호선을 타면 트로카데로역(3정거장) → 비르아켐 다리(지상철 에펠탑 뷰 명장면!) → 호텔 앞 La Motte-Picquet역까지 한 번에 연결됩니다!",
+            "shortsUrl": "https://www.youtube.com/shorts/uvedAGu_1IU",
+            "shortsTitle": "관광 명소인 줄 알았던 파리 개선문 도로에 숨겨진 살벌한 비밀? #일상의인문학",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "18:30",
@@ -1449,7 +1501,11 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MDZfMjI0%2FMDAxNzg4NjYwMDU3NzQ3.aZTWNhrOAzTeekm-dHmFrL12p0C04PKUkpKRhSi3LuAg.m_R4TQuLYl56ZwFodIMQG8PWVZ9duJdpvRtExszJwfEg.PNG%2F4b1c5c9f-2441-4ae4-a7f1-0adf4c39f8d9.png&type=sc960_832"
               }
             ],
-            "detail": "오데옹·생제르맹 지점에서는 메트로 10호선 환승 없이 숙소 앞 역까지 한 번에 이어집니다."
+            "detail": "오데옹·생제르맹 지점에서는 메트로 10호선 환승 없이 숙소 앞 역까지 한 번에 이어집니다.",
+            "shortsUrl": "https://www.youtube.com/shorts/nyc5oXt-NKA",
+            "shortsTitle": "프랑스 메밀 갈레트 맛집",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "20:20",
@@ -1535,7 +1591,11 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjdfMTgz%2FMDAxNzkwNDYwMTk2NzQ5.0GykVXSnDjpVUA_s4GYOAc9tqKBCaFlYqIUzk5VkS3Ug.BEdO3k4PmcdMMLBYIha3PHPRNESgXqcxeg-QMtVmT0Eg.JPEG%2FKakaoTalk_20260922_181129889_12.jpg&type=sc960_832"
               }
             ],
-            "detail": "투어 버스 미팅 시각이 이를 경우 호텔 바로 앞 그르넬·코메르스 거리 블랑제리(07:00 오픈)를 이용하면 지각 걱정 없이 편리합니다."
+            "detail": "투어 버스 미팅 시각이 이를 경우 호텔 바로 앞 그르넬·코메르스 거리 블랑제리(07:00 오픈)를 이용하면 지각 걱정 없이 편리합니다.",
+            "shortsUrl": "https://www.youtube.com/shorts/evO2LKPthuo",
+            "shortsTitle": "파리 에서 먹던 그 맛 그대로, 잠봉뵈르",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "09:00",
@@ -1570,7 +1630,11 @@
                 "desc": "태양왕 루이 14세의 황금 태양 엠블럼과 부르봉 왕가의 백합 문장이 찬란하게 빛나는 궁전 정문."
               }
             ],
-            "detail": "베르사유 궁전 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "베르사유 궁전 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "shortsUrl": "https://www.youtube.com/shorts/OibRpdCcLGY",
+            "shortsTitle": "베르사유궁전 # 파리",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "09:15",
@@ -1605,7 +1669,11 @@
                 "desc": "17개 정원 아치창과 357개 거울, 크리스털 샹들리에, 그리고 루이 14세의 치적을 그린 30점의 천장화가 이루는 바로크 예술의 정점."
               }
             ],
-            "detail": "베르사유 궁전 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "베르사유 궁전 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "shortsUrl": "https://www.youtube.com/shorts/JJ_QcOZSols",
+            "shortsTitle": "왕의 권력과 예술이 빚어낸 찬란한 순간. 프랑스의 화려한 역사를 걷다, 베르사유",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "11:15",
@@ -1648,7 +1716,11 @@
                 "desc": "수십만 그루의 나무와 자수 화단, 50개의 분수가 치밀한 수학적 비례로 설계된 유럽 조경 예술의 기준점."
               }
             ],
-            "detail": "베르사유 정원 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "베르사유 정원 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "shortsUrl": "https://www.youtube.com/shorts/fOt2mJIXSc8",
+            "shortsTitle": "베르사유 정원 최고의 디저트",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "13:00",
@@ -1785,7 +1857,11 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAyMjVfMTYg%2FMDAxNzcxOTg3MzcwNTY5.tcrAnjLP4dp7jfgoGuOKLMAXo8xPaTz5GbJAdDe_cO4g.3mO1rjbGmgoCwb96-OvH-USsKKaYQNG0o6q5nS0J6w8g.JPEG%2FIMG%25A3%25DF1161.JPG&type=sc960_832"
               }
             ],
-            "detail": "Sèvres-Babylone역에서 우리 숙소(La Motte-Picquet역)까지 메트로 10호선 3정거장(4분)이라 무거운 버터·약국 쇼핑백을 객실 냉장고에 내려놓고 저녁 먹으러 나가기 완벽합니다!"
+            "detail": "Sèvres-Babylone역에서 우리 숙소(La Motte-Picquet역)까지 메트로 10호선 3정거장(4분)이라 무거운 버터·약국 쇼핑백을 객실 냉장고에 내려놓고 저녁 먹으러 나가기 완벽합니다!",
+            "shortsUrl": "https://www.youtube.com/shorts/TFDjftLVbdQ",
+            "shortsTitle": "파리 에서 버터",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "18:45",
@@ -1848,7 +1924,11 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20131220_221%2Fkshrx7_1387526812825JQ1wU_JPEG%2FPho_14_%25286%2529.jpg&type=sc960_832"
               }
             ],
-            "detail": "식사 후 가볍게 와인 한 잔 더 하고 싶다면 마레 중심 테라스 와인바 Le Barav(https://maps.app.goo.gl/FCL5jNETEGo6i7kJ8)도 가까이 있습니다."
+            "detail": "식사 후 가볍게 와인 한 잔 더 하고 싶다면 마레 중심 테라스 와인바 Le Barav(https://maps.app.goo.gl/FCL5jNETEGo6i7kJ8)도 가까이 있습니다.",
+            "shortsUrl": "https://www.youtube.com/shorts/qiIoEHQa7Pg",
+            "shortsTitle": "한국인이 프랑스 여자와 파리 미슐렝 레스토랑 갔다가ㄷㄷ#shorts",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "21:00",
@@ -2140,7 +2220,11 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAyMTFfMzgg%2FMDAxNzcwNzY0ODEyNzA3.FjZ1qDfKYpjCoNetnhQ5nKIiPuhtHoUJWyJqiwlOe_4g.pEASwzW9Utmf9PqVMJs_dBECVvPpnecw6Ett2KIcMFIg.JPEG%2F900%25A3%25DF20260210%25A3%25DF101646.jpg&type=sc960_832"
               }
             ],
-            "detail": "La Pallaresa와 Granja M. Viader 모두 Hotel Denit 숙소에서 도보 5~6분 거리의 고딕·람블라스 중심 골목이라 동선 이탈이 전혀 없습니다."
+            "detail": "La Pallaresa와 Granja M. Viader 모두 Hotel Denit 숙소에서 도보 5~6분 거리의 고딕·람블라스 중심 골목이라 동선 이탈이 전혀 없습니다.",
+            "shortsUrl": "https://www.youtube.com/shorts/neWJrwDx2b0",
+            "shortsTitle": "스페인 추로스 맛집",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "18:30",
@@ -2321,7 +2405,11 @@
                 "desc": "자연의 나무 구조역학을 응용해 부벽 없이 천장을 지지하며, 동·서 방향에 따라 한색과 난색 빛이 교차하는 환상적 채광."
               }
             ],
-            "detail": "사그라다 파밀리아 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "사그라다 파밀리아 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "shortsUrl": "https://www.youtube.com/shorts/Z9m6ykwKekQ",
+            "shortsTitle": "144년 만에 드디어 완공! 🏰 가우디가 50cm 낮춰 지은 세계 최고 성당 # 사그라다파밀리아 #유럽여행",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "11:00",
@@ -2361,7 +2449,11 @@
                 "desc": "격자형 에이샴플레 거리와 달리 사그라다 파밀리아를 향해 정확히 45도 축을 틀어 영혼의 치유(성당)와 육체의 치유(병원)를 일직선으로 연결했습니다."
               }
             ],
-            "detail": "산 파우 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "산 파우 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "shortsUrl": "https://www.youtube.com/shorts/gV6w5Vb2wD0",
+            "shortsTitle": "바르셀로나 산 파우 병원 (Recinte Modernista)",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "12:15",
@@ -2408,7 +2500,11 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzExMTJfMTE2%2FMDAxNjk5Nzk2NTk3NTQ5.9MTtqKbIDUR2nfguu9pL1RxXSkRCJOLg8JZK9fW1QmUg.NaE78696q9vUm7B6Xxxju8Lj1rDtI0yoMjIyecVA95gg.JPEG.food8760%2FIMG_7003.jpg&type=sc960_832"
               }
             ],
-            "detail": "Mercader는 느린 음식(Slow Food) 철학의 카탈루냐 정통 식당으로 판 콘 토마테와 크로켓 평이 매우 좋으며, 겨울 시즌에는 제철 깔솟 요리도 함께 선보입니다."
+            "detail": "Mercader는 느린 음식(Slow Food) 철학의 카탈루냐 정통 식당으로 판 콘 토마테와 크로켓 평이 매우 좋으며, 겨울 시즌에는 제철 깔솟 요리도 함께 선보입니다.",
+            "shortsUrl": "https://www.youtube.com/shorts/_dwO40MXKsc",
+            "shortsTitle": "🇪🇸 타파스 바 가면 저처럼 실수하지 마세요!",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "14:15",
@@ -2450,7 +2546,11 @@
                 "desc": "산 능선을 깎지 않고 현지 돌로 파도 모양 비스듬한 기둥 회랑(세탁부의 회랑)을 세워 자연과 건축을 하나로 녹여낸 걸작."
               }
             ],
-            "detail": "구엘 공원 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "구엘 공원 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "shortsUrl": "https://www.youtube.com/shorts/TJCoSuXkOVU",
+            "shortsTitle": "구엘공원 을 그리다 | 버려질 돌로 지은, 백 년의 길",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "16:30",
@@ -2496,7 +2596,11 @@
                 "desc": "1984년 20세기 건축물 중 최초로 유네스코 세계문화유산에 등재된 현대 건축의 기념비."
               }
             ],
-            "detail": "Torrons Vicens(Diagonal점)는 카사 밀라 바로 건너편 모퉁이에 있어 동선 낭비 없이 들르기 최고입니다."
+            "detail": "Torrons Vicens(Diagonal점)는 카사 밀라 바로 건너편 모퉁이에 있어 동선 낭비 없이 들르기 최고입니다.",
+            "shortsUrl": "https://www.youtube.com/shorts/QUYXEPMbPlg",
+            "shortsTitle": "가우디의 작품 까사 밀라 3개의 생명체",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "17:15",
@@ -2542,7 +2646,11 @@
                 "desc": "옆 건물 카사 아마트예르·카사 예오 모레라와 나란히 서 있어 건축가 세 거장이 경쟁한 '불화의 블록(Illa de la Discòrdia)'이라 불립니다."
               }
             ],
-            "detail": "카사 바트요와 Baluard 베이커리(Praktik Bakery 호텔 1층)는 도보 4분 거리입니다."
+            "detail": "카사 바트요와 Baluard 베이커리(Praktik Bakery 호텔 1층)는 도보 4분 거리입니다.",
+            "shortsUrl": "https://www.youtube.com/shorts/pwnuknEW-Ao",
+            "shortsTitle": "왜 아래층 창이 더 클까? | 가우디의 카사 바트요 #Shorts",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "18:05",
@@ -2630,7 +2738,11 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA2MDJfMjUz%2FMDAxNzQ4ODczODkwNTkz.KwuN9QpA_-VZR91UT10QeQ30HWQ7wm1uFyWWL5mgAlwg.iLkGyZ2KcalmPvWPz28iNguf00zvHwBGikjvNEJYp7Qg.JPEG%2F%25C6%25C4%25B5%25E5%25B7%25D0-14.jpg&type=sc960_832"
               }
             ],
-            "detail": "비니투스는 18:30~19:00경 일찍 방문하면 긴 웨이팅 없이 입장하기 수월하며, 식사 후 Hotel Denit까지 도보 10분입니다."
+            "detail": "비니투스는 18:30~19:00경 일찍 방문하면 긴 웨이팅 없이 입장하기 수월하며, 식사 후 Hotel Denit까지 도보 10분입니다.",
+            "shortsUrl": "https://www.youtube.com/shorts/DgZF-Fccrks",
+            "shortsTitle": "바르셀로나 여행 가면 꼭 먹어봐야 할 꿀대구",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "20:40",
@@ -2751,7 +2863,11 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzA3MDlfMTkz%2FMDAxNDk5NTcyMTc3NjM1.bmZAUZxOnmyNmhOqMHA2l0mIdVwBqlWdWPfEwSaqoP0g.0XwRttenl4AQat7uS04s8GiJLHAOb50hvQCekN8OPxUg.JPEG.cindysbb%2FIMG_7176.JPG&type=sc960_832"
               }
             ],
-            "detail": "보케리아 시장 입구 간판과 대표 먹거리 참고 사진입니다. 소매치기 예방(토모 트래블 강조: 람블라스·보케리아·메트로에서 가방 앞메기·휴대폰 스트랩 필수)에 유의하세요."
+            "detail": "보케리아 시장 입구 간판과 대표 먹거리 참고 사진입니다. 소매치기 예방(토모 트래블 강조: 람블라스·보케리아·메트로에서 가방 앞메기·휴대폰 스트랩 필수)에 유의하세요.",
+            "shortsUrl": "https://www.youtube.com/shorts/kQWnM0rygc4",
+            "shortsTitle": "보케리아 시장 바르셀로나 #크루즈",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "10:45",
@@ -2795,7 +2911,11 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODA1MTBfMTYz%2FMDAxNTI1OTU5MDU1Njkx.GQtsyX9TP_rghMawwubTfuXc5iUo-iuGMP8ngrNKAWMg.fAHKdmzhC0JuZLaQJlkrvLHMtmJWkIfBcD46CdPZRVIg.JPEG.kjo0223%2F20180510_143107.jpg&type=sc960_832"
               }
             ],
-            "detail": "보케리아 → 라이에따나 → 피카소 미술관·Londji가 우회 없이 한 직선 도보 12분 코스입니다."
+            "detail": "보케리아 → 라이에따나 → 피카소 미술관·Londji가 우회 없이 한 직선 도보 12분 코스입니다.",
+            "shortsUrl": "https://www.youtube.com/shorts/4j7ygkGfP1U",
+            "shortsTitle": "스페인에서 먹고 반한 츄러스 맛집 정리 #",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "11:30",
@@ -2843,7 +2963,11 @@
                 "desc": "벨라스케스의 원작을 빛·구도·색채별로 58번 변주한 입체주의 마스터피스 시리즈로 오직 바르셀로나 피카소 미술관에만 완비되어 있습니다."
               }
             ],
-            "detail": "피카소 미술관 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "피카소 미술관 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "shortsUrl": "https://www.youtube.com/shorts/-AGHhs74UbI",
+            "shortsTitle": "피카소 미술관 (스페인 미술",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "13:15",
@@ -2930,7 +3054,11 @@
                 "desc": "단일 건축가의 설계 아래 반세기 만에 완공되어 중세 유럽 고딕 성당 중 가장 순수하고 통일된 비례미를 자랑합니다."
               }
             ],
-            "detail": "산타 마리아 델 마르 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "산타 마리아 델 마르 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "shortsUrl": "https://www.youtube.com/shorts/Ezaz_1Cf0C8",
+            "shortsTitle": "(탐방)항구 노동자들 힘으로 건립한 성당, 산타 마리아 델 마르 성당 #성당 #스페인 #바르셀로나 #가톨릭 #중세유럽",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "14:50",
@@ -2974,7 +3102,11 @@
                 "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fpup-post-phinf.pstatic.net%2FMjAyNTA5MjhfMjcx%2FMDAxNzU4OTg1Mjg4OTM3.SOwiqKjIOixHBuWFmtVjv3NIKntImmcg9hUilHupVUcg.MdFMo9KqTxpHxu_3NhaH37SUm0kIIK5K_Tn8C8f-oE8g.JPEG%2F10CF4469-92DB-4CCD-9CF8-6D1ED6119C99.jpg&type=sc960_832"
               }
             ],
-            "detail": "호프만 베이커리(브레이크타임 주의: 통상 14:00~15:30 휴식 시간이 있을 수 있으므로 피카소 미술관 직후 13:00경 먼저 사두거나 15:30 재오픈 직후 픽업하면 더욱 확실합니다)."
+            "detail": "호프만 베이커리(브레이크타임 주의: 통상 14:00~15:30 휴식 시간이 있을 수 있으므로 피카소 미술관 직후 13:00경 먼저 사두거나 15:30 재오픈 직후 픽업하면 더욱 확실합니다).",
+            "shortsUrl": "https://www.youtube.com/shorts/r-nBmQ50Q0I",
+            "shortsTitle": "바르셀로나 호프만 베이커리 크루아상",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "15:30",
@@ -3010,7 +3142,11 @@
                 "desc": "18세기 어부들의 격자형 주거지였던 옛 바르셀로네타의 정취를 기리는 기울어진 큐브 조각상과 지중해 수평선이 명소입니다."
               }
             ],
-            "detail": "바르셀로네타 해변 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "바르셀로네타 해변 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "shortsUrl": "https://www.youtube.com/shorts/ug9nQpEU67A",
+            "shortsTitle": "(여행) 바르셀로네타 해변 의 추억 #",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "16:30",
@@ -3130,7 +3266,11 @@
                 "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTBfMiAg/MDAxNzk2ODcxMjg1MzA0.T8lEwtmWq9FZewNXdJ1YGOfzq1G0juWl1V5M6qJ6ilIg.IMD8u8nD3R8tuunG9zb9ByYEVkQ-JlWltpyqYLlKPo8g.JPEG/SE-3D34D0C3-5239-4E62-9FE0-C9B5E856E0B3.jpg?type=w800"
               }
             ],
-            "detail": "보케리아 시장 도보 5분(Carrer de la Unió, 17)에 위치한 바르셀로나 최상위 평점(★4.6) 해산물 타파스 명가입니다. 따뜻한 실내에서 4인 가족이 편안하게 까라비네로와 해산물 타파스를 즐길 수 있습니다."
+            "detail": "보케리아 시장 도보 5분(Carrer de la Unió, 17)에 위치한 바르셀로나 최상위 평점(★4.6) 해산물 타파스 명가입니다. 따뜻한 실내에서 4인 가족이 편안하게 까라비네로와 해산물 타파스를 즐길 수 있습니다.",
+            "shortsUrl": "https://www.youtube.com/shorts/Etans2iYjLA",
+            "shortsTitle": "세계에서 가장 비싼 새우 까라비네로",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "21:20",
@@ -3351,7 +3491,11 @@
                 "desc": "로마 트레비 분수를 모티브로 조개 위 비너스 탄생 조각과 황금 아우로라 마차가 장식된 바르셀로나 공원 조각의 백미."
               }
             ],
-            "detail": "시우타데야 공원 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "시우타데야 공원 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "shortsUrl": "https://www.youtube.com/shorts/yWe7t8p58xk",
+            "shortsTitle": "✨ 낭만과 비극이 공존하는 곳, 바르셀로나 시우타데야 공원",
+            "shortsType": "direct",
+            "shortsLabel": "▶ 쇼츠 보기"
           },
           {
             "time": "13:00",
@@ -3813,7 +3957,11 @@
             "name": "Café Nuances 스페셜티 라떼",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAzMDdfNjEg%2FMDAxNzcyODQyMDQ5NDQx.2IkJCTCERJa2jYMn8XDSKj765XhfSUrqKLGBgjujpIkg.9tUYD-JinZPYgWOj78HbSfbz5o5casC052nfP3qLWrsg.JPEG%2FIMG%25A3%25DF9500.jpg&type=sc960_832"
           }
-        ]
+        ],
+        "shortsUrl": "https://www.youtube.com/shorts/v-YCyv48fao",
+        "shortsTitle": "프랑스 파리 몽블랑 디저트 #프랑스여행",
+        "shortsType": "direct",
+        "shortsLabel": "▶ 쇼츠 보기"
       },
       {
         "area": "PARIS 8구 · 샹젤리제 쇼핑거리 (2/8 월 15:30)",
@@ -3842,7 +3990,11 @@
             "name": "피에르 에르메 이스파한 마카롱",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MTNfMTg2%2FMDAxNzg5MjYxODQ3MjA5.EpSnwdolmRWHKOYbrUM9ijTN-brODLM30bgbjxRpzXog.Y6Jhg9Zi4OJ5I1PSXGJg3YPCbHdiYQgEcyZndzSgfaUg.JPEG%2FIMG%25A3%25DF4436.jpg&type=sc960_832"
           }
-        ]
+        ],
+        "shortsUrl": "https://www.youtube.com/shorts/pV1Twgdx65o",
+        "shortsTitle": "라뒤레 마카롱, 경사로 있는 파리",
+        "shortsType": "direct",
+        "shortsLabel": "▶ 쇼츠 보기"
       },
       {
         "area": "PARIS 1·4구 · 퐁뇌프 & 보쥬 광장 (2/8 월 오전)",
@@ -3871,7 +4023,11 @@
             "name": "Carette 샹티이 생크림 핫초코",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMDZfODIg%2FMDAxNzkzOTY3NDUwOTY5.rGLyWtUD7Q3qIB_Da9y0Ar-jEB9mG29yTqGCxd1uMk0g.i_RXoDZD9BytmyZh96YT-cEo0Sn8NE0O7rdl23ty6Osg.JPEG%2FIMG_5304.JPEG&type=sc960_832"
           }
-        ]
+        ],
+        "shortsUrl": "https://www.youtube.com/shorts/UpgoCL7La9g",
+        "shortsTitle": "도시를 여행하는 새로운 방식, 바 보야져 | 르 카페 루이 비통",
+        "shortsType": "direct",
+        "shortsLabel": "▶ 쇼츠 보기"
       },
       {
         "area": "PARIS 15구 호텔 주변 & 베르사유 모닝 (2/7 · 2/9 아침)",
@@ -3900,7 +4056,11 @@
             "name": "잠봉뵈르 바게트 샌드위치 (Merci Jérôme)",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjdfMTgz%2FMDAxNzkwNDYwMTk2NzQ5.0GykVXSnDjpVUA_s4GYOAc9tqKBCaFlYqIUzk5VkS3Ug.BEdO3k4PmcdMMLBYIha3PHPRNESgXqcxeg-QMtVmT0Eg.JPEG%2FKakaoTalk_20260922_181129889_12.jpg&type=sc960_832"
           }
-        ]
+        ],
+        "shortsUrl": "https://www.youtube.com/shorts/evO2LKPthuo",
+        "shortsTitle": "파리 에서 먹던 그 맛 그대로, 잠봉뵈르",
+        "shortsType": "direct",
+        "shortsLabel": "▶ 쇼츠 보기"
       },
       {
         "area": "BARCELONA · 엘 보른 & 산 안토니 (2/12 · 2/13)",
@@ -3929,7 +4089,11 @@
             "name": "Forn Mistral 달팽이빵 엔사이마다",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA2MTZfODYg%2FMDAxNTkyMzA1ODMzMTI5.P6IkVCDu5FMqDoMdipGmud0GONaI_fSyLyLPK7m5E7sg.me__m35StKx01RFCv2TQ40fBYMVZ48OFoIj-I7_ihQsg.JPEG.songyh0624%2F20200612_%25BD%25BA%25C6%25E4%25C0%25CE_%25B4%25DE%25C6%25D8%25C0%25CC%25BB%25A7__%25BF%25A3%25BB%25E7%25C0%25CC%25B8%25B6%25B4%25D9__Ensa%253Fmada_%2528ensaimada%2529__001.jpg&type=sc960_832"
           }
-        ]
+        ],
+        "shortsUrl": "https://www.youtube.com/shorts/r-nBmQ50Q0I",
+        "shortsTitle": "바르셀로나 호프만 베이커리 크루아상",
+        "shortsType": "direct",
+        "shortsLabel": "▶ 쇼츠 보기"
       },
       {
         "area": "BARCELONA · 고딕 지구 & 라이에따나 (2/10 · 2/12)",
@@ -3962,7 +4126,11 @@
             "name": "갓 튀긴 로컬 추로스 (Xurreria Laietana)",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA4MThfMzcg%2FMDAxNzIzOTA5NjQ3NTc1.w22hvD63hk0AqSYeaHLPlSSgLEZiqwaKeIfZSRcxlrMg.2jAESR-QGe9eHTM12TQAV0nTy1yajqcoBWGRpZ161c0g.JPEG%2FIMG_3307.jpg&type=sc960_832"
           }
-        ]
+        ],
+        "shortsUrl": "https://www.youtube.com/shorts/4j7ygkGfP1U",
+        "shortsTitle": "스페인에서 먹고 반한 츄러스 맛집 정리 #",
+        "shortsType": "direct",
+        "shortsLabel": "▶ 쇼츠 보기"
       }
     ],
     "restaurantsTitle": "🍽️ 파리 · 바르셀로나 엄선 식사 맛집 도감 (예약 시기 & 구글맵 연결)",
@@ -4098,7 +4266,11 @@
             "name": "수제 하몽 크로켓",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzExMTJfMTE2%2FMDAxNjk5Nzk2NTk3NTQ5.9MTtqKbIDUR2nfguu9pL1RxXSkRCJOLg8JZK9fW1QmUg.NaE78696q9vUm7B6Xxxju8Lj1rDtI0yoMjIyecVA95gg.JPEG.food8760%2FIMG_7003.jpg&type=sc960_832"
           }
-        ]
+        ],
+        "shortsUrl": "https://www.youtube.com/shorts/_dwO40MXKsc",
+        "shortsTitle": "🇪🇸 타파스 바 가면 저처럼 실수하지 마세요!",
+        "shortsType": "direct",
+        "shortsLabel": "▶ 쇼츠 보기"
       },
       {
         "area": "BARCELONA · 에이샴플레 (2/11 저녁 · ★4.5)",
@@ -4131,7 +4303,11 @@
             "name": "정육식당 가성비 스테이크 (Pirineu En Boca)",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA0MThfMjQ1%2FMDAxNzEzNDI2MjY1Nzcy.D-r3roKIKZ04mx9YnDhFrtsOmU1LCTTuhheJ8uVC3IQg.QpQ9r3Fg47Zf3bQtEaOHuFAmi2jJJQYP58RRawxAPWEg.JPEG%2FIMG_8200.jpg&type=sc960_832"
           }
-        ]
+        ],
+        "shortsUrl": "https://www.youtube.com/shorts/DgZF-Fccrks",
+        "shortsTitle": "바르셀로나 여행 가면 꼭 먹어봐야 할 꿀대구",
+        "shortsType": "direct",
+        "shortsLabel": "▶ 쇼츠 보기"
       },
       {
         "area": "BARCELONA · 엘 보른 (2/12 점심 · 피카소 미술관 도보 3분)",
@@ -4181,7 +4357,11 @@
             "name": "지중해 제철 해산물 타파스",
             "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTBfMiAg/MDAxNzk2ODcxMjg1MzA0.T8lEwtmWq9FZewNXdJ1YGOfzq1G0juWl1V5M6qJ6ilIg.IMD8u8nD3R8tuunG9zb9ByYEVkQ-JlWltpyqYLlKPo8g.JPEG/SE-3D34D0C3-5239-4E62-9FE0-C9B5E856E0B3.jpg?type=w800"
           }
-        ]
+        ],
+        "shortsUrl": "https://www.youtube.com/shorts/Etans2iYjLA",
+        "shortsTitle": "세계에서 가장 비싼 새우 까라비네로",
+        "shortsType": "direct",
+        "shortsLabel": "▶ 쇼츠 보기"
       },
       {
         "area": "BARCELONA · 포블레섹 (선택 후보 · ★4.5)",
@@ -4227,7 +4407,11 @@
             "name": "Forn Mistral 엔사이마다",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA2MTZfODYg%2FMDAxNTkyMzA1ODMzMTI5.P6IkVCDu5FMqDoMdipGmud0GONaI_fSyLyLPK7m5E7sg.me__m35StKx01RFCv2TQ40fBYMVZ48OFoIj-I7_ihQsg.JPEG.songyh0624%2F20200612_%25BD%25BA%25C6%25E4%25C0%25CE_%25B4%25DE%25C6%25D8%25C0%25CC%25BB%25A7__%25BF%25A3%25BB%25E7%25C0%25CC%25B8%25B6%25B4%25D9__Ensa%253Fmada_%2528ensaimada%2529__001.jpg&type=sc960_832"
           }
-        ]
+        ],
+        "shortsUrl": "https://www.youtube.com/shorts/r-nBmQ50Q0I",
+        "shortsTitle": "바르셀로나 호프만 베이커리 크루아상",
+        "shortsType": "direct",
+        "shortsLabel": "▶ 쇼츠 보기"
       },
       {
         "area": "PARIS · 마레 지구 (2/9 저녁 · 가이드 극찬 ★4.8)",
@@ -4252,7 +4436,11 @@
             "name": "오리·로스트 파인다이닝 플레이트",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA1MjFfMTg3%2FMDAxNTkwMDcyMzMyOTIw.E6rLGTqQ-_If4EQoQT69KBTXZkI-_joUU5mZ16KzNssg.likv5XKzdz8lEDd77REXll2fGq6S2X-1jmEYV87Xcy4g.JPEG.onlyonej%2F20200521_142253.jpg&type=sc960_832"
           }
-        ]
+        ],
+        "shortsUrl": "https://www.youtube.com/shorts/qiIoEHQa7Pg",
+        "shortsTitle": "한국인이 프랑스 여자와 파리 미슐렝 레스토랑 갔다가ㄷㄷ#shorts",
+        "shortsType": "direct",
+        "shortsLabel": "▶ 쇼츠 보기"
       },
       {
         "area": "PARIS · 생제르맹데프레 & 마레 (2/8 점심 · ★4.6)",
@@ -4368,7 +4556,11 @@
             "name": "메밀 갈레트 콤플레트 (Breizh)",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MDZfMjI0%2FMDAxNzg4NjYwMDU3NzQ3.aZTWNhrOAzTeekm-dHmFrL12p0C04PKUkpKRhSi3LuAg.m_R4TQuLYl56ZwFodIMQG8PWVZ9duJdpvRtExszJwfEg.PNG%2F4b1c5c9f-2441-4ae4-a7f1-0adf4c39f8d9.png&type=sc960_832"
           }
-        ]
+        ],
+        "shortsUrl": "https://www.youtube.com/shorts/nyc5oXt-NKA",
+        "shortsTitle": "프랑스 메밀 갈레트 맛집",
+        "shortsType": "direct",
+        "shortsLabel": "▶ 쇼츠 보기"
       },
       {
         "area": "PARIS · 🇰🇷 프렌치가 물릴 때 아시안 국물 & 간편식 맛집",

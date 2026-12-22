@@ -114,6 +114,10 @@ footer{color:var(--muted);font-size:13px;margin-top:36px;border-top:1px solid va
 .mapbtn{display:inline-flex;align-items:center;gap:4px;margin-top:6px;background:var(--surface2);border:1px solid var(--line);color:var(--navy)!important;text-decoration:none;font-size:13px;font-weight:700;padding:5px 10px;border-radius:999px}
 .mapbtn:hover,.map-controls button:enabled:hover{background:var(--chip)}
 button.mapbtn{font-family:inherit;line-height:inherit;text-align:left;cursor:pointer}
+.shortsbtn{display:inline-flex;align-items:center;gap:4px;margin-top:6px;background:#fff1f2;border:1px solid #fecdd3;color:#be123c!important;text-decoration:none;font-size:13px;font-weight:700;padding:5px 10px;border-radius:999px;transition:background .15s ease,transform .15s ease}
+.shortsbtn:hover{background:#ffe4e6;transform:translateY(-1px)}
+.rest-actions .shortsbtn{margin-top:0;font-size:13.5px;padding:4px 11px}
+@media (prefers-color-scheme: dark){.shortsbtn{background:#3b1219;border-color:#881337;color:#fda4af!important}.shortsbtn:hover{background:#4c1520}}
 .place-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .daytip{font-size:13.5px;color:var(--muted);background:var(--surface2);border-radius:10px;padding:9px 12px;margin-top:10px}
 .flight-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
@@ -756,6 +760,9 @@ function buildTextTableRowsHtml(items, forItineraryMap = false) {
     (item.links || []).slice(0, 2).forEach(l => {
       linksArr.push(`<a href="${l.url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">[${l.text}]</a>`);
     });
+    if (item.shortsUrl) {
+      linksArr.push(`<a href="${item.shortsUrl}" target="_blank" rel="noopener" title="${safeEsc(item.shortsTitle || '쇼츠 영상 보기')}" onclick="event.stopPropagation()" style="color:#e11d48">[${item.shortsLabel || "▶ 쇼츠 보기"}]</a>`);
+    }
 
     const subIcon = item.spotKind === "shop" ? "🛍️" : item.spotKind === "cafe" ? "🥐" : "🍽️";
     const subName = item.restaurantName
@@ -946,9 +953,13 @@ function renderItinerary(itinerary) {
         detailPhotoHtml = `<figure><img src="${item.image}" alt="${safeEsc(item.imageAlt)}" referrerpolicy="no-referrer" loading="lazy" onclick="openImageLightbox('${safeEsc(item.image)}', '${safeEsc(item.imageAlt || item.title)}')" style="cursor:zoom-in" onerror="handleImageError(this, '${safeEsc(item.image)}')"/><figcaption>${item.imageCredit || item.imageAlt}${item.imageSource ? ` · <a href="${item.imageSource}" target="_blank" rel="noopener">사진 출처</a>` : ""}</figcaption></figure>`;
       }
 
-      const linksHtml = (item.links || []).length > 0 ? `
+      const shortsBtnHtml = item.shortsUrl
+        ? `<a class="shortsbtn" href="${item.shortsUrl}" target="_blank" rel="noopener" title="${safeEsc(item.shortsTitle || '쇼츠 영상 보기')}">${item.shortsLabel || "▶ 쇼츠 보기"}</a>`
+        : "";
+      const linksHtml = ((item.links || []).length > 0 || shortsBtnHtml) ? `
         <span class="place-links">
-          ${item.links.map(l => `<a class="mapbtn" href="${l.url}" target="_blank" rel="noopener">${l.text}</a>`).join("")}
+          ${(item.links || []).map(l => `<a class="mapbtn" href="${l.url}" target="_blank" rel="noopener">${l.text}</a>`).join("")}
+          ${shortsBtnHtml}
         </span>
       ` : "";
 
@@ -1160,6 +1171,7 @@ function renderFoodAndBudget(fb) {
         <div class="rest-actions">
           <a href="${r.url}" target="_blank" rel="noopener">📍 구글맵에서 보기 →</a>
           ${extraLinksHtml}
+          ${r.shortsUrl ? `<a class="shortsbtn" href="${r.shortsUrl}" target="_blank" rel="noopener" title="${safeEsc(r.shortsTitle || '쇼츠 영상 보기')}">${r.shortsLabel || "▶ 쇼츠 보기"}</a>` : ""}
           ${resv && resv.url ? `<a class="resv-link-btn" href="${resv.url}" target="_blank" rel="noopener">${resv.urlLabel || "🗓️ 공식 예약하기 →"}</a>` : ""}
         </div>
       </div>

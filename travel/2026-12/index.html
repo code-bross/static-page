@@ -116,6 +116,10 @@ footer{color:var(--muted);font-size:13px;margin-top:36px;border-top:1px solid va
 .mapbtn{display:inline-flex;align-items:center;gap:4px;margin-top:6px;background:var(--surface2);border:1px solid var(--line);color:var(--navy)!important;text-decoration:none;font-size:13px;font-weight:700;padding:5px 10px;border-radius:999px}
 .mapbtn:hover,.map-controls button:enabled:hover{background:var(--chip)}
 button.mapbtn{font-family:inherit;line-height:inherit;text-align:left;cursor:pointer}
+.shortsbtn{display:inline-flex;align-items:center;gap:4px;margin-top:6px;background:#fff1f2;border:1px solid #fecdd3;color:#be123c!important;text-decoration:none;font-size:13px;font-weight:700;padding:5px 10px;border-radius:999px;transition:background .15s ease,transform .15s ease}
+.shortsbtn:hover{background:#ffe4e6;transform:translateY(-1px)}
+.rest-actions .shortsbtn{margin-top:0;font-size:13.5px;padding:4px 11px}
+@media (prefers-color-scheme: dark){.shortsbtn{background:#3b1219;border-color:#881337;color:#fda4af!important}.shortsbtn:hover{background:#4c1520}}
 .place-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .daytip{font-size:13.5px;color:var(--muted);background:var(--surface2);border-radius:10px;padding:9px 12px;margin-top:10px}
 .flight-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
@@ -562,6 +566,9 @@ function buildTextTableRowsHtml(items, forItineraryMap = false) {
     if (item.blogUrl) {
       linksArr.push(`<a href="${item.blogUrl}" target="_blank" rel="noopener" onclick="event.stopPropagation()">[📝 블로그 후기]</a>`);
     }
+    if (item.shortsUrl) {
+      linksArr.push(`<a href="${item.shortsUrl}" target="_blank" rel="noopener" title="${safeEsc(item.shortsTitle || '쇼츠 영상 보기')}" onclick="event.stopPropagation()" style="color:#e11d48">[${item.shortsLabel || "▶ 쇼츠 보기"}]</a>`);
+    }
 
     return `
       <tr id="${forItineraryMap ? item.id : "tt-" + item.id}"${forItineraryMap && hasLocation ? " data-map-spot" : ""}>
@@ -795,6 +802,7 @@ function renderItinerary() {
             <a class="mapbtn" href="${getAmapUrl(amapKey, item.amapUrl)}" target="_blank" rel="noopener">🗺️ 고덕지도(Amap)</a>
             <a class="mapbtn" href="${getGmapUrl(item)}" target="_blank" rel="noopener">📍 구글맵</a>
             ${item.blogUrl ? `<a class="mapbtn" href="${item.blogUrl}" target="_blank" rel="noopener">📝 블로그 후기 원문</a>` : ""}
+            ${item.shortsUrl ? `<a class="shortsbtn" href="${item.shortsUrl}" target="_blank" rel="noopener" title="${safeEsc(item.shortsTitle || '쇼츠 영상 보기')}">${item.shortsLabel || "▶ 쇼츠 보기"}</a>` : ""}
           </span>
         `;
 
@@ -893,6 +901,7 @@ function renderBookings() {
           <button type="button" class="mapbtn" onclick="copyText('${safeEsc(ex.amapQuery || ex.cnName)}', '한자명')">📋 한자 복사</button>
           <a class="mapbtn" href="${getAmapUrl(ex.amapQuery || ex.cnName)}" target="_blank" rel="noopener">🗺️ 고덕지도</a>
           <a class="mapbtn" href="${getGmapUrl(ex)}" target="_blank" rel="noopener">📍 구글맵</a>
+          ${ex.shortsUrl ? `<a class="shortsbtn" href="${ex.shortsUrl}" target="_blank" rel="noopener" title="${safeEsc(ex.shortsTitle || '쇼츠 영상 보기')}">${ex.shortsLabel || "▶ 쇼츠 보기"}</a>` : ""}
         </div>
       </div>
     `;
@@ -1063,6 +1072,7 @@ function renderFoodAndBudget() {
           <a href="${getAmapUrl(r.amapQuery || r.cnName)}" target="_blank" rel="noopener">🗺️ 고덕지도 →</a>
           <a href="${getGmapUrl(r)}" target="_blank" rel="noopener">📍 구글맵 →</a>
           ${r.blogUrl ? `<a href="${r.blogUrl}" target="_blank" rel="noopener">📝 블로그 후기 →</a>` : ""}
+          ${r.shortsUrl ? `<a class="shortsbtn" href="${r.shortsUrl}" target="_blank" rel="noopener" title="${safeEsc(r.shortsTitle || '쇼츠 영상 보기')}">${r.shortsLabel || "▶ 쇼츠 보기"}</a>` : ""}
         </div>
       </div>
     `;
@@ -1201,6 +1211,7 @@ function renderShopping() {
           <button type="button" class="mapbtn" style="margin-top:0" onclick="copyText('${safeEsc(sp.amapQuery || sp.cnName)}', '쇼핑 스팟 한자명')">📋 한자 복사</button>
           <a href="${getAmapUrl(sp.amapQuery || sp.cnName)}" target="_blank" rel="noopener">🗺️ 고덕지도 →</a>
           <a href="${getGmapUrl(sp)}" target="_blank" rel="noopener">📍 구글맵 →</a>
+          ${sp.shortsUrl ? `<a class="shortsbtn" href="${sp.shortsUrl}" target="_blank" rel="noopener" title="${safeEsc(sp.shortsTitle || '쇼츠 영상 보기')}">${sp.shortsLabel || "▶ 쇼츠 보기"}</a>` : ""}
         </div>
       </div>
     `;
