@@ -45,6 +45,7 @@ nav.tabs{position:sticky;top:0;z-index:20;background:var(--bg);padding:12px 0 10
 nav.tabs button{appearance:none;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-weight:700;font-size:15px;padding:9px 16px;border-radius:999px;cursor:pointer;transition:all .2s ease}
 nav.tabs button:hover{border-color:var(--accent);color:var(--accent)}
 nav.tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+@media (max-width:768px){nav.tabs{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:6px;padding:10px 0 8px}nav.tabs::-webkit-scrollbar{display:none}nav.tabs button{flex:0 0 auto;white-space:nowrap;font-size:14px;padding:8px 13px}}
 section.panel{display:none}
 section.panel.on{display:block}
 h2{font-family:"Noto Serif KR",serif;font-size:23px;margin:28px 0 6px}
@@ -1128,6 +1129,53 @@ function renderBookings(bookings) {
 
   const flightHtml = travelData.flights.map(renderFlightCard).join("");
 
+  const rr = bookings.restaurantReservations;
+  const restResvHtml = rr ? `
+    <h2>${rr.title}</h2>
+    <p class="sub">${rr.subtitle}</p>
+    <div class="card" style="margin-bottom:14px">
+      <div style="overflow-x:auto">
+        <table class="tt-table" style="width:100%;margin-bottom:14px">
+          <thead>
+            <tr>
+              <th style="width:125px">일정</th>
+              <th style="width:225px">식당</th>
+              <th style="width:140px">예약 방식</th>
+              <th>이용 팁 &amp; 바로가기</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${(rr.items || []).map(r => `
+              <tr>
+                <td style="font-weight:700;white-space:nowrap">${r.when}</td>
+                <td style="font-weight:700">${r.name}</td>
+                <td><span class="tag ${r.statusType === "req" ? "resv-req" : "resv-walkin"}" style="margin-left:0">${r.status}</span></td>
+                <td style="font-size:13.5px;color:var(--muted)">
+                  ${r.note}
+                  ${r.url ? ` <a class="mapbtn" style="margin-left:4px;margin-top:4px;display:inline-flex" href="${r.url}" target="_blank" rel="noopener">${r.urlLabel || "🗓️ 예약"}</a>` : ""}
+                </td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      </div>
+      <div class="grid" style="margin-top:6px">
+        ${(rr.frontDeskRequests || []).map(req => `
+          <div class="note" style="margin:0">
+            <b>${req.title}</b>
+            <p style="margin:6px 0 4px;font-size:14.5px;font-weight:800;color:var(--navy);line-height:1.5">${req.original}</p>
+            <p style="margin:0 0 4px;font-size:12.5px;color:var(--accent);font-weight:700">🗣️ ${req.pronunciation}</p>
+            <p style="margin:0 0 8px;font-size:12.5px;color:var(--muted)">${req.ko}</p>
+            <div class="place-links" style="margin-top:4px">
+              <button type="button" class="mapbtn" data-fd-copy="${req.id}" style="margin-top:0">📋 문구 복사</button>
+              <button type="button" class="mapbtn" data-fd-speak="${req.id}" style="margin-top:0">🔊 원어민 발음 듣기</button>
+            </div>
+          </div>
+        `).join("")}
+      </div>
+    </div>
+  ` : "";
+
   panel.innerHTML = `
     <h2>✈️ 항공편 일정 · 승객별 티켓</h2>
     <p class="sub">티켓을 누르면 해당 승객의 원본 항공권 또는 탑승권을 크게 볼 수 있습니다.</p>
@@ -1140,11 +1188,24 @@ function renderBookings(bookings) {
     <h2>${bookings.title}</h2>
     <p class="sub">${bookings.subtitle}</p>
     <div class="grid">${cardsHtml}</div>
+    ${restResvHtml}
     <h2>${bookings.checklistTitle}</h2>
     <div class="card">
       <ul class="check">${checklistHtml}</ul>
     </div>
   `;
+
+  if (rr && rr.frontDeskRequests) {
+    const reqMap = Object.fromEntries(rr.frontDeskRequests.map(req => [req.id, req]));
+    panel.querySelectorAll("[data-fd-copy]").forEach(btn => {
+      const req = reqMap[btn.getAttribute("data-fd-copy")];
+      if (req) btn.addEventListener("click", () => copyPhraseText(req.original, btn));
+    });
+    panel.querySelectorAll("[data-fd-speak]").forEach(btn => {
+      const req = reqMap[btn.getAttribute("data-fd-speak")];
+      if (req) btn.addEventListener("click", () => speakPhrase(req.original, req.lang, btn));
+    });
+  }
 }
 
 function renderFoodAndBudget(fb) {
@@ -1530,6 +1591,7 @@ function initTabs() {
       stopAutoTour();
       tabs.forEach(function(x) { x.setAttribute("aria-selected", "false"); });
       b.setAttribute("aria-selected", "true");
+      b.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
       document.querySelectorAll("section.panel").forEach(function(p) { p.classList.remove("on"); });
       const targetPanel = document.getElementById("panel-" + b.getAttribute("data-tab"));
       if (targetPanel) targetPanel.classList.add("on");

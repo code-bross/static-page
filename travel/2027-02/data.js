@@ -3895,7 +3895,119 @@
         "text": "유럽 겨울(2월) 방한 준비 — 파리 2월 평균 3~8℃, 우산·방수 신발",
         "done": false
       }
-    ]
+    ],
+    "restaurantReservations": {
+      "title": "🍽️ 파리 · 바르셀로나 식당 예약 & 웨이팅 가이드 (4인 기준)",
+      "subtitle": "출발 3~4주 전(2027년 1월 초~중순)부터 인기 식당 순으로 온라인 예약창이 열립니다. 온라인 마감이 떴거나 전화 예약이 필요할 때는 아래 호텔 프런트 요청 문구를 활용하세요.",
+      "items": [
+        {
+          "when": "2/6 (토) 저녁",
+          "name": "🇫🇷 Le Café du Commerce · Breizh Café",
+          "status": "✅ 온라인 예약 권장",
+          "statusType": "req",
+          "note": "출발 2~3주 전 예약 권장 (Le Relais de l'Entrecôte 선택 시 예약 불가 → 18:15 오픈런)",
+          "url": "https://www.google.com/maps/search/?api=1&query=Le+Cafe+du+Commerce+Paris",
+          "urlLabel": "🔗 예약·지도"
+        },
+        {
+          "when": "2/7 (일) 점심",
+          "name": "🇫🇷 Le Mesturet (★4.4) / Bistrot Richelieu",
+          "status": "✅ 온라인 예약 권장",
+          "statusType": "req",
+          "note": "루브르 도보 4분 · Le Mesturet €34 코스 온라인 예약 (Richelieu는 12:00 워크인)",
+          "url": "https://www.lemesturet.com/en/",
+          "urlLabel": "🗓️ 공식 예약"
+        },
+        {
+          "when": "2/7 (일) 저녁",
+          "name": "🇫🇷 Bouillon Pigalle / Pink Mamma",
+          "status": "✅ 온라인 예약 권장",
+          "statusType": "req",
+          "note": "20:30 세느강 유람선 전 대기 방지 필수 · 출발 2~4주 전 예약",
+          "url": "https://bouillonlesite.com/en/",
+          "urlLabel": "🗓️ 공식 예약"
+        },
+        {
+          "when": "2/8 (월) 점심",
+          "name": "🇫🇷 Les Antiquaires (★4.6) / CINQ-MARS",
+          "status": "✅ 온라인 예약 권장",
+          "statusType": "req",
+          "note": "생제르맹·오르세 인근 인기 비스트로 4인석 사전 예약 권장",
+          "url": "https://lesantiquaires.net/?lang=en",
+          "urlLabel": "🗓️ 공식 예약"
+        },
+        {
+          "when": "2/9 (화) 저녁",
+          "name": "🇫🇷 JJ Beaumarchais (★4.8) / Bonnard",
+          "status": "✅ 온라인 예약 권장",
+          "statusType": "req",
+          "note": "마레 지구 인기 파인다이닝 · 피크타임 만석 잦아 사전 예약 필수 (국물 원할 시 아시안 워크인)",
+          "url": "https://www.jjbeaumarchais.com/",
+          "urlLabel": "🗓️ 공식 예약"
+        },
+        {
+          "when": "2/10 (수) 18:30",
+          "name": "🇪🇸 El Glop · 3 Focs (🔥깔솟 & 빠에야)",
+          "status": "✅ 사전 예약 필수",
+          "statusType": "req",
+          "note": "2월 제철 깔솟(대파구이) & 빠에야 동시 주문 · 출발 2~3주 전 4인석 확보",
+          "url": "https://maps.app.goo.gl/usSqN1f8GxqXgufh9",
+          "urlLabel": "🗓️ 예약·지도"
+        },
+        {
+          "when": "2/11 (목) 13:00",
+          "name": "🇪🇸 Mercader (★4.7 카탈루냐)",
+          "status": "✅ 사전 예약 필수",
+          "statusType": "req",
+          "note": "오후 구엘 공원 입장 시간 준수를 위해 점심 오픈 첫 타임(13:00) 예약 필수",
+          "url": "https://maps.app.goo.gl/Y5bZqhfgxqZpLvDM8",
+          "urlLabel": "🗓️ 공식 예약"
+        },
+        {
+          "when": "2/11 (목) 18:30",
+          "name": "🇪🇸 Vinitus 비니투스 (타파스)",
+          "status": "🚶 현장 워크인",
+          "statusType": "walkin",
+          "note": "사전 예약 미운영 · 18:30~19:00 이른 저녁 방문 시 대기 최소화 (스테이크 대안 Pirineu En Boca는 예약 가능)"
+        },
+        {
+          "when": "2/12 (금) 점심",
+          "name": "🇪🇸 Arcano (★4.6 숯불 스테이크·그릴)",
+          "status": "✅ 온라인 예약 권장",
+          "statusType": "req",
+          "note": "피카소 미술관 도보 3분 · 저녁 해산물과 겹치지 않는 육류 그릴 점심 4인석 예약",
+          "url": "https://www.arcanobarcelona.com/",
+          "urlLabel": "🗓️ 공식 예약"
+        },
+        {
+          "when": "2/12 (금) 19:30",
+          "name": "🇪🇸 Bar Cañete (★4.6 까라비네로 만찬)",
+          "status": "🔥 1순위 최우선 예약",
+          "statusType": "req",
+          "note": "금요일 저녁 4인 테이블 조기 마감! 출발 3~4주 전(1월 초~중순) 가장 먼저 예약 필수",
+          "url": "https://barcanete.com/en/bookings/",
+          "urlLabel": "🗓️ 공식 예약"
+        }
+      ],
+      "frontDeskRequests": [
+        {
+          "id": "fr",
+          "title": "🇫🇷 파리 호텔 프런트 대리 예약 요청 (프랑스어)",
+          "lang": "fr-FR",
+          "original": "Bonjour, pourriez-vous nous aider à réserver une table pour 4 personnes par téléphone, s'il vous plaît ? Merci beaucoup !",
+          "pronunciation": "봉주르, 푸리에 부 누 제데 아 헤제흐베 윈 타블 푸흐 꺄트흐 페흐손 파흐 텔레폰, 실 부 플레? 메흐시 보쿠!",
+          "ko": "안녕하세요, 4명 식당 전화 예약 좀 도와주실 수 있을까요? 정말 감사합니다!"
+        },
+        {
+          "id": "es",
+          "title": "🇪🇸 바르셀로나 호텔 프런트 대리 예약 요청 (스페인어)",
+          "lang": "es-ES",
+          "original": "Hola, ¿podría ayudarnos a reservar una mesa para 4 personas por teléfono, por favor? ¡Muchas gracias!",
+          "pronunciation": "올라, 포드리아 아유다르노스 아 레세르바르 우나 메사 파라 콰트로 페르소나스 포르 텔레포노, 포르 파보르? 무차스 그라시아스!",
+          "ko": "안녕하세요, 4명 식당 전화 예약 좀 도와주실 수 있을까요? 정말 감사합니다!"
+        }
+      ]
+    }
   },
   "foodAndBudget": {
     "cafesTitle": "🥐 파리 · 바르셀로나 필수 베이커리 & 디저트 카페 도감 (유튜브 8편 엄선)",
@@ -5379,6 +5491,22 @@
         "ko": "도와주세요! 경찰을 불러주세요",
         "original": "¡Ayuda! ¡Llame a la policía!",
         "pronunciation": "아유다! 야메 아 라 뽈리씨아!"
+      },
+      {
+        "cat": "hotel",
+        "lang": "fr-FR",
+        "ko": "식당 전화 예약 좀 도와주실 수 있나요? (호텔 프런트 · 4명)",
+        "original": "Bonjour, pourriez-vous nous aider à réserver une table pour 4 personnes par téléphone, s'il vous plaît ? Merci beaucoup !",
+        "pronunciation": "봉주르, 푸리에 부 누 제데 아 헤제흐베 윈 타블 푸흐 꺄트흐 페흐손 파흐 텔레폰, 실 부 플레?",
+        "sub": "온라인 예약이 마감됐을 때 호텔 프런트에 식당명·시간을 보여주며 요청"
+      },
+      {
+        "cat": "hotel",
+        "lang": "es-ES",
+        "ko": "식당 전화 예약 좀 도와주실 수 있나요? (호텔 프런트 · 4명)",
+        "original": "Hola, ¿podría ayudarnos a reservar una mesa para 4 personas por teléfono, por favor? ¡Muchas gracias!",
+        "pronunciation": "올라, 포드리아 아유다르노스 아 레세르바르 우나 메사 파라 콰트로 페르소나스 포르 텔레포노, 포르 파보르?",
+        "sub": "온라인 예약이 마감됐을 때 호텔 프런트에 식당명·시간을 보여주며 요청"
       }
     ]
   }

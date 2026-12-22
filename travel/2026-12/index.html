@@ -43,6 +43,7 @@ nav.tabs{position:sticky;top:0;z-index:20;background:var(--bg);padding:12px 0 10
 nav.tabs button{appearance:none;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-weight:700;font-size:15px;padding:9px 16px;border-radius:999px;cursor:pointer;transition:all .2s ease}
 nav.tabs button:hover{border-color:var(--accent);color:var(--accent)}
 nav.tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+@media (max-width:768px){nav.tabs{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:6px;padding:10px 0 8px}nav.tabs::-webkit-scrollbar{display:none}nav.tabs button{flex:0 0 auto;white-space:nowrap;font-size:14px;padding:8px 13px}}
 section.panel{display:none}
 section.panel.on{display:block}
 h2{font-family:"Noto Serif KR",serif;font-size:23px;margin:28px 0 6px}
@@ -965,6 +966,45 @@ function renderBookings() {
     </div>
   `).join("");
 
+  const rr = travelData.restaurantReservations;
+  const restResvHtml = rr ? `
+    <h2>${rr.title}</h2>
+    <p class="sub">${rr.subtitle}</p>
+    <div class="card" style="margin-bottom:14px">
+      <div style="overflow-x:auto">
+        <table class="tt-table" style="width:100%;margin-bottom:12px">
+          <thead>
+            <tr>
+              <th style="width:130px">일정</th>
+              <th style="width:210px">식당 / 바</th>
+              <th style="width:135px">예약 방식</th>
+              <th>이용 팁</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${(rr.items || []).map(r => `
+              <tr>
+                <td style="font-weight:700;white-space:nowrap">${r.when}</td>
+                <td style="font-weight:700">${r.name}</td>
+                <td><span class="tag ${r.statusType === "req" ? "resv-req" : "resv-walkin"}" style="margin-left:0">${r.status}</span></td>
+                <td style="font-size:13.5px;color:var(--muted)">${r.note}</td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      </div>
+      <div class="note" style="margin:0">
+        <b>🏨 체크인 시 호텔 프런트 대리 예약 요청 문구 (보여주기 / 복사):</b>
+        <p style="margin:6px 0 4px;font-size:15px;font-weight:800;color:var(--navy);line-height:1.55">${rr.frontDeskRequestCn}</p>
+        <p style="margin:0 0 8px;font-size:13px;color:var(--muted)">${rr.frontDeskRequestKo}</p>
+        <div class="place-links" style="margin-top:4px">
+          <button type="button" class="mapbtn" id="btn-copy-frontdesk-resv" style="margin-top:0">📋 중국어 요청 문구 복사</button>
+          <button type="button" class="mapbtn" id="btn-speak-frontdesk-resv" style="margin-top:0">🔊 중국어 음성 들려주기</button>
+        </div>
+      </div>
+    </div>
+  ` : "";
+
   panel.innerHTML = `
     <h2>✈️ 항공편 예약 확정 정보 (참조번호 QX74E3)</h2>
     <p class="sub">중국동방항공 직항 왕복 확정 여정입니다. 시차는 칭다오가 한국보다 1시간 느립니다.</p>
@@ -1000,6 +1040,8 @@ function renderBookings() {
       </div>
     </div>
 
+    ${restResvHtml}
+
     <h2>🧭 여유 시간 선택 추가 후보 스팟 (도슨트 포함)</h2>
     <p class="sub">현지 날씨·컨디션에 따라 구도심 또는 해안 코스에 유연하게 추가·교체할 수 있는 예비 명소와 인스타 추천 맛집입니다.</p>
     <div class="grid">${extraCardsHtml}</div>
@@ -1014,6 +1056,13 @@ function renderBookings() {
 
     ${igHtml ? `<h2 style="margin-top:28px">📱 일정에 반영된 인스타그램 릴스·피드 & 네이버 블로그 모음</h2><div class="grid">${igHtml}</div>` : ""}
   `;
+
+  if (rr) {
+    const copyBtn = panel.querySelector("#btn-copy-frontdesk-resv");
+    const speakBtn = panel.querySelector("#btn-speak-frontdesk-resv");
+    if (copyBtn) copyBtn.addEventListener("click", () => copyPhraseText(rr.frontDeskRequestCn, copyBtn));
+    if (speakBtn) speakBtn.addEventListener("click", () => speakPhrase(rr.frontDeskRequestCn, "zh-CN", speakBtn));
+  }
 }
 
 function getActiveBudget() {
@@ -2024,6 +2073,7 @@ function initTabs() {
       stopDocentTTS();
       tabs.forEach(x => x.setAttribute("aria-selected", "false"));
       b.setAttribute("aria-selected", "true");
+      b.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
       document.querySelectorAll("section.panel").forEach(p => p.classList.remove("on"));
       document.getElementById("panel-" + b.dataset.tab)?.classList.add("on");
       if (b.dataset.tab === "itinerary") requestAnimationFrame(() => { tripMap?.invalidateSize(); fitMap(); });
