@@ -25,7 +25,7 @@ assert.deepEqual(Object.keys(context.window.TOMATO_EXAMS), [
 for (const [id, exam] of Object.entries(context.window.TOMATO_EXAMS)) {
   assert.equal(exam.available, true);
   assert.equal(exam.questions.length, 100);
-  assert.equal(exam.sections.map(s => s.end).join(','), '15,35,65,100');
+  assert.equal(exam.sections.map(s => s.end).join(','), '35,65,100');
   exam.questions.forEach((question, index) => {
     assert.equal(question.id, index + 1);
     assert.equal(question.textReady, true, `${id} Q${question.id}: text edition`);
@@ -57,7 +57,8 @@ for (const [id, exam] of Object.entries(context.window.TOMATO_EXAMS)) {
   });
 }
 assert.equal(count, 300);
-assert.match(context.window.TOMATO_EXAMS['tomato-2025-11-1'].questions[33].answerNote, /서로 다릅니다/);
+assert.equal(context.window.TOMATO_EXAMS['tomato-2025-11-1'].questions[33].correctAnswer, 1);
+assert.equal(context.window.TOMATO_EXAMS['tomato-2025-11-1'].questions[71].correctAnswer, 4);
 const round2 = context.window.TOMATO_EXAMS['tomato-2025-11-2'].questions;
 assert.match(round2[0].question, /루카스 비판/);
 assert.equal(round2[0].options[1], '고전학파에 속한다');
