@@ -507,6 +507,40 @@ h1 { margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
   font-size: 12.5px;
 }
 
+/* Collapsible Top Header + Filter Drawer (All viewports; collapsed by default <= 1080px) */
+.topbar.collapsed { display: none; }
+.filter-top-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%;
+}
+.mobile-filter-toggle {
+  display: inline-flex;
+  appearance: none; border: 1px solid var(--line); background: var(--surface);
+  color: var(--ink); font-size: 12.5px; font-weight: 800;
+  padding: 7px 12px; border-radius: 10px; cursor: pointer;
+  align-items: center; gap: 5px; white-space: nowrap; transition: all .15s ease;
+}
+.mobile-filter-toggle:hover { border-color: var(--tier1); }
+.mobile-filter-toggle.open { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.filterbar-inner { flex-direction: column; align-items: stretch; gap: 0; }
+.filter-drawer {
+  display: none;
+  flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 10px;
+  margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line);
+}
+.filter-drawer.open { display: flex; }
+@media (max-width: 1080px) {
+  .topbar { padding: 12px 14px 10px; }
+  .topbar h1 { font-size: 17.5px; }
+  .topbar .subtitle { font-size: 12px; }
+  .stat-pill { padding: 5px 9px; font-size: 11.5px; }
+  .filterbar { padding: 8px 12px; }
+  .view-tab { padding: 6px 10px; font-size: 12px; }
+  .filter-drawer {
+    flex-direction: column; align-items: stretch; gap: 8px;
+    max-height: 62vh; overflow-y: auto;
+  }
+}
+
 .empty {
   text-align: center; padding: 48px 20px; background: var(--surface);
   border: 1px dashed var(--line); border-radius: var(--radius); color: var(--muted);
@@ -528,10 +562,14 @@ h1 { margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
 
 <div class="filterbar">
   <div class="filterbar-inner">
-    <div class="view-tabs" role="tablist" aria-label="보기 모드">
-      <button type="button" class="view-tab active" id="tabAll" role="tab" aria-selected="true">📋 전체 매물</button>
-      <button type="button" class="view-tab" id="tabFav" role="tab" aria-selected="false">❤️ 찜한 매물 <span class="fav-cnt" id="favTabCount">0</span></button>
+    <div class="filter-top-row">
+      <div class="view-tabs" role="tablist" aria-label="보기 모드">
+        <button type="button" class="view-tab active" id="tabAll" role="tab" aria-selected="true">📋 전체 매물</button>
+        <button type="button" class="view-tab" id="tabFav" role="tab" aria-selected="false">❤️ 찜한 매물 <span class="fav-cnt" id="favTabCount">0</span></button>
+      </div>
+      <button type="button" class="mobile-filter-toggle" id="btnMobileFilter" aria-expanded="false" aria-controls="filterDrawer">🎛️ 필터 ▾</button>
     </div>
+    <div class="filter-drawer" id="filterDrawer">
     <div class="filter-group" id="stationFilters">
       <button class="chip active" data-st="ALL">전체 역</button>
       <button class="chip" data-st="마곡나루역">마곡나루역</button>
@@ -575,6 +613,7 @@ h1 { margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
         <option value="distAsc">역 가까운순</option>
         <option value="dateDesc">최신 확인순</option>
       </select>
+    </div>
     </div>
   </div>
 </div>
@@ -1025,6 +1064,17 @@ function selectProperty(id, fromMap = false) {
   }
 }
 
+function focusOnMap(id) {
+  selectProperty(id, false);
+  const mapWrap = document.querySelector(".map-wrap");
+  if (mapWrap) {
+    const barH = document.querySelector(".filterbar")?.getBoundingClientRect().height || 0;
+    const top = mapWrap.getBoundingClientRect().top + window.scrollY - barH - 10;
+    window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+  }
+}
+window.focusOnMap = focusOnMap;
+
 function render() {
   document.getElementById("favTabCount").textContent = String(favSet.size);
   const list = getFiltered();
@@ -1128,7 +1178,7 @@ function render() {
             ${hasPhotos ? `<button type="button" class="btn" onclick="event.stopPropagation(); openLightbox('${p.id}', 0)">📷 사진 (${p.photos.length})</button>` : ""}
             <a class="btn btn-${p.platform}" href="${p.primaryUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">${p.primaryLabel}</a>
             ${p.secondaryUrl ? `<a class="btn" href="${p.secondaryUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">${p.secondaryLabel}</a>` : ""}
-            <a class="btn" href="${naverMapUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">지도</a>
+            <button type="button" class="btn" onclick="event.stopPropagation(); focusOnMap('${p.id}')">📍 지도</button>
           </div>
         </div>
         ${state.viewTab === "fav" ? (() => {
@@ -1301,12 +1351,46 @@ document.getElementById("btnFitAll").addEventListener("click", () => {
 });
 
 
+let topMenuOpen = window.innerWidth > 1080;
+function applyTopMenuState() {
+  const btn = document.getElementById("btnMobileFilter");
+  const drawer = document.getElementById("filterDrawer");
+  const topbar = document.querySelector(".topbar");
+  if (!btn || !drawer) return;
+  drawer.classList.toggle("open", topMenuOpen);
+  if (topbar) topbar.classList.toggle("collapsed", !topMenuOpen);
+  let active = 0;
+  if (state.station !== "ALL") active++;
+  if (state.platform !== "ALL") active++;
+  if (state.btype !== "ALL") active++;
+  if (state.tier !== "ALL") active++;
+  if (state.onlyRoom15Up) active++;
+  if (state.photoOnly) active++;
+  if (state.ownerOnly) active++;
+  if (state.parkingOnly) active++;
+  const badge = active ? ` (${active})` : "";
+  btn.textContent = topMenuOpen ? `🎛️ 필터·요약 접기 ▴` : `🎛️ 필터·요약 펼치기${badge} ▾`;
+  btn.classList.toggle("open", topMenuOpen);
+  btn.setAttribute("aria-expanded", String(topMenuOpen));
+}
+document.getElementById("btnMobileFilter")?.addEventListener("click", () => {
+  topMenuOpen = !topMenuOpen;
+  applyTopMenuState();
+});
+
+const _origRender = render;
+render = function() {
+  _origRender();
+  applyTopMenuState();
+};
+
 function setViewTab(tab) {
   state.viewTab = tab;
   document.getElementById("tabAll").classList.toggle("active", tab === "all");
   document.getElementById("tabFav").classList.toggle("active", tab === "fav");
   document.getElementById("tabAll").setAttribute("aria-selected", String(tab === "all"));
   document.getElementById("tabFav").setAttribute("aria-selected", String(tab === "fav"));
+  if (tab === "fav" && window.innerWidth <= 1080) topMenuOpen = false;
   render();
 }
 document.getElementById("tabAll").addEventListener("click", () => setViewTab("all"));
