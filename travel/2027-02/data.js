@@ -5866,7 +5866,7 @@ window.TRAVEL_DATA = {
         "id": "le-cafe-du-commerce",
         "name": "🇫🇷 Le Café du Commerce",
         "subtitle": "1921년 파리 15구 정원 브라세리 · 2/6(토) 19:15 4인 예약 확정 · 4인 추천 주문 조합",
-        "orderTip": "4인 기준 전식 2~3개(어니언 수프·에스카르고) 나눠 먹고, 메인 4개 + 디저트 2개 공유를 추천합니다!",
+        "orderTip": "파리 첫 끼! 정통 어니언 수프·에스카르고로 시작해 토요일 한정 양다리 로스트와 관자 버르블랑으로 즐겨보세요.",
         "items": [
           {
             "cat": "전식",
@@ -5885,20 +5885,20 @@ window.TRAVEL_DATA = {
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA2MTBfMTE1%2FMDAxNzE3OTk1Nzc5MDY5.hjn9atiuZ1xVU05UGkDol0vY5ybAA0KhpnWL5vNy4UMg.Mk0y1Tac0Uwco5Owk0233YeDMhbVG05W-wXQUQTq_Bcg.PNG%2F2.png&type=sc960_832"
           },
           {
-            "cat": "메인",
-            "name": "오리 다리 콩피 & 감자",
-            "local": "Confit de canard, pommes sarladaises",
-            "price": "€19.80",
-            "desc": "겉은 바삭하고 속살은 포크로 찢어질 만큼 부드러운 프랑스 대표 오리 요리.",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20150721_206%2Featoutathome_1437478406239c2nMi_JPEG%2FDSC08589.JPG&type=sc960_832"
+            "cat": "토요일 한정",
+            "name": "토요일 스페셜 양다리 로스트",
+            "local": "Gigot d'agneau rôti, flageolets",
+            "price": "€24",
+            "desc": "Le Café du Commerce의 토요일 한정 명물! 허브와 마늘 향을 입혀 촉촉하게 구워낸 정통 프렌치 양다리 로스트.",
+            "image": "https://search.pstatic.net/sunny/?src=https%3A%2F%2Fpreviews.123rf.com%2Fimages%2Fgbh007%2Fgbh0071703%2Fgbh007170301134%2F74169724-%25EA%25B0%2590%25EC%259E%2590-%25ED%258A%2580%25EA%25B9%2580-%25EB%25A1%259C%25EC%258A%25A4%25ED%258A%25B8-%25EC%258A%25A4%25ED%2585%258C%25EC%259D%25B4%25ED%2581%25AC.jpg&type=sc960_832"
           },
           {
-            "cat": "메인",
-            "name": "스테이크 프리트 (등심 / 안심)",
-            "local": "Entrecôte / Filet de bœuf, frites",
-            "price": "€21~28.80",
-            "desc": "굽기(À point 미디엄) 요청 시 육즙 가득! 갓 튀긴 감자튀김과 페퍼/베아르네즈 소스 조합.",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjhfMTky%2FMDAxNzkwNTU5NzE5NDI1.wTKqgcX1Y43hriwwUO_RfUr6-Mayv8uHwCY3r7BpjAUg.AwxVKcJexWf5uV91fjcoqt0dum0O4BWuOPChTPxrwnsg.JPEG%2FbAi0idc8E1nsOrdgDqMNttpt2ZTMlwWDTREN1BtXTF7lmA6AaS4TeK3KLabZEUd8NEdnugvP3krr.jpg&type=sc960_832"
+            "cat": "해산물 메인",
+            "name": "가리비 관자 버르블랑",
+            "local": "Noix de Saint-Jacques, beurre blanc",
+            "price": "€27",
+            "desc": "겉만 노릇하게 구운 통통한 관자에 부드러운 화이트와인 버터 소스(버르블랑)를 곁들인 시그니처 해산물 요리.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20120417_94%2Fjenia1_1334670463538aADqR_JPEG%2F048.JPG&type=sc960_832"
           },
           {
             "cat": "디저트",
@@ -5909,22 +5909,22 @@ window.TRAVEL_DATA = {
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEwMTlfMjIy%2FMDAxNzI5MzQ5NzcxMDU5.jD_YnH3iBNTWMMRflU5Wo9XmOdjT80rGSELeG9r-8Wwg.n0HtQ_1nFvXTxGwFELHSrfZcFuMfVlqj6qcHrxsIZEUg.JPEG%2FIMG_9170.jpg&type=sc960_832"
           }
         ],
-        "estimatedBreakdown": "전식 3 + 메인 4 + 디저트 2 + 음료 기준",
-        "estimatedTotal": "약 €135~155 (약 20~23만원 · 1인 ~€36)"
+        "estimatedBreakdown": "전식 3 + 토요일 양다리·관자 메인 4 + 디저트 2 + 음료 기준",
+        "estimatedTotal": "약 €145~165 (약 22~25만원 · 1인 ~€39)"
       },
       "le-mesturet": {
         "id": "le-mesturet",
         "name": "🇫🇷 Le Mesturet (★4.4)",
         "subtitle": "루브르·팔레 루아얄 정통 프렌치 비스트로 · 2/7(일) 12:45 4인 예약 확정",
-        "orderTip": "가성비 좋은 3코스(전식+메인+디저트 €34 내외) 구성에 시그니처 파리브레스트는 꼭 포함하세요!",
+        "orderTip": "어제와 겹치지 않는 비스트로 코스! 시그니처 송아지 블랑케트, 오리 콩피(파리 일정 유일), 파리브레스트 조합을 추천합니다.",
         "items": [
           {
             "cat": "전식",
-            "name": "프렌치 어니언 수프",
-            "local": "Soupe à l'oignon gratinée",
-            "price": "€10",
-            "desc": "루브르 투어 직후 언 몸을 녹여주는 깊고 구수한 정통 치즈 어니언 수프.",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fshop1.phinf.naver.net%2F20231211_165%2F1702290243815IQOQa_JPEG%2F103426023460406417_485292209.JPG&type=sc960_832"
+            "name": "수제 푸아그라 테린 & 무화과 처트니",
+            "local": "Terrine de foie gras maison",
+            "price": "€16",
+            "desc": "바삭한 브리오슈 토스트와 달콤한 무화과 잼을 곁들여 먹는 정통 프렌치 고급 스타터.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMDZfNTMg%2FMDAxNzk2NDg2MzE5NTg1.Luk_C0Ag1v3oNG4g5XAM4H0c3OGeWDwgG1OkrRYGmjIg.Dn126EzZN0EoNKkYWWEmATEVEPZozEppaevNXKXh7XAg.PNG%2FGemini_Generated_Image_6nnvl96nnvl96nnv.png&type=l340_165"
           },
           {
             "cat": "메인",
@@ -5943,12 +5943,12 @@ window.TRAVEL_DATA = {
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MzBfNzMg%2FMDAxNzkwNzI2MTU5NTcw.rJXOqfzCz6IKNPFuZZYCpr6sNLa-kGS9T2k5PorDn_kg.aCIdkJFnnMrnrJUrITR0pOd2XVfgSTa2re3O31Jh5Ikg.JPEG%2F7c7QbaR-tyy81G5hB9G5FGC8toXhx80B0TVSQDZwjj0ML4IxM4Xxm5uV9G8ivqhV1wUrteEoME2W.jpg&type=l340_165"
           },
           {
-            "cat": "메인",
-            "name": "소고기 스테이크 / 타르타르",
-            "local": "Pavé de rumsteck / Tartare de bœuf",
+            "cat": "해산물 메인",
+            "name": "로스트 대구 필레 & 아스파라거스",
+            "local": "Dos de cabillaud rôti",
             "price": "€25",
-            "desc": "프랑스 현지인 테이블마다 주문하는 정통 비스트로 스테이크와 신선한 육회 스타일 타르타르.",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMTA5MTlfMTk3%2FMDAxNjMyMDU0NzA1OTU0.5o7Wb3MZkUTCPSidAeYLbYkZJnzZGDNcwMajUuRUhisg.cV4PrI7z4XK_9qLuf2qGPaPkuNpGvZOLwC6NsnmMV3sg.JPEG.heeri1212%2F20210919%25A3%25DF131550.jpg&type=sc960_832"
+            "desc": "담백하고 부드러운 흰살 생선 구이로 육류 위주 식단 사이에 균형을 잡아주는 깔끔한 메인.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA3MTdfMTUz%2FMDAxNzg0MjU4MjM1ODIw.SVw0E6wBkChGKB74nEaoJEbZDuAxOrBaYy0mh1h6dTQg.znOjW5y34nOGjl9iR54fYg3rxKciT9QBToZCWwCo7hIg.JPEG%2Foutput%25A3%25DF1193729357.jpg&type=sc960_832"
           },
           {
             "cat": "디저트",
@@ -5966,7 +5966,7 @@ window.TRAVEL_DATA = {
         "id": "bouillon-pigalle",
         "name": "🇫🇷 Bouillon Pigalle",
         "subtitle": "몽마르트·피갈 가성비 정통 브라세리 · 2/7(일) 18:30 4인 예약 확정",
-        "orderTip": "가격이 매우 착해(전식 €2.5~7, 메인 €10~15) 4인이 다양하게 시켜 푸짐하게 맛보기 좋습니다!",
+        "orderTip": "전식·메인 모두 착한 가격! 세계 챔피언 마요네즈 달걀, 홍합 와인찜, 뵈프 부르기뇽, 대구 그라탱으로 푸짐하게 즐기세요.",
         "items": [
           {
             "cat": "전식",
@@ -5977,20 +5977,20 @@ window.TRAVEL_DATA = {
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA2MDdfNTkg%2FMDAxNzgwODAxODUyMzQz.JNv_-Hm9TuO_O0_R741BMHOh9noLsDoAn_91hD_6vkwg.EJbaetTlAWkYhaZuuUXLhbZ7q-Hya1Kp3OMQa6bbreEg.JPEG%2F2026-06-07_12_10_13.jpg&type=l340_165"
           },
           {
-            "cat": "전식",
-            "name": "마늘버터 에스카르고 (6pcs)",
-            "local": "6 Escargots persillés",
-            "price": "€7.50",
-            "desc": "지글지글한 마늘 허브버터 소스에 바게트를 찍어 먹으면 환상적인 인기 전식.",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA4MTNfMzgg%2FMDAxNTk3MzE2MjY0OTY2.L-nZQnk7WF4sjrNqCyT1T5J2pa8OwZSYCd2Pg3_JFs0g.spwgVTPWSgcfjrYypbgfxYS6A_-wKG-hYtoeZ9fNodYg.JPEG.obonparis%2FDSC02204.jpg&type=sc960_832"
+            "cat": "해산물",
+            "name": "화이트와인 홍합찜 & 감자튀김",
+            "local": "Moules marinières, frites",
+            "price": "€12.50",
+            "desc": "화이트와인·샬롯·파슬리 국물이 시원해 한국인 입맛에 딱 맞는 프랑스식 홍합찜(물 프리트).",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MjlfMjUy%2FMDAxNzg3OTc5ODg5MjM2.NffAq5ZJKACijCrjVc7kec8hTjDeNvrBijer3QWAyz4g.Qrg6M9PcROENBFdiGAkIMDf3jCaBUSXZF-tnv_lu1UUg.PNG%2F092599c8-2ac3-4d3a-afc6-094e2689ac06.png&type=sc960_832"
           },
           {
-            "cat": "전식",
-            "name": "프렌치 어니언 수프",
-            "local": "Soupe à l'oignon",
-            "price": "€4.50",
-            "desc": "단돈 €4.50에 치즈 듬뿍 올라간 가성비 끝판왕 파리 어니언 수프.",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEwMDZfMTA4%2FMDAxNzU5NzI0MzU2Mzk0.ap0cyEfniASykoWcpe1NwhfGg5YPGaZk0c1ZVk_rOVgg.gtu2K1i_WjCDDCZQcrzFSwwlfc5bshX7TsFh1VLa0wcg.JPEG%2FIMG%25A3%25DF8870.JPG&type=sc960_832"
+            "cat": "메인",
+            "name": "대구 감자 그라탱 (브랑다드)",
+            "local": "Brandade de morue gratinée",
+            "price": "€11.50",
+            "desc": "부드럽게 으깬 대구살과 감자·올리브오일을 오븐에 노릇하게 구워낸 프랑스 전통 가정식.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAyMTdfMTE5%2FMDAxNzM5NzcyMjc4NDY0.LpWoshBmzNFcvB5lYZSCO1w-KXDbDLCVjV9ptkXXH9wg.kF5W6duaQ8YyVpafDb8ZM738I1SIjaN27cAg3kmmr58g.JPEG%2FCK_yaytg1043642_l.jpg&type=sc960_832"
           },
           {
             "cat": "메인",
@@ -6016,23 +6016,23 @@ window.TRAVEL_DATA = {
         "id": "les-antiquaires",
         "name": "🇫🇷 Les Antiquaires (★4.6)",
         "subtitle": "생제르맹데프레 클래식 비스트로 · 2/8(월) 13:15 4인 예약 확정",
-        "orderTip": "오르세 미술관 관람 후 도보 4분! 오리 콩피와 후추 스테이크, 어니언 수프 조합이 가장 평점이 높습니다.",
+        "orderTip": "오르세 관람 후 생제르맹 런치! 후추 스테이크·비프 타르타르·크로크마담·타르트 타탱으로 클래식 파리 점심을 완성하세요.",
         "items": [
           {
             "cat": "전식",
-            "name": "프렌치 어니언 수프",
-            "local": "Soupe à l'oignon gratinée",
-            "price": "€12",
-            "desc": "치즈 크러스트가 두툼하고 감칠맛이 진한 생제르맹 스타일 어니언 수프.",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMjVfMTUz%2FMDAxNzk4MjA5MjY3MTM2.aWF1Au8sxUyHMKQuk6wzQi_QtkfWMctlwVeMa1qZ_nMg.0QlQ30rvdwQGXXbqOO5Ya1WElK18aAhpkpx1_yl-HXsg.JPEG%2F01_onion_soup.jpg&type=sc960_832"
+            "name": "연어 · 아보카도 타르타르",
+            "local": "Tartare de saumon & avocat",
+            "price": "€15",
+            "desc": "신선한 생연어와 아보카도, 시트러스 허브 드레싱이 상큼하게 입맛을 돋우는 런치 스타터.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20130529_218%2Fhanale1001_1369810603149sIfrS_JPEG%2F30.jpg&type=sc960_832"
           },
           {
-            "cat": "메인",
-            "name": "오리 다리 콩피 & 감자 그라탕",
-            "local": "Confit de canard",
-            "price": "€24",
-            "desc": "잡내 없이 바삭한 껍질과 촉촉한 속살이 일품인 Les Antiquaires 대표 메인.",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MjhfMjM3%2FMDAxNzc5OTMzODY1MTEy._MU0FlnIF8_kxgtnTt27zA5MZ0bJDNmS4X4WY5BV-8Eg.Po1N2qH0vyRzmCaUy32GDRwr3FFiUkkBZc9PtrDufLEg.JPEG%2FCA64E909-B50F-409B-BB75-FEBF64DE1AF5_4_5005_c.jpeg&type=sc960_832"
+            "cat": "브런치 메인",
+            "name": "클래식 크로크마담 (반숙 계란)",
+            "local": "Croque-Madame & salade",
+            "price": "€18",
+            "desc": "진한 베샤멜·그뤼에르 치즈·햄 샌드위치 위에 반숙 계란 프라이를 얹은 파리 비스트로 런치의 상징.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzAzMzBfMjQy%2FMDAxNDkwODczMTQzMTcw.aLzKsqmggFdmBElo42qgcAybFU_K1qJVdHX-jhKgkxQg.01sYX9whG1ZYsvANfce04XF4fLLfVlK9T9_-CNrqr70g.JPEG.rynkwon%2F5-0387.jpg&type=sc960_832"
           },
           {
             "cat": "메인",
@@ -6052,11 +6052,11 @@ window.TRAVEL_DATA = {
           },
           {
             "cat": "디저트",
-            "name": "바닐라 크렘 브륄레",
-            "local": "Crème brûlée",
-            "price": "€10",
-            "desc": "진한 마다가스카르 바닐라빈 향이 살아있는 부드러운 마무리 디저트.",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA0MTFfMiAg%2FMDAxNTg2NTk3Njg1MzE5.Vj2gGbQDvCc7rCC8ArVfkm8Bcp7oe-WwLj6t2aNOMMkg.a6JuMknrVaNrE-Pnrd5Dt-ZqyP1izBD2usIhazs_yOEg.JPEG.smy2166%2FDSC08006.JPG&type=sc960_832"
+            "name": "따뜻한 사과 타르트 타탱",
+            "local": "Tarte Tatin, crème fraîche",
+            "price": "€11",
+            "desc": "캐러멜라이징한 달콤한 사과 파이 위에 진한 크렘 프레슈를 얹어 먹는 프랑스 대표 사과 디저트.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20141021_262%2Fscreenart_1413866474996aXETK_JPEG%2F%25BD%25BA%25C5%25A9%25B8%25B0%25BE%25C6%25C6%25AE_%25285%2529.jpg&type=sc960_832"
           }
         ],
         "estimatedBreakdown": "전식 2 + 메인 4 + 디저트 2 + 음료 기준",
@@ -6150,23 +6150,23 @@ window.TRAVEL_DATA = {
         "id": "la-flottille",
         "name": "🇫🇷 La Flottille (베르사유 대운하)",
         "subtitle": "베르사유 정원 대운하 앞 브라세리 · 2/9(화) 점심 후보",
-        "orderTip": "궁전 관람 후 정원 산책하며 대운하 뷰를 보며 쉬어가기 좋은 곳! 따뜻한 수프와 메인 1개씩 추천합니다.",
+        "orderTip": "베르사유 정원 산책 중 가볍고 든든한 런치! 시저 샐러드·치즈버거·연어 구이와 구름 머랭 디저트 일 플로탕트를 추천합니다.",
         "items": [
           {
-            "cat": "전식",
-            "name": "프렌치 어니언 수프",
-            "local": "Soupe à l'oignon gratinée",
-            "price": "€12",
-            "desc": "겨울 베르사유 정원 산책 후 속을 따뜻하게 데워주는 클래식 수프.",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTdfMTYy%2FMDAxNzk3NDcyMjI4NDk4.VJ3sD3N0dUbO7zjUxU3w00p4dM62BVu1YSMV2Ayt330g.4EbwCorwAZxSF3fCVj6pA6_KhcjnrOYEYRWQVpzvppcg.PNG%2Fdraft-20261217014046910-zm8zt-1-1797471817530.png&type=sc960_832"
+            "cat": "샐러드",
+            "name": "그릴드 치킨 시저 샐러드",
+            "local": "Salade César au poulet",
+            "price": "€19",
+            "desc": "신선한 로메인·파르메산 치즈·구운 닭가슴살로 4인이 함께 나눠 먹기 좋은 가벼운 정원 런치.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20110711_270%2Flatavola_1310375350875p7wyQ_JPEG%2FVS1T6721.JPG&type=sc960_832"
           },
           {
             "cat": "메인",
-            "name": "오리 다리 콩피 & 구운 감자",
-            "local": "Confit de canard",
-            "price": "€24",
-            "desc": "바삭한 껍질과 짭조름한 감자가 든든한 베르사유 브라세리 인기 메인.",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fshop1.phinf.naver.net%2F20260711_212%2F1783732734680Bmn6n_PNG%2F117865710762483339_25369998.png&type=sc960_832"
+            "name": "브라세리 수제 치즈버거 & 프라이",
+            "local": "Cheeseburger La Flottille, frites",
+            "price": "€23",
+            "desc": "두툼한 프랑스산 소고기 패티와 녹진한 치즈, 바삭한 감자튀김이 든든한 인기 캐주얼 메뉴.",
+            "image": "https://search.pstatic.net/sunny/?src=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F31148914%2Fpexels-photo-31148914.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26h%3D627%26fit%3Dcrop%26w%3D1200&type=l340_165"
           },
           {
             "cat": "메인",
@@ -6178,15 +6178,15 @@ window.TRAVEL_DATA = {
           },
           {
             "cat": "디저트",
-            "name": "크렘 브륄레 & 에스프레소",
-            "local": "Crème brûlée",
+            "name": "일 플로탕트 (구름 머랭 & 바닐라 크림)",
+            "local": "Île flottante, crème anglaise",
             "price": "€10",
-            "desc": "오후 정원 산책 전 당 충전하기 좋은 달콤한 프렌치 디저트.",
-            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzAzMTNfMjAy%2FMDAxNjc4NjY0MTU1MjI2.CDznWT-97oFUOb609Q-8NFBb8p3Oy8XD4mwMuaQNKGwg.NghifjrB60Mh322ufK4QJySwuvXHaymSbx1IfrDoZMsg.JPEG.luckygirl50%2F20230313%25A3%25DF083343.jpg&type=sc960_832"
+            "desc": "부드러운 바닐라 앙글레즈 소스 위에 구름처럼 폭신한 머랭과 캐러멜 아몬드를 올린 프랑스 전통 디저트.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMDJfMjE1%2FMDAxNzkwOTA0Mzc2ODM5.68PMasRGrBHhRBK-CZc9YVkuc_HvagNheY-Cd6T6Xtsg.igRWILcmn2BQZ0BLgEQVmS-9YeJsgktV0IOldA6GEJsg.JPEG%2Fis2gD98syx8WSReJl4mDVtLp8EQoWi4Z_fDXSZdiH-yD0SA6DPYPLeaJep7D5yarystErx4oJNnR.jpg&type=sc960_832"
           }
         ],
-        "estimatedBreakdown": "전식 2 + 메인 4 + 디저트 2 + 커피·음료 기준",
-        "estimatedTotal": "약 €140~160 (약 21~24만원 · 1인 ~€38)"
+        "estimatedBreakdown": "샐러드 1 + 버거·연어 메인 3 + 디저트 2 + 커피 기준",
+        "estimatedTotal": "약 €130~150 (약 19~22만원 · 1인 ~€35)"
       },
       "el-glop": {
         "id": "el-glop",
