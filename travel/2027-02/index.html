@@ -94,6 +94,26 @@ ul.tl .what small{display:block;color:var(--muted);font-size:13.5px;line-height:
 .menu-guide-list{margin:0;padding-left:16px;color:var(--muted)}
 .menu-guide-list li{margin:3px 0}
 .menu-guide-list b{color:var(--ink)}
+.transfer-bar{margin-top:10px;padding:8px 11px;border-radius:10px;border:1px dashed var(--line);background:var(--surface2);font-size:12.8px;line-height:1.5;display:flex;flex-wrap:wrap;align-items:center;gap:6px 9px}
+.transfer-bar.ride{background:#f0f7ff;border-color:#93c5fd;border-style:solid;border-left:3.5px solid #2563eb}
+.transfer-bar.walk{background:#f5f9f6;border-color:#bbf7d0;border-left:3.5px solid #16a34a}
+.transfer-bar.included{background:#f5f3ff;border-color:#c4b5fd;border-left:3.5px solid #7c3aed}
+@media (prefers-color-scheme: dark){
+  .transfer-bar.ride{background:#17253b;border-color:#1e40af;border-left-color:#60a5fa}
+  .transfer-bar.walk{background:#13261b;border-color:#166534;border-left-color:#4ade80}
+  .transfer-bar.included{background:#221a38;border-color:#5b21b6;border-left-color:#a78bfa}
+}
+.transfer-main{font-weight:800;color:var(--ink);display:inline-flex;align-items:center;gap:4px}
+.transfer-meta{color:var(--muted);font-weight:600}
+.transfer-cost{display:inline-flex;align-items:center;gap:3px;background:rgba(37,99,235,.12);color:#1d4ed8;font-weight:800;padding:1px 7px;border-radius:999px;font-size:12px}
+.transfer-bar.included .transfer-cost{background:rgba(124,58,237,.14);color:#6d28d9}
+@media (prefers-color-scheme: dark){
+  .transfer-cost{background:rgba(96,165,250,.2);color:#93c5fd}
+  .transfer-bar.included .transfer-cost{background:rgba(167,139,250,.2);color:#c4b5fd}
+}
+.transfer-note{width:100%;font-size:12px;color:var(--muted);margin-top:-2px}
+.tt-transfer-line{margin-top:4px;font-size:12px;color:var(--muted);padding:3px 7px;border-radius:6px;background:var(--surface2);display:inline-block}
+.tt-transfer-line b{color:var(--ink)}
 .rest-head-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:4px}
 .rest-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px}
 .resv-link-btn{display:inline-flex;align-items:center;gap:4px;background:#dc2626;color:#fff!important;text-decoration:none;font-size:13px;font-weight:800;padding:6px 12px;border-radius:8px}
@@ -801,6 +821,10 @@ function buildTextTableRowsHtml(items, forItineraryMap = false) {
     const resvMemoHtml = resv && (resv.status === "confirmed" || resv.status === "required" || resv.status === "walkin")
       ? `<div><span class="tt-resv-note ${resv.status === "confirmed" ? "confirmed" : resv.status === "walkin" ? "walkin" : ""}">${resv.status === "confirmed" ? "✅" : "⏰"} ${resv.when}</span></div>`
       : "";
+    const tr = item.nextTransfer || null;
+    const transferTableHtml = tr
+      ? `<div><span class="tt-transfer-line">↳ ${tr.emoji} <b>${tr.mode}</b> · ${tr.distance} · ${tr.duration}${tr.cost ? ` · 💶 ${tr.cost}` : ""}</span></div>`
+      : "";
 
     const linksArr = [];
     if (hasDocent) {
@@ -835,6 +859,7 @@ function buildTextTableRowsHtml(items, forItineraryMap = false) {
           ${subName}
           ${item.desc ? `<span class="tt-sub">${item.desc}</span>` : ""}
           ${resvMemoHtml}
+          ${transferTableHtml}
           ${linksArr.length ? `<div class="tt-inline-links no-print">${linksArr.join(" ")}</div>` : ""}
         </td>
       </tr>
@@ -1069,6 +1094,16 @@ function renderItinerary(itinerary) {
         </div>
       ` : "";
 
+      const tr = item.nextTransfer || null;
+      const transferHtml = tr ? `
+        <div class="transfer-bar ${tr.type || (tr.cost ? "ride" : "walk")}">
+          <span class="transfer-main">⬇️ ${tr.emoji} ${tr.mode}</span>
+          <span class="transfer-meta">📏 ${tr.distance} · ⏱️ ${tr.duration}</span>
+          ${tr.cost ? `<span class="transfer-cost">💶 ${tr.cost}</span>` : ""}
+          ${tr.note ? `<span class="transfer-note">💡 ${tr.note}</span>` : ""}
+        </div>
+      ` : "";
+
       timelineHtml += `
         <li id="${item.id}"${hasLocation ? " data-map-spot" : ""}${hasDocent ? ` data-docent="${item.id}"` : ""}>
           <span class="t">${item.time}</span>
@@ -1084,6 +1119,7 @@ function renderItinerary(itinerary) {
               <p>${item.detail || "방문 전 장소 사진과 최신 현장 정보를 확인하세요. 표시 시각은 항공편을 제외하면 추천 일정이며 예약 확정 시 조정해야 합니다."}</p>
               <a class="mapbtn" href="https://www.google.com/search?tbm=isch&amp;q=${photoQuery}" target="_blank" rel="noopener">📷 ${item.photoLabel || "장소"} 사진 더 찾아보기</a>
             </details>
+            ${transferHtml}
           </span>
         </li>
       `;

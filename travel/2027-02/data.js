@@ -186,7 +186,15 @@
             "photoLabel": "인천공항 T2",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAyMThfMjYx%2FMDAxNzM5ODYxNTgxMzYx.x_o0eR2MmxkkmoPj78JQ5WROnhTkrhKhCh7gjHYoYREg.nkRBX4Qt7LFm7jAHA2PjzBslO4hKPlLslXSKdPnL9EIg.JPEG%2FA_wide-angle_view_of_Incheon_International_Airport-1739861093726.jpg&type=sc960_832",
             "imageAlt": "인천국제공항 제2터미널 출국장 전경",
-            "detail": "인천공항 T2 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "인천공항 T2 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "nextTransfer": {
+              "type": "included",
+              "emoji": "✈️",
+              "mode": "아시아나 OZ501 직항 탑승",
+              "distance": "약 8,970km",
+              "duration": "비행 14시간 20분",
+              "cost": "패키지 항공 포함"
+            }
           },
           {
             "time": "10:05",
@@ -218,7 +226,15 @@
             "photoLabel": "샤를드골 공항",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA4MjNfMjUw%2FMDAxNTY2NTQyNDY5Mjgw.DVo6toM-tmKmdPqAEHkz-dGJ8-mvkUznp-sKbvQY9acg.2HrCNzr82Eer_Utbicdnld2_SqV-HO7YN5w5DV17cJYg.JPEG.1127qaz%2F20190729_071712.jpg&type=sc960_832",
             "imageAlt": "파리 샤를드골 국제공항 제2터미널",
-            "detail": "샤를드골 공항 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "샤를드골 공항 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "nextTransfer": {
+              "type": "included",
+              "emoji": "🚐",
+              "mode": "전용 차량 픽업 (CDG → 숙소)",
+              "distance": "약 34km",
+              "duration": "차량 50~70분",
+              "cost": "패키지 포함 (별도 택시 시 좌안 정액 €65)"
+            }
           },
           {
             "time": "18:00",
@@ -255,7 +271,14 @@
             "facilityTitle": "1층 조식 다이닝 라운지 내부",
             "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMDVfMjQ1%2FMDAxNzkxMTg0OTQ0OTk3.q93z689nIv8n8C74yG-fyljjiaaA-bAQitWob5Ymr7cg.BnwI6Xs-XefvfL8SbXy_yRNPlFhuNefDlTXl4P4ej-gg.PNG%2F%25BD%25C3%25C5%25B8%25B5%25F2_%25C5%25F5%25B8%25A3_%25BF%25A1%25C6%25E7_%25C6%25C4%25B8%25AE5.png&type=sc960_832",
             "facilityAlt": "옐로우 포인트의 Citadines Tour Eiffel 1층 조식 라운지 내부",
-            "detail": "La Motte-Picquet – Grenelle 메트로역(6·8·10호선) 바로 앞에 위치해 교통이 매우 편리하며, 객실 내 전자레인지·싱크대·식기가 갖춰져 있어 어머니와 아침·야식 챙기기에 최적입니다."
+            "detail": "La Motte-Picquet – Grenelle 메트로역(6·8·10호선) 바로 앞에 위치해 교통이 매우 편리하며, 객실 내 전자레인지·싱크대·식기가 갖춰져 있어 어머니와 아침·야식 챙기기에 최적입니다.",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동 (코메르스 거리 직진)",
+              "distance": "약 550m",
+              "duration": "도보 7분"
+            }
           },
           {
             "time": "19:15",
@@ -326,7 +349,16 @@
                 "items": "부르봉 바닐라 크렘 브륄레(Crème brûlée · €8.20), 프로피테롤 초콜릿 소스(Profiteroles · €10), 카페 구르망(Le Café Gourmand · €9.20)"
               }
             ],
-            "detail": "1921년부터 이어온 3층 유리 천장 아트리움 브라세리 Le Café du Commerce(51 Rue du Commerce) 19:15 4인 예약 확정 일정입니다. 전식 2~3개 + 메인 4개(오리 콩피·스테이크·관자·토요일 한정 양다리 로스트) + 디저트 2개 조합으로 시키면 4인 가족이 프렌치 클래식을 다양하게 맛볼 수 있어요. (표기 가격은 공식 메뉴판 기준이며 현지 방문 시 변동 가능)"
+            "detail": "1921년부터 이어온 3층 유리 천장 아트리움 브라세리 Le Café du Commerce(51 Rue du Commerce) 19:15 4인 예약 확정 일정입니다. 전식 2~3개 + 메인 4개(오리 콩피·스테이크·관자·토요일 한정 양다리 로스트) + 디저트 2개 조합으로 시키면 4인 가족이 프렌치 클래식을 다양하게 맛볼 수 있어요. (표기 가격은 공식 메뉴판 기준이며 현지 방문 시 변동 가능)",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시/우버 추천 (또는 🚇 메트로 6호선)",
+              "distance": "약 1.8km",
+              "duration": "택시 6분 · 도보 22분",
+              "cost": "택시/우버 €8~11 (4인) · 메트로 €10 (4인)",
+              "note": "도보 20분 이상 & 저녁 식사 후 추운 2월 밤 — 4인 택시/우버가 메트로와 요금 비슷해 추천"
+            }
           },
           {
             "time": "20:30",
@@ -376,7 +408,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/pznP0TcRuKo",
             "shortsTitle": "에펠탑 엘리베이터는 왜 비스듬히 올라갈까? | 1900년 파리",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시/우버 또는 🚇 메트로 6호선 (도보 가능)",
+              "distance": "약 1.3km",
+              "duration": "택시 5분 · 메트로 8분 · 도보 16분",
+              "cost": "택시/우버 €8~10 (4인) · 메트로 €10 (4인)",
+              "note": "샹드마르스 기준 도보 12분 / 트로카데로 기준 도보 25분이므로 트로카데로에선 6호선·우버 추천"
+            }
           },
           {
             "time": "21:40",
@@ -462,7 +503,16 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MjdfMjcg%2FMDAxNzg3ODEwNDQwMTEy.e9DQ24TXGX21OV1m8F_4uYCZj9dBZrzB0iVlfqis53Ug.zGoSOTQu5ZitJu4CWmnOJD26D41EYG-4knhVoapNAFQg.JPEG%2FIMG%25A3%25DF0828.jpg&type=sc960_832"
               }
             ],
-            "detail": "일요일 휴무 여부는 방문 전 구글맵 영업시간을 확인하고, 휴무 시 전날 모노프리·코메르스 거리 빵집에서 미리 아침거리를 챙겨두면 08:50 미팅에 여유롭게 도착할 수 있습니다."
+            "detail": "일요일 휴무 여부는 방문 전 구글맵 영업시간을 확인하고, 휴무 시 전날 모노프리·코메르스 거리 빵집에서 미리 아침거리를 챙겨두면 08:50 미팅에 여유롭게 도착할 수 있습니다.",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시/우버 추천 (또는 🚇 메트로 8→1호선)",
+              "distance": "약 4.2km",
+              "duration": "택시 14분 · 메트로 25분",
+              "cost": "택시/우버 €13~17 (4인) · 메트로 €10 (4인)",
+              "note": "08:50 루브르 투어 1분 지각 불가! 08:15경 우버/택시로 카페 마를리 바로 앞 하차 강력 추천"
+            }
           },
           {
             "time": "08:50",
@@ -614,7 +664,16 @@
                 "desc": "프랑스 제2제정 양식의 정수를 보여주는 황실 리셉션 홀로, 붉은 실크와 황금 샹들리에가 압도적입니다 (리슐리외관 544호)."
               }
             ],
-            "detail": "리슐리외관의 나폴레옹 3세 아파트는 궁전 못지않은 화려한 응접실을 간직한 명소입니다."
+            "detail": "리슐리외관의 나폴레옹 3세 아파트는 궁전 못지않은 화려한 응접실을 간직한 명소입니다.",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚶",
+              "mode": "도보 이동 (또는 🚕 택시 4분)",
+              "distance": "약 950m",
+              "duration": "도보 12분 · 택시 4분",
+              "cost": "도보 무료 · 택시/우버 €7~9 (4인)",
+              "note": "팔레 루아얄을 가로질러 평지 산책 12분 (3시간 투어 후 다리 피로 시 우버 4분 추천)"
+            }
           },
           {
             "time": "12:45",
@@ -667,7 +726,16 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fshop1.phinf.naver.net%2F20231211_165%2F1702290243815IQOQa_JPEG%2F103426023460406417_485292209.JPG&type=sc960_832"
               }
             ],
-            "detail": "2/7(일) 12:45 성인 4명 예약 확정(77, rue de Richelieu 75002 Paris · Bourse역 인근). 루브르 11:50 투어 종료 후 팔레 루아얄 방면으로 천천히 걸어가기 딱 좋은 시간입니다."
+            "detail": "2/7(일) 12:45 성인 4명 예약 확정(77, rue de Richelieu 75002 Paris · Bourse역 인근). 루브르 11:50 투어 종료 후 팔레 루아얄 방면으로 천천히 걸어가기 딱 좋은 시간입니다.",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚶",
+              "mode": "도보 이동 (또는 🚕 택시 4분)",
+              "distance": "약 900m",
+              "duration": "도보 11분 · 택시 4분",
+              "cost": "도보 무료 · 택시/우버 €7~9 (4인)",
+              "note": "팔레 루아얄 정원까지 도보 6분 → 안젤리나 리볼리점까지 추가 6분 산책 코스"
+            }
           },
           {
             "time": "14:00",
@@ -734,7 +802,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/v-YCyv48fao",
             "shortsTitle": "프랑스 파리 몽블랑 디저트 #프랑스여행",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시/우버 또는 🚇 메트로 7호선 (피라미드→쇼세당탱)",
+              "distance": "약 1.2km",
+              "duration": "택시 6분 · 메트로 10분 · 도보 15분",
+              "cost": "택시/우버 €8~11 (4인) · 메트로 €10 (4인)",
+              "note": "오페라 가르니에를 구경하며 걸으면 15분, 체력 아끼려면 우버/메트로 이용"
+            }
           },
           {
             "time": "15:00",
@@ -781,7 +858,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/WblZKLAvN1w",
             "shortsTitle": "프랑스 파리 라파예트 백화점 쇼핑 구경",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시/우버 추천 (또는 🚇 메트로 12호선)",
+              "distance": "약 1.6km",
+              "duration": "택시 8분 · 메트로 14분 · 도보 22분",
+              "cost": "택시/우버 €9~12 (4인) · 메트로 €10 (4인)",
+              "note": "몽마르트 방면 오르막길 시작 구간! 4인 가족은 택시/우버로 아베스(Abbesses) 부근 하차 추천"
+            }
           },
           {
             "time": "16:30",
@@ -833,7 +919,15 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjZfMTM5%2FMDAxNzk1NjkyODA0NjIw.drfVei_FKMjTBhH9yJQCU3P0DExlaKQgNMVNssk2qH0g.9g8XVlMAUFq6KANAnWgBRAhYbsmw3zw2199HqWqpw_0g.JPEG%2FKakaoTalk_20261125_160422413_10.jpg&type=sc960_832"
               }
             ],
-            "detail": "※ 주의: Mamiche는 일·월 정기휴무이므로 일요일(2/7)에는 아베스 거리의 Le Grenier à Pain(일요일 영업!)과 바로 아래 미식 상점가 마르티르 거리(Rue des Martyrs · Tranché 등)를 공략하세요!"
+            "detail": "※ 주의: Mamiche는 일·월 정기휴무이므로 일요일(2/7)에는 아베스 거리의 Le Grenier à Pain(일요일 영업!)과 바로 아래 미식 상점가 마르티르 거리(Rue des Martyrs · Tranché 등)를 공략하세요!",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동 (몽마르트 언덕 계단/푸니쿨라)",
+              "distance": "약 550m",
+              "duration": "도보 9분 (푸니쿨라 2분)",
+              "cost": "도보 무료 · 푸니쿨라 이용 시 메트로 티켓 1장 (€2.50/인)"
+            }
           },
           {
             "time": "17:20",
@@ -878,7 +972,15 @@
             "shortsUrl": "https://www.youtube.com/shorts/rQ6p_yjUHnk",
             "shortsTitle": "(여행)10년전 몽마르트언덕 에 모였던 사람들(The people who gathered on Montmartre Hill 10 years ago)#몽마르뜨 #travel #여행",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 하산 (내리막길)",
+              "distance": "약 550m",
+              "duration": "도보 8분",
+              "note": "사크레쾨르에서 피갈 대로(Bouillon Pigalle)까지 내리막길이라 걷기 수월함"
+            }
           },
           {
             "time": "18:30",
@@ -931,7 +1033,16 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA4MTNfMzgg%2FMDAxNTk3MzE2MjY0OTY2.L-nZQnk7WF4sjrNqCyT1T5J2pa8OwZSYCd2Pg3_JFs0g.spwgVTPWSgcfjrYypbgfxYS6A_-wKG-hYtoeZ9fNodYg.JPEG.obonparis%2FDSC02204.jpg&type=sc960_832"
               }
             ],
-            "detail": "2/7(일) 18:30 성인 4명 예약 확정(22 Boulevard de Clichy, 75018 Paris · Pigalle역 바로 앞). QR 확인서가 저장되어 있으며 식사 후 우버나 메트로로 세느강 유람선 선착장으로 이동합니다."
+            "detail": "2/7(일) 18:30 성인 4명 예약 확정(22 Boulevard de Clichy, 75018 Paris · Pigalle역 바로 앞). QR 확인서가 저장되어 있으며 식사 후 우버나 메트로로 세느강 유람선 선착장으로 이동합니다.",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시/우버 강력 추천 (또는 🚇 메트로 2→9호선)",
+              "distance": "약 4.1km",
+              "duration": "택시 15분 · 메트로 26분",
+              "cost": "택시/우버 €13~18 (4인) · 메트로 €10 (4인)",
+              "note": "피갈→바토무슈 선착장(알마 다리)은 환승 필요! 저녁 식사 후 택시/우버가 가장 빠르고 편함"
+            }
           },
           {
             "time": "20:30",
@@ -973,7 +1084,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/BZVFYlJACBc",
             "shortsTitle": "센강유람선 바토무슈 #",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시/우버 추천 (바토무슈 하선 → 숙소)",
+              "distance": "약 2.1km",
+              "duration": "택시 7분 · 도보 25분",
+              "cost": "택시/우버 €9~12 (4인) · 메트로 €10 (4인)",
+              "note": "바토무슈 선착장(알마 다리)에서 밤 21:30 하선 후 우버 7분이면 Citadines 문 앞 도착"
+            }
           },
           {
             "time": "21:50",
@@ -1045,7 +1165,16 @@
             "photoLabel": "시테섬 이동",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjAxMDVfMjg4%2FMDAxNjQxMzcyMDk2MDgx.cUYncO7AOx_Bulh1yxPHi_2DoVt36vT-StbZm46pGHAg.E1EcvjucBsgY5OEceDiXt1x8ybFFyF4aV5eDlwgCq7wg.JPEG.danzzak78%2F%25C7%25C1%25B6%25FB%25BD%25BA%25BF%25A9%25C7%25E0_%25C6%25C4%25B8%25AE_%25BC%25BC%25B4%25C0%25B0%25AD-06804.jpg&type=sc960_832",
             "imageAlt": "시테섬으로 향하는 파리 세느강 아침 풍경",
-            "detail": "호텔 조식 후 세느강 중심부 시테섬으로 이동하는 구간입니다."
+            "detail": "호텔 조식 후 세느강 중심부 시테섬으로 이동하는 구간입니다.",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚇",
+              "mode": "메트로 10호선 직행 (또는 🚕 택시/우버)",
+              "distance": "약 4.8km",
+              "duration": "메트로 20분 · 택시 16분",
+              "cost": "메트로 €10 (4인) · 택시/우버 €14~18 (4인)",
+              "note": "숙소 앞 La Motte-Picquet역에서 10호선 환승 없이 Maubert-Mutualité역 하차 후 도보 5분"
+            }
           },
           {
             "time": "10:00",
@@ -1089,7 +1218,14 @@
             "shortsUrl": "https://www.youtube.com/shorts/yQDDotoowmI",
             "shortsTitle": "노트르담대성당 # 파리",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동 (시테섬 내부)",
+              "distance": "약 500m",
+              "duration": "도보 6분"
+            }
           },
           {
             "time": "11:00",
@@ -1137,7 +1273,14 @@
             "shortsUrl": "https://www.youtube.com/shorts/FNFqKqXiYao",
             "shortsTitle": "생트샤펠 # 파리",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동 (퐁뇌프 다리 건넘)",
+              "distance": "약 500m",
+              "duration": "도보 6분"
+            }
           },
           {
             "time": "10:45",
@@ -1180,7 +1323,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/UpgoCL7La9g",
             "shortsTitle": "도시를 여행하는 새로운 방식, 바 보야져 | 르 카페 루이 비통",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚶",
+              "mode": "도보 이동 (또는 🚕 택시 5분)",
+              "distance": "약 950m",
+              "duration": "도보 12분 · 택시 5분",
+              "cost": "도보 무료 · 택시/우버 €7~10 (4인)",
+              "note": "리볼리 거리·시청사(Hôtel de Ville)를 지나 마레 초입 스투시까지 평지 도보 12분"
+            }
           },
           {
             "time": "11:20",
@@ -1215,7 +1367,16 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjA0MTZfMTM1%2FMDAxNjUwMDQ5MTgzNjY0.MCbsqNs6tSr7pstPADL9XZYBuygzcVK7o7P7jw9jfNQg.4TWr7tvnQKg6l2A9CjjpM5lDwRg7OnDkMxVbQ5ow2zgg.JPEG.jb0679%2FIMG_6414.JPG&type=sc960_832"
               }
             ],
-            "detail": "마레 프랑 부르주아 거리까지 도보 5분 거리라 동선 우회가 전혀 없으며, 파리 챕터 한정판은 오전 입고 직후(11시~12시) 방문이 가장 유리합니다."
+            "detail": "마레 프랑 부르주아 거리까지 도보 5분 거리라 동선 우회가 전혀 없으며, 파리 챕터 한정판은 오전 입고 직후(11시~12시) 방문이 가장 유리합니다.",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚶",
+              "mode": "도보 쇼핑 산책 (프랑 부르주아 거리)",
+              "distance": "약 1.1km",
+              "duration": "도보 14분 (쇼핑하며 천천히 이동)",
+              "cost": "도보 무료 · 택시/우버 €7~10 (4인)",
+              "note": "스투시→프랑 부르주아→보쥬 광장→메르시로 이어지는 마레 핵심 도보 쇼핑 루트"
+            }
           },
           {
             "time": "11:55",
@@ -1271,7 +1432,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/fGkQq99PBCI",
             "shortsTitle": "파리 마레 지구 분위기",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시/우버 추천 (또는 🚇 메트로 1호선)",
+              "distance": "약 3.3km",
+              "duration": "택시 13분 · 메트로 20분 · 도보 40분",
+              "cost": "택시/우버 €12~16 (4인) · 메트로 €10 (4인)",
+              "note": "13:15 Les Antiquaires 예약 시간 준수! 메르시/보쥬광장에서 우버 타면 13분 만에 도착"
+            }
           },
           {
             "time": "13:15",
@@ -1336,7 +1506,16 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMDNfMzEg%2FMDAxNzk2Mjk5MDk5NTA0.o-L0UmpiOqnpf9h4gPQGFLDRgKz78j_Lgy0Svll2T8sg.7h__mBtR0d2Np43K5XGAc8d1EJMJ2VrBUiaih-QC7Nwg.JPEG%2F00_%25B4%25EB%25C7%25A5_%25BD%25E6%25B3%25D7%25C0%25CF.jpg&type=sc960_832"
               }
             ],
-            "detail": "식사 후 세느강 로얄 다리(Pont Royal) 또는 메트로 1·12호선을 타면 바로 오후 쇼핑 시작점인 콩코르드·생토노레 거리로 이어집니다."
+            "detail": "식사 후 세느강 로얄 다리(Pont Royal) 또는 메트로 1·12호선을 타면 바로 오후 쇼핑 시작점인 콩코르드·생토노레 거리로 이어집니다.",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "도보 산책 또는 🚕 택시/우버 (로얄 다리 건넘)",
+              "distance": "약 1.3km",
+              "duration": "도보 16분 · 택시 6분",
+              "cost": "도보 무료 · 택시/우버 €8~10 (4인)",
+              "note": "식사 후 세느강 다리를 건너 콩코르드 광장까지 걸으면 16분, 비 오거나 피곤하면 우버 6분"
+            }
           },
           {
             "time": "14:40",
@@ -1386,7 +1565,16 @@
                 "desc": "파리에서 가장 오래된 야외 유물(약 3,300년 전 제작)로 꼭대기 피라미디온이 순금박으로 빛납니다."
               }
             ],
-            "detail": "콩코르드 북쪽 석조 궁전 '오텔 드 라 마린(Hôtel de la Marine)' 안뜰에는 스페셜티 카페 Kawa Coffee와 Café Lapérouse도 자리해 있습니다."
+            "detail": "콩코르드 북쪽 석조 궁전 '오텔 드 라 마린(Hôtel de la Marine)' 안뜰에는 스페셜티 카페 Kawa Coffee와 Café Lapérouse도 자리해 있습니다.",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚇",
+              "mode": "메트로 1호선 (콩코르드→프랭클린 루즈벨트) 또는 🚕 택시",
+              "distance": "약 1.7km",
+              "duration": "메트로 8분 · 택시 7분 · 도보 22분",
+              "cost": "메트로 €10 (4인) · 택시/우버 €9~12 (4인)",
+              "note": "샹젤리제 하단부터 걸으면 22분(완만한 오르막) — 1호선 2정거장 또는 우버로 샹젤리제 중심 하차 추천"
+            }
           },
           {
             "time": "15:30",
@@ -1453,7 +1641,15 @@
             "shortsUrl": "https://www.youtube.com/shorts/pV1Twgdx65o",
             "shortsTitle": "라뒤레 마카롱, 경사로 있는 파리",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동 (샹젤리제 대로 직진)",
+              "distance": "약 750m",
+              "duration": "도보 9분",
+              "note": "라뒤레에서 개선문까지 샹젤리제 메인 가로수길 도보 9분"
+            }
           },
           {
             "time": "17:15",
@@ -1501,7 +1697,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/uvedAGu_1IU",
             "shortsTitle": "관광 명소인 줄 알았던 파리 개선문 도로에 숨겨진 살벌한 비밀? #일상의인문학",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시/우버 추천 (또는 🚇 메트로 6→4호선)",
+              "distance": "약 4.5km",
+              "duration": "택시 15분 · 메트로 25분",
+              "cost": "택시/우버 €13~18 (4인) · 메트로 €10 (4인)",
+              "note": "개선문→트로카데로는 6호선 3정거장(도보 18분), 이후 저녁 식당(생제르맹/마레)은 우버 이동 추천"
+            }
           },
           {
             "time": "18:30",
@@ -1560,7 +1765,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/nyc5oXt-NKA",
             "shortsTitle": "프랑스 메밀 갈레트 맛집",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시/우버 추천 (또는 🚇 메트로 10호선)",
+              "distance": "약 3.7km",
+              "duration": "택시 12분 · 메트로 18분",
+              "cost": "택시/우버 €12~15 (4인) · 메트로 €10 (4인)",
+              "note": "쇼핑백이 많은 날이므로 저녁 식사 후 숙소까지 택시/우버 1대(€12~15)가 가장 편함"
+            }
           },
           {
             "time": "20:20",
@@ -1650,7 +1864,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/evO2LKPthuo",
             "shortsTitle": "파리 에서 먹던 그 맛 그대로, 잠봉뵈르",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚆",
+              "mode": "RER C 직행 (또는 🚌 투어버스 / 🚕 택시)",
+              "distance": "약 18km",
+              "duration": "RER C 40분 · 차량 35~45분",
+              "cost": "RER C €10 (4인 · 파리 단일요금 €2.50/인) · 우버 €35~45 (4인)",
+              "note": "개별 이동 시 Champ de Mars Tour Eiffel역에서 RER C 탑승 → Versailles Château Rive Gauche 하차(도보 8분)"
+            }
           },
           {
             "time": "09:00",
@@ -1728,7 +1951,14 @@
             "shortsUrl": "https://www.youtube.com/shorts/JJ_QcOZSols",
             "shortsTitle": "왕의 권력과 예술이 빚어낸 찬란한 순간. 프랑스의 화려한 역사를 걷다, 베르사유",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동 (본궁 출구 → 정원 진입)",
+              "distance": "약 400m",
+              "duration": "도보 5분"
+            }
           },
           {
             "time": "11:15",
@@ -1775,7 +2005,14 @@
             "shortsUrl": "https://www.youtube.com/shorts/fOt2mJIXSc8",
             "shortsTitle": "베르사유 정원 최고의 디저트",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동 (정원 → 대운하 라 플로티유)",
+              "distance": "약 550m",
+              "duration": "도보 7분"
+            }
           },
           {
             "time": "13:00",
@@ -1821,7 +2058,16 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA2MThfMTc5%2FMDAxNjg3MDk1NDAzMzQ0.UK2i8y90THg4866nbW675nFGjUtoaqrrngBei1mEGqog.lbjR9SjrfZX_6SaL0-ZkPFtDzEAINWeccEdyZ158oCog.JPEG.sumin_ju%2F1687095402680.jpg&type=sc960_832"
               }
             ],
-            "detail": "베르사유 정원 대운하 입구에 위치한 레스토랑 La Flottille 외관 및 점심 메뉴 참고 사진입니다."
+            "detail": "베르사유 정원 대운하 입구에 위치한 레스토랑 La Flottille 외관 및 점심 메뉴 참고 사진입니다.",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚂",
+              "mode": "베르사유 꼬마기차(Petit Train) 또는 🚶 도보",
+              "distance": "약 1.2km",
+              "duration": "꼬마기차 8분 · 도보 16분",
+              "cost": "꼬마기차 €9/인 (4인 €36 · 왕복) · 도보 무료",
+              "note": "겨울 야외 정원 이동 시 꼬마기차나 골프카트 대여(시간당 ~€42)가 부모님 체력 절약에 최고"
+            }
           },
           {
             "time": "14:30",
@@ -1860,7 +2106,16 @@
                 "desc": "겉모습은 소박한 초가집이지만 내부는 정교한 왕실 응접실로 꾸며진 18세기 낭만주의 전원 건축의 걸작."
               }
             ],
-            "detail": "트리아농 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "트리아농 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚆",
+              "mode": "RER C 귀환 → 🚇 메트로 10호선 (또는 🚕 우버 직행)",
+              "distance": "약 20km",
+              "duration": "RER+메트로 55분 · 우버 40분",
+              "cost": "대중교통 €10 (4인) · 우버/택시 €35~45 (4인)",
+              "note": "트리아농에서 바로 르 봉 마르셰(라 그랑드 에피세리)로 갈 땐 4인 우버 직행이 시간·체력 크게 절약"
+            }
           },
           {
             "time": "16:30",
@@ -1916,7 +2171,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/TFDjftLVbdQ",
             "shortsTitle": "파리 에서 버터",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시/우버 추천 (또는 🚇 메트로 10→8호선)",
+              "distance": "약 4.0km",
+              "duration": "택시 15분 · 메트로 24분",
+              "cost": "택시/우버 €13~17 (4인) · 메트로 €10 (4인)",
+              "note": "19:00 JJ Beaumarchais 예약 확정! 버터·쇼핑백 든 상태라 우버/택시 직행 추천"
+            }
           },
           {
             "time": "19:00",
@@ -1989,7 +2253,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/qiIoEHQa7Pg",
             "shortsTitle": "한국인이 프랑스 여자와 파리 미슐렝 레스토랑 갔다가ㄷㄷ#shorts",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시/우버 추천 (또는 🚇 메트로 8호선 직행)",
+              "distance": "약 6.2km",
+              "duration": "택시 18분 · 메트로 25분",
+              "cost": "택시/우버 €16~22 (4인) · 메트로 €10 (4인)",
+              "note": "8호선(Chemin Vert→La Motte-Picquet) 직행도 편하지만 파리 마지막 밤엔 택시/우버 추천"
+            }
           },
           {
             "time": "21:00",
@@ -2057,7 +2330,15 @@
             "photoLabel": "파리 체크아웃",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20121123_173%2Fpeacefulxx_1353602626817vDLr4_JPEG%2FP1010232.jpg&type=sc960_832",
             "imageAlt": "파리 마지막 날 아침 세느강과 도심 풍경",
-            "detail": "파리 호텔 체크아웃 및 공항 이동 준비 참고 사진입니다."
+            "detail": "파리 호텔 체크아웃 및 공항 이동 준비 참고 사진입니다.",
+            "nextTransfer": {
+              "type": "included",
+              "emoji": "🚐",
+              "mode": "전용 차량 샌딩 (숙소 → 오를리 공항)",
+              "distance": "약 17km",
+              "duration": "차량 30~40분",
+              "cost": "패키지 포함 (별도 택시 시 좌안 정액 €36)"
+            }
           },
           {
             "time": "08:00",
@@ -2097,7 +2378,15 @@
             "photoLabel": "부엘링 항공",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA0MTNfMTM5%2FMDAxNzQ0NTU0NzM5MTc0.tECt32oHJYSzdasivmSPhhDf13BAIOK52_3kzrK7KIgg.p_GCgSpMVyF5lRkPpXwAlci6ihcNUnCFcNXipJI19Osg.JPEG%2FIMG_4045.jpg&type=sc960_832",
             "imageAlt": "바르셀로나 노선을 운항하는 부엘링(Vueling) 항공기",
-            "detail": "부엘링 체크인 및 탑승 참고 사진입니다. 탑승권과 여권을 미리 준비하세요."
+            "detail": "부엘링 체크인 및 탑승 참고 사진입니다. 탑승권과 여권을 미리 준비하세요.",
+            "nextTransfer": {
+              "type": "included",
+              "emoji": "✈️",
+              "mode": "부엘링 VY8015 탑승 (파리 ORY → 바르셀로나 BCN)",
+              "distance": "약 830km",
+              "duration": "비행 1시간 40분",
+              "cost": "패키지 항공 포함"
+            }
           },
           {
             "time": "11:45",
@@ -2129,7 +2418,15 @@
             "photoLabel": "바르셀로나 공항",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTAxMjJfMTYx%2FMDAxNTQ4MTQxNTAzMzU4.Hcq9WlKP5B3qvE_PX9iEg5BVN7oR5HgiGR1nhGneeoIg.OqriHi5--loUubZEfkCH4YuSnpnbAFEpGw8O9HRvMkcg.JPEG.nnihyo%2Foutput_934004067.jpg&type=sc960_832",
             "imageAlt": "바르셀로나 엘프라트 국제공항 제1터미널 내부",
-            "detail": "바르셀로나 공항 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "바르셀로나 공항 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "nextTransfer": {
+              "type": "included",
+              "emoji": "🚐",
+              "mode": "전용 차량 픽업 (BCN 공항 → Hotel Denit)",
+              "distance": "약 16km",
+              "duration": "차량 25~35분",
+              "cost": "패키지 포함 (별도 택시 시 €35~42 · 공항버스 4인 €29)"
+            }
           },
           {
             "time": "15:00경",
@@ -2157,7 +2454,14 @@
             "facilityTitle": "프런트 리셉션 & 소파 라운지 내부",
             "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDAxMjBfMjc5%2FMDAxNTc5NTEwNjcyMjc1.38yov-lVvjux4V5GQAg-viTFaVO6KlRSdfZprUTnzgcg.BCapFO9sSs8kb3_XYujUqesNdxzGLBlWPJNjpkQGjB8g.JPEG.majestichotelgroup%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C8%25A3%25C5%25DA_%25B5%25A5%25B4%25CF%25C6%25AE_%25C3%25DF%25C3%25B5_%25B1%25B3%25C5%25EB_%25C0%25A7%25C4%25A1_%25C1%25C1%25C0%25BA_%25C8%25A3%25C5%25DA_%25BC%25F7%25BC%25D2_%25BD%25BA%25C6%25E4%25C0%25CE_%25BF%25A9%25C7%25E0_hotel_denit_%25B0%25F8%25C7%25D7_%25B9%25F6%25BD%25BA_%25C1%25A4%25B7%25F9%25C0%25E5_%25B1%25EE%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5.jpg&type=sc960_832",
             "facilityAlt": "체크인 카운터와 폭신한 쿠션 소파가 놓인 1층 로비 내부",
-            "detail": "카탈루냐 광장(엘 코르테 잉글레스 백화점 뒤편) 조용한 보행자 골목에 위치해 치안과 정숙성이 뛰어나며, 지하 라운지에서 24시간 무료 커피·차를 이용할 수 있습니다."
+            "detail": "카탈루냐 광장(엘 코르테 잉글레스 백화점 뒤편) 조용한 보행자 골목에 위치해 치안과 정숙성이 뛰어나며, 지하 라운지에서 24시간 무료 커피·차를 이용할 수 있습니다.",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동 (고딕 지구 골목 산책)",
+              "distance": "약 500m",
+              "duration": "도보 6분"
+            }
           },
           {
             "time": "16:30",
@@ -2193,7 +2497,14 @@
                 "desc": "프랑스 루앙 대성당에서 영감을 받아 레이스처럼 섬세하게 조각된 중앙 첨탑과 14세기 카탈루냐 고딕 본당의 조화."
               }
             ],
-            "detail": "바르셀로나 대성당 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "바르셀로나 대성당 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동",
+              "distance": "약 120m",
+              "duration": "도보 2분"
+            }
           },
           {
             "time": "17:00",
@@ -2233,7 +2544,14 @@
                 "desc": "카탈루냐 주청사와 대통령 관저를 공중으로 잇는 네오고딕 아치교로, 하단 정중앙의 해골 조각 찾기가 필수 재미입니다."
               }
             ],
-            "detail": "산 자우메 광장 바로 옆 골목에 Right Side Coffee Bar(Carrer de l'Arc de Sant Ramon del Call, 11)가 위치하며, 대성당 바로 옆 카가너 인형 샵(Caganer.com)과 추로스 골목으로 자연스럽게 이어집니다."
+            "detail": "산 자우메 광장 바로 옆 골목에 Right Side Coffee Bar(Carrer de l'Arc de Sant Ramon del Call, 11)가 위치하며, 대성당 바로 옆 카가너 인형 샵(Caganer.com)과 추로스 골목으로 자연스럽게 이어집니다.",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동 (페트릭솔 추로스 골목)",
+              "distance": "약 300m",
+              "duration": "도보 4분"
+            }
           },
           {
             "time": "17:30",
@@ -2285,7 +2603,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/neWJrwDx2b0",
             "shortsTitle": "스페인 추로스 맛집",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚶",
+              "mode": "도보 이동 (또는 🚕 택시 4분)",
+              "distance": "약 850m",
+              "duration": "도보 11분 · 택시 4분",
+              "cost": "도보 무료 · 택시 €6~7 (4인)",
+              "note": "카탈루냐 광장을 가로질러 El Glop까지 평지 도보 11분 (18:30 예약 시간 맞춰 여유 이동)"
+            }
           },
           {
             "time": "18:30",
@@ -2346,7 +2673,14 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAxMjJfMTEg%2FMDAxNzY5MDE3MTA3NzA0.hgHf9Ymx6k-ZntS2zv2WQ1Wn7UfWbUPipOecfpWrJTYg.oIRCGvFVUoJGcMnE4sGpEeFFzk8b2t4XoMJc98Pm0jcg.JPEG%2Foutput%25A3%25DF144623228.jpg&type=sc960_832"
               }
             ],
-            "detail": "숙소(Hotel Denit) 도보 3분 거리의 El Glop(Casp 21)과 에이샴플레 3 Focs 모두 기와장 숯불 깔솟타다(Calçotada)와 정통 빠에야(해산물·먹물)를 함께 주문할 수 있어, 2/12 점심(Arcano 스테이크)·저녁(Bar Cañete 까라비네로)과 겹치지 않으면서 스페인 필수 메뉴를 완벽하게 채울 수 있습니다."
+            "detail": "숙소(Hotel Denit) 도보 3분 거리의 El Glop(Casp 21)과 에이샴플레 3 Focs 모두 기와장 숯불 깔솟타다(Calçotada)와 정통 빠에야(해산물·먹물)를 함께 주문할 수 있어, 2/12 점심(Arcano 스테이크)·저녁(Bar Cañete 까라비네로)과 겹치지 않으면서 스페인 필수 메뉴를 완벽하게 채울 수 있습니다.",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 복귀 (숙소 바로 인근)",
+              "distance": "약 300m",
+              "duration": "도보 4분"
+            }
           },
           {
             "time": "20:00",
@@ -2426,7 +2760,16 @@
             "facilityTitle": "크루아상 · 커피 모닝 조식",
             "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA5MTRfMTAz%2FMDAxNjk0Njc3MTQ3NTY1.luq50B8clohFF7w06kRHKWwrqa2uIlq8TcplQZ-H3lMg.rzO1DQ7_8jdAgFOGNlwhT_R2_H8WRUyTthKxTyo_CW4g.JPEG.cysbiue%2F20230914_143520.jpg&type=sc960_832",
             "facilityAlt": "든든하게 챙겨 먹는 유럽식 아침 식사 플레이트",
-            "detail": "호텔 조식 후 사그라다 파밀리아 오전 입장 시간에 맞춰 출발합니다."
+            "detail": "호텔 조식 후 사그라다 파밀리아 오전 입장 시간에 맞춰 출발합니다.",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시 추천 (또는 🚇 메트로 L2 직행)",
+              "distance": "약 2.4km",
+              "duration": "택시 9분 · 메트로 14분 · 도보 30분",
+              "cost": "택시 €7~9 (4인) · 메트로 €5 (4인·T-Casual)",
+              "note": "바르셀로나는 택시가 매우 저렴! 4인이면 택시 1대(€7~9)로 사그라다 입구 바로 하차 추천"
+            }
           },
           {
             "time": "09:00",
@@ -2476,7 +2819,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/Z9m6ykwKekQ",
             "shortsTitle": "144년 만에 드디어 완공! 🏰 가우디가 50cm 낮춰 지은 세계 최고 성당 # 사그라다파밀리아 #유럽여행",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚶",
+              "mode": "도보 산책 (가우디 보행자 거리 · 또는 🚕 택시 4분)",
+              "distance": "약 950m",
+              "duration": "도보 12분 · 택시 4분",
+              "cost": "도보 무료 · 택시 €6~7 (4인)",
+              "note": "사그라다와 산 파우를 잇는 예쁜 직선 보행자 거리(Avinguda de Gaudí)라 도보 산책 강력 추천!"
+            }
           },
           {
             "time": "11:00",
@@ -2520,7 +2872,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/gV6w5Vb2wD0",
             "shortsTitle": "바르셀로나 산 파우 병원 (Recinte Modernista)",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시 추천 (또는 🚇 메트로 L5)",
+              "distance": "약 2.8km",
+              "duration": "택시 10분 · 메트로 16분 · 도보 35분",
+              "cost": "택시 €8~11 (4인) · 메트로 €5 (4인·T-Casual)",
+              "note": "점심 식당(Mercader)까지 거리 2.8km — 4인 택시 10분 이동이 가장 깔끔함"
+            }
           },
           {
             "time": "12:15",
@@ -2571,7 +2932,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/_dwO40MXKsc",
             "shortsTitle": "🇪🇸 타파스 바 가면 저처럼 실수하지 마세요!",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시 강력 추천 (구엘 공원 언덕길!)",
+              "distance": "약 3.0km",
+              "duration": "택시 12분 · 메트로+언덕도보 32분",
+              "cost": "택시 €9~12 (4인) · 메트로 €5 (4인·T-Casual)",
+              "note": "메트로 하차 후 가파른 오르막을 15분 걸어야 함! 4인 가족은 무조건 택시로 정문 앞 하차 추천"
+            }
           },
           {
             "time": "14:15",
@@ -2617,7 +2987,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/TJCoSuXkOVU",
             "shortsTitle": "구엘공원 을 그리다 | 버려질 돌로 지은, 백 년의 길",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시 추천 (또는 🚇 메트로 L3)",
+              "distance": "약 2.8km",
+              "duration": "택시 10분 · 메트로 22분",
+              "cost": "택시 €8~11 (4인) · 메트로 €5 (4인·T-Casual)",
+              "note": "구엘 공원 하산 후 그라시아 거리(카사 밀라)까지 택시 10분이면 바로 도착"
+            }
           },
           {
             "time": "16:30",
@@ -2667,7 +3046,14 @@
             "shortsUrl": "https://www.youtube.com/shorts/QUYXEPMbPlg",
             "shortsTitle": "가우디의 작품 까사 밀라 3개의 생명체",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동 (그라시아 명품 거리 직진)",
+              "distance": "약 550m",
+              "duration": "도보 7분"
+            }
           },
           {
             "time": "17:15",
@@ -2717,7 +3103,14 @@
             "shortsUrl": "https://www.youtube.com/shorts/pwnuknEW-Ao",
             "shortsTitle": "왜 아래층 창이 더 클까? | 가우디의 카사 바트요 #Shorts",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동",
+              "distance": "약 400m",
+              "duration": "도보 5분"
+            }
           },
           {
             "time": "18:05",
@@ -2752,7 +3145,14 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA0MDZfMTQw%2FMDAxNzQzOTQ5MzI3MDcx.9L6qK5RI2UdTKaNJjjJJJwGxMVnMAVq4PgN0g7AoM_Ag.o3Asb9gOCMuPKbWiU_w9jbKgVt4FGJwAr1Hg4CnmgUcg.JPEG%2FIMG_1249.jpg&type=sc960_832"
               }
             ],
-            "detail": "유리병 오일류는 귀국 시 반드시 위탁 수하물에 완충 포장해 넣으세요. 비니투스까지 도보 3분입니다."
+            "detail": "유리병 오일류는 귀국 시 반드시 위탁 수하물에 완충 포장해 넣으세요. 비니투스까지 도보 3분입니다.",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동",
+              "distance": "약 300m",
+              "duration": "도보 4분"
+            }
           },
           {
             "time": "19:00",
@@ -2809,7 +3209,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/DgZF-Fccrks",
             "shortsTitle": "바르셀로나 여행 가면 꼭 먹어봐야 할 꿀대구",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚶",
+              "mode": "도보 복귀 (또는 🚕 택시 4분)",
+              "distance": "약 900m",
+              "duration": "도보 11분 · 택시 4분",
+              "cost": "도보 무료 · 택시 €6~7 (4인)",
+              "note": "그라시아 거리 따라 카탈루냐 광장까지 내려오면 숙소까지 도보 11분 (쇼핑백 많으면 택시 €6)"
+            }
           },
           {
             "time": "20:40",
@@ -2891,7 +3300,14 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA2MTZfODYg%2FMDAxNTkyMzA1ODMzMTI5.P6IkVCDu5FMqDoMdipGmud0GONaI_fSyLyLPK7m5E7sg.me__m35StKx01RFCv2TQ40fBYMVZ48OFoIj-I7_ihQsg.JPEG.songyh0624%2F20200612_%25BD%25BA%25C6%25E4%25C0%25CE_%25B4%25DE%25C6%25D8%25C0%25CC%25BB%25A7__%25BF%25A3%25BB%25E7%25C0%25CC%25B8%25B6%25B4%25D9__Ensa%253Fmada_%2528ensaimada%2529__001.jpg&type=sc960_832"
               }
             ],
-            "detail": "Forn Mistral(Ronda de Sant Antoni, 96)에서 아침 빵을 테이크아웃해 람블라스·보케리아 시장으로 걸어가면 동선이 매끄럽습니다."
+            "detail": "Forn Mistral(Ronda de Sant Antoni, 96)에서 아침 빵을 테이크아웃해 람블라스·보케리아 시장으로 걸어가면 동선이 매끄럽습니다.",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동 (람블라스 거리 방면)",
+              "distance": "약 750m",
+              "duration": "도보 9분"
+            }
           },
           {
             "time": "09:45",
@@ -2934,7 +3350,14 @@
             "shortsUrl": "https://www.youtube.com/shorts/kQWnM0rygc4",
             "shortsTitle": "보케리아 시장 바르셀로나 #크루즈",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동 (고딕 지구 가로지름)",
+              "distance": "약 650m",
+              "duration": "도보 8분"
+            }
           },
           {
             "time": "10:45",
@@ -2982,7 +3405,14 @@
             "shortsUrl": "https://www.youtube.com/shorts/4j7ygkGfP1U",
             "shortsTitle": "스페인에서 먹고 반한 츄러스 맛집 정리 #",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동 (엘 보른 몬카다 거리)",
+              "distance": "약 350m",
+              "duration": "도보 4분"
+            }
           },
           {
             "time": "11:30",
@@ -3034,7 +3464,14 @@
             "shortsUrl": "https://www.youtube.com/shorts/-AGHhs74UbI",
             "shortsTitle": "피카소 미술관 (스페인 미술",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동 (피카소 미술관 바로 인근)",
+              "distance": "약 250m",
+              "duration": "도보 3분"
+            }
           },
           {
             "time": "13:15",
@@ -3087,7 +3524,14 @@
                 "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjhfNTkg/MDAxNzk1ODQ2NjA2NzYz.5e0A_eyQGDy08IWA4mDAlSNd-3LMurKdA-Vmapq7pdog.Ym2wn827IysSY0febQqyhSa3EkZ9r9Lp1HvSC2xpqVsg.JPEG/900_20261104_190040.jpg?type=w800"
               }
             ],
-            "detail": "피카소 미술관 도보 3분(Carrer dels Mercaders, 10) 거리의 고평점(★4.6) 그릴 레스토랑입니다. 따뜻한 실내에서 점심은 육류·그릴, 저녁(Bar Cañete)은 까라비네로·해산물로 완벽하게 나눠 즐깁니다."
+            "detail": "피카소 미술관 도보 3분(Carrer dels Mercaders, 10) 거리의 고평점(★4.6) 그릴 레스토랑입니다. 따뜻한 실내에서 점심은 육류·그릴, 저녁(Bar Cañete)은 까라비네로·해산물로 완벽하게 나눠 즐깁니다.",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동 (엘 보른 골목)",
+              "distance": "약 400m",
+              "duration": "도보 5분"
+            }
           },
           {
             "time": "14:20",
@@ -3127,7 +3571,14 @@
             "shortsUrl": "https://www.youtube.com/shorts/Ezaz_1Cf0C8",
             "shortsTitle": "(탐방)항구 노동자들 힘으로 건립한 성당, 산타 마리아 델 마르 성당 #성당 #스페인 #바르셀로나 #가톨릭 #중세유럽",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동 (성당 바로 옆 골목)",
+              "distance": "약 180m",
+              "duration": "도보 2분"
+            }
           },
           {
             "time": "14:50",
@@ -3175,7 +3626,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/r-nBmQ50Q0I",
             "shortsTitle": "바르셀로나 호프만 베이커리 크루아상",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시 추천 (또는 🚶 도보 산책)",
+              "distance": "약 1.5km",
+              "duration": "택시 6분 · 도보 19분",
+              "cost": "택시 €6~8 (4인) · 버스 V17 €5 (4인·T-Casual)",
+              "note": "도보 19분 거리 — 엘 보른에서 바르셀로네타 해변까지 택시 6분(€6~8)으로 체력 절약 추천"
+            }
           },
           {
             "time": "15:30",
@@ -3215,7 +3675,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/ug9nQpEU67A",
             "shortsTitle": "(여행) 바르셀로네타 해변 의 추억 #",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚶",
+              "mode": "해변 산책로 도보 이동 (또는 🚕 택시 4분)",
+              "distance": "약 1.0km",
+              "duration": "도보 13분 · 택시 4분",
+              "cost": "도보 무료 · 택시 €6~7 (4인)",
+              "note": "지중해 요트 선착장을 따라 걷는 평지 산책 13분"
+            }
           },
           {
             "time": "16:30",
@@ -3251,7 +3720,16 @@
                 "desc": "람블라스 거리의 보행 축을 지중해 바다 한가운데까지 자연스럽게 연장한 바르셀로나 친수 공간의 백미."
               }
             ],
-            "detail": "포트 벨 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "포트 벨 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시 추천 (또는 🚇 메트로 L3)",
+              "distance": "약 1.7km",
+              "duration": "택시 7분 · 메트로 12분 · 도보 22분",
+              "cost": "택시 €7~9 (4인) · 메트로 €5 (4인·T-Casual)",
+              "note": "오후 휴식하러 호텔로 복귀할 땐 4인 택시 7분(€7~9)이 최고"
+            }
           },
           {
             "time": "17:30",
@@ -3284,7 +3762,16 @@
             "facilityTitle": "1층 DE NIT 통창 티 라운지 내부",
             "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA1MjBfMTA0%2FMDAxNTg5OTA1Mjk1MTg3.wY2CLyeNG8CiVRQsfnf79G_B7U64iDw0Y_rRxbV3OuMg.dKfZaYGeerWqSl4t1TTki7b00spK4qzi6wszpcO5ZSsg.JPEG.majestichotelgroup%2F%25B0%25A1%25BC%25BA%25BA%25F1_%25C1%25C1%25C0%25BA_%25C8%25A3%25C5%25DA_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA.jpg&type=sc960_832",
             "facilityAlt": "DE NIT 로고 유리창 옆 아늑한 화이트 라운지 좌석",
-            "detail": "해변 산책 후 저녁 만찬(Bar Cañete 도보 12분 · 택시 4분) 전 호텔에서 잠시 체력을 충전하는 구간입니다."
+            "detail": "해변 산책 후 저녁 만찬(Bar Cañete 도보 12분 · 택시 4분) 전 호텔에서 잠시 체력을 충전하는 구간입니다.",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시 추천 (또는 🚶 람블라스 도보)",
+              "distance": "약 1.0km",
+              "duration": "택시 4분 · 도보 12분",
+              "cost": "택시 €6~7 (4인) · 도보 무료",
+              "note": "22:15 밤 시간대 예약이므로 4인 택시(4분 · €6~7)로 안전하게 문 앞 이동 추천"
+            }
           },
           {
             "time": "22:15",
@@ -3341,7 +3828,16 @@
             "shortsUrl": "https://www.youtube.com/shorts/Etans2iYjLA",
             "shortsTitle": "세계에서 가장 비싼 새우 까라비네로",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚕",
+              "mode": "택시 강력 추천 (심야 복귀)",
+              "distance": "약 1.0km",
+              "duration": "택시 4분 · 도보 12분",
+              "cost": "택시 €6~8 (4인 · 심야할증 포함)",
+              "note": "23:45 늦은 밤이므로 택시 4분으로 안전하게 숙소 복귀 추천"
+            }
           },
           {
             "time": "23:45",
@@ -3415,7 +3911,14 @@
             "photoLabel": "체크아웃 · 조식",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAyMTdfMjUz%2FMDAxNzA4MTAyMzMwNDEy.8-ynd2MdvwHt_HWj4TVeeIyrTd75gkhCrubkHkIFxswg.5n8RBx8dfx4pSbbs0nhSn99-5XRuGpqNzVCTsbQGiI0g.JPEG.shjeong8874%2F20230720_080533.jpg&type=sc960_832",
             "imageAlt": "바르셀로나 호텔 아침 식사 플레이트",
-            "detail": "체크아웃 후 호텔 프런트에 캐리어를 맡기고 가볍게 오전 산책을 나섭니다."
+            "detail": "체크아웃 후 호텔 프런트에 캐리어를 맡기고 가볍게 오전 산책을 나섭니다.",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동",
+              "distance": "약 350m",
+              "duration": "도보 4분"
+            }
           },
           {
             "time": "09:30",
@@ -3450,7 +3953,14 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzA3MTNfMjYy%2FMDAxNDk5OTU3NzI1Mjcy._y5Kgj4daU645WWU6UVwC-OLfcR8gdGmwNN3_LBpp7Eg.7T2UNrZGWo36gxSM8jWpAqATAxwLTTCvbAPvYDouxjwg.JPEG.ceosgkim%2FSGK_5833R-2.JPG&type=sc960_832"
               }
             ],
-            "detail": "카탈루냐 음악당 바로 옆 골목에 있어 오전 투어 대기 전 커피 한 잔 즐기기에 동선이 완벽합니다."
+            "detail": "카탈루냐 음악당 바로 옆 골목에 있어 오전 투어 대기 전 커피 한 잔 즐기기에 동선이 완벽합니다.",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동 (바로 옆 건물)",
+              "distance": "약 130m",
+              "duration": "도보 2분"
+            }
           },
           {
             "time": "10:00",
@@ -3490,7 +4000,14 @@
                 "desc": "프랑코 독재 시절 금지되었던 카탈루냐어 노래를 몰래 부르며 민족 정체성을 지켜낸 역사적 성지이기도 합니다."
               }
             ],
-            "detail": "카탈루냐 음악당 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "카탈루냐 음악당 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동",
+              "distance": "약 650m",
+              "duration": "도보 8분"
+            }
           },
           {
             "time": "11:30",
@@ -3526,7 +4043,14 @@
                 "desc": "높이 30m의 붉은 벽돌 아치 꼭대기에 날개 달린 명예의 박쥐 조각(하우메 1세 왕의 상징)과 스페인 왕관 문장이 빛납니다."
               }
             ],
-            "detail": "바르셀로나 개선문 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요."
+            "detail": "바르셀로나 개선문 참고 자료입니다. 지도 핀은 대표 위치로 실제 입구·집합 장소와 다를 수 있어요. 정확한 입구, 운영시간, 접근성은 구글맵과 공식 안내에서 확인하세요.",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동 (개선문 산책로 직진)",
+              "distance": "약 700m",
+              "duration": "도보 9분"
+            }
           },
           {
             "time": "12:00",
@@ -3566,7 +4090,14 @@
             "shortsUrl": "https://www.youtube.com/shorts/yWe7t8p58xk",
             "shortsTitle": "✨ 낭만과 비극이 공존하는 곳, 바르셀로나 시우타데야 공원",
             "shortsType": "direct",
-            "shortsLabel": "▶ 쇼츠 보기"
+            "shortsLabel": "▶ 쇼츠 보기",
+            "nextTransfer": {
+              "type": "walk",
+              "emoji": "🚶",
+              "mode": "도보 이동 (엘 보른 진입)",
+              "distance": "약 700m",
+              "duration": "도보 9분"
+            }
           },
           {
             "time": "13:00",
@@ -3609,7 +4140,16 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA3MDZfMTM0%2FMDAxNjg4NjQ2ODc4Njk0.PBFC74kfXPvpshKECKX53SuWRd1mkWfxwr3l75wrrHIg.WCFJUxAuKcAV_IXdM5lDuBftYDnymD3onpES7NyHC5Eg.JPEG.vitaveler%2Fbatch_KakaoTalk_20230706_210959925_21.jpg&type=sc960_832"
               }
             ],
-            "detail": "액체·잼·올리브오일류는 15:00 호텔 짐 찾기 때 반드시 위탁 수하물 캐리어 안에 넣어 포장하세요."
+            "detail": "액체·잼·올리브오일류는 15:00 호텔 짐 찾기 때 반드시 위탁 수하물 캐리어 안에 넣어 포장하세요.",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚶",
+              "mode": "도보 복귀 (또는 🚕 택시 4분)",
+              "distance": "약 950m",
+              "duration": "도보 12분 · 택시 4분",
+              "cost": "도보 무료 · 택시 €6~7 (4인)",
+              "note": "마지막 선물·투론 쇼핑백이 무거우면 택시 4분(€6~7)으로 숙소 복귀"
+            }
           },
           {
             "time": "15:00",
@@ -3642,7 +4182,15 @@
             "facilityTitle": "프런트 데스크 & 대기 소파",
             "facilityImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDAxMjBfMjc5%2FMDAxNTc5NTEwNjcyMjc1.38yov-lVvjux4V5GQAg-viTFaVO6KlRSdfZprUTnzgcg.BCapFO9sSs8kb3_XYujUqesNdxzGLBlWPJNjpkQGjB8g.JPEG.majestichotelgroup%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C8%25A3%25C5%25DA_%25B5%25A5%25B4%25CF%25C6%25AE_%25C3%25DF%25C3%25B5_%25B1%25B3%25C5%25EB_%25C0%25A7%25C4%25A1_%25C1%25C1%25C0%25BA_%25C8%25A3%25C5%25DA_%25BC%25F7%25BC%25D2_%25BD%25BA%25C6%25E4%25C0%25CE_%25BF%25A9%25C7%25E0_hotel_denit_%25B0%25F8%25C7%25D7_%25B9%25F6%25BD%25BA_%25C1%25A4%25B7%25F9%25C0%25E5_%25B1%25EE%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5.jpg&type=sc960_832",
             "facilityAlt": "수하물 보관 서비스를 제공하는 1층 리셉션 내부",
-            "detail": "보관해 둔 캐리어를 찾고 마지막으로 액체류 선물(올리브오일 등)을 위탁 캐리어에 넣은 뒤 공항으로 이동합니다."
+            "detail": "보관해 둔 캐리어를 찾고 마지막으로 액체류 선물(올리브오일 등)을 위탁 캐리어에 넣은 뒤 공항으로 이동합니다.",
+            "nextTransfer": {
+              "type": "included",
+              "emoji": "🚐",
+              "mode": "전용 차량 샌딩 (Hotel Denit → BCN 공항)",
+              "distance": "약 16km",
+              "duration": "차량 25~35분",
+              "cost": "패키지 포함 (별도 택시 시 €35~42)"
+            }
           },
           {
             "time": "16:00",
@@ -3682,7 +4230,15 @@
             "photoLabel": "BCN 공항 택스리펀",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA0MDVfNDAg%2FMDAxNTU0NDc0Njg4MTMx.u9XOnQmZzAH_WHZsdISrkY5QVcQ_HX-jcBC8xXb0ZLwg.zPaEupOjvK0xtlSCLWC60paCaBNupxcNxVH3-19-SsQg.JPEG.fromrei8%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25B0%25F8%25C7%25D7_%25C5%25C3%25BD%25BA%25B8%25AE%25C6%25DD_%25B8%25E9%25BC%25BC%25C1%25A1_%25B1%25B3%25C5%25EB%25B1%25C7_%25C6%25C1_%25288%2529.JPG&type=sc960_832",
             "imageAlt": "바르셀로나 공항 택스리펀(DIVA) 및 면세 구역",
-            "detail": "파리 구매분과 바르셀로나 구매분 모두 최종 EU 출국지인 바르셀로나 공항에서 한 번에 세금 환급 처리를 진행합니다."
+            "detail": "파리 구매분과 바르셀로나 구매분 모두 최종 EU 출국지인 바르셀로나 공항에서 한 번에 세금 환급 처리를 진행합니다.",
+            "nextTransfer": {
+              "type": "included",
+              "emoji": "✈️",
+              "mode": "아시아나 OZ512 직항 탑승 (BCN → ICN)",
+              "distance": "약 9,600km",
+              "duration": "비행 12시간 20분",
+              "cost": "패키지 항공 포함"
+            }
           },
           {
             "time": "20:40",
@@ -3729,7 +4285,15 @@
             "photoLabel": "인천공항 도착",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2FMjAxODEwMDJfNDIg%2FMDAxNTM4NDY3MTUyODQy.Tk-zQ3AcN5Ng0XFzIoK9hRI8eSdIRsXusSnkHpKiOBAg.N9rp_pae-GJgB5raYfU0JwLUY-HVq9u3NwLFQvULxE4g.JPEG.0meechea%2FIE002272783_STD.jpg&type=sc960_832",
             "imageAlt": "인천국제공항 제2터미널 도착 로비",
-            "detail": "인천공항 T2 입국 및 위탁 수하물 수령 구간입니다."
+            "detail": "인천공항 T2 입국 및 위탁 수하물 수령 구간입니다.",
+            "nextTransfer": {
+              "type": "ride",
+              "emoji": "🚐",
+              "mode": "공항 리무진버스 또는 🚕 콜밴/택시 (인천 T2 → 자택)",
+              "distance": "서울 기준 약 60km",
+              "duration": "차량 60~80분",
+              "cost": "리무진 4인 약 68,000원 · 대형택시/콜밴 약 9~11만원"
+            }
           },
           {
             "time": "2/14 18:40",
