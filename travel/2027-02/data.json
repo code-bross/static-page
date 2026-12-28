@@ -2289,9 +2289,13 @@
           },
           {
             "time": "18:30",
-            "title": "저녁 — 2월 제철 깔솟(대파구이) & 빠에야 (El Glop · 3 Focs)",
-            "desc": "2월 바르셀로나 겨울 제철 특미 '깔솟(Calçots·참숯 통대파구이+로메스코 소스)'과 스페인 대표 메뉴 '해산물·먹물 빠에야'를 한 번에 즐기는 필수 코스! 숙소(Hotel Denit) 도보 3분 거리의 화덕·빠에야 전문점 El Glop(문무농 추천) 또는 소유기 브이로그에서 극찬한 칼솟·빠에야 맛집 3 Focs(에이샴플레 · 숙소 도보 12분) 중 선택하세요.",
+            "title": "저녁 — 2월 제철 깔솟(대파구이) & 빠에야 (El Glop Plaça Catalunya · 4인 예약)",
+            "desc": "숙소(Hotel Denit) 도보 3분 거리의 화덕·빠에야 전문점 'El Glop Plaça Catalunya(★4.4 · Carrer de Casp, 21)' 18:30 성인 4명 예약 완료! 2월 바르셀로나 겨울 제철 특미 '깔솟(Calçots·참숯 통대파구이+로메스코 소스)'과 정통 '해산물·먹물 빠에야'를 한 번에 즐깁니다.",
             "tags": [
+              {
+                "type": "resv-done",
+                "text": "✅ 예약완료 · 18:30 (4인)"
+              },
               {
                 "type": "incl",
                 "text": "2월 제철 깔솟 · 빠에야"
@@ -2315,16 +2319,18 @@
             "lat": 41.3895,
             "lng": 2.1725,
             "photoQuery": "El Glop 3 Focs Calcots Paella Barcelona",
-            "photoLabel": "깔솟(대파구이) & 빠에야 · El Glop · 3 Focs",
+            "photoLabel": "El Glop Plaça Catalunya (18:30 예약)",
             "isRestaurant": true,
-            "restaurantName": "El Glop (숙소 도보 3분) & 3 Focs (소유기 추천) — 깔솟 & 빠에야",
+            "restaurantName": "El Glop Plaça Catalunya (★4.4 · 4인 예약 확정)",
             "reservation": {
-              "status": "required",
-              "badge": "📅 예약 필요",
-              "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
-              "tip": "2월은 깔솟(Calçots) 제철 성수기입니다. 깔솟과 빠에야를 함께 즐기려면 El Glop(구글맵 예약) 또는 3 Focs(구글맵 예약) 4인석을 미리 확보하세요!",
+              "status": "confirmed",
+              "badge": "✅ 예약완료",
+              "when": "2027.02.10 (수) 18:30 · 성인 4명 (CoverManager 예약)",
+              "tip": "주소: Carrer de Casp, 21, Eixample, 08010 Barcelona (Hotel Denit 도보 3분) · 위 '예약완료' 배지를 누르면 예약 확인서가 열립니다!",
+              "proofImage": "images/resv_el_glop.png",
+              "proofCaption": "El Glop Plaça Catalunya 예약 확인서 · 2027.02.10 (수) 18:30 · 4명 (CoverManager)",
               "url": "https://maps.app.goo.gl/usSqN1f8GxqXgufh9",
-              "urlLabel": "🗓️ El Glop 구글맵 예약"
+              "urlLabel": "📍 El Glop 구글맵"
             },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEyMTJfMTc1%2FMDAxNzAyMzgzNjkyOTQ3.LaOoGbO2q70VjQfHTus-8MTiCj9eH1v9BjT_MBaFaS0g.3nhB3_S9_P-si0oh-SukRSdugWADmOkSmLGQ3Vd2aKQg.JPEG.pulitzerhotels%2F1212_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25BF%25A9%25C7%25E0_%25BC%25F7%25BC%25D2_%25C3%25DF%25C3%25B5___%25C5%25D7%25B6%25F3%25BD%25BA_%25C0%25D6%25B4%25C2_%25B0%25B4%25BD%25C7.jpg&type=sc960_832",
             "storeAlt": "카탈루냐 광장·숙소 도보 3분 거리의 Braseria El Glop 입구 외관",
@@ -2377,7 +2383,7 @@
           }
         ],
         "tip": "💡 이동일 & 깔솟·빠에야 팁: 2월 제철 대파구이 '깔솟(Calçots)'과 정통 '빠에야'를 함께 맛볼 수 있는 El Glop(숙소 도보 3분) 또는 3 Focs에서 저녁을 즐긴 뒤 20:00 숙소로 복귀해 휴식하세요.",
-        "route": "파리 체크아웃 → ORY 공항 → BCN 공항 → Hotel Denit 체크인 → 대성당·비스베 다리·Right Side Coffee → 18:30 깔솟 & 빠에야 저녁 → 20:00 Hotel Denit 숙소 복귀."
+        "route": "파리 체크아웃 → ORY 공항 → BCN 공항 → Hotel Denit 체크인 → 대성당·비스베 다리·Right Side Coffee → 18:30 El Glop 깔솟·빠에야 저녁(4인 예약완료) → 20:00 Hotel Denit 숙소 복귀."
       },
       {
         "dayNum": "DAY 6",
@@ -3032,12 +3038,12 @@
           },
           {
             "time": "13:15",
-            "title": "엘 보른 점심 — Arcano (숯불 스테이크 & 지중해 그릴 · ★4.6)",
-            "desc": "피카소 미술관 도보 3분 · 산타 마리아 델 마르 도보 4분! 17세기 석조 아치 실내 공간에서 숯불 소고기 스테이크·이베리코 그릴·부라타 샐러드·파스타를 즐깁니다. 저녁 Bar Cañete(까라비네로·해산물)와 겹치지 않는 육류·그릴 중심 점심입니다.",
+            "title": "엘 보른 점심 — Arcano (숯불 스테이크 & 지중해 그릴 · 4인 예약)",
+            "desc": "피카소 미술관 도보 3분 · 산타 마리아 델 마르 도보 4분! 17세기 석조 아치 실내 공간 'Arcano(★4.6)' 13:15 성인 4명 예약 확정(장모님 동반 창가석 요청 완료). 숯불 소고기 스테이크·이베리코 그릴·트러플 소볼살 라비올리·부라타 샐러드를 즐깁니다.",
             "tags": [
               {
-                "type": "book",
-                "text": "📅 사전 온라인 예약 권장"
+                "type": "resv-done",
+                "text": "✅ 예약완료 · 13:15 (4인)"
               }
             ],
             "links": [
@@ -3047,23 +3053,25 @@
               },
               {
                 "url": "https://www.arcanobarcelona.com/",
-                "text": "🗓️ Arcano 공식 예약"
+                "text": "📜 Arcano 공식 사이트"
               }
             ],
             "id": "day-7-stop-4",
             "lat": 41.3853,
             "lng": 2.1782,
             "photoQuery": "Arcano Restaurant Barcelona",
-            "photoLabel": "엘 보른 Arcano 그릴 점심",
+            "photoLabel": "엘 보른 Arcano (13:15 예약)",
             "isRestaurant": true,
-            "restaurantName": "Arcano (아르카노 · ★4.6 엘 보른 17세기 석조 아치 숯불 스테이크·지중해 그릴)",
+            "restaurantName": "Arcano (아르카노 · ★4.6 · 4인 예약 확정)",
             "reservation": {
-              "status": "required",
-              "badge": "📅 예약 필요",
-              "when": "출발 2~3주 전 (2027년 1월 중순)",
-              "tip": "피카소 미술관 바로 옆 인기 레스토랑으로 금요일 점심 4인 테이블은 공식 사이트(arcanobarcelona.com) 사전 예약을 권장합니다",
+              "status": "confirmed",
+              "badge": "✅ 예약완료",
+              "when": "2027.02.12 (금) 13:15 · 성인 4명 (Youngkil · TheFork 확정)",
+              "tip": "주소: Carrer dels Mercaders, 10, Barcelona (피카소 미술관 도보 3분) · 장모님 동반 창가석 요청 완료 · 위 '예약완료' 배지 클릭 시 예약 확인서 표시!",
+              "proofImage": "images/resv_arcano.png",
+              "proofCaption": "Arcano 예약 확인서 · 2027.02.12 (금) 13:15 · 4명 (Youngkil · 창가석 요청)",
               "url": "https://www.arcanobarcelona.com/",
-              "urlLabel": "🗓️ 공식 예약 페이지"
+              "urlLabel": "📜 공식 사이트"
             },
             "storeImage": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjhfMyAg/MDAxNzk1ODQ2NjA1MjUy.mzmS3m6ETxgc5QHWfLBOUXKjwwhtOra6e9TqFCqFfF4g.ieVYJT4BDQezfbiUyyg8qfg4iHKdvR4u3sE6U5dwg4og.JPEG/900_20261104_182930.jpg?type=w800",
             "storeAlt": "엘 보른 17세기 석조 아치 동굴 실내 분위기의 Arcano 레스토랑",
@@ -3279,13 +3287,13 @@
             "detail": "해변 산책 후 저녁 만찬(Bar Cañete 도보 12분 · 택시 4분) 전 호텔에서 잠시 체력을 충전하는 구간입니다."
           },
           {
-            "time": "19:30",
-            "title": "바르셀로나 마지막 만찬 — Bar Cañete (까라비네로 & 해산물 타파스 · ★4.6)",
-            "desc": "보케리아 시장 도보 5분! 바르셀로나 최상위 평점(★4.6) 해산물 타파스 명가 Bar Cañete에서 황제새우 '까라비네로 그릴'과 제철 해산물로 마지막 밤을 장식합니다. 실내가 따뜻하고 쾌적해 2월 4인 가족 만찬에 최적입니다.",
+            "time": "22:15",
+            "title": "바르셀로나 마지막 만찬 — Bar Cañete (까라비네로 & 해산물 타파스 · 4인 예약)",
+            "desc": "보케리아 시장 도보 5분(Carrer de la Unió, 17)! 바르셀로나 최상위 평점(★4.6) 해산물 타파스 명가 'Bar Cañete' 22:15 성인 4명 예약 확정(장모님 동반 창가석 요청 완료). 황제새우 '까라비네로 그릴'과 제철 해산물 타파스로 스페인 밤 문화를 제대로 즐기며 마지막 밤을 장식합니다.",
             "tags": [
               {
-                "type": "book",
-                "text": "📅 사전 온라인 예약 필수"
+                "type": "resv-done",
+                "text": "✅ 예약완료 · 22:15 (4인)"
               }
             ],
             "links": [
@@ -3295,23 +3303,25 @@
               },
               {
                 "url": "https://barcanete.com/en/bookings/",
-                "text": "🗓️ Bar Cañete 공식 예약"
+                "text": "📜 Bar Cañete 공식 사이트"
               }
             ],
             "id": "day-7-stop-9",
             "lat": 41.3792,
             "lng": 2.1731,
             "photoQuery": "Bar Canete Barcelona",
-            "photoLabel": "Bar Cañete (까라비네로 만찬)",
+            "photoLabel": "Bar Cañete (22:15 예약)",
             "isRestaurant": true,
-            "restaurantName": "Bar Cañete (바르 카녜테 · ★4.6 보케리아 인근 해산물 타파스·까라비네로 명가)",
+            "restaurantName": "Bar Cañete (바르 카녜테 · ★4.6 · 4인 예약 확정)",
             "reservation": {
-              "status": "required",
-              "badge": "📅 예약 필요 (1순위!)",
-              "when": "출발 3~4주 전 (2027년 1월 초~중순 · 가장 먼저 예약!)",
-              "tip": "금요일 저녁 4인 테이블은 조기 만석됩니다. 공식 예약 페이지(barcanete.com)에서 1순위로 19:30 슬롯을 예약하세요 (바 좌석 대신 'Table' 선택 권장)",
+              "status": "confirmed",
+              "badge": "✅ 예약완료",
+              "when": "2027.02.12 (금) 22:15 · 성인 4명 (youngkil kang)",
+              "tip": "주소: Carrer de la Unió, 17, 08001 Barcelona · 장모님 동반 창가석 요청 완료 · 위 '예약완료' 배지 클릭 시 예약 확인서 표시!",
+              "proofImage": "images/resv_bar_canete.png",
+              "proofCaption": "Bar Cañete 예약 확인서 · 2027.02.12 (금) 22:15 · 4명 (youngkil kang · 창가석 요청)",
               "url": "https://barcanete.com/en/bookings/",
-              "urlLabel": "🗓️ 공식 예약 페이지"
+              "urlLabel": "📜 공식 사이트"
             },
             "storeImage": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDdfMjkz/MDAxNzk2NjUyMzE3MTY0.uRb1Wxa0q4rT46_LcJ7a7qEhf16KYe-VAOjhVZbSH2og.HndnwVGiF4RGNLQyVBZDBlvjhHm0kTfldbYtIWZSHMAg.JPEG/IMG%EF%BC%BF8640.jpg?type=w800",
             "storeAlt": "바르셀로나 보케리아 인근 Bar Cañete 매장 외관과 입구 간판",
@@ -3334,9 +3344,9 @@
             "shortsLabel": "▶ 쇼츠 보기"
           },
           {
-            "time": "21:20",
+            "time": "23:45",
             "title": "Hotel Denit 숙소 복귀 · 세금환급 서류 & 귀국 짐 정리",
-            "desc": "Bar Cañete 만찬을 마치고 람블라스·카탈루냐 광장 방면(도보 12분 · 택시 4분)으로 이동해 21:20경 Hotel Denit 숙소에 복귀합니다. 파리·바르셀로나 세금 환급(Tax Refund) 서류를 여권 지갑에 한데 모으고 귀국 위탁 수하물을 최종 패킹하세요.",
+            "desc": "Bar Cañete 만찬을 마치고 람블라스·카탈루냐 광장 방면(도보 12분 · 택시 4분)으로 이동해 23:45경 Hotel Denit 숙소에 복귀합니다. 22:15 만찬 전 호텔 휴식 시간(17:30~21:50)에 세금 환급(Tax Refund) 서류와 귀국 위탁 수하물을 미리 패킹해 두면 밤에 바로 푹 쉴 수 있습니다.",
             "tags": [
               {
                 "type": "incl",
@@ -3355,7 +3365,7 @@
             "photoQuery": "Placa Catalunya Barcelona",
             "photoLabel": "Hotel Denit 숙소 복귀 · 패킹",
             "isHotel": true,
-            "hotelName": "Hotel Denit Barcelona (21:20 숙소 복귀 · 유럽 마지막 밤 패킹 & 휴식)",
+            "hotelName": "Hotel Denit Barcelona (23:45 숙소 복귀 · 유럽 마지막 밤 휴식)",
             "exteriorImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTExMTRfOTUg%2FMDAxNTczNjU4MTIwNDE2.j99eQcCkUZ4sG_12JeDMptZYeuNcRtKXN6yRVzOK_r8g.hCRRO4S4b1Km7O__JmYI-rTVkvs4pxjXJNX3DOJjJXIg.JPEG.majestichotelgroup%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25BC%25F7%25BC%25D2_%25BF%25A9%25C7%25E0_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25C8%25A3%25C5%25DA_%25B1%25D9%25C3%25B3_%25C4%25AB%25C5%25BB%25B7%25E7%25B3%25C4_%25B1%25A4%25C0%25E5_hotel_denit_%25B0%25F8%25C7%25D7_%25B9%25F6%25BD%25BA_%25C3%25DF%25C3%25B5_%25C1%25B6%25BD%25C4_%25C7%25D2%25C0%25CE_%25C4%25DA%25B5%25E5_%25BF%25B9%25BE%25E0_%25C0%25A7%25C4%25A1_%25B0%25A1%25BC%25BA%25BA%25F1.jpg&type=sc960_832",
             "exteriorAlt": "고딕 지구 만찬 후 돌아오는 Hotel Denit 외관",
             "roomImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTA3MjNfMjg4%2FMDAxNTYzODc1NzkwMzQ5.nkGlQda87rjVx4csqkqLTUyHbfhh1aS4wW2qiyOV5Y0g.HNV-xtucf2eNIO0A0f40KK5qx5rg93flPZ8opbLWr5Ug.JPEG.barcelonaproject%2F%25BD%25BA%25C6%25E4%25C0%25CE_%25B1%25EE%25C5%25BB%25B7%25E7%25B3%25C4_%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25B1%25A4%25C0%25E5_%25B1%25D9%25C3%25B3_%25C8%25A3%25C5%25DA_%25C7%25D2%25C0%25CE_%25C3%25DF%25C3%25B5_%25B0%25A1%25BC%25BA%25BA%25F1_%25BC%25F7%25BC%25D2_%25BF%25B9%25BE%25E0_denit_%25B5%25A5%25B4%25CF%25C6%25AE_hotel_3%25BC%25BA_%25C4%25DA%25B5%25E5_%25C0%25A7%25C4%25A1_%25BF%25A9%25C7%25E0_%25C1%25D8%25BA%25F1_%25BD%25C3%25BC%25B3_%25B9%25E6_.jpg&type=sc960_832",
@@ -3367,8 +3377,8 @@
             "detail": "출국 전날 밤 세금 환급(Tax Refund) 영수증과 수하물을 정리하고 다음날 아침 프런트 짐 보관을 요청하세요."
           }
         ],
-        "tip": "피카소 미술관을 선택 예약으로 추가했습니다. 관심이 적으면 미술관 시간은 엘 보른 카페로 바꾸세요. 19:30 Bar Cañete 까라비네로 만찬 후 21:20 숙소(도보 12분 · 택시 4분)로 복귀해 귀국 짐을 여유롭게 정리합니다.",
-        "route": "Hotel Denit → Forn Mistral·보케리아 → 피카소 미술관 → Arcano 스테이크·그릴 점심 → 산타 마리아 델 마르·호프만 → 해변·포트 벨 → 17:30 숙소 휴식 → 19:30 Bar Cañete 까라비네로 만찬 → 21:20 Hotel Denit 숙소 복귀."
+        "tip": "피카소 미술관을 선택 예약으로 추가했습니다. 관심이 적으면 미술관 시간은 엘 보른 카페로 바꾸세요. 17:30~21:50 숙소에서 휴식하며 귀국 짐을 미리 패킹한 뒤, 22:15 Bar Cañete 까라비네로 만찬을 즐기고 23:45 택시(4분)로 숙소에 복귀합니다.",
+        "route": "Hotel Denit → Forn Mistral·보케리아 → 피카소 미술관 → 13:15 Arcano 점심(4인 예약완료) → 산타 마리아 델 마르·호프만 → 해변·포트 벨 → 17:30 숙소 휴식·미리 패킹 → 22:15 Bar Cañete 만찬(4인 예약완료) → 23:45 Hotel Denit 숙소 복귀."
       },
       {
         "dayNum": "DAY 8–9",
@@ -3972,11 +3982,23 @@
         "done": true
       },
       {
+        "text": "2/10(수) 18:30 El Glop Plaça Catalunya 4인 저녁 예약 완료 (CoverManager 예약서 저장)",
+        "done": true
+      },
+      {
+        "text": "2/12(금) 13:15 Arcano 4인 점심 예약 완료 (장모님 동반 창가석 요청)",
+        "done": true
+      },
+      {
+        "text": "2/12(금) 22:15 Bar Cañete 4인 저녁 예약 완료 (장모님 동반 창가석 요청)",
+        "done": true
+      },
+      {
         "text": "잔금 8,596,000원 — <b>2027년 1월 15일까지</b> 납부",
         "done": false
       },
       {
-        "text": "<b>식당 사전 예약 (출발 2~4주 전 · 2027년 1월 초~하순)</b> — Bar Cañete(2/12 까라비네로 만찬 · 3~4주 전) → Arcano(2/12 점심)·El Glop/3 Focs(깔솟·빠에야)·Mercader·Breizh Café(2~3주 전)",
+        "text": "<b>식당 사전 예약 (출발 2~3주 전 · 2027년 1월 중순~하순)</b> — Mercader(2/11 점심)·Breizh Café(2/8 저녁)",
         "done": false
       },
       {
@@ -4061,12 +4083,14 @@
         },
         {
           "when": "2/10 (수) 18:30",
-          "name": "🇪🇸 El Glop · 3 Focs (🔥깔솟 & 빠에야)",
-          "status": "✅ 사전 예약 필수",
-          "statusType": "req",
-          "note": "2월 제철 깔솟(대파구이) & 빠에야 동시 주문 · 출발 2~3주 전 4인석 확보",
+          "name": "🇪🇸 El Glop Plaça Catalunya (★4.4 · 4명)",
+          "status": "✅ 예약완료",
+          "statusType": "confirmed",
+          "proofImage": "images/resv_el_glop.png",
+          "proofCaption": "El Glop Plaça Catalunya 예약 확인서 · 2027.02.10 (수) 18:30 · 4명 (CoverManager)",
+          "note": "2/10(수) 18:30 성인 4명 예약 완료! (Carrer de Casp, 21 · 숙소 도보 3분 · 배지 클릭 시 예약 확인서 표시)",
           "url": "https://maps.app.goo.gl/usSqN1f8GxqXgufh9",
-          "urlLabel": "🗓️ 예약·지도"
+          "urlLabel": "📍 구글맵"
         },
         {
           "when": "2/11 (목) 13:00",
@@ -4085,22 +4109,26 @@
           "note": "사전 예약 미운영 · 18:30~19:00 이른 저녁 방문 시 대기 최소화 (스테이크 대안 Pirineu En Boca는 예약 가능)"
         },
         {
-          "when": "2/12 (금) 점심",
-          "name": "🇪🇸 Arcano (★4.6 숯불 스테이크·그릴)",
-          "status": "✅ 온라인 예약 권장",
-          "statusType": "req",
-          "note": "피카소 미술관 도보 3분 · 저녁 해산물과 겹치지 않는 육류 그릴 점심 4인석 예약",
+          "when": "2/12 (금) 13:15",
+          "name": "🇪🇸 Arcano (★4.6 · 4명)",
+          "status": "✅ 예약완료",
+          "statusType": "confirmed",
+          "proofImage": "images/resv_arcano.png",
+          "proofCaption": "Arcano 예약 확인서 · 2027.02.12 (금) 13:15 · 4명 (Youngkil · 창가석 요청)",
+          "note": "2/12(금) 13:15 성인 4명 예약 확정! (피카소 미술관 도보 3분 · 장모님 동반 창가석 요청 완료 · 배지 클릭 시 확인서 표시)",
           "url": "https://www.arcanobarcelona.com/",
-          "urlLabel": "🗓️ 공식 예약"
+          "urlLabel": "📜 공식 사이트"
         },
         {
-          "when": "2/12 (금) 19:30",
-          "name": "🇪🇸 Bar Cañete (★4.6 까라비네로 만찬)",
-          "status": "🔥 1순위 최우선 예약",
-          "statusType": "req",
-          "note": "금요일 저녁 4인 테이블 조기 마감! 출발 3~4주 전(1월 초~중순) 가장 먼저 예약 필수",
+          "when": "2/12 (금) 22:15",
+          "name": "🇪🇸 Bar Cañete (★4.6 · 4명)",
+          "status": "✅ 예약완료",
+          "statusType": "confirmed",
+          "proofImage": "images/resv_bar_canete.png",
+          "proofCaption": "Bar Cañete 예약 확인서 · 2027.02.12 (금) 22:15 · 4명 (youngkil kang · 창가석 요청)",
+          "note": "2/12(금) 22:15 성인 4명 예약 확정! (Carrer de la Unió, 17 · 장모님 동반 창가석 요청 완료 · 배지 클릭 시 확인서 표시)",
           "url": "https://barcanete.com/en/bookings/",
-          "urlLabel": "🗓️ 공식 예약"
+          "urlLabel": "📜 공식 사이트"
         }
       ],
       "frontDeskRequests": [
@@ -4366,18 +4394,22 @@
       "subtitle": "출발 3~4주 전(1월 초~중순)부터 인기 식당 순으로 예약창이 열립니다. 잔금 납부(1/15) 전후에 한 번에 예약해 두면 현지에서 어머니와 추위에 줄 설 일이 없습니다.",
       "rows": [
         {
-          "date": "2/12 (금) 저녁",
-          "name": "🇪🇸 Bar Cañete (★4.6 까라비네로 만찬)",
-          "status": "required",
-          "badge": "📅 예약 필요 (1순위)",
-          "when": "출발 3~4주 전 (1월 초~중순) · 금요일 저녁 4인 테이블 조기 마감 주의 (barcanete.com)"
+          "date": "2/12 (금) 22:15",
+          "name": "🇪🇸 Bar Cañete (★4.6 까라비네로 만찬 · 4명)",
+          "status": "confirmed",
+          "badge": "✅ 예약완료",
+          "proofImage": "images/resv_bar_canete.png",
+          "proofCaption": "Bar Cañete 예약 확인서 · 2027.02.12 (금) 22:15 · 4명 (youngkil kang · 창가석 요청)",
+          "when": "2027.02.12 (금) 22:15 성인 4명 예약 완료 · Carrer de la Unió, 17 (장모님 동반 창가석 요청)"
         },
         {
-          "date": "2/12 (금) 점심",
-          "name": "🇪🇸 Arcano (★4.6 숯불 스테이크·그릴)",
-          "status": "required",
-          "badge": "📅 예약 필요",
-          "when": "출발 2~3주 전 (1월 중순) · 피카소 미술관 도보 3분 · 금요일 점심 4인석 온라인 예약 권장"
+          "date": "2/12 (금) 13:15",
+          "name": "🇪🇸 Arcano (★4.6 숯불 스테이크·그릴 · 4명)",
+          "status": "confirmed",
+          "badge": "✅ 예약완료",
+          "proofImage": "images/resv_arcano.png",
+          "proofCaption": "Arcano 예약 확인서 · 2027.02.12 (금) 13:15 · 4명 (Youngkil · 창가석 요청)",
+          "when": "2027.02.12 (금) 13:15 성인 4명 예약 완료 · 피카소 미술관 도보 3분 (장모님 동반 창가석 요청)"
         },
         {
           "date": "2/9 (화) 19:00",
@@ -4416,11 +4448,13 @@
           "when": "2027.02.07 (일) 18:30 성인 4명 예약 완료 · 22 Boulevard de Clichy (QR 확인서 저장)"
         },
         {
-          "date": "2/10 (수) 저녁",
-          "name": "🇪🇸 El Glop / 3 Focs (🔥깔솟 & 빠에야)",
-          "status": "required",
-          "badge": "📅 예약 필요",
-          "when": "출발 2~3주 전 (1월 중순~하순) · 2월 깔솟(대파구이) & 빠에야 4인석 확보"
+          "date": "2/10 (수) 18:30",
+          "name": "🇪🇸 El Glop Plaça Catalunya (🔥깔솟 & 빠에야 · 4명)",
+          "status": "confirmed",
+          "badge": "✅ 예약완료",
+          "proofImage": "images/resv_el_glop.png",
+          "proofCaption": "El Glop Plaça Catalunya 예약 확인서 · 2027.02.10 (수) 18:30 · 4명 (CoverManager)",
+          "when": "2027.02.10 (수) 18:30 성인 4명 예약 완료 · Carrer de Casp, 21 (숙소 도보 3분 · CoverManager)"
         },
         {
           "date": "2/11 (목) 점심",
@@ -4456,15 +4490,17 @@
     },
     "restaurants": [
       {
-        "area": "BARCELONA · 카탈루냐 광장 & 에이샴플레 (2/10 저녁)",
-        "name": "El Glop · 3 Focs — 🔥2월 제철 깔솟 & 빠에야",
+        "area": "BARCELONA · 카탈루냐 광장 (2/10 수 18:30 확정 · ★4.4)",
+        "name": "El Glop Plaça Catalunya — 🔥깔솟 & 빠에야 (4명 예약)",
         "reservation": {
-          "status": "required",
-          "badge": "📅 예약 필요",
-          "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
-          "tip": "2월 깔솟 제철 성수기이므로 깔솟과 빠에야를 함께 즐길 수 있는 El Glop(숙소 3분) 또는 3 Focs 4인석 사전 예약 필수",
+          "status": "confirmed",
+          "badge": "✅ 예약완료",
+          "when": "2027.02.10 (수) 18:30 · 성인 4명 (CoverManager 예약)",
+          "tip": "주소: Carrer de Casp, 21, Eixample, 08010 Barcelona (Hotel Denit 도보 3분) · '예약완료' 배지 클릭 시 예약 확인서 표시!",
+          "proofImage": "images/resv_el_glop.png",
+          "proofCaption": "El Glop Plaça Catalunya 예약 확인서 · 2027.02.10 (수) 18:30 · 4명 (CoverManager)",
           "url": "https://maps.app.goo.gl/usSqN1f8GxqXgufh9",
-          "urlLabel": "🗓️ El Glop 구글맵 예약 →"
+          "urlLabel": "📍 구글맵 →"
         },
         "desc": "11~3월 겨울 한정 별미 참숯 대파구이 '깔솟(Calçots)+로메스코 소스'와 정통 '해산물·먹물 빠에야'를 한 자리에서 즐기는 코스! 숙소 도보 3분 El Glop(문무농 추천)과 소유기 브이로그 추천 3 Focs 중 선택하세요.",
         "url": "https://maps.app.goo.gl/usSqN1f8GxqXgufh9",
@@ -4553,15 +4589,17 @@
         "shortsLabel": "▶ 쇼츠 보기"
       },
       {
-        "area": "BARCELONA · 엘 보른 (2/12 점심 · 피카소 미술관 도보 3분)",
-        "name": "Arcano (아르카노 · ★4.6 숯불 스테이크·그릴)",
+        "area": "BARCELONA · 엘 보른 (2/12 금 13:15 확정 · ★4.6)",
+        "name": "Arcano (아르카노 · ★4.6 · 4명 예약)",
         "reservation": {
-          "status": "required",
-          "badge": "📅 예약 필요",
-          "when": "출발 2~3주 전 (2027년 1월 중순)",
-          "tip": "피카소 미술관 관람 직후 도보 3분! 저녁 까라비네로(해산물)와 겹치지 않는 육류·그릴 점심으로 4인석 사전 예약 권장",
+          "status": "confirmed",
+          "badge": "✅ 예약완료",
+          "when": "2027.02.12 (금) 13:15 · 성인 4명 (Youngkil · TheFork 확정)",
+          "tip": "주소: Carrer dels Mercaders, 10 (피카소 미술관 도보 3분) · 장모님 동반 창가석 요청 완료 · '예약완료' 배지 클릭 시 확인서 표시!",
+          "proofImage": "images/resv_arcano.png",
+          "proofCaption": "Arcano 예약 확인서 · 2027.02.12 (금) 13:15 · 4명 (Youngkil · 창가석 요청)",
           "url": "https://www.arcanobarcelona.com/",
-          "urlLabel": "🗓️ 공식 예약하기 →"
+          "urlLabel": "📜 공식 사이트 →"
         },
         "desc": "17세기 석조 아치 실내 공간에서 Josper 숯불 스테이크, 이베리코 그릴, 부라타 샐러드, 파스타를 즐길 수 있는 엘 보른 고평점(★4.6) 레스토랑입니다.",
         "url": "https://www.google.com/maps/search/?api=1&query=Arcano+Carrer+dels+Mercaders+10+Barcelona",
@@ -4578,15 +4616,17 @@
         ]
       },
       {
-        "area": "BARCELONA · 보케리아 도보 5분 (2/12 마지막 만찬)",
-        "name": "Bar Cañete (바르 카녜테 · ★4.6 까라비네로 명가)",
+        "area": "BARCELONA · 보케리아 도보 5분 (2/12 금 22:15 확정 · ★4.6)",
+        "name": "Bar Cañete (바르 카녜테 · ★4.6 · 4명 예약)",
         "reservation": {
-          "status": "required",
-          "badge": "📅 예약 필요 (1순위!)",
-          "when": "출발 3~4주 전 (2027년 1월 초~중순 · 가장 먼저 예약!)",
-          "tip": "금요일 저녁 4인 테이블은 가장 빨리 마감됩니다. 공식 사이트(barcanete.com)에서 1순위로 19:30 테이블을 예약하세요!",
+          "status": "confirmed",
+          "badge": "✅ 예약완료",
+          "when": "2027.02.12 (금) 22:15 · 성인 4명 (youngkil kang)",
+          "tip": "주소: Carrer de la Unió, 17, 08001 Barcelona · 장모님 동반 창가석 요청 완료 · '예약완료' 배지 클릭 시 확인서 표시!",
+          "proofImage": "images/resv_bar_canete.png",
+          "proofCaption": "Bar Cañete 예약 확인서 · 2027.02.12 (금) 22:15 · 4명 (youngkil kang · 창가석 요청)",
           "url": "https://barcanete.com/en/bookings/",
-          "urlLabel": "🗓️ 공식 예약하기 →"
+          "urlLabel": "📜 공식 사이트 →"
         },
         "desc": "보케리아 도보 5분(Carrer de la Unió, 17). 바르셀로나 최상위 평점(★4.6) 해산물 타파스 명가로, 황제새우 까라비네로 그릴과 제철 해산물 퀄리티가 압도적입니다. 실내가 따뜻하고 깔끔해 2월 4인 가족 만찬에 최적입니다.",
         "url": "https://www.google.com/maps/search/?api=1&query=Bar+Ca%C3%B1ete+Carrer+de+la+Uni%C3%B3+17+Barcelona",
