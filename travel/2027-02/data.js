@@ -1919,15 +1919,19 @@
             "shortsLabel": "▶ 쇼츠 보기"
           },
           {
-            "time": "18:45",
-            "title": "파리 마지막 밤 저녁 — JJ Beaumarchais (★4.8 파인다이닝) 또는 뜨끈한 아시안 국물",
+            "time": "19:00",
+            "title": "파리 마지막 밤 저녁 — JJ Beaumarchais (★4.8 파인다이닝 · 4인 예약)",
             "tags": [
+              {
+                "type": "resv-done",
+                "text": "✅ 예약완료 · 19:00 (4인)"
+              },
               {
                 "type": "incl",
                 "text": "평점 ★4.8 가이드 추천"
               }
             ],
-            "desc": "파리에서의 마지막 만찬! 현지 가이드도 극찬하는 가성비 프렌치 파인다이닝 JJ Beaumarchais(★4.8 · 마레 지구)에서 분위기 있게 마무리하거나, 4일 차라 프렌치가 물리고 따뜻한 국물이 간절하다면 베트남 쌀국수(Song Heng · Pho 14) / 태국 맛집(Villa Papillon) / 무한 훠궈(Han Shi Fang) 중 선택하세요.",
+            "desc": "파리에서의 마지막 만찬! 마레 지구(92 Boulevard Beaumarchais) 가성비 프렌치 파인다이닝 'JJ Beaumarchais(★4.8)' 19:00 성인 4명 예약 확정! 현지 가이드가 극찬하는 제철 생선·오리 요리와 감각적인 플레이팅으로 파리 4박을 근사하게 마무리합니다.",
             "links": [
               {
                 "url": "https://maps.app.goo.gl/uonX6ZtHZvrvwSx6A",
@@ -1954,16 +1958,18 @@
             "lat": 48.8608,
             "lng": 2.3676,
             "photoQuery": "JJ Beaumarchais Paris",
-            "photoLabel": "JJ Beaumarchais · 아시안 대안",
+            "photoLabel": "JJ Beaumarchais (19:00 예약)",
             "isRestaurant": true,
-            "restaurantName": "JJ Beaumarchais (★4.8 가성비 파인다이닝) & 아시안 국물 대안(Song Heng·훠궈)",
+            "restaurantName": "JJ Beaumarchais (★4.8 가성비 파인다이닝 · 4인 예약 확정)",
             "reservation": {
-              "status": "required",
-              "badge": "📅 예약 필요 (JJ Beaumarchais)",
-              "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
-              "tip": "JJ Beaumarchais(화요일 18:45 디너 오픈)와 Bonnard는 식사 피크 시간대 예약 필수! 반면 Villa Papillon·Han Shi Fang·Pho 14는 예약 없이 바로 방문 가능합니다",
+              "status": "confirmed",
+              "badge": "✅ 예약완료",
+              "when": "2027.02.09 (화) 19:00 · 성인 4명 (youngkil kang)",
+              "tip": "주소: 92 Boulevard Beaumarchais, 75011 Paris · 입장 시 위 '예약완료' 배지를 눌러 QR 확인서를 제시하세요!",
+              "proofImage": "images/resv_jj_beaumarchais.png",
+              "proofCaption": "JJ Beaumarchais 예약 확인서 (QR) · 2027.02.09 (화) 19:00 · 4명 (youngkil kang)",
               "url": "https://www.jjbeaumarchais.com/",
-              "urlLabel": "🗓️ JJ Beaumarchais 예약"
+              "urlLabel": "📜 공식 사이트"
             },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODA2MjdfNTMg%2FMDAxNTMwMDUxNTY5MzQw.rM8sPUDCn_vRb8XjF4JHLJnZ50QAwkPz9WsF3sLiLXcg._luuycmQl9SqKXkiDrysF9LNEETV_l33igZYkcZSoB8g.JPEG.merci_snap1%2Fjaja_%25BD%25E6%25B3%25D7%25C0%25CF.jpg&type=sc960_832",
             "storeAlt": "마레 지구 감각적인 프렌치 레스토랑 입구 외관",
@@ -2020,7 +2026,7 @@
           }
         ],
         "tip": "💡 버터 진공포장 타이밍 팁: 르 봉 마르셰 식품관(La Grande Épicerie)에서 진공포장 후 Citadines 객실 냉장고에 밤새 냉장해 두었다가 다음날 위탁 수하물에 넣으면 신선하게 바르셀로나·한국까지 가져갈 수 있습니다!",
-        "route": "Merci Jérôme 빵집 → 베르사유 본궁·정원·트리아농 → 파리 귀환 → 르 봉 마르셰(버터 진공포장)·불리 1803 → 18:45 저녁 만찬 → 21:00 Citadines 숙소 복귀·패킹."
+        "route": "Merci Jérôme 빵집 → 베르사유 본궁·정원·트리아농 → 파리 귀환 → 르 봉 마르셰(버터 진공포장)·불리 1803 → 19:00 JJ Beaumarchais 저녁(4인 예약완료) → 21:00 Citadines 숙소 복귀·패킹."
       },
       {
         "dayNum": "DAY 5",
@@ -3962,11 +3968,15 @@
         "done": true
       },
       {
+        "text": "2/9(화) 19:00 JJ Beaumarchais 4인 저녁 예약 완료 (QR 확인서 저장)",
+        "done": true
+      },
+      {
         "text": "잔금 8,596,000원 — <b>2027년 1월 15일까지</b> 납부",
         "done": false
       },
       {
-        "text": "<b>식당 사전 예약 (출발 2~4주 전 · 2027년 1월 초~하순)</b> — Bar Cañete(2/12 까라비네로 만찬 · 3~4주 전) → Arcano(2/12 점심)·JJ Beaumarchais(★4.8)·El Glop/3 Focs(깔솟·빠에야)·Mercader·Breizh Café(2~3주 전)",
+        "text": "<b>식당 사전 예약 (출발 2~4주 전 · 2027년 1월 초~하순)</b> — Bar Cañete(2/12 까라비네로 만찬 · 3~4주 전) → Arcano(2/12 점심)·El Glop/3 Focs(깔솟·빠에야)·Mercader·Breizh Café(2~3주 전)",
         "done": false
       },
       {
@@ -4039,13 +4049,15 @@
           "urlLabel": "📜 공식 사이트"
         },
         {
-          "when": "2/9 (화) 저녁",
-          "name": "🇫🇷 JJ Beaumarchais (★4.8) / Bonnard",
-          "status": "✅ 온라인 예약 권장",
-          "statusType": "req",
-          "note": "마레 지구 인기 파인다이닝 · 피크타임 만석 잦아 사전 예약 필수 (국물 원할 시 아시안 워크인)",
+          "when": "2/9 (화) 19:00",
+          "name": "🇫🇷 JJ Beaumarchais (★4.8 · 4명)",
+          "status": "✅ 예약완료",
+          "statusType": "confirmed",
+          "proofImage": "images/resv_jj_beaumarchais.png",
+          "proofCaption": "JJ Beaumarchais 예약 확인서 (QR) · 2027.02.09 (화) 19:00 · 4명 (youngkil kang)",
+          "note": "2/9(화) 19:00 성인 4명 예약 확정! (92 Boulevard Beaumarchais, 75011 Paris · 배지 클릭 시 QR 확인서 표시)",
           "url": "https://www.jjbeaumarchais.com/",
-          "urlLabel": "🗓️ 공식 예약"
+          "urlLabel": "📜 공식 사이트"
         },
         {
           "when": "2/10 (수) 18:30",
@@ -4368,11 +4380,13 @@
           "when": "출발 2~3주 전 (1월 중순) · 피카소 미술관 도보 3분 · 금요일 점심 4인석 온라인 예약 권장"
         },
         {
-          "date": "2/9 (화) 저녁",
-          "name": "🇫🇷 JJ Beaumarchais (★4.8 파인다이닝) / Bonnard",
-          "status": "required",
-          "badge": "📅 예약 필요",
-          "when": "출발 2~3주 전 (1월 중순~하순) · 가이드 극찬 ★4.8 마레 프렌치 (국물 원할 시 아시안 워크인)"
+          "date": "2/9 (화) 19:00",
+          "name": "🇫🇷 JJ Beaumarchais (★4.8 파인다이닝 · 4명)",
+          "status": "confirmed",
+          "badge": "✅ 예약완료",
+          "proofImage": "images/resv_jj_beaumarchais.png",
+          "proofCaption": "JJ Beaumarchais 예약 확인서 (QR) · 2027.02.09 (화) 19:00 · 4명 (youngkil kang)",
+          "when": "2027.02.09 (화) 19:00 성인 4명 예약 완료 · 92 Boulevard Beaumarchais, 75011 Paris (QR 확인서 저장)"
         },
         {
           "date": "2/8 (월) 13:15",
@@ -4643,15 +4657,17 @@
         "shortsLabel": "▶ 쇼츠 보기"
       },
       {
-        "area": "PARIS · 마레 지구 (2/9 저녁 · 가이드 극찬 ★4.8)",
-        "name": "JJ Beaumarchais (가성비 파인다이닝) & Bonnard (채식·와인 ★4.7)",
+        "area": "PARIS · 마레 지구 (2/9 화 19:00 확정 · ★4.8)",
+        "name": "JJ Beaumarchais (★4.8 파인다이닝 · 4명 예약)",
         "reservation": {
-          "status": "required",
-          "badge": "📅 예약 필요",
-          "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
-          "tip": "두 곳 모두 늦은 시간엔 워크인이 될 때도 있으나 피크 타임 만석이 잦아 사전 예약이 안전합니다 (평일/주말 런치·디너 코스 가격 상이)",
+          "status": "confirmed",
+          "badge": "✅ 예약완료",
+          "when": "2027.02.09 (화) 19:00 · 성인 4명 (youngkil kang)",
+          "tip": "주소: 92 Boulevard Beaumarchais, 75011 Paris · 입장 시 '예약완료' 배지 클릭하여 QR 확인서 제시!",
+          "proofImage": "images/resv_jj_beaumarchais.png",
+          "proofCaption": "JJ Beaumarchais 예약 확인서 (QR) · 2027.02.09 (화) 19:00 · 4명 (youngkil kang)",
           "url": "https://www.jjbeaumarchais.com/",
-          "urlLabel": "🗓️ JJ Beaumarchais 예약 →"
+          "urlLabel": "📜 공식 사이트 →"
         },
         "desc": "현지 가이드가 지인이 오면 무조건 데려간다는 가성비 프렌치 파인다이닝 JJ Beaumarchais(★4.8)와 와인 리스트가 훌륭한 비스트로 Bonnard(★4.7). 테라스 와인바 Le Barav도 마레 인근입니다.",
         "url": "https://maps.app.goo.gl/uonX6ZtHZvrvwSx6A",
