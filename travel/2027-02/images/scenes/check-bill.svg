@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="22" fill="url(#bg)"/>
+  
+    <path d="M34 18h52v82l-8-6-9 6-9-6-9 6-9-6-8 6z" fill="#FFFFFF" stroke="#475569" stroke-width="3" stroke-linejoin="round"/>
+    <line x1="44" y1="36" x2="76" y2="36" stroke="#94A3B8" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="44" y1="48" x2="72" y2="48" stroke="#94A3B8" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="44" y1="60" x2="68" y2="60" stroke="#94A3B8" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="60" y="84" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="800" fill="#0F172A">€ BILL</text>
+  
+</svg>

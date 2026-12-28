@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="22" fill="url(#bg)"/>
+  
+    <rect x="20" y="24" width="44" height="66" rx="6" fill="#1E3A8A"/>
+    <circle cx="42" cy="52" r="11" fill="none" stroke="#93C5FD" stroke-width="2.2"/>
+    <text x="42" y="78" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="800" fill="#DBEAFE">PASSPORT</text>
+    <rect x="52" y="42" width="52" height="54" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="3"/>
+    <text x="78" y="66" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="800" fill="#DC2626">TAX</text>
+    <text x="78" y="82" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="800" fill="#DC2626">FREE</text>
+  
+</svg>

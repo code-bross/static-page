@@ -6124,336 +6124,432 @@ window.TRAVEL_DATA = {
         "lang": "fr-FR",
         "ko": "안녕하세요 (낮 인사 · 매장 입장 필수)",
         "original": "Bonjour !",
-        "pronunciation": "봉주르!"
+        "pronunciation": "봉주르!",
+        "sceneImage": "images/scenes/greet-day.svg",
+        "sceneLabel": "낮에 가게·식당 들어갈 때"
       },
       {
         "cat": "basic",
         "lang": "fr-FR",
         "ko": "안녕하세요 (저녁 인사)",
         "original": "Bonsoir !",
-        "pronunciation": "봉수아르!"
+        "pronunciation": "봉수아르!",
+        "sceneImage": "images/scenes/greet-evening.svg",
+        "sceneLabel": "저녁 6시 이후 입장·인사할 때"
       },
       {
         "cat": "basic",
         "lang": "fr-FR",
         "ko": "정말 감사합니다",
         "original": "Merci beaucoup !",
-        "pronunciation": "메르시 보꾸!"
+        "pronunciation": "메르시 보꾸!",
+        "sceneImage": "images/scenes/thank-you.svg",
+        "sceneLabel": "도움·서비스 받고 인사할 때"
       },
       {
         "cat": "basic",
         "lang": "fr-FR",
         "ko": "실례합니다 / 죄송합니다",
         "original": "Excusez-moi, pardon.",
-        "pronunciation": "익스뀌제 무아, 빠르동."
+        "pronunciation": "익스뀌제 무아, 빠르동.",
+        "sceneImage": "images/scenes/excuse-me.svg",
+        "sceneLabel": "직원 부르거나 지나갈 때"
       },
       {
         "cat": "basic",
         "lang": "fr-FR",
         "ko": "영어 하실 수 있나요?",
         "original": "Parlez-vous anglais ?",
-        "pronunciation": "빠를레 부 엉글레?"
+        "pronunciation": "빠를레 부 엉글레?",
+        "sceneImage": "images/scenes/speak-english.svg",
+        "sceneLabel": "영어로 소통 가능한지 물을 때"
       },
       {
         "cat": "food",
         "lang": "fr-FR",
         "ko": "4명 예약했습니다",
         "original": "Nous avons une réservation pour quatre.",
-        "pronunciation": "누 자봉 윈 레제르바씨옹 뿌르 꺄트르."
+        "pronunciation": "누 자봉 윈 레제르바씨옹 뿌르 꺄트르.",
+        "sceneImage": "images/scenes/restaurant-resv.svg",
+        "sceneLabel": "예약한 식당 입구에서 체크인할 때"
       },
       {
         "cat": "food",
         "lang": "fr-FR",
         "ko": "4명 자리 있나요?",
         "original": "Une table pour quatre, s'il vous plaît.",
-        "pronunciation": "윈 따블르 뿌르 꺄트르, 실 부 쁠레."
+        "pronunciation": "윈 따블르 뿌르 꺄트르, 실 부 쁠레.",
+        "sceneImage": "images/scenes/restaurant-table.svg",
+        "sceneLabel": "예약 없이 워크인 방문할 때"
       },
       {
         "cat": "food",
         "lang": "fr-FR",
         "ko": "무료 수돗물(물병) 주세요",
         "original": "Une carafe d'eau, s'il vous plaît.",
-        "pronunciation": "윈 꺄라프 도, 실 부 쁠레."
+        "pronunciation": "윈 꺄라프 도, 실 부 쁠레.",
+        "sceneImage": "images/scenes/water-carafe.svg",
+        "sceneLabel": "파리 식당에서 무료 물 요청할 때"
       },
       {
         "cat": "food",
         "lang": "fr-FR",
         "ko": "추천 메뉴가 무엇인가요?",
         "original": "Qu'est-ce que vous recommandez ?",
-        "pronunciation": "께스끄 부 흐꼬망데?"
+        "pronunciation": "께스끄 부 흐꼬망데?",
+        "sceneImage": "images/scenes/menu-recommend.svg",
+        "sceneLabel": "메뉴 고르기 어려울 때"
       },
       {
         "cat": "food",
         "lang": "fr-FR",
         "ko": "계산서 부탁드립니다",
         "original": "L'addition, s'il vous plaît.",
-        "pronunciation": "라디씨옹, 실 부 쁠레."
+        "pronunciation": "라디씨옹, 실 부 쁠레.",
+        "sceneImage": "images/scenes/check-bill.svg",
+        "sceneLabel": "식사 마치고 계산 요청할 때"
       },
       {
         "cat": "food",
         "lang": "fr-FR",
         "ko": "정말 맛있었어요!",
         "original": "C'était délicieux !",
-        "pronunciation": "쎄떼 델리씨외!"
+        "pronunciation": "쎄떼 델리씨외!",
+        "sceneImage": "images/scenes/delicious.svg",
+        "sceneLabel": "식사 후 셰프·직원에게 칭찬할 때"
       },
       {
         "cat": "cafe",
         "lang": "fr-FR",
         "ko": "크루아상 두 개와 바게트 하나 주세요",
         "original": "Deux croissants et une baguette, s'il vous plaît.",
-        "pronunciation": "되 크루아썽 에 윈 바게뜨, 실 부 쁠레."
+        "pronunciation": "되 크루아썽 에 윈 바게뜨, 실 부 쁠레.",
+        "sceneImage": "images/scenes/bakery-order.svg",
+        "sceneLabel": "파리 빵집·블랑제리에서 주문할 때"
       },
       {
         "cat": "cafe",
         "lang": "fr-FR",
         "ko": "포장해 주세요",
         "original": "À emporter, s'il vous plaît.",
-        "pronunciation": "아 엉뽀르떼, 실 부 쁠레."
+        "pronunciation": "아 엉뽀르떼, 실 부 쁠레.",
+        "sceneImage": "images/scenes/takeaway.svg",
+        "sceneLabel": "빵·음료를 테이크아웃할 때"
       },
       {
         "cat": "cafe",
         "lang": "fr-FR",
         "ko": "카페라떼(카페 크렘) 한 잔 주세요",
         "original": "Un café crème, s'il vous plaît.",
-        "pronunciation": "엉 까페 크렘, 실 부 쁠레."
+        "pronunciation": "엉 까페 크렘, 실 부 쁠레.",
+        "sceneImage": "images/scenes/coffee-latte.svg",
+        "sceneLabel": "카페에서 따뜻한 라떼 주문할 때"
       },
       {
         "cat": "shop",
         "lang": "fr-FR",
         "ko": "이거 얼마예요?",
         "original": "Combien coûte ceci ?",
-        "pronunciation": "꽁비앙 꾸뜨 쓰씨?"
+        "pronunciation": "꽁비앙 꾸뜨 쓰씨?",
+        "sceneImage": "images/scenes/price-tag.svg",
+        "sceneLabel": "가격표 없는 상품 가격 물을 때"
       },
       {
         "cat": "shop",
         "lang": "fr-FR",
         "ko": "택스리펀(면세) 서류 부탁드려요",
         "original": "La détaxe, s'il vous plaît.",
-        "pronunciation": "라 데딱스, 실 부 쁠레."
+        "pronunciation": "라 데딱스, 실 부 쁠레.",
+        "sceneImage": "images/scenes/tax-refund.svg",
+        "sceneLabel": "백화점·약국 면세 서류 받을 때"
       },
       {
         "cat": "shop",
         "lang": "fr-FR",
         "ko": "버터 진공포장 부탁드려요",
         "original": "Pouvez-vous mettre le beurre sous vide ?",
-        "pronunciation": "뿌베 부 메트르 르 뵈르 쑤 비드?"
+        "pronunciation": "뿌베 부 메트르 르 뵈르 쑤 비드?",
+        "sceneImage": "images/scenes/butter-vacuum.svg",
+        "sceneLabel": "봉마르셰·라파예트 버터 살 때"
       },
       {
         "cat": "shop",
         "lang": "fr-FR",
         "ko": "카드로 결제할게요",
         "original": "Je paie par carte.",
-        "pronunciation": "쥬 빼 빠르 꺄르뜨."
+        "pronunciation": "쥬 빼 빠르 꺄르뜨.",
+        "sceneImage": "images/scenes/card-pay.svg",
+        "sceneLabel": "트래블카드·신용카드 결제할 때"
       },
       {
         "cat": "move",
         "lang": "fr-FR",
         "ko": "화장실이 어디예요?",
         "original": "Où sont les toilettes, s'il vous plaît ?",
-        "pronunciation": "우 쏭 레 뚜알레뜨, 실 부 쁠레?"
+        "pronunciation": "우 쏭 레 뚜알레뜨, 실 부 쁠레?",
+        "sceneImage": "images/scenes/restroom.svg",
+        "sceneLabel": "식당·카페·박물관 화장실 찾을 때"
       },
       {
         "cat": "move",
         "lang": "fr-FR",
         "ko": "티켓 4장 주세요",
         "original": "Quatre billets, s'il vous plaît.",
-        "pronunciation": "꺄트르 비예, 실 부 쁠레."
+        "pronunciation": "꺄트르 비예, 실 부 쁠레.",
+        "sceneImage": "images/scenes/tickets-4.svg",
+        "sceneLabel": "매표소에서 4인 티켓 구매할 때"
       },
       {
         "cat": "move",
         "lang": "fr-FR",
         "ko": "이 주소로 가주세요",
         "original": "À cette adresse, s'il vous plaît.",
-        "pronunciation": "아 쎄뜨 아드레스, 실 부 쁠레."
+        "pronunciation": "아 쎄뜨 아드레스, 실 부 쁠레.",
+        "sceneImage": "images/scenes/taxi-address.svg",
+        "sceneLabel": "택시 기사님께 목적지 보여줄 때"
       },
       {
         "cat": "hotel",
         "lang": "fr-FR",
         "ko": "체크인하고 싶습니다",
         "original": "Je voudrais faire le check-in.",
-        "pronunciation": "쥬 부드레 페르 르 체크인."
+        "pronunciation": "쥬 부드레 페르 르 체크인.",
+        "sceneImage": "images/scenes/hotel-checkin.svg",
+        "sceneLabel": "호텔 프런트 체크인할 때"
       },
       {
         "cat": "hotel",
         "lang": "fr-FR",
         "ko": "짐을 잠시 맡길 수 있나요?",
         "original": "Pouvons-nous laisser nos bagages ici ?",
-        "pronunciation": "뿌봉 누 레쎄 노 바가쥬 이씨?"
+        "pronunciation": "뿌봉 누 레쎄 노 바가쥬 이씨?",
+        "sceneImage": "images/scenes/luggage-store.svg",
+        "sceneLabel": "체크인 전·아웃 후 짐 맡길 때"
       },
       {
         "cat": "hotel",
         "lang": "fr-FR",
         "ko": "도와주세요! 경찰을 불러주세요",
         "original": "Au secours ! Appelez la police !",
-        "pronunciation": "오 쓰꾸르! 아쁠레 라 뽈리스!"
+        "pronunciation": "오 쓰꾸르! 아쁠레 라 뽈리스!",
+        "sceneImage": "images/scenes/emergency-police.svg",
+        "sceneLabel": "소매치기·긴급 상황 발생 시"
       },
       {
         "cat": "basic",
         "lang": "es-ES",
         "ko": "안녕하세요!",
         "original": "¡Hola! Buenos días.",
-        "pronunciation": "올라! 부에노스 디아스."
+        "pronunciation": "올라! 부에노스 디아스.",
+        "sceneImage": "images/scenes/greet-day.svg",
+        "sceneLabel": "스페인 상점·식당 들어갈 때"
       },
       {
         "cat": "basic",
         "lang": "es-ES",
         "ko": "정말 감사합니다",
         "original": "¡Muchas gracias!",
-        "pronunciation": "무차스 그라시아스!"
+        "pronunciation": "무차스 그라시아스!",
+        "sceneImage": "images/scenes/thank-you.svg",
+        "sceneLabel": "감사 인사 전할 때"
       },
       {
         "cat": "basic",
         "lang": "es-ES",
         "ko": "실례합니다 / 저기요",
         "original": "Perdone, disculpe.",
-        "pronunciation": "뻬르도네, 디스꿀뻬."
+        "pronunciation": "뻬르도네, 디스꿀뻬.",
+        "sceneImage": "images/scenes/excuse-me.svg",
+        "sceneLabel": "직원 부르거나 길 비켜달랄 때"
       },
       {
         "cat": "basic",
         "lang": "es-ES",
         "ko": "부탁드립니다 (만능 표현)",
         "original": "Por favor.",
-        "pronunciation": "뽀르 파보르."
+        "pronunciation": "뽀르 파보르.",
+        "sceneImage": "images/scenes/thank-you.svg",
+        "sceneLabel": "주문·요청 끝에 정중히 붙일 때"
       },
       {
         "cat": "basic",
         "lang": "es-ES",
         "ko": "영어 하실 수 있나요?",
         "original": "¿Habla inglés?",
-        "pronunciation": "아블라 잉글레스?"
+        "pronunciation": "아블라 잉글레스?",
+        "sceneImage": "images/scenes/speak-english.svg",
+        "sceneLabel": "영어 소통 가능 여부 물을 때"
       },
       {
         "cat": "food",
         "lang": "es-ES",
         "ko": "4명 예약했습니다",
         "original": "Tenemos una reserva para cuatro.",
-        "pronunciation": "떼네모스 우나 레세르바 빠라 꽈뜨로."
+        "pronunciation": "떼네모스 우나 레세르바 빠라 꽈뜨로.",
+        "sceneImage": "images/scenes/restaurant-resv.svg",
+        "sceneLabel": "예약한 바르셀로나 식당 입장 시"
       },
       {
         "cat": "food",
         "lang": "es-ES",
         "ko": "4명 자리 있나요?",
         "original": "¿Una mesa para cuatro, por favor?",
-        "pronunciation": "우나 메사 빠라 꽈뜨로, 뽀르 파보르?"
+        "pronunciation": "우나 메사 빠라 꽈뜨로, 뽀르 파보르?",
+        "sceneImage": "images/scenes/restaurant-table.svg",
+        "sceneLabel": "예약 없이 식당 자리 문의할 때"
       },
       {
         "cat": "food",
         "lang": "es-ES",
         "ko": "덜 짜게 해주세요 (스페인 필수!)",
         "original": "Con poca sal, por favor.",
-        "pronunciation": "꼰 뽀까 살, 뽀르 파보르."
+        "pronunciation": "꼰 뽀까 살, 뽀르 파보르.",
+        "sceneImage": "images/scenes/less-salt.svg",
+        "sceneLabel": "스페인 요리 주문 전 짠맛 조절 시"
       },
       {
         "cat": "food",
         "lang": "es-ES",
         "ko": "깔솟과 해산물 빠에야 주세요",
         "original": "Calçots y paella de marisco, por favor.",
-        "pronunciation": "깔솟 이 빠에야 데 마리스꼬, 뽀르 파보르."
+        "pronunciation": "깔솟 이 빠에야 데 마리스꼬, 뽀르 파보르.",
+        "sceneImage": "images/scenes/paella-calcot.svg",
+        "sceneLabel": "바르셀로나 시그니처 메뉴 주문 시"
       },
       {
         "cat": "food",
         "lang": "es-ES",
         "ko": "탄산 없는 생수 주세요",
         "original": "Agua sin gas, por favor.",
-        "pronunciation": "아구아 신 가스, 뽀르 파보르."
+        "pronunciation": "아구아 신 가스, 뽀르 파보르.",
+        "sceneImage": "images/scenes/water-carafe.svg",
+        "sceneLabel": "탄산 없는 생수 주문할 때"
       },
       {
         "cat": "food",
         "lang": "es-ES",
         "ko": "계산서 부탁드립니다",
         "original": "La cuenta, por favor.",
-        "pronunciation": "라 꾸엔따, 뽀르 파보르."
+        "pronunciation": "라 꾸엔따, 뽀르 파보르.",
+        "sceneImage": "images/scenes/check-bill.svg",
+        "sceneLabel": "식사 마치고 계산서 요청할 때"
       },
       {
         "cat": "food",
         "lang": "es-ES",
         "ko": "정말 맛있었어요!",
         "original": "¡Estaba riquísimo!",
-        "pronunciation": "에스따바 리끼시모!"
+        "pronunciation": "에스따바 리끼시모!",
+        "sceneImage": "images/scenes/delicious.svg",
+        "sceneLabel": "맛있게 먹고 감사 인사할 때"
       },
       {
         "cat": "cafe",
         "lang": "es-ES",
         "ko": "카페 콘 레체(라떼) 한 잔 주세요",
         "original": "Un café con leche, por favor.",
-        "pronunciation": "운 까페 꼰 레체, 뽀르 파보르."
+        "pronunciation": "운 까페 꼰 레체, 뽀르 파보르.",
+        "sceneImage": "images/scenes/coffee-latte.svg",
+        "sceneLabel": "스페인 카페에서 라떼 주문할 때"
       },
       {
         "cat": "cafe",
         "lang": "es-ES",
         "ko": "추로스와 핫초코 주세요",
         "original": "Churros con chocolate, por favor.",
-        "pronunciation": "추로스 꼰 초꼴라떼, 뽀르 파보르."
+        "pronunciation": "추로스 꼰 초꼴라떼, 뽀르 파보르.",
+        "sceneImage": "images/scenes/churros.svg",
+        "sceneLabel": "추레리아에서 추로스 주문할 때"
       },
       {
         "cat": "cafe",
         "lang": "es-ES",
         "ko": "포장해 주세요",
         "original": "Para llevar, por favor.",
-        "pronunciation": "빠라 예바르, 뽀르 파보르."
+        "pronunciation": "빠라 예바르, 뽀르 파보르.",
+        "sceneImage": "images/scenes/takeaway.svg",
+        "sceneLabel": "음식·음료 포장 요청할 때"
       },
       {
         "cat": "shop",
         "lang": "es-ES",
         "ko": "이거 얼마예요?",
         "original": "¿Cuánto cuesta esto?",
-        "pronunciation": "꾸안또 꾸에스따 에스또?"
+        "pronunciation": "꾸안또 꾸에스따 에스또?",
+        "sceneImage": "images/scenes/price-tag.svg",
+        "sceneLabel": "상점·시장에서 가격 물어볼 때"
       },
       {
         "cat": "shop",
         "lang": "es-ES",
         "ko": "택스리펀(DIVA) 영수증 부탁드려요",
         "original": "Tax Free, por favor.",
-        "pronunciation": "택스 프리, 뽀르 파보르."
+        "pronunciation": "택스 프리, 뽀르 파보르.",
+        "sceneImage": "images/scenes/tax-refund.svg",
+        "sceneLabel": "스페인 DIVA 면세 영수증 요청 시"
       },
       {
         "cat": "shop",
         "lang": "es-ES",
         "ko": "카드로 결제할게요",
         "original": "Pago con tarjeta.",
-        "pronunciation": "빠고 꼰 따르헤따."
+        "pronunciation": "빠고 꼰 따르헤따.",
+        "sceneImage": "images/scenes/card-pay.svg",
+        "sceneLabel": "카드로 결제할 때"
       },
       {
         "cat": "move",
         "lang": "es-ES",
         "ko": "화장실이 어디예요?",
         "original": "¿Dónde está el baño?",
-        "pronunciation": "돈데 에스따 엘 바뇨?"
+        "pronunciation": "돈데 에스따 엘 바뇨?",
+        "sceneImage": "images/scenes/restroom.svg",
+        "sceneLabel": "화장실 위치 물어볼 때"
       },
       {
         "cat": "move",
         "lang": "es-ES",
         "ko": "티켓 4장 주세요",
         "original": "Cuatro entradas, por favor.",
-        "pronunciation": "꽈뜨로 엔뜨라다스, 뽀르 파보르."
+        "pronunciation": "꽈뜨로 엔뜨라다스, 뽀르 파보르.",
+        "sceneImage": "images/scenes/tickets-4.svg",
+        "sceneLabel": "4명 입장권·교통권 살 때"
       },
       {
         "cat": "move",
         "lang": "es-ES",
         "ko": "여기 주소로 가주세요",
         "original": "A esta dirección, por favor.",
-        "pronunciation": "아 에스따 디렉씨온, 뽀르 파보르."
+        "pronunciation": "아 에스따 디렉씨온, 뽀르 파보르.",
+        "sceneImage": "images/scenes/taxi-address.svg",
+        "sceneLabel": "바르셀로나 택시에서 주소 안내 시"
       },
       {
         "cat": "hotel",
         "lang": "es-ES",
         "ko": "체크인 부탁드립니다",
         "original": "Quiero hacer el check-in, por favor.",
-        "pronunciation": "끼에로 아세르 엘 체크인, 뽀르 파보르."
+        "pronunciation": "끼에로 아세르 엘 체크인, 뽀르 파보르.",
+        "sceneImage": "images/scenes/hotel-checkin.svg",
+        "sceneLabel": "바르셀로나 호텔 체크인할 때"
       },
       {
         "cat": "hotel",
         "lang": "es-ES",
         "ko": "짐을 잠시 맡길 수 있나요?",
         "original": "¿Podemos dejar las maletas aquí?",
-        "pronunciation": "뽀데모스 데하르 라스 말레따스 아끼?"
+        "pronunciation": "뽀데모스 데하르 라스 말레따스 아끼?",
+        "sceneImage": "images/scenes/luggage-store.svg",
+        "sceneLabel": "호텔 프런트에 캐리어 맡길 때"
       },
       {
         "cat": "hotel",
         "lang": "es-ES",
         "ko": "도와주세요! 경찰을 불러주세요",
         "original": "¡Ayuda! ¡Llame a la policía!",
-        "pronunciation": "아유다! 야메 아 라 뽈리씨아!"
+        "pronunciation": "아유다! 야메 아 라 뽈리씨아!",
+        "sceneImage": "images/scenes/emergency-police.svg",
+        "sceneLabel": "긴급 도움·경찰 호출 필요 시"
       },
       {
         "cat": "hotel",
@@ -6461,7 +6557,9 @@ window.TRAVEL_DATA = {
         "ko": "식당 전화 예약 좀 도와주실 수 있나요? (호텔 프런트 · 4명)",
         "original": "Bonjour, pourriez-vous nous aider à réserver une table pour 4 personnes par téléphone, s'il vous plaît ? Merci beaucoup !",
         "pronunciation": "봉주르, 푸리에 부 누 제데 아 헤제흐베 윈 타블 푸흐 꺄트흐 페흐손 파흐 텔레폰, 실 부 플레?",
-        "sub": "온라인 예약이 마감됐을 때 호텔 프런트에 식당명·시간을 보여주며 요청"
+        "sub": "온라인 예약이 마감됐을 때 호텔 프런트에 식당명·시간을 보여주며 요청",
+        "sceneImage": "images/scenes/hotel-phone-resv.svg",
+        "sceneLabel": "파리 호텔 프런트에 전화 예약 부탁 시"
       },
       {
         "cat": "hotel",
@@ -6469,7 +6567,9 @@ window.TRAVEL_DATA = {
         "ko": "식당 전화 예약 좀 도와주실 수 있나요? (호텔 프런트 · 4명)",
         "original": "Hola, ¿podría ayudarnos a reservar una mesa para 4 personas por teléfono, por favor? ¡Muchas gracias!",
         "pronunciation": "올라, 포드리아 아유다르노스 아 레세르바르 우나 메사 파라 콰트로 페르소나스 포르 텔레포노, 포르 파보르?",
-        "sub": "온라인 예약이 마감됐을 때 호텔 프런트에 식당명·시간을 보여주며 요청"
+        "sub": "온라인 예약이 마감됐을 때 호텔 프런트에 식당명·시간을 보여주며 요청",
+        "sceneImage": "images/scenes/hotel-phone-resv.svg",
+        "sceneLabel": "바르셀로나 호텔 프런트 예약 부탁 시"
       }
     ]
   }

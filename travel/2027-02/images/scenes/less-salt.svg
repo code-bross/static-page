@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="22" fill="url(#bg)"/>
+  
+    <rect x="40" y="38" width="40" height="54" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="3"/>
+    <rect x="46" y="24" width="28" height="14" rx="6" fill="#94A3B8" stroke="#475569" stroke-width="2.5"/>
+    <text x="60" y="70" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="800" fill="#475569">SALT</text>
+    <circle cx="84" cy="40" r="18" fill="#FEF2F2" stroke="#DC2626" stroke-width="3.5"/>
+    <line x1="74" y1="30" x2="94" y2="50" stroke="#DC2626" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="94" y1="30" x2="74" y2="50" stroke="#DC2626" stroke-width="3.5" stroke-linecap="round"/>
+  
+</svg>
