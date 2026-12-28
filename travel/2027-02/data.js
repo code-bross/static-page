@@ -585,7 +585,7 @@
                 "text": "선택 자유 관람"
               }
             ],
-            "desc": "3시간 투어 종료(약 11:50)! 체력에 여유가 있으면 투어 코스에 없는 리슐리외관 나폴레옹 3세 아파트를 25분간 가볍게 둘러보고, 피곤하면 바로 팔레 루아얄 출구로 나와 12:30 점심으로 이동합니다.",
+            "desc": "3시간 투어 종료(약 11:50)! 체력에 여유가 있으면 투어 코스에 없는 리슐리외관 나폴레옹 3세 아파트를 30분간 가볍게 둘러보고, 팔레 루아얄 출구로 나와 12:45 Le Mesturet 점심으로 이동합니다.",
             "links": [
               {
                 "url": "https://www.google.com/maps/search/?api=1&query=Louvre%20Museum%20Paris",
@@ -617,54 +617,44 @@
             "detail": "리슐리외관의 나폴레옹 3세 아파트는 궁전 못지않은 화려한 응접실을 간직한 명소입니다."
           },
           {
-            "time": "12:30",
-            "title": "루브르 밖 도보 4분 점심 — Le Mesturet (★4.4) / Bistrot Richelieu (★4.4)",
+            "time": "12:45",
+            "title": "루브르 밖 도보 점심 — Le Mesturet (★4.4 · 4인 예약)",
             "tags": [
               {
                 "type": "incl",
-                "text": "평점 ★4.4 맛집 교체"
+                "text": "4인 · 12:45 · 창가석 요청"
               }
             ],
-            "desc": "박물관 내부 카페 대신 루브르 리슐리외관·팔레 루아얄 출구로 나와 도보 3~6분 거리의 검증된 프렌치 식당에서 식사합니다! €34 코스와 생선요리·파리브레스트 디저트가 일품인 Le Mesturet(예약 가능) 또는 홈메이드 에스카르고·양파수프 맛집 Bistrot Richelieu를 추천하며, 빠른 식사는 Café de la Régence·Le Musset, 뜨끈한 국물이 당기면 도보 4분 Pho 14(쌀국수)도 바로 옆입니다.",
+            "desc": "루브르 투어 종료 후 리슐리외 거리(77, rue de Richelieu)로 이동해 12:45 'Le Mesturet' 성인 4명 예약 확정! €34 정통 프렌치 코스와 생선 요리, 시그니처 디저트 파리브레스트가 일품입니다. (장모님과 함께하는 생일 식사로 창가석 요청 완료)",
             "links": [
               {
                 "url": "https://maps.app.goo.gl/okBCsfCztDs3gnYq6",
-                "text": "📍 Le Mesturet (코스·파리브레스트)"
+                "text": "📍 Le Mesturet 구글맵"
               },
               {
-                "url": "https://maps.app.goo.gl/iFEMexBwfvC3qRwo6",
-                "text": "📍 Bistrot Richelieu"
-              },
-              {
-                "url": "https://maps.app.goo.gl/wqRUGf8MtGRFMcJ48",
-                "text": "📍 Le Musset (친절)"
-              },
-              {
-                "url": "https://maps.app.goo.gl/byi47Dsci1GyJBHk6",
-                "text": "📍 Café de la Régence (빠른제공)"
-              },
-              {
-                "url": "https://maps.app.goo.gl/bwTq4KLrow29zQNG8",
-                "text": "🍜 Pho 14 (베트남 쌀국수)"
+                "url": "https://www.lemesturet.com/en/",
+                "text": "📜 공식 사이트 · 메뉴"
               }
             ],
             "id": "day-2-stop-5",
             "lat": 48.8682,
             "lng": 2.3385,
-            "photoQuery": "Bistrot Richelieu Le Mesturet Paris",
-            "photoLabel": "루브르 인근 프렌치 점심",
+            "photoQuery": "Le Mesturet Paris",
+            "photoLabel": "Le Mesturet",
             "isRestaurant": true,
-            "restaurantName": "Le Mesturet (★4.4 코스·파리브레스트) & Bistrot Richelieu (★4.4 에스카르고)",
+            "restaurantName": "Le Mesturet (2/7 12:45 · 4인 예약완료 · ★4.4 프렌치 비스트로)",
             "reservation": {
-              "status": "required",
-              "badge": "📅 예약 필요 (Le Mesturet)",
-              "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
-              "tip": "Le Mesturet(연중무휴 12:00 오픈)는 온라인 예약 시 4인 대기 없이 착석 가능하며, 작은 가게인 Bistrot Richelieu는 예약 없이 갈 경우 12:00경 일찍 방문해야 줄을 피합니다",
+              "status": "confirmed",
+              "badge": "✅ 예약완료",
+              "proofImage": "images/resv_le_mesturet.png",
+              "proofCaption": "Le Mesturet 예약 확인서 · 2027.02.07 (일) 12:45 · 4명 (KANG Youngkil)",
+              "when": "2027.02.07 (일) 12:45 · 성인 4명 예약 완료 (KANG Youngkil)",
+              "tip": "주소: 77, rue de Richelieu 75002 Paris (+33 1 42 97 40 68) · 생일 기념 창가석 요청 메시지 전달 완료 · €34 코스 & 파리브레스트 디저트 추천",
               "url": "https://www.lemesturet.com/en/",
-              "urlLabel": "🗓️ Le Mesturet 예약"
+              "urlLabel": "📜 공식 사이트"
             },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEyMjlfMjA3%2FMDAxNzM1NDgxNjI0NTU3.IXz_f1FICm3MMUoOIQzF7KKbyMf3t6Vt9mquDj6ODwog.mlAFNsCnE2aMFWKM49hFjIBHSISisBWYwibpZxdxUwgg.JPEG%2F20230919_174147.jpg&type=sc960_832",
-            "storeAlt": "루브르 인근 Bistrot Richelieu / Le Mesturet 프렌치 비스트로 입구 외관",
+            "storeAlt": "루브르 인근 Le Mesturet 프렌치 비스트로 외관",
             "dishes": [
               {
                 "name": "파리브레스트 디저트 & €34 정통 코스 (Le Mesturet)",
@@ -672,15 +662,15 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODA0MjZfMjM4%2FMDAxNTI0NzQyNjI2NDE2.SClQtRGBf98tYvO_uuekZ86qrwhV45Fh-aRjpMvFYY0g.xSpbJoNOxTHnF42ZUrHtbv9o7z86nFxFRO7a-dHAPG8g.JPEG.coucoufrance%2F2616965108237a8826475d08733db7da--paris-brest-french-patisserie.jpg&type=sc960_832"
               },
               {
-                "name": "홈메이드 양파수프 · 에스카르고 (Bistrot Richelieu)",
-                "desc": "깊고 진한 홈메이드 양파수프와 달팽이 요리, 달콤바삭한 크림브륄레",
+                "name": "프렌치 어니언 수프 · 비스트로 전식",
+                "desc": "깊고 진한 전통 양파수프와 제철 프렌치 코스 요리",
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fshop1.phinf.naver.net%2F20231211_165%2F1702290243815IQOQa_JPEG%2F103426023460406417_485292209.JPG&type=sc960_832"
               }
             ],
-            "detail": "박물관 내부 카페를 제외하고 루브르 밖 팔레 루아얄 도보권에서 평점과 가성비가 검증된 식당들로 구성했습니다."
+            "detail": "2/7(일) 12:45 성인 4명 예약 확정(77, rue de Richelieu 75002 Paris · Bourse역 인근). 루브르 11:50 투어 종료 후 팔레 루아얄 방면으로 천천히 걸어가기 딱 좋은 시간입니다."
           },
           {
-            "time": "13:30",
+            "time": "14:00",
             "title": "팔레 루아얄 정원(뷔렌의 기둥) · 리볼리 디저트 카페 (Angelina / Café Nuances)",
             "tags": [
               {
@@ -891,43 +881,41 @@
             "shortsLabel": "▶ 쇼츠 보기"
           },
           {
-            "time": "18:50",
-            "title": "몽마르트 · 마르티르 거리 저녁 — Bouillon Pigalle / Pink Mamma / Peppe Pizzeria",
+            "time": "18:30",
+            "title": "몽마르트 · 피갈 저녁 — Bouillon Pigalle (4인 예약)",
             "tags": [
               {
                 "type": "incl",
-                "text": "유튜브 3대 맛집"
+                "text": "4인 · 18:30 · QR 확인서"
               }
             ],
-            "desc": "몽마르트 아래 피갈·마르티르 거리 대표 3선! ① 가성비 프렌치 가정식(비프 부르기뇽) Bouillon Pigalle(론지 추천), ② 초록 온실 인테리어·트러플 파스타 Pink Mamma(현진 추천 ★4.7), ③ 유럽 챔피언 화덕피자 맛집 Peppe Pizzeria Martyrs(조이 추천) 중 취향대로 골라보세요.",
+            "desc": "몽마르트 아래 피갈(22 Boulevard de Clichy) 가성비 정통 프렌치 브라세리 'Bouillon Pigalle' 18:30 성인 4명 예약 확정! 대표 메뉴인 뵈프 부르기뇽(소고기 레드와인 스튜), 어니언 수프, 마늘버터 에스카르고, 외프 마요네즈, 프로피테롤 등을 부담 없는 가격에 즐긴 뒤 20:30 세느강 유람선으로 여유롭게 이동합니다.",
             "links": [
               {
                 "url": "https://maps.google.com?q=Bouillon%20Pigalle,%2022%20Bd%20de%20Clichy,%2075018%20Paris&ftid=0x47e66e45c7d2be55:0x6c3d2c3b62dc00e6",
-                "text": "📍 Bouillon Pigalle"
+                "text": "📍 Bouillon Pigalle 구글맵"
               },
               {
-                "url": "https://maps.google.com?ftid=0x47e66e4f52148269:0xc26d9bf3451087c",
-                "text": "🍝 Pink Mamma (트러플 파스타)"
-              },
-              {
-                "url": "https://maps.app.goo.gl/p7GSWmhoLMphYeXGA",
-                "text": "🍕 Peppe Pizzeria Martyrs"
+                "url": "https://bouillonlesite.com/en/",
+                "text": "📜 공식 메뉴·안내"
               }
             ],
             "id": "day-2-stop-9",
             "lat": 48.8841,
             "lng": 2.3387,
-            "photoQuery": "Bouillon Pigalle Pink Mamma Montmartre Paris",
-            "photoLabel": "몽마르트 식당 3선",
+            "photoQuery": "Bouillon Pigalle Montmartre Paris",
+            "photoLabel": "Bouillon Pigalle",
             "isRestaurant": true,
-            "restaurantName": "Bouillon Pigalle · Pink Mamma (트러플 파스타) · Peppe Pizzeria Martyrs",
+            "restaurantName": "Bouillon Pigalle (2/7 18:30 · 4인 예약완료 · 가성비 정통 프렌치)",
             "reservation": {
-              "status": "required",
-              "badge": "📅 예약 필요 (또는 오픈 15분 전 대기)",
-              "when": "출발 2~4주 전 (2027년 1월 중순 슬롯 오픈 시)",
-              "tip": "20:30 세느강 유람선 일정이 이어지므로 Bouillon Pigalle 또는 Pink Mamma 온라인 사전 예약 필수! (워크인 시 저녁 오픈 15~20분 전 대기가 가장 빠릅니다)",
+              "status": "confirmed",
+              "badge": "✅ 예약완료",
+              "proofImage": "images/resv_bouillon_pigalle.png",
+              "proofCaption": "Bouillon Pigalle 예약 확인서 (QR) · 2027.02.07 (일) 18:30 · 4명 (youngkil kang)",
+              "when": "2027.02.07 (일) 18:30 · 성인 4명 예약 완료 (youngkil kang)",
+              "tip": "주소: 22 Boulevard de Clichy, 75018 Paris · 입장 시 위 '예약완료' 배지를 눌러 QR 확인서를 제시하세요! · 18:30 입장이라 20:30 세느강 유람선 전 여유 있게 식사 가능",
               "url": "https://bouillonlesite.com/en/",
-              "urlLabel": "🗓️ Bouillon 예약"
+              "urlLabel": "📜 공식 메뉴"
             },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA4MDdfMjI0%2FMDAxNzIzMDA5NDU3Mjc3.iURsZ9_rPZ1QD_XniZNDYDQMJfErXkldeRbjpGTvqKIg.FF0AcMEqUkF_0vGQ3FZlhfc2qRKUokQBpTh9xXd_6skg.JPEG%2FIMG_7934.JPG&type=sc960_832",
             "storeAlt": "몽마르트 인근 Bouillon Pigalle 식당 입구 외관",
@@ -943,7 +931,7 @@
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA4MTNfMzgg%2FMDAxNTk3MzE2MjY0OTY2.L-nZQnk7WF4sjrNqCyT1T5J2pa8OwZSYCd2Pg3_JFs0g.spwgVTPWSgcfjrYypbgfxYS6A_-wKG-hYtoeZ9fNodYg.JPEG.obonparis%2FDSC02204.jpg&type=sc960_832"
               }
             ],
-            "detail": "마르티르 거리(Rue des Martyrs)는 파리지앵이 주말 장을 보는 미식 골목이라 저녁 식사 전후 구경하기에도 매력적입니다."
+            "detail": "2/7(일) 18:30 성인 4명 예약 확정(22 Boulevard de Clichy, 75018 Paris · Pigalle역 바로 앞). QR 확인서가 저장되어 있으며 식사 후 우버나 메트로로 세느강 유람선 선착장으로 이동합니다."
           },
           {
             "time": "20:30",
@@ -955,7 +943,16 @@
               }
             ],
             "desc": "패키지 포함 유람선(바우처 QR코드로 티켓 교환 없이 바로 탑승 가능 여부 확인!). 2월 기준 일몰(17:50경) 이후 정각 스파클링 시간에 맞춰 승선하면 강물 위에서 반짝이는 화이트 에펠과 파리 야경을 가장 로맨틱하게 감상할 수 있습니다.",
-            "links": [],
+            "links": [
+              {
+                "url": "https://experiences.myrealtrip.com/products/5809297",
+                "text": "🚢 바토무슈 예약 (마이리얼트립)"
+              },
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Bateaux+Mouches+Port+de+la+Conference+Paris",
+                "text": "📍 바토무슈 선착장 구글맵"
+              }
+            ],
             "id": "day-2-stop-10",
             "photoQuery": "세느강 유람선 (바토무슈/바토 파리지앵)",
             "photoLabel": "세느강 유람선",
@@ -1013,7 +1010,7 @@
           }
         ],
         "tip": "💡 강북 일직선 동선 팁: [루브르(1구) → 팔레 루아얄·안젤리나/뉘앙스(1구) → 오페라·라파예트 백화점(9구) → 몽마르트 1등 바게트·사크레쾨르(18구)]로 강을 건너지 않고 북상한 뒤 유람선 관람 후 21:50 숙소로 복귀합니다!",
-        "route": "07:45 아침·출발 → 08:50 [봄봄] 루브르 투어(4인 예약완료 · 3시간) → 12:30 팔레 루아얄·점심 → 안젤리나/Café Nuances → 갤러리 라파예트(루프탑) → 몽마르트 → 저녁 → 20:30 세느강 유람선 → 21:50 Citadines 숙소 복귀."
+        "route": "07:45 아침·출발 → 08:50 [봄봄] 루브르 투어(4인 예약완료 · 3시간) → 12:45 Le Mesturet 점심(4인 예약완료) → 팔레 루아얄·안젤리나/Café Nuances → 갤러리 라파예트(루프탑) → 몽마르트 → 18:30 Bouillon Pigalle 저녁(4인 예약완료) → 20:30 세느강 유람선 → 21:50 Citadines 숙소 복귀."
       },
       {
         "dayNum": "DAY 3",
@@ -1277,10 +1274,14 @@
             "shortsLabel": "▶ 쇼츠 보기"
           },
           {
-            "time": "13:00",
-            "title": "생제르맹데프레 / 마레 점심 — Les Antiquaires (★4.6) · CINQ-MARS · Chez Janou",
-            "desc": "점심 맛집과 생제르맹 노천카페 감성에 집중하는 여유 코스! ① 생제르맹으로 건너가 정통 뵈프 부르기뇽 맛집 Les Antiquaires(★4.6 · 리뷰 1.3만+) / 후추스테이크 CINQ-MARS(★4.4) + 문학 카페(카페 드 플로르·레 되 마고)를 즐기거나, ② 보쥬 광장 바로 옆 Chez Janou(론지 추천 프로방스 요리 & 무제한급 볼 초콜릿 무스!)에서 식사하세요.",
+            "time": "13:15",
+            "title": "생제르맹데프레 점심 — Les Antiquaires (★4.6 · 4인 예약)",
+            "desc": "생제르맹 백 거리(13 Rue du Bac) 정통 브라세리 'Les Antiquaires(★4.6 · 리뷰 1.3만+)' 13:15 성인 4명 예약 확정! 진한 와인 풍미의 정통 뵈프 부르기뇽과 바삭한 오리 콩피, 어니언 수프를 즐긴 뒤 인근 문학 카페(카페 드 플로르·레 되 마고) 감성을 느끼며 여유롭게 이동합니다.",
             "tags": [
+              {
+                "type": "resv-done",
+                "text": "✅ 예약완료 · 13:15 (4인)"
+              },
               {
                 "type": "incl",
                 "text": "평점 ★4.6 맛집 · 노천카페"
@@ -1308,16 +1309,18 @@
             "lat": 48.8576,
             "lng": 2.3278,
             "photoQuery": "Les Antiquaires Rue du Bac Paris",
-            "photoLabel": "Les Antiquaires · Chez Janou",
+            "photoLabel": "Les Antiquaires (13:15 예약)",
             "isRestaurant": true,
-            "restaurantName": "Les Antiquaires (★4.6) · CINQ-MARS (★4.4) · Chez Janou (초코무스)",
+            "restaurantName": "Les Antiquaires (★4.6 · 4인 예약 확정)",
             "reservation": {
-              "status": "required",
-              "badge": "📅 예약 필요",
-              "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
-              "tip": "세 곳 모두 인기 맛집이라 4인 가족 점심 테이블을 안전하게 온라인·전화로 사전 예약하세요!",
+              "status": "confirmed",
+              "badge": "✅ 예약완료",
+              "when": "2027.02.08 (월) 13:15 · 성인 4명 (youngkil kang)",
+              "tip": "주소: 13 Rue du Bac, 75007 Paris · 입장 시 위 '예약완료' 배지를 눌러 QR 확인서를 제시하세요!",
+              "proofImage": "images/resv_les_antiquaires.png",
+              "proofCaption": "Les Antiquaires 예약 확인서 (QR) · 2027.02.08 (월) 13:15 · 4명 (youngkil kang)",
               "url": "https://lesantiquaires.net/?lang=en",
-              "urlLabel": "🗓️ Les Antiquaires 예약"
+              "urlLabel": "📜 공식 사이트"
             },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA5MTJfMTQx%2FMDAxNjk0NTI5NTAwNDMz.ntBIJkZcM1aHUSJXzYoO1PKlGDBG1C8S5qZumnHa-D8g.IJqcJNYsUVdb41LVpIgwx81RsUrAbV-o5rGe3SD-m3Ug.JPEG.von23626%2FIMG_9346.jpg&type=sc960_832",
             "storeAlt": "생제르맹 백 거리(Rue du Bac) Les Antiquaires 브라세리 입구 외관",
@@ -1594,7 +1597,7 @@
           }
         ],
         "tip": "💡 쇼핑거리 & 카페 황금비율: 무리한 박물관 연타를 피하고 오전엔 [마레 지구 쇼핑거리·메르시·보쥬광장 Carette], 오후엔 [생토노레·샹젤리제 쇼핑거리·라뒤레]를 즐긴 뒤 20:20 일찍 숙소로 복귀합니다!",
-        "route": "시테섬 → 퐁뇌프 LV DREAM → 11:20 스투시 파리 → 마레(프랑 부르주아·메르시·보쥬광장) → 생제르맹 점심 → 콩코르드·생토노레 → 샹젤리제·라뒤레 → 개선문·트로카데로 → 18:30 저녁 → 20:20 Citadines 숙소 복귀."
+        "route": "시테섬 → 퐁뇌프 LV DREAM → 11:20 스투시 파리 → 마레(프랑 부르주아·메르시·보쥬광장) → 13:15 Les Antiquaires 점심(4인 예약완료) → 콩코르드·생토노레 → 샹젤리제·라뒤레 → 개선문·트로카데로 → 18:30 저녁 → 20:20 Citadines 숙소 복귀."
       },
       {
         "dayNum": "DAY 4",
@@ -3831,6 +3834,23 @@
         ]
       },
       {
+        "id": "bateaux-mouches",
+        "title": "🚢 바토무슈 세느강 유람선 — 2/7(일) 20:30",
+        "desc": "2/7(일) 18:30 Bouillon Pigalle 저녁 식사 후 탑승하는 세느강 야경 유람선(정각 화이트 에펠 스파클링 감상). 마이리얼트립 예약 링크로 바로 이동할 수 있습니다.",
+        "buttons": [
+          {
+            "label": "바토무슈 예약 열기 (마이리얼트립)",
+            "url": "https://experiences.myrealtrip.com/products/5809297",
+            "type": "primary"
+          },
+          {
+            "label": "📍 바토무슈 선착장 구글맵",
+            "url": "https://www.google.com/maps/search/?api=1&query=Bateaux+Mouches+Port+de+la+Conference+Paris",
+            "type": "ghost"
+          }
+        ]
+      },
+      {
         "id": "versailles",
         "title": "👑 베르사유 — 2/9(화)",
         "desc": "여행의신 연계 후보(지베르니+베르사유+고흐마을). 정확한 옵션과 귀환 방식은 예약 전 확인이 필요합니다.",
@@ -3930,11 +3950,23 @@
         "done": true
       },
       {
+        "text": "2/7(일) 12:45 Le Mesturet 4인 점심 예약 완료 (생일 기념 창가석 요청)",
+        "done": true
+      },
+      {
+        "text": "2/7(일) 18:30 Bouillon Pigalle 4인 저녁 예약 완료 (QR 확인서 저장)",
+        "done": true
+      },
+      {
+        "text": "2/8(월) 13:15 Les Antiquaires 4인 점심 예약 완료 (QR 확인서 저장)",
+        "done": true
+      },
+      {
         "text": "잔금 8,596,000원 — <b>2027년 1월 15일까지</b> 납부",
         "done": false
       },
       {
-        "text": "<b>식당 사전 예약 (출발 2~4주 전 · 2027년 1월 초~하순)</b> — Bar Cañete(2/12 까라비네로 만찬 · 3~4주 전) → Arcano(2/12 점심)·JJ Beaumarchais(★4.8)·Les Antiquaires(★4.6)·Le Mesturet·Bouillon Pigalle·El Glop/3 Focs(깔솟·빠에야)·Mercader·Breizh Café(2~3주 전)",
+        "text": "<b>식당 사전 예약 (출발 2~4주 전 · 2027년 1월 초~하순)</b> — Bar Cañete(2/12 까라비네로 만찬 · 3~4주 전) → Arcano(2/12 점심)·JJ Beaumarchais(★4.8)·El Glop/3 Focs(깔솟·빠에야)·Mercader·Breizh Café(2~3주 전)",
         "done": false
       },
       {
@@ -3974,31 +4006,37 @@
           "urlLabel": "📜 공식 메뉴판"
         },
         {
-          "when": "2/7 (일) 점심",
-          "name": "🇫🇷 Le Mesturet (★4.4) / Bistrot Richelieu",
-          "status": "✅ 온라인 예약 권장",
-          "statusType": "req",
-          "note": "루브르 도보 4분 · Le Mesturet €34 코스 온라인 예약 (Richelieu는 12:00 워크인)",
+          "when": "2/7 (일) 12:45",
+          "name": "🇫🇷 Le Mesturet (★4.4 · 4명)",
+          "status": "✅ 예약완료",
+          "statusType": "confirmed",
+          "proofImage": "images/resv_le_mesturet.png",
+          "proofCaption": "Le Mesturet 예약 확인서 · 2027.02.07 (일) 12:45 · 4명 (KANG Youngkil)",
+          "note": "2/7(일) 12:45 성인 4명 예약 확정! (77, rue de Richelieu · 생일 기념 창가석 요청 완료 · €34 코스 & 파리브레스트 추천)",
           "url": "https://www.lemesturet.com/en/",
-          "urlLabel": "🗓️ 공식 예약"
+          "urlLabel": "📜 공식 사이트"
         },
         {
-          "when": "2/7 (일) 저녁",
-          "name": "🇫🇷 Bouillon Pigalle / Pink Mamma",
-          "status": "✅ 온라인 예약 권장",
-          "statusType": "req",
-          "note": "20:30 세느강 유람선 전 대기 방지 필수 · 출발 2~4주 전 예약",
+          "when": "2/7 (일) 18:30",
+          "name": "🇫🇷 Bouillon Pigalle (4명)",
+          "status": "✅ 예약완료",
+          "statusType": "confirmed",
+          "proofImage": "images/resv_bouillon_pigalle.png",
+          "proofCaption": "Bouillon Pigalle 예약 확인서 (QR) · 2027.02.07 (일) 18:30 · 4명 (youngkil kang)",
+          "note": "2/7(일) 18:30 성인 4명 예약 확정! (22 Boulevard de Clichy · 배지 클릭 시 QR 확인서 표시 · 20:30 유람선 전 여유 식사)",
           "url": "https://bouillonlesite.com/en/",
-          "urlLabel": "🗓️ 공식 예약"
+          "urlLabel": "📜 공식 메뉴"
         },
         {
-          "when": "2/8 (월) 점심",
-          "name": "🇫🇷 Les Antiquaires (★4.6) / CINQ-MARS",
-          "status": "✅ 온라인 예약 권장",
-          "statusType": "req",
-          "note": "생제르맹·오르세 인근 인기 비스트로 4인석 사전 예약 권장",
+          "when": "2/8 (월) 13:15",
+          "name": "🇫🇷 Les Antiquaires (★4.6 · 4명)",
+          "status": "✅ 예약완료",
+          "statusType": "confirmed",
+          "proofImage": "images/resv_les_antiquaires.png",
+          "proofCaption": "Les Antiquaires 예약 확인서 (QR) · 2027.02.08 (월) 13:15 · 4명 (youngkil kang)",
+          "note": "2/8(월) 13:15 성인 4명 예약 확정! (13 Rue du Bac, 75007 Paris · 배지 클릭 시 QR 확인서 표시)",
           "url": "https://lesantiquaires.net/?lang=en",
-          "urlLabel": "🗓️ 공식 예약"
+          "urlLabel": "📜 공식 사이트"
         },
         {
           "when": "2/9 (화) 저녁",
@@ -4337,25 +4375,31 @@
           "when": "출발 2~3주 전 (1월 중순~하순) · 가이드 극찬 ★4.8 마레 프렌치 (국물 원할 시 아시안 워크인)"
         },
         {
-          "date": "2/8 (월) 점심",
-          "name": "🇫🇷 Les Antiquaires (★4.6) / CINQ-MARS / Chez Janou",
-          "status": "required",
-          "badge": "📅 예약 필요",
-          "when": "출발 2~3주 전 (1월 중순~하순) · 생제르맹·마레 인기 맛집 풀북 방지"
+          "date": "2/8 (월) 13:15",
+          "name": "🇫🇷 Les Antiquaires (★4.6 · 4명)",
+          "status": "confirmed",
+          "badge": "✅ 예약완료",
+          "proofImage": "images/resv_les_antiquaires.png",
+          "proofCaption": "Les Antiquaires 예약 확인서 (QR) · 2027.02.08 (월) 13:15 · 4명 (youngkil kang)",
+          "when": "2027.02.08 (월) 13:15 성인 4명 예약 완료 · 13 Rue du Bac, 75007 Paris (QR 확인서 저장)"
         },
         {
-          "date": "2/7 (일) 점심",
-          "name": "🇫🇷 Le Mesturet (★4.4) / Bistrot Richelieu",
-          "status": "required",
-          "badge": "📅 예약 필요 (Mesturet)",
-          "when": "출발 2~3주 전 (1월 중순~하순) · 루브르·팔레루아얄 도보 4분 (Richelieu는 12:00 워크인)"
+          "date": "2/7 (일) 12:45",
+          "name": "🇫🇷 Le Mesturet (★4.4 · 4명)",
+          "status": "confirmed",
+          "badge": "✅ 예약완료",
+          "proofImage": "images/resv_le_mesturet.png",
+          "proofCaption": "Le Mesturet 예약 확인서 · 2027.02.07 (일) 12:45 · 4명 (KANG Youngkil)",
+          "when": "2027.02.07 (일) 12:45 성인 4명 예약 완료 · 77, rue de Richelieu (창가석 요청 완료)"
         },
         {
-          "date": "2/7 (일) 저녁",
-          "name": "🇫🇷 Bouillon Pigalle / Pink Mamma / Peppe Pizzeria",
-          "status": "required",
-          "badge": "📅 예약 필요",
-          "when": "출발 2~4주 전 (1월 중순) · 20:30 유람선 전 대기 방지 (워크인 시 오픈 15분 전 대기)"
+          "date": "2/7 (일) 18:30",
+          "name": "🇫🇷 Bouillon Pigalle (4명)",
+          "status": "confirmed",
+          "badge": "✅ 예약완료",
+          "proofImage": "images/resv_bouillon_pigalle.png",
+          "proofCaption": "Bouillon Pigalle 예약 확인서 (QR) · 2027.02.07 (일) 18:30 · 4명 (youngkil kang)",
+          "when": "2027.02.07 (일) 18:30 성인 4명 예약 완료 · 22 Boulevard de Clichy (QR 확인서 저장)"
         },
         {
           "date": "2/10 (수) 저녁",
@@ -4628,15 +4672,17 @@
         "shortsLabel": "▶ 쇼츠 보기"
       },
       {
-        "area": "PARIS · 생제르맹데프레 & 마레 (2/8 점심 · ★4.6)",
-        "name": "Les Antiquaires (★4.6) · CINQ-MARS (★4.4) · Chez Janou",
+        "area": "PARIS · 생제르맹데프레 (2/8 월 13:15 확정 · ★4.6)",
+        "name": "Les Antiquaires (★4.6 · 4명 예약)",
         "reservation": {
-          "status": "required",
-          "badge": "📅 예약 필요",
-          "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
-          "tip": "세 곳 모두 현지인과 여행객에게 인기가 높아 점심 피크 전 사전 예약을 추천합니다",
+          "status": "confirmed",
+          "badge": "✅ 예약완료",
+          "when": "2027.02.08 (월) 13:15 · 성인 4명 (youngkil kang)",
+          "tip": "주소: 13 Rue du Bac, 75007 Paris · 입장 시 '예약완료' 배지 클릭하여 QR 확인서 제시!",
+          "proofImage": "images/resv_les_antiquaires.png",
+          "proofCaption": "Les Antiquaires 예약 확인서 (QR) · 2027.02.08 (월) 13:15 · 4명 (youngkil kang)",
           "url": "https://lesantiquaires.net/?lang=en",
-          "urlLabel": "🗓️ Les Antiquaires 예약 →"
+          "urlLabel": "📜 공식 사이트 →"
         },
         "desc": "생제르맹 대표 비프 부르기뇽 맛집 Les Antiquaires(리뷰 1.3만+), 후추소스 스테이크·농어구이 맛집 CINQ-MARS, 그리고 보쥬 광장 옆 커다란 도자기 볼 초코무스로 유명한 Chez Janou(론지 추천).",
         "url": "https://maps.app.goo.gl/EexsrGFdVg28ww3n9",
@@ -4659,17 +4705,19 @@
         ]
       },
       {
-        "area": "PARIS · 루브르 · 팔레 루아얄 도보 4분 (2/7 일 점심)",
-        "name": "Le Mesturet (★4.4 코스) · Bistrot Richelieu (★4.4) · Le Musset",
+        "area": "PARIS · 루브르 · 팔레 루아얄 인근 (2/7 일 12:45 확정)",
+        "name": "Le Mesturet (★4.4 · 4명 예약)",
         "reservation": {
-          "status": "required",
-          "badge": "📅 예약 필요 (Le Mesturet)",
-          "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
-          "tip": "Le Mesturet는 €34 코스와 파리브레스트 디저트로 유명하며 온라인 예약 가능! Bistrot Richelieu·Café de la Régence·Le Musset는 12시 전후 빠른 워크인 추천",
+          "status": "confirmed",
+          "badge": "✅ 예약완료",
+          "proofImage": "images/resv_le_mesturet.png",
+          "proofCaption": "Le Mesturet 예약 확인서 · 2027.02.07 (일) 12:45 · 4명 (KANG Youngkil)",
+          "when": "2027.02.07 (일) 12:45 · 성인 4명 예약 완료 (KANG Youngkil)",
+          "tip": "주소: 77, rue de Richelieu 75002 Paris (+33 1 42 97 40 68) · 생일 기념 창가석 요청 완료 · €34 코스와 파리브레스트 디저트 추천!",
           "url": "https://www.lemesturet.com/en/",
-          "urlLabel": "🗓️ Le Mesturet 예약 →"
+          "urlLabel": "📜 공식 사이트 →"
         },
-        "desc": "박물관 내부 카페 대신 루브르 밖으로 나와 팔레 루아얄 가는 길에 즐기는 점심 후보군. 파리브레스트 디저트 강추 Le Mesturet, 홈메이드 양파수프·크림브륄레 맛집 Bistrot Richelieu.",
+        "desc": "루브르 오전 투어 종료 후 방문하는 정통 프렌치 비스트로(77, rue de Richelieu). €34 정통 코스와 깔끔한 생선요리, 고소한 프랄린 슈크림 디저트 '파리브레스트'로 유명합니다.",
         "url": "https://maps.app.goo.gl/okBCsfCztDs3gnYq6",
         "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEyMjlfMjA3%2FMDAxNzM1NDgxNjI0NTU3.IXz_f1FICm3MMUoOIQzF7KKbyMf3t6Vt9mquDj6ODwog.mlAFNsCnE2aMFWKM49hFjIBHSISisBWYwibpZxdxUwgg.JPEG%2F20230919_174147.jpg&type=sc960_832",
         "dishes": [
@@ -4678,30 +4726,26 @@
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODA0MjZfMjM4%2FMDAxNTI0NzQyNjI2NDE2.SClQtRGBf98tYvO_uuekZ86qrwhV45Fh-aRjpMvFYY0g.xSpbJoNOxTHnF42ZUrHtbv9o7z86nFxFRO7a-dHAPG8g.JPEG.coucoufrance%2F2616965108237a8826475d08733db7da--paris-brest-french-patisserie.jpg&type=sc960_832"
           },
           {
-            "name": "양파수프 & 에스카르고 (Richelieu)",
+            "name": "프렌치 어니언 수프 · 비스트로 전식",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fshop1.phinf.naver.net%2F20231211_165%2F1702290243815IQOQa_JPEG%2F103426023460406417_485292209.JPG&type=sc960_832"
           }
         ]
       },
       {
-        "area": "PARIS · 몽마르트 · 마르티르 거리 (2/7 일 저녁)",
-        "name": "Bouillon Pigalle · Pink Mamma (트러플파스타) · Peppe Pizzeria",
+        "area": "PARIS · 몽마르트 · 피갈 (2/7 일 18:30 확정)",
+        "name": "Bouillon Pigalle — 가성비 정통 프렌치 브라세리 (4명 예약)",
         "reservation": {
-          "status": "required",
-          "badge": "📅 예약 필요",
-          "when": "출발 2~4주 전 (2027년 1월 중순 슬롯 오픈 시)",
-          "tip": "Bouillon Pigalle·Pink Mamma는 20:30 세느강 유람선 전 대기 방지를 위해 온라인 예약 권장! 화덕피자 우승 맛집 Peppe Pizzeria Martyrs도 마르티르 거리 바로 아래입니다",
+          "status": "confirmed",
+          "badge": "✅ 예약완료",
+          "proofImage": "images/resv_bouillon_pigalle.png",
+          "proofCaption": "Bouillon Pigalle 예약 확인서 (QR) · 2027.02.07 (일) 18:30 · 4명 (youngkil kang)",
+          "when": "2027.02.07 (일) 18:30 · 성인 4명 예약 완료 (youngkil kang)",
+          "tip": "주소: 22 Boulevard de Clichy, 75018 Paris · 입장 시 '예약완료' 배지 클릭하여 QR 확인서 제시 · 20:30 세느강 유람선 전 여유 있게 식사 가능!",
           "url": "https://bouillonlesite.com/en/",
-          "urlLabel": "🗓️ Bouillon 예약하기 →"
+          "urlLabel": "📜 공식 메뉴 보기 →"
         },
-        "desc": "몽마르트 저녁 3대장 — 가성비 프렌치 가정식 Bouillon Pigalle(론지), 온실 인테리어·트러플 파스타 Pink Mamma(현진), 유럽 피자 챔피언 Peppe Pizzeria Martyrs(조이).",
+        "desc": "몽마르트 아래 피갈(Pigalle역 바로 앞) 파리 대표 가성비 브라세리! 뵈프 부르기뇽, 어니언 수프, 마늘버터 에스카르고, 외프 마요네즈, 프로피테롤 등 클래식 프렌치를 합리적인 가격에 즐깁니다.",
         "url": "https://maps.google.com?q=Bouillon%20Pigalle,%2022%20Bd%20de%20Clichy,%2075018%20Paris&ftid=0x47e66e45c7d2be55:0x6c3d2c3b62dc00e6",
-        "extraLinks": [
-          {
-            "text": "🍕 Peppe Pizzeria 구글맵",
-            "url": "https://maps.app.goo.gl/p7GSWmhoLMphYeXGA"
-          }
-        ],
         "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA4MDdfMjI0%2FMDAxNzIzMDA5NDU3Mjc3.iURsZ9_rPZ1QD_XniZNDYDQMJfErXkldeRbjpGTvqKIg.FF0AcMEqUkF_0vGQ3FZlhfc2qRKUokQBpTh9xXd_6skg.JPEG%2FIMG_7934.JPG&type=sc960_832",
         "dishes": [
           {
