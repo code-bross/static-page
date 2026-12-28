@@ -1908,6 +1908,14 @@ window.QINGDAO_TRIP_DATA = {
       {
         "cat": "food",
         "lang": "zh-CN",
+        "ko": "예약했어요, 2명이에요",
+        "original": "我预订了，两位。",
+        "pronunciation": "워 위띵 러, 량웨이",
+        "sub": "Wǒ yùdìng le, liǎng wèi."
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
         "ko": "2명 자리 있나요?",
         "original": "两位，有座位吗？",
         "pronunciation": "량웨이, 여우 쭤웨이 마?",
@@ -1924,10 +1932,98 @@ window.QINGDAO_TRIP_DATA = {
       {
         "cat": "food",
         "lang": "zh-CN",
+        "ko": "여기요, 주문할게요",
+        "original": "服务员，点菜！",
+        "pronunciation": "푸우위안, 띠엔 차이!",
+        "sub": "Fúwùyuán, diǎn cài!"
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "이거 주세요",
+        "original": "我要这个。",
+        "pronunciation": "워 야오 쩌거",
+        "sub": "Wǒ yào zhège."
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "이거 1인분 주세요",
+        "original": "这个来一份。",
+        "pronunciation": "쩌거 라이 이 펀",
+        "sub": "Zhège lái yī fèn."
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "이거 2인분 주세요",
+        "original": "这个来两份。",
+        "pronunciation": "쩌거 라이 량 펀",
+        "sub": "Zhège lái liǎng fèn."
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "추천 메뉴가 뭐예요?",
+        "original": "有什么推荐的吗？",
+        "pronunciation": "여우 션머 투이지엔 더 마?",
+        "sub": "Yǒu shénme tuījiàn de ma?"
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "이건 뭐예요?",
+        "original": "这是什么？",
+        "pronunciation": "쩌 스 션머?",
+        "sub": "Zhè shì shénme?"
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "이거 맵나요?",
+        "original": "这个辣吗？",
+        "pronunciation": "쩌거 라 마?",
+        "sub": "Zhège là ma?"
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "해산물 이거 1근(500g)에 얼마예요?",
+        "original": "这个一斤多少钱？",
+        "pronunciation": "쩌거 이 진 뚜어샤오 치엔?",
+        "sub": "Zhège yī jīn duōshǎo qián?"
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "무게 달아서 가격 먼저 알려주세요",
+        "original": "请先称一下，告诉我多少钱。",
+        "pronunciation": "칭 시엔 쳥 이샤, 가오수 워 뚜어샤오 치엔",
+        "sub": "Qǐng xiān chēng yīxià, gàosu wǒ duōshǎo qián."
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "찜으로 해주세요",
+        "original": "请做清蒸的。",
+        "pronunciation": "칭 쭤 칭쩡 더",
+        "sub": "Qǐng zuò qīngzhēng de."
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
         "ko": "고수 빼주세요",
         "original": "不要香菜",
         "pronunciation": "부야오 샹차이",
         "sub": "Bù yào xiāngcài"
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "마라(얼얼한 맛) 빼주세요",
+        "original": "不要麻。",
+        "pronunciation": "부야오 마",
+        "sub": "Bù yào má."
       },
       {
         "cat": "food",
@@ -1948,10 +2044,34 @@ window.QINGDAO_TRIP_DATA = {
       {
         "cat": "food",
         "lang": "zh-CN",
+        "ko": "양꼬치 10꼬치 주세요",
+        "original": "羊肉串来十串。",
+        "pronunciation": "양러우촨 라이 스 촨",
+        "sub": "Yángròuchuàn lái shí chuàn."
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
         "ko": "칭다오 생맥주 주세요",
         "original": "请给我青岛生啤",
         "pronunciation": "칭 게이 워 칭다오 성피",
         "sub": "Qǐng gěi wǒ Qīngdǎo shēngpí"
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "맥주 한 병 더 주세요",
+        "original": "再来一瓶啤酒。",
+        "pronunciation": "짜이 라이 이 핑 피지우",
+        "sub": "Zài lái yī píng píjiǔ."
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "따뜻한 물 주세요",
+        "original": "请给我热水。",
+        "pronunciation": "칭 게이 워 러슈이",
+        "sub": "Qǐng gěi wǒ rèshuǐ."
       },
       {
         "cat": "food",
@@ -1964,6 +2084,38 @@ window.QINGDAO_TRIP_DATA = {
       {
         "cat": "food",
         "lang": "zh-CN",
+        "ko": "냅킨 주세요",
+        "original": "请给我纸巾。",
+        "pronunciation": "칭 게이 워 즈진",
+        "sub": "Qǐng gěi wǒ zhǐjīn."
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "앞접시 하나 더 주세요",
+        "original": "请再给我一个小盘子。",
+        "pronunciation": "칭 짜이 게이 워 이거 샤오판즈",
+        "sub": "Qǐng zài gěi wǒ yīgè xiǎo pánzi."
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "이거 아직 안 나왔어요",
+        "original": "这个还没上。",
+        "pronunciation": "쩌거 하이 메이 샹",
+        "sub": "Zhège hái méi shàng."
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "맛있어요!",
+        "original": "很好吃！",
+        "pronunciation": "헌 하오츠!",
+        "sub": "Hěn hǎochī!"
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
         "ko": "포장해 주세요",
         "original": "请帮我打包",
         "pronunciation": "칭 방 워 다바오",
@@ -1972,10 +2124,34 @@ window.QINGDAO_TRIP_DATA = {
       {
         "cat": "food",
         "lang": "zh-CN",
+        "ko": "계산서 주세요",
+        "original": "请给我账单。",
+        "pronunciation": "칭 게이 워 짱단",
+        "sub": "Qǐng gěi wǒ zhàngdān."
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
         "ko": "계산해 주세요",
         "original": "买单",
         "pronunciation": "마이단",
         "sub": "Mǎidān"
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "알리페이로 결제할 수 있나요?",
+        "original": "可以用支付宝付款吗？",
+        "pronunciation": "커이 융 즈푸바오 푸콴 마?",
+        "sub": "Kěyǐ yòng Zhīfùbǎo fùkuǎn ma?"
+      },
+      {
+        "cat": "food",
+        "lang": "zh-CN",
+        "ko": "영수증 주세요",
+        "original": "请给我小票。",
+        "pronunciation": "칭 게이 워 샤오퍄오",
+        "sub": "Qǐng gěi wǒ xiǎopiào."
       },
       {
         "cat": "shop",
