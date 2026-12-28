@@ -282,6 +282,54 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var
 .img-lightbox.open{display:flex}
 .img-lightbox img{max-width:95vw;max-height:82vh;object-fit:contain;border-radius:10px;box-shadow:0 16px 40px rgba(0,0,0,.5)}
 .img-lightbox p{color:#f8fafc;margin:10px 0 0;font-size:14px;font-weight:600;text-align:center;max-width:680px}
+.menu-popup-btn{display:inline-flex;align-items:center;gap:5px;appearance:none;border:1.5px solid #d97706;background:#fffbeb;color:#b45309!important;font:inherit;font-size:13px;font-weight:800;padding:5px 11px;border-radius:999px;cursor:pointer;transition:background .15s ease,transform .12s ease}
+.menu-popup-btn:hover{background:#fef3c7;transform:translateY(-1px)}
+@media (prefers-color-scheme: dark){.menu-popup-btn{background:#35250e;border-color:#f59e0b;color:#fcd34d!important}.menu-popup-btn:hover{background:#473112}}
+.menu-modal-overlay{position:fixed;inset:0;background:rgba(12,16,22,.72);backdrop-filter:blur(4px);z-index:9990;display:none;align-items:center;justify-content:center;padding:16px}
+.menu-modal-overlay.open{display:flex}
+.menu-modal-box{position:relative;width:100%;max-width:720px;max-height:90vh;overflow-y:auto;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:20px 22px 22px;box-shadow:0 24px 60px rgba(0,0,0,.38)}
+.menu-modal-head{padding-right:38px;margin-bottom:10px}
+.menu-modal-head h3{margin:0;font-size:20px;font-family:"Noto Serif KR",serif;line-height:1.3}
+.menu-modal-sub{margin:4px 0 0;font-size:13px;color:var(--muted)}
+.menu-modal-tip{margin:10px 0 12px;padding:9px 12px;border-radius:10px;background:var(--surface2);border-left:3.5px solid #d97706;font-size:13px;color:var(--muted);line-height:1.5}
+.menu-modal-tip b{color:var(--ink)}
+.menu-text-list{display:flex;flex-direction:column;gap:7px;margin:0 0 16px;padding:0;list-style:none}
+.menu-text-item{display:flex;align-items:flex-start;gap:10px;padding:9px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface2);cursor:pointer;transition:border-color .15s ease,background .15s ease}
+.menu-text-item:hover{border-color:#d97706}
+.menu-text-item.active{border-color:#d97706;background:#fffbeb;box-shadow:0 0 0 2px rgba(217,119,6,.16)}
+@media (prefers-color-scheme: dark){.menu-text-item.active{background:#2c2010;border-color:#f59e0b;box-shadow:0 0 0 2px rgba(245,158,11,.2)}}
+.menu-item-idx{width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.menu-text-item.active .menu-item-idx{background:#d97706}
+.menu-item-body{min-width:0;flex:1}
+.menu-item-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.menu-item-cat{font-size:11px;font-weight:800;padding:1px 7px;border-radius:999px;background:var(--chip);color:var(--navy)}
+.menu-item-name{font-size:14.5px;font-weight:800;color:var(--ink)}
+.menu-item-price{margin-left:auto;font-size:13px;font-weight:800;color:#b45309;white-space:nowrap}
+@media (prefers-color-scheme: dark){.menu-item-price{color:#fcd34d}}
+.menu-item-local{font-size:12px;color:var(--accent);font-weight:700;margin-top:2px}
+.menu-item-desc{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.45}
+.menu-total-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:-6px 0 16px;padding:11px 14px;border-radius:12px;background:#fffbeb;border:1.5px solid #f59e0b;font-size:13.5px}
+.menu-total-bar .mt-left{color:var(--muted);font-weight:700;font-size:12.8px}
+.menu-total-bar .mt-left b{color:var(--ink);font-size:13.5px}
+.menu-total-bar .mt-right{font-weight:900;font-size:15px;color:#b45309;white-space:nowrap}
+@media (prefers-color-scheme: dark){.menu-total-bar{background:#2c2010;border-color:#d97706}.menu-total-bar .mt-right{color:#fcd34d}}
+.menu-carousel{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#0f172a}
+.menu-carousel-track{display:flex;transition:transform .32s cubic-bezier(.22,.61,.36,1);will-change:transform}
+.menu-slide{min-width:100%;position:relative;display:flex;flex-direction:column}
+.menu-slide-imgwrap{position:relative;width:100%;aspect-ratio:16/10;background:#0f172a;overflow:hidden;cursor:zoom-in}
+.menu-slide-imgwrap img{width:100%;height:100%;object-fit:cover;display:block}
+.menu-slide-cap{padding:11px 14px;background:var(--surface2);color:var(--ink);border-top:1px solid var(--line)}
+.menu-slide-cap strong{display:block;font-size:14.5px}
+.menu-slide-cap span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.menu-car-btn{position:absolute;top:38%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:none;background:rgba(15,23,42,.72);color:#fff;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:2;transition:background .15s ease}
+.menu-car-btn:hover{background:rgba(15,23,42,.92)}
+.menu-car-btn.prev{left:10px}
+.menu-car-btn.next{right:10px}
+.menu-car-counter{position:absolute;top:10px;right:10px;background:rgba(15,23,42,.76);color:#fff;font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;z-index:2}
+.menu-car-dots{display:flex;justify-content:center;gap:7px;padding:10px 0 2px}
+.menu-car-dot{width:8px;height:8px;border-radius:999px;border:none;padding:0;background:var(--line);cursor:pointer;transition:width .2s ease,background .2s ease}
+.menu-car-dot.active{width:22px;background:#d97706}
+@media (max-width:560px){.menu-modal-box{padding:16px 14px 18px}.menu-slide-imgwrap{aspect-ratio:4/3}}
 /* 도슨트 가이드 (honeymoon 패턴: 섹션 클릭 인라인 펼침 + 상세 모달 + 한국어 음성 TTS) */
 .tag.docent{background:var(--navy);color:#fff;cursor:pointer;transition:transform .15s ease}
 @media (prefers-color-scheme: dark){.tag.docent{background:#326a94;color:#fff}}
@@ -451,6 +499,13 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
   <div class="guide-modal-content">
     <button type="button" class="modal-close-btn" aria-label="닫기" onclick="closeGuideModal()">×</button>
     <div id="guide-modal-body"></div>
+  </div>
+</div>
+
+<div id="menu-modal" class="menu-modal-overlay" role="dialog" aria-modal="true" aria-label="식당 추천 메뉴 안내" onclick="closeMenuModal(event)">
+  <div class="menu-modal-box">
+    <button type="button" class="modal-close-btn" aria-label="닫기" onclick="closeMenuModal()">×</button>
+    <div id="menu-modal-body"></div>
   </div>
 </div>
 
@@ -1013,7 +1068,7 @@ function renderItinerary(itinerary) {
         const dishBadge = item.spotKind === "shop" ? "🛍️ 추천 쇼핑템" : item.spotKind === "cafe" ? "🥐 시그니처 메뉴" : "🍽️ 대표 음식";
         inlineVisualHtml = `
           <div class="spot-visual-box">
-            ${item.restaurantName ? `<div class="rest-name-banner">${bannerIcon} ${item.restaurantName}</div>` : ""}
+            ${item.restaurantName ? `<div class="rest-name-banner" style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap"><span>${bannerIcon} ${item.restaurantName}</span>${item.menuPopupId ? `<button type="button" class="menu-popup-btn" onclick="openMenuModal('${safeEsc(item.menuPopupId)}')">🍽️ 추천 메뉴</button>` : ""}</div>` : ""}
             ${resvBoxHtml}
             <div class="rest-photo-grid">
               <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(item.storeImage)}', '${safeEsc(item.storeAlt || item.title + " 외관")}')">
@@ -1251,6 +1306,7 @@ function renderBookings(bookings) {
                 <td>${r.statusType === "confirmed" ? buildConfirmedBadgeHtml(r.status, r.proofImage, r.proofCaption, "margin-left:0") : `<span class="tag ${r.statusType === "req" ? "resv-req" : "resv-walkin"}" style="margin-left:0">${r.status}</span>`}</td>
                 <td style="font-size:13.5px;color:var(--muted)">
                   ${r.note}
+                  ${r.menuPopupId ? ` <button type="button" class="menu-popup-btn" style="margin-left:4px;margin-top:4px;padding:3px 9px;font-size:12px" onclick="openMenuModal('${safeEsc(r.menuPopupId)}')">🍽️ 추천 메뉴</button>` : ""}
                   ${r.url ? ` <a class="mapbtn" style="margin-left:4px;margin-top:4px;display:inline-flex" href="${r.url}" target="_blank" rel="noopener">${r.urlLabel || "🗓️ 예약"}</a>` : ""}
                 </td>
               </tr>
@@ -1430,6 +1486,7 @@ function renderFoodAndBudget(fb) {
         ${menuGuideCardHtml}
         <p>${r.desc}</p>
         <div class="rest-actions">
+          ${r.menuPopupId ? `<button type="button" class="menu-popup-btn" onclick="openMenuModal('${safeEsc(r.menuPopupId)}')">🍽️ 추천 메뉴 보기</button>` : ""}
           <a href="${r.url}" target="_blank" rel="noopener">📍 구글맵에서 보기 →</a>
           ${extraLinksHtml}
           ${r.shortsUrl ? `<a class="shortsbtn" href="${r.shortsUrl}" target="_blank" rel="noopener" title="${safeEsc(r.shortsTitle || '쇼츠 영상 보기')}">${r.shortsLabel || "▶ 쇼츠 보기"}</a>` : ""}
@@ -2019,13 +2076,128 @@ function closeImageLightbox() {
   if (box) box.classList.remove("open");
 }
 
+let activeMenuPopup = null;
+let activeMenuSlideIdx = 0;
+
+function openMenuModal(popupId) {
+  const popups = travelData && travelData.foodAndBudget && travelData.foodAndBudget.menuPopups;
+  const popup = popups && popups[popupId];
+  if (!popup || !popup.items || !popup.items.length) return;
+  activeMenuPopup = popup;
+  activeMenuSlideIdx = 0;
+
+  const esc = s => String(s || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const listHtml = popup.items.map((m, idx) => `
+    <li class="menu-text-item${idx === 0 ? " active" : ""}" data-menu-idx="${idx}" onclick="setMenuSlide(${idx})">
+      <span class="menu-item-idx">${idx + 1}</span>
+      <div class="menu-item-body">
+        <div class="menu-item-top">
+          <span class="menu-item-cat">${esc(m.cat)}</span>
+          <span class="menu-item-name">${esc(m.name)}</span>
+          ${m.price ? `<span class="menu-item-price">${esc(m.price)}</span>` : ""}
+        </div>
+        ${m.local ? `<div class="menu-item-local">${esc(m.local)}</div>` : ""}
+        <div class="menu-item-desc">${esc(m.desc)}</div>
+      </div>
+    </li>
+  `).join("");
+
+  const slidesHtml = popup.items.map((m, idx) => `
+    <div class="menu-slide">
+      <div class="menu-slide-imgwrap" onclick="openImageLightbox('${esc(m.image)}', '${esc(popup.name + " · " + m.name + (m.local ? " (" + m.local + ")" : ""))}')">
+        <img src="${esc(m.image)}" alt="${esc(m.name)}" referrerpolicy="no-referrer" onerror="handleImageError(this, '${esc(m.image)}')"/>
+      </div>
+      <div class="menu-slide-cap">
+        <strong>${idx + 1}. ${esc(m.name)}${m.price ? ` · ${esc(m.price)}` : ""}</strong>
+        <span>${m.local ? esc(m.local) + " — " : ""}${esc(m.desc)}</span>
+      </div>
+    </div>
+  `).join("");
+
+  const dotsHtml = popup.items.map((_, idx) => `
+    <button type="button" class="menu-car-dot${idx === 0 ? " active" : ""}" aria-label="${idx + 1}번 메뉴 사진" onclick="setMenuSlide(${idx})"></button>
+  `).join("");
+
+  const body = document.getElementById("menu-modal-body");
+  body.innerHTML = `
+    <div class="menu-modal-head">
+      <h3>🍽️ ${esc(popup.name)}</h3>
+      ${popup.subtitle ? `<p class="menu-modal-sub">${esc(popup.subtitle)}</p>` : ""}
+    </div>
+    ${popup.orderTip ? `<div class="menu-modal-tip">💡 <b>4인 주문 팁:</b> ${esc(popup.orderTip)}</div>` : ""}
+    <ul class="menu-text-list">${listHtml}</ul>
+    ${popup.estimatedTotal ? `
+      <div class="menu-total-bar">
+        <div class="mt-left">🧾 <b>4인 추천 조합 예상 총액</b>${popup.estimatedBreakdown ? ` · ${esc(popup.estimatedBreakdown)}` : ""}</div>
+        <div class="mt-right">${esc(popup.estimatedTotal)}</div>
+      </div>
+    ` : ""}
+    <div class="menu-carousel" id="menu-carousel-wrap">
+      <span class="menu-car-counter" id="menu-car-counter">1 / ${popup.items.length}</span>
+      <button type="button" class="menu-car-btn prev" aria-label="이전 메뉴 사진" onclick="moveMenuSlide(-1)">‹</button>
+      <div class="menu-carousel-track" id="menu-carousel-track">${slidesHtml}</div>
+      <button type="button" class="menu-car-btn next" aria-label="다음 메뉴 사진" onclick="moveMenuSlide(1)">›</button>
+    </div>
+    <div class="menu-car-dots" id="menu-car-dots">${dotsHtml}</div>
+  `;
+
+  const wrap = document.getElementById("menu-carousel-wrap");
+  if (wrap) {
+    let startX = 0;
+    wrap.addEventListener("touchstart", e => { startX = e.touches[0].clientX; }, { passive: true });
+    wrap.addEventListener("touchend", e => {
+      const dx = e.changedTouches[0].clientX - startX;
+      if (Math.abs(dx) > 40) moveMenuSlide(dx < 0 ? 1 : -1);
+    }, { passive: true });
+  }
+
+  document.getElementById("menu-modal").classList.add("open");
+  document.body.style.overflow = "hidden";
+}
+
+function setMenuSlide(idx) {
+  if (!activeMenuPopup || !activeMenuPopup.items.length) return;
+  const total = activeMenuPopup.items.length;
+  activeMenuSlideIdx = ((idx % total) + total) % total;
+  const track = document.getElementById("menu-carousel-track");
+  if (track) track.style.transform = `translateX(-${activeMenuSlideIdx * 100}%)`;
+  const counter = document.getElementById("menu-car-counter");
+  if (counter) counter.textContent = `${activeMenuSlideIdx + 1} / ${total}`;
+  document.querySelectorAll("#menu-modal .menu-text-item").forEach((el, i) => {
+    el.classList.toggle("active", i === activeMenuSlideIdx);
+  });
+  document.querySelectorAll("#menu-car-dots .menu-car-dot").forEach((el, i) => {
+    el.classList.toggle("active", i === activeMenuSlideIdx);
+  });
+}
+
+function moveMenuSlide(delta) {
+  setMenuSlide(activeMenuSlideIdx + delta);
+}
+
+function closeMenuModal(event) {
+  if (event && event.target && event.currentTarget && event.target !== event.currentTarget) return;
+  const modal = document.getElementById("menu-modal");
+  if (modal) modal.classList.remove("open");
+  activeMenuPopup = null;
+  if (!document.getElementById("guide-modal")?.classList.contains("open")) {
+    document.body.style.overflow = "";
+  }
+}
+
 document.addEventListener("keydown", e => {
+  const menuOpen = document.getElementById("menu-modal")?.classList.contains("open");
   if (e.key === "Escape") {
     if (document.getElementById("img-lightbox")?.classList.contains("open")) {
       closeImageLightbox();
+    } else if (menuOpen) {
+      closeMenuModal();
     } else {
       closeGuideModal();
     }
+  } else if (menuOpen && !document.getElementById("img-lightbox")?.classList.contains("open")) {
+    if (e.key === "ArrowRight") moveMenuSlide(1);
+    if (e.key === "ArrowLeft") moveMenuSlide(-1);
   }
 });
 

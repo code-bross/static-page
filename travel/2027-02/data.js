@@ -358,7 +358,8 @@ window.TRAVEL_DATA = {
               "duration": "택시 6분 · 도보 22분",
               "cost": "택시/우버 €8~11 (4인) · 메트로 €10 (4인)",
               "note": "도보 20분 이상 & 저녁 식사 후 추운 2월 밤 — 4인 택시/우버가 메트로와 요금 비슷해 추천"
-            }
+            },
+            "menuPopupId": "le-cafe-du-commerce"
           },
           {
             "time": "20:30",
@@ -735,7 +736,8 @@ window.TRAVEL_DATA = {
               "duration": "도보 11분 · 택시 4분",
               "cost": "도보 무료 · 택시/우버 €7~9 (4인)",
               "note": "팔레 루아얄 정원까지 도보 6분 → 안젤리나 리볼리점까지 추가 6분 산책 코스"
-            }
+            },
+            "menuPopupId": "le-mesturet"
           },
           {
             "time": "14:00",
@@ -1042,7 +1044,8 @@ window.TRAVEL_DATA = {
               "duration": "택시 15분 · 메트로 26분",
               "cost": "택시/우버 €13~18 (4인) · 메트로 €10 (4인)",
               "note": "피갈→바토무슈 선착장(알마 다리)은 환승 필요! 저녁 식사 후 택시/우버가 가장 빠르고 편함"
-            }
+            },
+            "menuPopupId": "bouillon-pigalle"
           },
           {
             "time": "20:30",
@@ -1515,7 +1518,8 @@ window.TRAVEL_DATA = {
               "duration": "도보 16분 · 택시 6분",
               "cost": "도보 무료 · 택시/우버 €8~10 (4인)",
               "note": "식사 후 세느강 다리를 건너 콩코르드 광장까지 걸으면 16분, 비 오거나 피곤하면 우버 6분"
-            }
+            },
+            "menuPopupId": "les-antiquaires"
           },
           {
             "time": "14:40",
@@ -1774,7 +1778,8 @@ window.TRAVEL_DATA = {
               "duration": "택시 12분 · 메트로 18분",
               "cost": "택시/우버 €12~15 (4인) · 메트로 €10 (4인)",
               "note": "쇼핑백이 많은 날이므로 저녁 식사 후 숙소까지 택시/우버 1대(€12~15)가 가장 편함"
-            }
+            },
+            "menuPopupId": "breizh-entrecote"
           },
           {
             "time": "20:20",
@@ -2067,7 +2072,8 @@ window.TRAVEL_DATA = {
               "duration": "꼬마기차 8분 · 도보 16분",
               "cost": "꼬마기차 €9/인 (4인 €36 · 왕복) · 도보 무료",
               "note": "겨울 야외 정원 이동 시 꼬마기차나 골프카트 대여(시간당 ~€42)가 부모님 체력 절약에 최고"
-            }
+            },
+            "menuPopupId": "la-flottille"
           },
           {
             "time": "14:30",
@@ -2262,7 +2268,8 @@ window.TRAVEL_DATA = {
               "duration": "택시 18분 · 메트로 25분",
               "cost": "택시/우버 €16~22 (4인) · 메트로 €10 (4인)",
               "note": "8호선(Chemin Vert→La Motte-Picquet) 직행도 편하지만 파리 마지막 밤엔 택시/우버 추천"
-            }
+            },
+            "menuPopupId": "jj-beaumarchais"
           },
           {
             "time": "21:00",
@@ -2680,7 +2687,8 @@ window.TRAVEL_DATA = {
               "mode": "도보 복귀 (숙소 바로 인근)",
               "distance": "약 300m",
               "duration": "도보 4분"
-            }
+            },
+            "menuPopupId": "el-glop"
           },
           {
             "time": "20:00",
@@ -2941,7 +2949,8 @@ window.TRAVEL_DATA = {
               "duration": "택시 12분 · 메트로+언덕도보 32분",
               "cost": "택시 €9~12 (4인) · 메트로 €5 (4인·T-Casual)",
               "note": "메트로 하차 후 가파른 오르막을 15분 걸어야 함! 4인 가족은 무조건 택시로 정문 앞 하차 추천"
-            }
+            },
+            "menuPopupId": "mercader"
           },
           {
             "time": "14:15",
@@ -3218,7 +3227,8 @@ window.TRAVEL_DATA = {
               "duration": "도보 11분 · 택시 4분",
               "cost": "도보 무료 · 택시 €6~7 (4인)",
               "note": "그라시아 거리 따라 카탈루냐 광장까지 내려오면 숙소까지 도보 11분 (쇼핑백 많으면 택시 €6)"
-            }
+            },
+            "menuPopupId": "vinitus"
           },
           {
             "time": "20:40",
@@ -3531,7 +3541,8 @@ window.TRAVEL_DATA = {
               "mode": "도보 이동 (엘 보른 골목)",
               "distance": "약 400m",
               "duration": "도보 5분"
-            }
+            },
+            "menuPopupId": "arcano"
           },
           {
             "time": "14:20",
@@ -3837,7 +3848,8 @@ window.TRAVEL_DATA = {
               "duration": "택시 4분 · 도보 12분",
               "cost": "택시 €6~8 (4인 · 심야할증 포함)",
               "note": "23:45 늦은 밤이므로 택시 4분으로 안전하게 숙소 복귀 추천"
-            }
+            },
+            "menuPopupId": "bar-canete"
           },
           {
             "time": "23:45",
@@ -4766,7 +4778,8 @@ window.TRAVEL_DATA = {
           "proofCaption": "Le Café du Commerce 예약 확인서 · 2027.02.06 (토) 19:15 · 4명 (youngkil kang)",
           "note": "2/6(토) 19:15 성인 4명 예약 확정! 호텔 도보 5분 · 추천 메뉴: 어니언 수프·에스카르고·오리 다리 콩피·스테이크 프리트·관자 버르블랑·토요일 한정 양다리 로스트·크렘 브륄레",
           "url": "https://www.lecafeducommerce.com/la-carte/",
-          "urlLabel": "📜 공식 메뉴판"
+          "urlLabel": "📜 공식 메뉴판",
+          "menuPopupId": "le-cafe-du-commerce"
         },
         {
           "when": "2/7 (일) 12:45",
@@ -4777,7 +4790,8 @@ window.TRAVEL_DATA = {
           "proofCaption": "Le Mesturet 예약 확인서 · 2027.02.07 (일) 12:45 · 4명 (KANG Youngkil)",
           "note": "2/7(일) 12:45 성인 4명 예약 확정! (77, rue de Richelieu · 생일 기념 창가석 요청 완료 · €34 코스 & 파리브레스트 추천)",
           "url": "https://www.lemesturet.com/en/",
-          "urlLabel": "📜 공식 사이트"
+          "urlLabel": "📜 공식 사이트",
+          "menuPopupId": "le-mesturet"
         },
         {
           "when": "2/7 (일) 18:30",
@@ -4788,7 +4802,8 @@ window.TRAVEL_DATA = {
           "proofCaption": "Bouillon Pigalle 예약 확인서 (QR) · 2027.02.07 (일) 18:30 · 4명 (youngkil kang)",
           "note": "2/7(일) 18:30 성인 4명 예약 확정! (22 Boulevard de Clichy · 배지 클릭 시 QR 확인서 표시 · 20:30 유람선 전 여유 식사)",
           "url": "https://bouillonlesite.com/en/",
-          "urlLabel": "📜 공식 메뉴"
+          "urlLabel": "📜 공식 메뉴",
+          "menuPopupId": "bouillon-pigalle"
         },
         {
           "when": "2/8 (월) 13:15",
@@ -4799,7 +4814,8 @@ window.TRAVEL_DATA = {
           "proofCaption": "Les Antiquaires 예약 확인서 (QR) · 2027.02.08 (월) 13:15 · 4명 (youngkil kang)",
           "note": "2/8(월) 13:15 성인 4명 예약 확정! (13 Rue du Bac, 75007 Paris · 배지 클릭 시 QR 확인서 표시)",
           "url": "https://lesantiquaires.net/?lang=en",
-          "urlLabel": "📜 공식 사이트"
+          "urlLabel": "📜 공식 사이트",
+          "menuPopupId": "les-antiquaires"
         },
         {
           "when": "2/9 (화) 19:00",
@@ -4810,7 +4826,8 @@ window.TRAVEL_DATA = {
           "proofCaption": "JJ Beaumarchais 예약 확인서 (QR) · 2027.02.09 (화) 19:00 · 4명 (youngkil kang)",
           "note": "2/9(화) 19:00 성인 4명 예약 확정! (92 Boulevard Beaumarchais, 75011 Paris · 배지 클릭 시 QR 확인서 표시)",
           "url": "https://www.jjbeaumarchais.com/",
-          "urlLabel": "📜 공식 사이트"
+          "urlLabel": "📜 공식 사이트",
+          "menuPopupId": "jj-beaumarchais"
         },
         {
           "when": "2/10 (수) 18:30",
@@ -4821,7 +4838,8 @@ window.TRAVEL_DATA = {
           "proofCaption": "El Glop Plaça Catalunya 예약 확인서 · 2027.02.10 (수) 18:30 · 4명 (CoverManager)",
           "note": "2/10(수) 18:30 성인 4명 예약 완료! (Carrer de Casp, 21 · 숙소 도보 3분 · 배지 클릭 시 예약 확인서 표시)",
           "url": "https://maps.app.goo.gl/usSqN1f8GxqXgufh9",
-          "urlLabel": "📍 구글맵"
+          "urlLabel": "📍 구글맵",
+          "menuPopupId": "el-glop"
         },
         {
           "when": "2/11 (목) 13:00",
@@ -4830,14 +4848,16 @@ window.TRAVEL_DATA = {
           "statusType": "req",
           "note": "오후 구엘 공원 입장 시간 준수를 위해 점심 오픈 첫 타임(13:00) 예약 필수",
           "url": "https://maps.app.goo.gl/Y5bZqhfgxqZpLvDM8",
-          "urlLabel": "🗓️ 공식 예약"
+          "urlLabel": "🗓️ 공식 예약",
+          "menuPopupId": "mercader"
         },
         {
           "when": "2/11 (목) 18:30",
           "name": "🇪🇸 Vinitus 비니투스 (타파스)",
           "status": "🚶 현장 워크인",
           "statusType": "walkin",
-          "note": "사전 예약 미운영 · 18:30~19:00 이른 저녁 방문 시 대기 최소화 (스테이크 대안 Pirineu En Boca는 예약 가능)"
+          "note": "사전 예약 미운영 · 18:30~19:00 이른 저녁 방문 시 대기 최소화 (스테이크 대안 Pirineu En Boca는 예약 가능)",
+          "menuPopupId": "vinitus"
         },
         {
           "when": "2/12 (금) 13:15",
@@ -4848,7 +4868,8 @@ window.TRAVEL_DATA = {
           "proofCaption": "Arcano 예약 확인서 · 2027.02.12 (금) 13:15 · 4명 (Youngkil · 창가석 요청)",
           "note": "2/12(금) 13:15 성인 4명 예약 확정! (피카소 미술관 도보 3분 · 장모님 동반 창가석 요청 완료 · 배지 클릭 시 확인서 표시)",
           "url": "https://www.arcanobarcelona.com/",
-          "urlLabel": "📜 공식 사이트"
+          "urlLabel": "📜 공식 사이트",
+          "menuPopupId": "arcano"
         },
         {
           "when": "2/12 (금) 22:15",
@@ -4859,7 +4880,8 @@ window.TRAVEL_DATA = {
           "proofCaption": "Bar Cañete 예약 확인서 · 2027.02.12 (금) 22:15 · 4명 (youngkil kang · 창가석 요청)",
           "note": "2/12(금) 22:15 성인 4명 예약 확정! (Carrer de la Unió, 17 · 장모님 동반 창가석 요청 완료 · 배지 클릭 시 확인서 표시)",
           "url": "https://barcanete.com/en/bookings/",
-          "urlLabel": "📜 공식 사이트"
+          "urlLabel": "📜 공식 사이트",
+          "menuPopupId": "bar-canete"
         }
       ],
       "frontDeskRequests": [
@@ -5251,7 +5273,8 @@ window.TRAVEL_DATA = {
             "name": "3 Focs 화덕 깔솟 & 해산물 빠에야",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEyMjVfMTg5%2FMDAxNzAzNDM4NTk1ODMy.dH7CHd_OpsxeWy-91idBn1A9nRHOLr6vICV1YF9vjy4g.M9dsZ16hQhs8G85iIvKIbF9xBxBq07LHariAZ1DFZGMg.JPEG.saymiss002%2F20231224%25A3%25DF133713.jpg&type=sc960_832"
           }
-        ]
+        ],
+        "menuPopupId": "el-glop"
       },
       {
         "area": "BARCELONA · 에이샴플레 (2/11 점심 · ★4.7)",
@@ -5280,7 +5303,8 @@ window.TRAVEL_DATA = {
         "shortsUrl": "https://www.youtube.com/shorts/_dwO40MXKsc",
         "shortsTitle": "🇪🇸 타파스 바 가면 저처럼 실수하지 마세요!",
         "shortsType": "direct",
-        "shortsLabel": "▶ 쇼츠 보기"
+        "shortsLabel": "▶ 쇼츠 보기",
+        "menuPopupId": "mercader"
       },
       {
         "area": "BARCELONA · 에이샴플레 (2/11 저녁 · ★4.5)",
@@ -5317,7 +5341,8 @@ window.TRAVEL_DATA = {
         "shortsUrl": "https://www.youtube.com/shorts/DgZF-Fccrks",
         "shortsTitle": "바르셀로나 여행 가면 꼭 먹어봐야 할 꿀대구",
         "shortsType": "direct",
-        "shortsLabel": "▶ 쇼츠 보기"
+        "shortsLabel": "▶ 쇼츠 보기",
+        "menuPopupId": "vinitus"
       },
       {
         "area": "BARCELONA · 엘 보른 (2/12 금 13:15 확정 · ★4.6)",
@@ -5344,7 +5369,8 @@ window.TRAVEL_DATA = {
             "name": "트러플 소볼살 라비올리",
             "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjhfNTkg/MDAxNzk1ODQ2NjA2NzYz.5e0A_eyQGDy08IWA4mDAlSNd-3LMurKdA-Vmapq7pdog.Ym2wn827IysSY0febQqyhSa3EkZ9r9Lp1HvSC2xpqVsg.JPEG/900_20261104_190040.jpg?type=w800"
           }
-        ]
+        ],
+        "menuPopupId": "arcano"
       },
       {
         "area": "BARCELONA · 보케리아 도보 5분 (2/12 금 22:15 확정 · ★4.6)",
@@ -5375,7 +5401,8 @@ window.TRAVEL_DATA = {
         "shortsUrl": "https://www.youtube.com/shorts/Etans2iYjLA",
         "shortsTitle": "세계에서 가장 비싼 새우 까라비네로",
         "shortsType": "direct",
-        "shortsLabel": "▶ 쇼츠 보기"
+        "shortsLabel": "▶ 쇼츠 보기",
+        "menuPopupId": "bar-canete"
       },
       {
         "area": "BARCELONA · 포블레섹 (선택 후보 · ★4.5)",
@@ -5398,7 +5425,8 @@ window.TRAVEL_DATA = {
             "name": "타파스 핀초스 모둠",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA2MjhfMTc2%2FMDAxNjg3OTYwMTc4NDYw.I9qYm3LuzrP71xccqW7Crj-oS2nU90DZIvkAPOEBWZYg.9GRn7eyVlj1eiVbqzURbLLS2l_v59i0-ZS66gkbiKI0g.JPEG.hiu1214%2FIMG_7815.jpg&type=sc960_832"
           }
-        ]
+        ],
+        "menuPopupId": "quimet"
       },
       {
         "area": "BARCELONA · 엘 보른 & 산 안토니 (베이커리·카페)",
@@ -5456,7 +5484,8 @@ window.TRAVEL_DATA = {
         "shortsUrl": "https://www.youtube.com/shorts/qiIoEHQa7Pg",
         "shortsTitle": "한국인이 프랑스 여자와 파리 미슐렝 레스토랑 갔다가ㄷㄷ#shorts",
         "shortsType": "direct",
-        "shortsLabel": "▶ 쇼츠 보기"
+        "shortsLabel": "▶ 쇼츠 보기",
+        "menuPopupId": "jj-beaumarchais"
       },
       {
         "area": "PARIS · 생제르맹데프레 (2/8 월 13:15 확정 · ★4.6)",
@@ -5489,7 +5518,8 @@ window.TRAVEL_DATA = {
             "name": "오리 콩피 & 부르기뇽 (Antiquaires)",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MjhfMjM3%2FMDAxNzc5OTMzODY1MTEy._MU0FlnIF8_kxgtnTt27zA5MZ0bJDNmS4X4WY5BV-8Eg.Po1N2qH0vyRzmCaUy32GDRwr3FFiUkkBZc9PtrDufLEg.JPEG%2FCA64E909-B50F-409B-BB75-FEBF64DE1AF5_4_5005_c.jpeg&type=sc960_832"
           }
-        ]
+        ],
+        "menuPopupId": "les-antiquaires"
       },
       {
         "area": "PARIS · 루브르 · 팔레 루아얄 인근 (2/7 일 12:45 확정)",
@@ -5516,7 +5546,8 @@ window.TRAVEL_DATA = {
             "name": "프렌치 어니언 수프 · 비스트로 전식",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fshop1.phinf.naver.net%2F20231211_165%2F1702290243815IQOQa_JPEG%2F103426023460406417_485292209.JPG&type=sc960_832"
           }
-        ]
+        ],
+        "menuPopupId": "le-mesturet"
       },
       {
         "area": "PARIS · 몽마르트 · 피갈 (2/7 일 18:30 확정)",
@@ -5543,7 +5574,8 @@ window.TRAVEL_DATA = {
             "name": "마늘 버터 에스카르고",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA4MTNfMzgg%2FMDAxNTk3MzE2MjY0OTY2.L-nZQnk7WF4sjrNqCyT1T5J2pa8OwZSYCd2Pg3_JFs0g.spwgVTPWSgcfjrYypbgfxYS6A_-wKG-hYtoeZ9fNodYg.JPEG.obonparis%2FDSC02204.jpg&type=sc960_832"
           }
-        ]
+        ],
+        "menuPopupId": "bouillon-pigalle"
       },
       {
         "area": "PARIS · 15구 호텔 도보 5분 (2/6 토 19:15 확정)",
@@ -5588,7 +5620,8 @@ window.TRAVEL_DATA = {
             "category": "디저트",
             "items": "부르봉 바닐라 크렘 브륄레(€8.20), 프로피테롤 초콜릿 소스(€10), 카페 구르망(€9.20)"
           }
-        ]
+        ],
+        "menuPopupId": "le-cafe-du-commerce"
       },
       {
         "area": "PARIS · 스테이크 & 메밀 크레페리 (2/8 월 저녁 후보)",
@@ -5621,7 +5654,8 @@ window.TRAVEL_DATA = {
         "shortsUrl": "https://www.youtube.com/shorts/nyc5oXt-NKA",
         "shortsTitle": "프랑스 메밀 갈레트 맛집",
         "shortsType": "direct",
-        "shortsLabel": "▶ 쇼츠 보기"
+        "shortsLabel": "▶ 쇼츠 보기",
+        "menuPopupId": "breizh-entrecote"
       },
       {
         "area": "PARIS · 🇰🇷 프렌치가 물릴 때 아시안 국물 & 간편식 맛집",
@@ -5644,7 +5678,8 @@ window.TRAVEL_DATA = {
             "name": "TRAM 서점카페 인생 크로크무슈",
             "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20110625_259%2Fcoolcat1009_1308930157549U7zAj_JPEG%2F2.jpg&type=sc960_832"
           }
-        ]
+        ],
+        "menuPopupId": "asian-paris"
       }
     ],
     "confirmedBudget": {
@@ -5825,6 +5860,612 @@ window.TRAVEL_DATA = {
           "done": false
         }
       ]
+    },
+    "menuPopups": {
+      "le-cafe-du-commerce": {
+        "id": "le-cafe-du-commerce",
+        "name": "🇫🇷 Le Café du Commerce",
+        "subtitle": "1921년 파리 15구 정원 브라세리 · 2/6(토) 19:15 4인 예약 확정 · 4인 추천 주문 조합",
+        "orderTip": "4인 기준 전식 2~3개(어니언 수프·에스카르고) 나눠 먹고, 메인 4개 + 디저트 2개 공유를 추천합니다!",
+        "items": [
+          {
+            "cat": "전식",
+            "name": "프렌치 어니언 수프",
+            "local": "Soupe à l'oignon gratinée",
+            "price": "€9",
+            "desc": "진하게 볶은 양파 육수 위에 그뤼에르 치즈를 듬뿍 올려 구운 파리 겨울 필수 에피타이저.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjhfMTIz%2FMDAxNzkwNTU5MzIzNzUw.T9XS6I6CIpKSAw2UKYR9vU4-hZkyYfKcLIr_LPXrHywg.qp2E63RuFgfhTQIWjOJaGUS8xSVJyVXA-OOTe2cqjPog.JPEG%2FdkxNe8u21eXCmvwq1g7DaLKJibj5XEfR005fmsXg_hrxceV4lmTeAp8eNNnGQutDWPwTQdCVV7SI.jpg&type=sc960_832"
+          },
+          {
+            "cat": "전식",
+            "name": "부르고뉴 에스카르고 (6pcs)",
+            "local": "6 Escargots de Bourgogne",
+            "price": "€9.50",
+            "desc": "마늘·파슬리 허브버터 향이 고소해 한국인 입맛에 딱 맞는 정통 달팽이 요리.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA2MTBfMTE1%2FMDAxNzE3OTk1Nzc5MDY5.hjn9atiuZ1xVU05UGkDol0vY5ybAA0KhpnWL5vNy4UMg.Mk0y1Tac0Uwco5Owk0233YeDMhbVG05W-wXQUQTq_Bcg.PNG%2F2.png&type=sc960_832"
+          },
+          {
+            "cat": "메인",
+            "name": "오리 다리 콩피 & 감자",
+            "local": "Confit de canard, pommes sarladaises",
+            "price": "€19.80",
+            "desc": "겉은 바삭하고 속살은 포크로 찢어질 만큼 부드러운 프랑스 대표 오리 요리.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20150721_206%2Featoutathome_1437478406239c2nMi_JPEG%2FDSC08589.JPG&type=sc960_832"
+          },
+          {
+            "cat": "메인",
+            "name": "스테이크 프리트 (등심 / 안심)",
+            "local": "Entrecôte / Filet de bœuf, frites",
+            "price": "€21~28.80",
+            "desc": "굽기(À point 미디엄) 요청 시 육즙 가득! 갓 튀긴 감자튀김과 페퍼/베아르네즈 소스 조합.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjhfMTky%2FMDAxNzkwNTU5NzE5NDI1.wTKqgcX1Y43hriwwUO_RfUr6-Mayv8uHwCY3r7BpjAUg.AwxVKcJexWf5uV91fjcoqt0dum0O4BWuOPChTPxrwnsg.JPEG%2FbAi0idc8E1nsOrdgDqMNttpt2ZTMlwWDTREN1BtXTF7lmA6AaS4TeK3KLabZEUd8NEdnugvP3krr.jpg&type=sc960_832"
+          },
+          {
+            "cat": "디저트",
+            "name": "바닐라 크렘 브륄레",
+            "local": "Crème brûlée à la vanille",
+            "price": "€8.50",
+            "desc": "바삭한 설탕 코팅을 숟가락으로 톡 깨뜨려 먹는 진한 바닐라 커스터드 디저트.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEwMTlfMjIy%2FMDAxNzI5MzQ5NzcxMDU5.jD_YnH3iBNTWMMRflU5Wo9XmOdjT80rGSELeG9r-8Wwg.n0HtQ_1nFvXTxGwFELHSrfZcFuMfVlqj6qcHrxsIZEUg.JPEG%2FIMG_9170.jpg&type=sc960_832"
+          }
+        ],
+        "estimatedBreakdown": "전식 3 + 메인 4 + 디저트 2 + 음료 기준",
+        "estimatedTotal": "약 €135~155 (약 20~23만원 · 1인 ~€36)"
+      },
+      "le-mesturet": {
+        "id": "le-mesturet",
+        "name": "🇫🇷 Le Mesturet (★4.4)",
+        "subtitle": "루브르·팔레 루아얄 정통 프렌치 비스트로 · 2/7(일) 12:45 4인 예약 확정",
+        "orderTip": "가성비 좋은 3코스(전식+메인+디저트 €34 내외) 구성에 시그니처 파리브레스트는 꼭 포함하세요!",
+        "items": [
+          {
+            "cat": "전식",
+            "name": "프렌치 어니언 수프",
+            "local": "Soupe à l'oignon gratinée",
+            "price": "€10",
+            "desc": "루브르 투어 직후 언 몸을 녹여주는 깊고 구수한 정통 치즈 어니언 수프.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fshop1.phinf.naver.net%2F20231211_165%2F1702290243815IQOQa_JPEG%2F103426023460406417_485292209.JPG&type=sc960_832"
+          },
+          {
+            "cat": "메인",
+            "name": "송아지 크림 스튜 (블랑케트)",
+            "local": "Blanquette de veau à l'ancienne",
+            "price": "€24",
+            "desc": "Le Mesturet의 최고 시그니처! 부드러운 송아지 고기와 진한 크림 소스에 밥을 곁들이는 메뉴.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MzBfMjQ4%2FMDAxNzkwNzI2Mzg3Mzg5.y7Pv-7halOj_h3Sm4TPKs1IusDU3UYxHWNj6PNKxC_wg.LN_Co8zZrpcl7rwL9hCTCwny_CFETV30lmlcSHt_7uUg.JPEG%2FWM2zLvbo341ESxhp3ck98gnteajESrAEehuJ7By3dVvUbXn3h2I-rf7WQNg37-p5RgDdidqVA4-N.jpg&type=sc960_832"
+          },
+          {
+            "cat": "메인",
+            "name": "오리 다리 콩피",
+            "local": "Cuisse de canard confite",
+            "price": "€23",
+            "desc": "담백하고 바삭하게 구워낸 정통 비스트로 스타일 오리 다리 요리.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MzBfNzMg%2FMDAxNzkwNzI2MTU5NTcw.rJXOqfzCz6IKNPFuZZYCpr6sNLa-kGS9T2k5PorDn_kg.aCIdkJFnnMrnrJUrITR0pOd2XVfgSTa2re3O31Jh5Ikg.JPEG%2F7c7QbaR-tyy81G5hB9G5FGC8toXhx80B0TVSQDZwjj0ML4IxM4Xxm5uV9G8ivqhV1wUrteEoME2W.jpg&type=l340_165"
+          },
+          {
+            "cat": "메인",
+            "name": "소고기 스테이크 / 타르타르",
+            "local": "Pavé de rumsteck / Tartare de bœuf",
+            "price": "€25",
+            "desc": "프랑스 현지인 테이블마다 주문하는 정통 비스트로 스테이크와 신선한 육회 스타일 타르타르.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMTA5MTlfMTk3%2FMDAxNjMyMDU0NzA1OTU0.5o7Wb3MZkUTCPSidAeYLbYkZJnzZGDNcwMajUuRUhisg.cV4PrI7z4XK_9qLuf2qGPaPkuNpGvZOLwC6NsnmMV3sg.JPEG.heeri1212%2F20210919%25A3%25DF131550.jpg&type=sc960_832"
+          },
+          {
+            "cat": "디저트",
+            "name": "파리브레스트 (헤이즐넛 슈)",
+            "local": "Paris-Brest maison",
+            "price": "€11",
+            "desc": "고소한 프랄린 헤이즐넛 크림이 가득 찬 Le Mesturet 필수 마무리 디저트!",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODA0MjZfMjM4%2FMDAxNTI0NzQyNjI2NDE2.SClQtRGBf98tYvO_uuekZ86qrwhV45Fh-aRjpMvFYY0g.xSpbJoNOxTHnF42ZUrHtbv9o7z86nFxFRO7a-dHAPG8g.JPEG.coucoufrance%2F2616965108237a8826475d08733db7da--paris-brest-french-patisserie.jpg&type=sc960_832"
+          }
+        ],
+        "estimatedBreakdown": "€34 3코스 × 4인 + 와인·음료 기준",
+        "estimatedTotal": "약 €145~165 (약 22~25만원 · 1인 ~€39)"
+      },
+      "bouillon-pigalle": {
+        "id": "bouillon-pigalle",
+        "name": "🇫🇷 Bouillon Pigalle",
+        "subtitle": "몽마르트·피갈 가성비 정통 브라세리 · 2/7(일) 18:30 4인 예약 확정",
+        "orderTip": "가격이 매우 착해(전식 €2.5~7, 메인 €10~15) 4인이 다양하게 시켜 푸짐하게 맛보기 좋습니다!",
+        "items": [
+          {
+            "cat": "전식",
+            "name": "마요네즈 달걀 (세계 챔피언 메뉴)",
+            "local": "Œuf mayonnaise",
+            "price": "€2.50",
+            "desc": "프랑스 계란 마요네즈 대회 우승 경력의 초가성비 시그니처 전식.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA2MDdfNTkg%2FMDAxNzgwODAxODUyMzQz.JNv_-Hm9TuO_O0_R741BMHOh9noLsDoAn_91hD_6vkwg.EJbaetTlAWkYhaZuuUXLhbZ7q-Hya1Kp3OMQa6bbreEg.JPEG%2F2026-06-07_12_10_13.jpg&type=l340_165"
+          },
+          {
+            "cat": "전식",
+            "name": "마늘버터 에스카르고 (6pcs)",
+            "local": "6 Escargots persillés",
+            "price": "€7.50",
+            "desc": "지글지글한 마늘 허브버터 소스에 바게트를 찍어 먹으면 환상적인 인기 전식.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA4MTNfMzgg%2FMDAxNTk3MzE2MjY0OTY2.L-nZQnk7WF4sjrNqCyT1T5J2pa8OwZSYCd2Pg3_JFs0g.spwgVTPWSgcfjrYypbgfxYS6A_-wKG-hYtoeZ9fNodYg.JPEG.obonparis%2FDSC02204.jpg&type=sc960_832"
+          },
+          {
+            "cat": "전식",
+            "name": "프렌치 어니언 수프",
+            "local": "Soupe à l'oignon",
+            "price": "€4.50",
+            "desc": "단돈 €4.50에 치즈 듬뿍 올라간 가성비 끝판왕 파리 어니언 수프.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEwMDZfMTA4%2FMDAxNzU5NzI0MzU2Mzk0.ap0cyEfniASykoWcpe1NwhfGg5YPGaZk0c1ZVk_rOVgg.gtu2K1i_WjCDDCZQcrzFSwwlfc5bshX7TsFh1VLa0wcg.JPEG%2FIMG%25A3%25DF8870.JPG&type=sc960_832"
+          },
+          {
+            "cat": "메인",
+            "name": "뵈프 부르기뇽 (와인 소고기 스튜)",
+            "local": "Bœuf bourguignon, coquillettes",
+            "price": "€13.90",
+            "desc": "레드와인에 푹 끓여 갈비찜처럼 부드러운 소고기 스튜 — 한국인 최애 메인!",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MThfOTIg%2FMDAxNzc5MDgxNTQ2MzAy.JsZJUmLNfgizyRWxaAfnCt9VexzsyVM9Zst9qbmHpFEg.yUgGWT0JJyUl6nXXvFeP3USH9UsyqMNMtCLwNgfUmQYg.JPEG%2F2-7.jpg&type=sc960_832"
+          },
+          {
+            "cat": "디저트",
+            "name": "초콜릿 프로피테롤",
+            "local": "Profiterole au chocolat chaud",
+            "price": "€5.50",
+            "desc": "바닐라 아이스크림 슈 위에 따뜻한 다크 초콜릿 소스를 듬뿍 부어주는 대표 디저트.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA1MTVfNTAg%2FMDAxNzE1NzY2MTU3NzQ1.Ir9myp-TeMxcUH6bgoU_GZPRXzOm8UHjpPPSK6Wacvwg.n4LVzOsBrwJpeNvgJTuIuA6_oVguFV6o0kO5ot7j2zgg.JPEG%2FIMG_2193.jpg&type=sc960_832"
+          }
+        ],
+        "estimatedBreakdown": "전식 4 + 메인 4 + 디저트 2 + 와인·음료 기준",
+        "estimatedTotal": "약 €85~100 (약 13~15만원 · 1인 ~€23)"
+      },
+      "les-antiquaires": {
+        "id": "les-antiquaires",
+        "name": "🇫🇷 Les Antiquaires (★4.6)",
+        "subtitle": "생제르맹데프레 클래식 비스트로 · 2/8(월) 13:15 4인 예약 확정",
+        "orderTip": "오르세 미술관 관람 후 도보 4분! 오리 콩피와 후추 스테이크, 어니언 수프 조합이 가장 평점이 높습니다.",
+        "items": [
+          {
+            "cat": "전식",
+            "name": "프렌치 어니언 수프",
+            "local": "Soupe à l'oignon gratinée",
+            "price": "€12",
+            "desc": "치즈 크러스트가 두툼하고 감칠맛이 진한 생제르맹 스타일 어니언 수프.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMjVfMTUz%2FMDAxNzk4MjA5MjY3MTM2.aWF1Au8sxUyHMKQuk6wzQi_QtkfWMctlwVeMa1qZ_nMg.0QlQ30rvdwQGXXbqOO5Ya1WElK18aAhpkpx1_yl-HXsg.JPEG%2F01_onion_soup.jpg&type=sc960_832"
+          },
+          {
+            "cat": "메인",
+            "name": "오리 다리 콩피 & 감자 그라탕",
+            "local": "Confit de canard",
+            "price": "€24",
+            "desc": "잡내 없이 바삭한 껍질과 촉촉한 속살이 일품인 Les Antiquaires 대표 메인.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MjhfMjM3%2FMDAxNzc5OTMzODY1MTEy._MU0FlnIF8_kxgtnTt27zA5MZ0bJDNmS4X4WY5BV-8Eg.Po1N2qH0vyRzmCaUy32GDRwr3FFiUkkBZc9PtrDufLEg.JPEG%2FCA64E909-B50F-409B-BB75-FEBF64DE1AF5_4_5005_c.jpeg&type=sc960_832"
+          },
+          {
+            "cat": "메인",
+            "name": "후추 크림소스 스테이크",
+            "local": "Entrecôte / Filet au poivre",
+            "price": "€29",
+            "desc": "알싸한 통후추 크림소스와 육즙 가득한 소고기 스테이크 + 수제 감자튀김.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F469%2F2019%2F01%2F25%2F0000359936_003_20190809185839573.jpg&type=sc960_832"
+          },
+          {
+            "cat": "메인",
+            "name": "클래식 비프 타르타르",
+            "local": "Tartare de bœuf au couteau",
+            "price": "€22",
+            "desc": "칼로 직접 다진 신선한 소고기에 케이퍼·허브를 버무린 파리식 육회.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAzMjNfNjgg%2FMDAxNzc0Mjc0MjU5NTIz.a_Wnbw1TMrzRPccTRPzdvC5Q2EfAqVMydTJK3mAd0OAg.QwNa3oId85VC6Sifvl6j6OpKFD3H8v7ilIBICBFi_LQg.JPEG%2F20260314_181245%25281%2529.jpg&type=sc960_832"
+          },
+          {
+            "cat": "디저트",
+            "name": "바닐라 크렘 브륄레",
+            "local": "Crème brûlée",
+            "price": "€10",
+            "desc": "진한 마다가스카르 바닐라빈 향이 살아있는 부드러운 마무리 디저트.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA0MTFfMiAg%2FMDAxNTg2NTk3Njg1MzE5.Vj2gGbQDvCc7rCC8ArVfkm8Bcp7oe-WwLj6t2aNOMMkg.a6JuMknrVaNrE-Pnrd5Dt-ZqyP1izBD2usIhazs_yOEg.JPEG.smy2166%2FDSC08006.JPG&type=sc960_832"
+          }
+        ],
+        "estimatedBreakdown": "전식 2 + 메인 4 + 디저트 2 + 음료 기준",
+        "estimatedTotal": "약 €145~165 (약 22~25만원 · 1인 ~€39)"
+      },
+      "breizh-entrecote": {
+        "id": "breizh-entrecote",
+        "name": "🇫🇷 Breizh Café · Le Relais de l'Entrecôte",
+        "subtitle": "파리 2/8(월) 저녁 후보 · 메밀 갈레트 & 비밀소스 스테이크",
+        "orderTip": "Breizh Café는 1인 갈레트 1 + 디저트 크레페 공유, Entrecôte는 단일 메뉴(스테이크 2회 리필 제공)라 주문이 초간단합니다!",
+        "items": [
+          {
+            "cat": "갈레트",
+            "name": "메밀 갈레트 콤플레트 (Breizh)",
+            "local": "Galette Complète (Œuf, jambon, comté)",
+            "price": "€15",
+            "desc": "고소한 브르타뉴산 메밀 반죽에 햄·콩테 치즈·반숙 계란을 올린 베스트셀러.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MDZfMjI0%2FMDAxNzg4NjYwMDU3NzQ3.aZTWNhrOAzTeekm-dHmFrL12p0C04PKUkpKRhSi3LuAg.m_R4TQuLYl56ZwFodIMQG8PWVZ9duJdpvRtExszJwfEg.PNG%2F4b1c5c9f-2441-4ae4-a7f1-0adf4c39f8d9.png&type=sc960_832"
+          },
+          {
+            "cat": "디저트",
+            "name": "솔티드 버터 캐러멜 크레페 (Breizh)",
+            "local": "Crêpe caramel au beurre salé",
+            "price": "€9.50",
+            "desc": "단짠 매력의 브르타뉴 가염버터 캐러멜 소스와 바닐라 아이스크림 조합.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEwMjBfMjQ4%2FMDAxNzI5Mzk3NjgyNTM4.GEFqCtZJtY1nr5xEsJ-o6cv5E42LO0BDrgZLQgQBuPsg.dgyvjRP5bbDw-m2WFQITXvob8c2rmoI4SfYfPmZzrfgg.JPEG%2F20240531%25A3%25DF160530.jpg&type=sc960_832"
+          },
+          {
+            "cat": "메인",
+            "name": "비밀 허브버터 소스 스테이크 (Entrecôte)",
+            "local": "Faux-filet sauce secrète & frites",
+            "price": "€29",
+            "desc": "단일 메뉴! 호두 샐러드 후 미디엄 레어 스테이크와 감자튀김을 두 번에 나눠 따뜻하게 서빙.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20111101_181%2Fextort78_1320123567791CVVjr_JPEG%2FIMG_2759.JPG&type=sc960_832"
+          },
+          {
+            "cat": "음료",
+            "name": "브르타뉴 애플 사이더 (시드르)",
+            "local": "Cidre brut de Bretagne",
+            "price": "€16/병",
+            "desc": "갈레트·크레페와 찰떡궁합인 상큼한 저도수 사과 발효주.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA4MDhfMTkx%2FMDAxNjkxNDg0NTIzODQz.Tm5RdVzT6zyZnpurXIBSwygN5l-TirLLlK9bit2ROS8g.trOhbT_a2hqJp3uJ4Dk4JJQdi6NA-Yz4OSNsRHzxyV8g.JPEG.dkrkek2001%2FIMG_3957.JPG&type=sc960_832"
+          }
+        ],
+        "estimatedBreakdown": "Breizh 4인 €90~110 / Entrecôte 4인 €135~150",
+        "estimatedTotal": "약 €95~145 (약 14~22만원 · 1인 ~€30)"
+      },
+      "jj-beaumarchais": {
+        "id": "jj-beaumarchais",
+        "name": "🇫🇷 JJ Beaumarchais (★4.8 파인다이닝)",
+        "subtitle": "파리 마레 지구 모던 프렌치 · 2/9(화) 19:00 4인 예약 확정",
+        "orderTip": "파리 마지막 밤 디너! 가성비 훌륭한 제철 테이스팅 코스 또는 셰어링 타파스+메인 조합을 추천합니다.",
+        "items": [
+          {
+            "cat": "전식",
+            "name": "제철 아뮤즈 & 크리미 부라타",
+            "local": "Entrée de saison / Burrata",
+            "price": "€15~18",
+            "desc": "신선한 제철 채소·허브 오일과 감각적인 플레이팅이 돋보이는 파인다이닝 스타터.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAxMDhfNDYg%2FMDAxNzA0NzE2Mzc0NzIy.8XZDXGg-m808RtPXMXdrbEytCKg9Lfsl_wuUnNUsmJMg.JM70YexshDIfMiOXkpUxsiVvigQmGbI7ZQTBGQQ4I7sg.JPEG.farniente21%2FIMG_7841.jpg&type=sc960_832"
+          },
+          {
+            "cat": "메인",
+            "name": "제철 해산물 / 관자·생선 요리",
+            "local": "Poisson du jour / Saint-Jacques",
+            "price": "€29~34",
+            "desc": "부드러운 버르블랑·제철 퓨레 소스와 어우러진 섬세한 프렌치 해산물 메인.",
+            "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fpup-post-phinf.pstatic.net%2FMjAyNjA1MTBfNTQg%2FMDAxNzc4Mzk2NDU1NTI1.61VXf2QJLP9w5Rp0y2gYYIq_iI4jgCLTYlTumLQvhl0g.SuzzCenpy--9_tyxolw4H3_1MBG6R18YYRoP-v6b34gg.JPEG%2FPOST_IMAGE_ENCODING_20260510_160055_135.jpg&type=sc960_832"
+          },
+          {
+            "cat": "메인",
+            "name": "오리 가슴살 로스트 / 소고기 메인",
+            "local": "Magret de canard / Bœuf rôti",
+            "price": "€30~36",
+            "desc": "완벽한 미디엄 레어로 구워낸 육즙 가득한 메인 플레이트.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA1MjFfMTg3%2FMDAxNTkwMDcyMzMyOTIw.E6rLGTqQ-_If4EQoQT69KBTXZkI-_joUU5mZ16KzNssg.likv5XKzdz8lEDd77REXll2fGq6S2X-1jmEYV87Xcy4g.JPEG.onlyonej%2F20200521_142253.jpg&type=sc960_832"
+          },
+          {
+            "cat": "디저트",
+            "name": "시그니처 초콜릿 · 제철 디저트",
+            "local": "Dessert du chef",
+            "price": "€12~14",
+            "desc": "파리 4박의 피날레를 장식하는 셰프 특선 수제 디저트와 와인 페어링.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAzMjBfMTA3%2FMDAxNzQyNDMyNjAwNjc5.AXPvpWwsQVbt3DpvFRvCWWKNjDQO8yMg0B3y8m_a1msg.ypahIv64cBviQS56SVIc6p2olF7z9jhdsNzZGKWZ5K4g.PNG%2Fimage.png&type=sc960_832"
+          }
+        ],
+        "estimatedBreakdown": "전식 4 + 메인 4 + 디저트 2 + 와인 1병 기준",
+        "estimatedTotal": "약 €220~260 (약 33~39만원 · 1인 ~€60)"
+      },
+      "la-flottille": {
+        "id": "la-flottille",
+        "name": "🇫🇷 La Flottille (베르사유 대운하)",
+        "subtitle": "베르사유 정원 대운하 앞 브라세리 · 2/9(화) 점심 후보",
+        "orderTip": "궁전 관람 후 정원 산책하며 대운하 뷰를 보며 쉬어가기 좋은 곳! 따뜻한 수프와 메인 1개씩 추천합니다.",
+        "items": [
+          {
+            "cat": "전식",
+            "name": "프렌치 어니언 수프",
+            "local": "Soupe à l'oignon gratinée",
+            "price": "€12",
+            "desc": "겨울 베르사유 정원 산책 후 속을 따뜻하게 데워주는 클래식 수프.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTdfMTYy%2FMDAxNzk3NDcyMjI4NDk4.VJ3sD3N0dUbO7zjUxU3w00p4dM62BVu1YSMV2Ayt330g.4EbwCorwAZxSF3fCVj6pA6_KhcjnrOYEYRWQVpzvppcg.PNG%2Fdraft-20261217014046910-zm8zt-1-1797471817530.png&type=sc960_832"
+          },
+          {
+            "cat": "메인",
+            "name": "오리 다리 콩피 & 구운 감자",
+            "local": "Confit de canard",
+            "price": "€24",
+            "desc": "바삭한 껍질과 짭조름한 감자가 든든한 베르사유 브라세리 인기 메인.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fshop1.phinf.naver.net%2F20260711_212%2F1783732734680Bmn6n_PNG%2F117865710762483339_25369998.png&type=sc960_832"
+          },
+          {
+            "cat": "메인",
+            "name": "구운 연어 / 농어 필레",
+            "local": "Pavé de saumon / Bar rôti",
+            "price": "€25",
+            "desc": "담백하고 깔끔해 어르신 입맛에도 잘 맞는 생선 구이 메인.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20140428_8%2Funbearable__1398615832303581io_JPEG%2Fj_normal_L_01.jpg&type=sc960_832"
+          },
+          {
+            "cat": "디저트",
+            "name": "크렘 브륄레 & 에스프레소",
+            "local": "Crème brûlée",
+            "price": "€10",
+            "desc": "오후 정원 산책 전 당 충전하기 좋은 달콤한 프렌치 디저트.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzAzMTNfMjAy%2FMDAxNjc4NjY0MTU1MjI2.CDznWT-97oFUOb609Q-8NFBb8p3Oy8XD4mwMuaQNKGwg.NghifjrB60Mh322ufK4QJySwuvXHaymSbx1IfrDoZMsg.JPEG.luckygirl50%2F20230313%25A3%25DF083343.jpg&type=sc960_832"
+          }
+        ],
+        "estimatedBreakdown": "전식 2 + 메인 4 + 디저트 2 + 커피·음료 기준",
+        "estimatedTotal": "약 €140~160 (약 21~24만원 · 1인 ~€38)"
+      },
+      "el-glop": {
+        "id": "el-glop",
+        "name": "🇪🇸 El Glop Plaça Catalunya (★4.4)",
+        "subtitle": "바르셀로나 겨울 한정 깔솟 & 빠에야 · 2/10(수) 18:30 4인 예약 확정",
+        "orderTip": "2월 바르셀로나 여행의 하이라이트! 깔솟(대파구이) 세트 + 해산물/먹물 빠에야 2인분씩 + 샹그리아 1피처가 4인 황금 조합입니다.",
+        "items": [
+          {
+            "cat": "시즌 필수",
+            "name": "참숯 깔솟(대파구이) & 로메스코 소스",
+            "local": "Calçots a la brasa con salsa romesco",
+            "price": "€16~18",
+            "desc": "1~3월 겨울에만 먹는 카탈루냐 명물! 까맣게 구운 겉껍질을 벗겨 고소한 아몬드 로메스코 소스에 듬뿍 찍어 먹는 별미.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzAzMDlfMjE3%2FMDAxNjc4MzYyMzcxMTQx.lqoD9wIVRmLSr8IccHnLXcsxCktWusWsdK4ESEJcmegg.je08fyvX_miF_iwgPqkVp3xoUmX_LKqeqRzjX6Dv4lgg.JPEG.ickyj0628%2FIMG_1190.jpg&type=sc960_832"
+          },
+          {
+            "cat": "메인",
+            "name": "해산물 빠에야 (2인 이상)",
+            "local": "Paella de marisco",
+            "price": "€19/인",
+            "desc": "새우·홍합·오징어 감칠맛이 밥알에 배어든 스페인 대표 쌀요리 (주문 시 'Poco sal(덜 짜게)' 요청 추천!).",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTZfMTAg%2FMDAxNzk3Mzc1ODgzMzkx.Tsj1pPgL9M5vB1vehUab5xMJtMV8okbym-hCWaGcKDAg.1ee6caDHRwA-jgcGe6rgVAv1DYREqm5OYUFDFpWKDCMg.PNG%2F%25C7%25D8%25BB%25EA%25B9%25B0_%25B0%25A1%25B5%25E6%25C7%25D1_%25C8%25B2%25B1%25DD%25BA%25FB_%25C6%25C4%25BF%25A1%25BE%25DF-2.png&type=sc960_832"
+          },
+          {
+            "cat": "메인",
+            "name": "오징어 먹물 빠에야 & 알리올리",
+            "local": "Arroz negro con alioli",
+            "price": "€19/인",
+            "desc": "고소한 마늘 마요네즈(알리올리) 소스를 곁들이면 풍미가 폭발하는 먹물 리조또 스타일 빠에야.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDAyMjhfMjI0%2FMDAxNTgyODk2NDg3Njgw.XiL8ivpv32mgUnIu3BRiCOSt3i_IZejfI8fxxocmdbYg._HE-3ObAyes82zRtQthNtMI7-dg4C58g5eKFsE817-Mg.GIF.thinkerbell2%2F1582896487032.gif&type=sc960_832"
+          },
+          {
+            "cat": "사이드·음료",
+            "name": "판 콘 토마테 & 까바 샹그리아",
+            "local": "Pan con tomate & Sangría de Cava",
+            "price": "€5 / €18",
+            "desc": "바삭한 빵에 토마토·올리브유를 문지른 카탈루냐 식전빵과 스파클링 와인 샹그리아.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTAxMjNfMTMz%2FMDAxNTQ4MjUyMTEwNDU0.hjspo89SBVsbZYx7d0cFszvJTEHXQlIgXH7MtwEKRrgg.g_8G1LQ9VKWWsAtXFjUE64MYptZGBpqJNdwZj2e9Irgg.JPEG.obonparis%2FCASA_LOLEA_YN_20.jpg&type=sc960_832"
+          }
+        ],
+        "estimatedBreakdown": "깔솟 2세트 + 빠에야 4인 + 판콘토마테 + 샹그리아",
+        "estimatedTotal": "약 €135~155 (약 20~23만원 · 1인 ~€36)"
+      },
+      "mercader": {
+        "id": "mercader",
+        "name": "🇪🇸 Mercader (El Mercader de l'Eixample · ★4.7)",
+        "subtitle": "에이샴플레 카탈루냐 정통 맛집 · 2/11(목) 13:00 점심",
+        "orderTip": "사그라다 파밀리아 관람 후 여유로운 점심! 타파스 3~4개 + 메인 2개를 4명이 나눠 먹기 딱 좋습니다.",
+        "items": [
+          {
+            "cat": "전식",
+            "name": "카탈루냐 판 콘 토마테",
+            "local": "Pa amb tomàquet",
+            "price": "€4.50",
+            "desc": "현지인들이 첫 주문으로 무조건 시키는 바삭한 토마토 올리브오일 브레드.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEwMDZfMjA2%2FMDAxNjk2NTU0MjE3MzEz.RWrMOI4PwTISIBUOJccEufNgWC1PovU3tL2bdlndUOEg.ooJwEc59PtExSHb9ImRqqcpiOjnkzo7nBioWZREEu50g.JPEG.kies84%2FSnapseed.jpg&type=sc960_832"
+          },
+          {
+            "cat": "타파스",
+            "name": "수제 하몽 이베리코 크로켓",
+            "local": "Croquetas caseras de jamón ibérico",
+            "price": "€11",
+            "desc": "겉은 바삭, 속은 크리미한 베샤멜과 짭조름한 하몽이 어우러진 인기 타파스.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzExMTJfMTE2%2FMDAxNjk5Nzk2NTk3NTQ5.9MTtqKbIDUR2nfguu9pL1RxXSkRCJOLg8JZK9fW1QmUg.NaE78696q9vUm7B6Xxxju8Lj1rDtI0yoMjIyecVA95gg.JPEG.food8760%2FIMG_7003.jpg&type=sc960_832"
+          },
+          {
+            "cat": "해산물",
+            "name": "갈리시아식 문어 구이 (뿔뽀)",
+            "local": "Pulpo a la brasa / a la gallega",
+            "price": "€21",
+            "desc": "부드럽게 삶아 훈제 파프리카·올리브유·으깬 감자와 함께 내는 스페인 대표 문어 요리.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMTA5MDZfMjkg%2FMDAxNjMwOTIwNzYyOTMx.p2r60-bZnfwz5SXHhlT6AcF8CJLJQ5oUq1pk6inMEsQg.oRxjXFaT9biXonGBIGm8UQPolkw08W3NrOsgrJDkxIgg.JPEG.suwoon_studio%2F%25BB%25D4%25BB%25C7_%25BE%25C6_%25B6%25F3_%25B0%25A1%25BF%25B9%25B0%25A1_%25283%2529.JPG&type=sc960_832"
+          },
+          {
+            "cat": "메인",
+            "name": "이베리코 돼지고기 구이 & 카탈라나",
+            "local": "Secreto ibérico & Crema catalana",
+            "price": "€20 / €7",
+            "desc": "육즙 풍부한 이베리코 항정살 구이와 바르셀로나식 크렘 브륄레(크레마 카탈라나).",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDExMjlfMjY5%2FMDAxNjA2NTgyNjM2MTM2.p60UNsgjqbcNmdqbpzqy_vRh0Ng5Ih4JdKkl5eYDODsg.U2lJHXIgF1dPI0sk5twp_hCVfbZmoAnt4MpShp2N_UIg.JPEG.naname77%2F20201120_205417.jpg&type=sc960_832"
+          }
+        ],
+        "estimatedBreakdown": "타파스 4 + 메인 2~3 + 디저트 2 + 음료 기준",
+        "estimatedTotal": "약 €120~140 (약 18~21만원 · 1인 ~€33)"
+      },
+      "vinitus": {
+        "id": "vinitus",
+        "name": "🇪🇸 Vinitus 비니투스 (★4.5)",
+        "subtitle": "바르셀로나 최고 인기 타파스 바 · 2/11(목) 저녁 (오픈런 추천)",
+        "orderTip": "꿀대구 + 소고기 푸아그라 몬타디토 + 감바스 + 맛조개 + 샹그리아가 한국인 100% 만족 필승 5종 세트입니다!",
+        "items": [
+          {
+            "cat": "시그니처 1위",
+            "name": "꿀대구 구이 (바칼라오)",
+            "local": "Bacalao con miel y alioli",
+            "price": "€14.50",
+            "desc": "비니투스에 가는 이유! 바삭하게 튀긴 부드러운 대구살 위에 달콤한 꿀과 알리올리 소스를 올린 인생 메뉴.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjRfMTEx%2FMDAxNzkwMjU5NDYzNTc4.hbli4YdV7GP_CfCMHliluDZyF8MKIt47C_1Z_2LMC7cg.hHNFu-rIDeDcHpQf8Hl7AVH--5UTfV2kCeO4T_Rl2p0g.JPEG%2FIMG%25A3%25DF9787.jpg&type=l340_165"
+          },
+          {
+            "cat": "시그니처 2위",
+            "name": "소고기 안심 & 푸아그라 몬타디토",
+            "local": "Montadito de solomillo con foie",
+            "price": "€7.50/ea",
+            "desc": "바게트 위에 부드러운 안심 스테이크와 입에서 녹는 푸아그라를 얹은 1인 1개 필수 메뉴.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMDNfMjc4%2FMDAxNzk2MjgwMDgyMTk3.yQxBo8EH7nXzG-bYRtk6lmOq0P8gUnQrY0adB17fz0kg.yWnnxruJXWz36EEOhbj4gXXsNKnVPNL7OXLV2V3XhP4g.JPEG%2FIMG%25A3%25DF3430.JPG&type=sc960_832"
+          },
+          {
+            "cat": "타파스",
+            "name": "감바스 알 아히요 (마늘 새우)",
+            "local": "Gambas al ajillo",
+            "price": "€13.50",
+            "desc": "지글지글 끓는 마늘 올리브오일에 탱글한 새우 — 빵을 기름에 찍어 먹으면 최고!",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20160126_75%2Fjikimi75_1453816628276tHDFz_JPEG%2FDSC04215.JPG&type=sc960_832"
+          },
+          {
+            "cat": "해산물",
+            "name": "철판 맛조개 구이 (나바하스)",
+            "local": "Navajas a la plancha",
+            "price": "€12.50",
+            "desc": "신선한 맛조개에 마늘·파슬리 오일과 레몬을 뿌려 쫄깃하게 즐기는 지중해 별미.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDExMDVfMTAz%2FMDAxNzMwODEyODYzNDkx.i0_0UfV5pMy6qrULP6V6I00qas5rbTrWXbPXBM10OAQg.HP7PUC21tlP0cbNwyXPHGol0Cvb2XIhn_6J76J2Xn40g.JPEG%2FIMG_7251.JPG&type=sc960_832"
+          }
+        ],
+        "estimatedBreakdown": "꿀대구 2 + 푸아그라 4 + 감바스 + 맛조개 + 샹그리아",
+        "estimatedTotal": "약 €105~125 (약 16~19만원 · 1인 ~€29)"
+      },
+      "arcano": {
+        "id": "arcano",
+        "name": "🇪🇸 Arcano 아르카노 (★4.6)",
+        "subtitle": "엘 보른 17세기 석조 아치 레스토랑 · 2/12(금) 13:15 4인 예약 확정",
+        "orderTip": "피카소 미술관 도보 3분! 트러플 소볼살 라비올리와 이베리코 숯불 스테이크, 문어 그릴 조합을 추천합니다.",
+        "items": [
+          {
+            "cat": "전식",
+            "name": "크리미 부라타 샐러드 & 토마토",
+            "local": "Burrata con tomate y pesto",
+            "price": "€14",
+            "desc": "상큼한 지중해 토마토·바질 페스토와 고소한 부라타 치즈로 입맛을 여는 스타터.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA4MjhfMTUz%2FMDAxNTk4NTkzODMxODM5.298604arXEJK7M-corWvQ0mhLDeSocF23wYJkD5ThHQg.olRMb0eU6dBHXf7fdqNS0OR9hUFCHY2sEWuWwL1JqeQg.JPEG.lsm9785%2F%25BA%25CE%25B6%25F3%25C5%25B8%25C4%25A1%25C1%25EE%25BB%25F8%25B7%25AF%25B5%25E5_%252815%2529.jpg&type=sc960_832"
+          },
+          {
+            "cat": "파스타",
+            "name": "트러플 소볼살 라비올리",
+            "local": "Ravioli de carrillera con trufa",
+            "price": "€19",
+            "desc": "부드럽게 졸인 소볼살 속과 진한 트러플 크림소스가 어우러진 Arcano 최고 인기 메뉴.",
+            "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjhfNTkg/MDAxNzk1ODQ2NjA2NzYz.5e0A_eyQGDy08IWA4mDAlSNd-3LMurKdA-Vmapq7pdog.Ym2wn827IysSY0febQqyhSa3EkZ9r9Lp1HvSC2xpqVsg.JPEG/900_20261104_190040.jpg?type=w800"
+          },
+          {
+            "cat": "메인",
+            "name": "이베리코 숯불 스테이크",
+            "local": "Pluma / Solomillo ibérico a la brasa",
+            "price": "€26",
+            "desc": "호스퍼(Josper) 숯불 화덕에서 불향을 입혀 구워낸 육즙 가득한 스테이크.",
+            "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjhfMjM5/MDAxNzk1ODQ2NjA3ODgy.OYHYqpPwOFweIbW8OYyTLbcycpCtO7eOpeMihGpmJPsg.EFv9E1nUWRqkwwQpHds-NYmy0g1pKeLudEms98GUfTIg.JPEG/900_20261104_192210.jpg?type=w800"
+          },
+          {
+            "cat": "해산물",
+            "name": "숯불 문어(뿔뽀) 그릴",
+            "local": "Pulpo a la brasa",
+            "price": "€23",
+            "desc": "겉은 살짝 바삭하고 속은 야들야들한 호스퍼 화덕 문어 구이.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA5MTJfMzAg%2FMDAxNzU3NjQ5NjQ5MTA0.JT_Oo3RG6elCiF5TUygUu2Zg5YXWtFnajYMk6Ilzf_sg.ptVDYjCcKfkEkwQrTGc8L-wTVF1zCGFwhdkeg2P2W-og.JPEG%2F%25B9%25D9%25B8%25A3%25BC%25BF%25B7%25CE%25B3%25AA_%25BB%25D4%25BB%25C7_%25B9%25AE%25BE%25EE%25B4%25D9%25B8%25AE_%25B8%25C0%25C1%25FD.jpg&type=sc960_832"
+          }
+        ],
+        "estimatedBreakdown": "전식 2 + 라비올리 2 + 스테이크 2 + 뿔뽀 + 와인",
+        "estimatedTotal": "약 €160~185 (약 24~28만원 · 1인 ~€43)"
+      },
+      "bar-canete": {
+        "id": "bar-canete",
+        "name": "🇪🇸 Bar Cañete 바르 카녜테 (★4.6)",
+        "subtitle": "바르셀로나 최정상급 하이엔드 타파스 · 2/12(금) 22:15 4인 예약 확정",
+        "orderTip": "바르셀로나 마지막 밤 만찬! 황제새우 까라비네로 + 하몽 크로켓 + 소꼬리찜 + 베이비 오징어/맛조개를 추천합니다.",
+        "items": [
+          {
+            "cat": "프리미엄 해산물",
+            "name": "황제새우 까라비네로 그릴",
+            "local": "Carabineros a la plancha",
+            "price": "시가(€18~24/마리)",
+            "desc": "진한 붉은빛의 지중해 최고급 대하 — 머리의 녹진한 내장까지 꼭 맛봐야 하는 시그니처!",
+            "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTRfMjI1/MDAxNzg2NjM1Njc2NDc4.840b3DM5_q71vHkr3bzCVOy46ZsqAbM3iHNwvULXVRAg.nRYdBv49UenqwI1BVCkBM--1vo9KoVZ_L9IauieY66sg.JPEG/carabinero-prawns-cooked.jpg?type=w800"
+          },
+          {
+            "cat": "타파스",
+            "name": "하몽 이베리코 수제 크로켓",
+            "local": "Croquetas de jamón ibérico",
+            "price": "€12",
+            "desc": "입에 넣자마자 사르르 녹는 바르 카녜테의 클래식 스타터.",
+            "image": "https://search.pstatic.net/sunny/?src=https%3A%2F%2Fwww.miamiherald.com%2Fpublic%2Fmiami-com%2Frestaurants%2Ffg1i7f%2Fpicture225605210%2Falternates%2FLANDSCAPE_1200%2F2croquetas&type=l340_165"
+          },
+          {
+            "cat": "고기 메인",
+            "name": "와인 소꼬리찜 (라보 데 토로)",
+            "local": "Rabo de toro guisado",
+            "price": "€24",
+            "desc": "장시간 레드와인에 푹 끓여 한국 갈비찜처럼 부드럽고 깊은 풍미의 소꼬리 요리.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAxMTFfMjcz%2FMDAxNzY4MTMyOTc4Mjg0.En6m0ejyjix4MQ0l4Gv1KSrm2f4tO7SHMwQLG7ePDiYg.Hy6Rlw3pUeKZ3Up_D1r8SAy6isObRhOPL1QJ2EwVmZgg.PNG%2F3.png&type=sc960_832"
+          },
+          {
+            "cat": "해산물",
+            "name": "베이비 오징어 & 맛조개 철판구이",
+            "local": "Chipirones / Navajas a la plancha",
+            "price": "€16~19",
+            "desc": "보케리아 시장 당일 공수 해산물을 센 불에 빠르게 구워낸 신선한 지중해 타파스.",
+            "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTBfMiAg/MDAxNzk2ODcxMjg1MzA0.T8lEwtmWq9FZewNXdJ1YGOfzq1G0juWl1V5M6qJ6ilIg.IMD8u8nD3R8tuunG9zb9ByYEVkQ-JlWltpyqYLlKPo8g.JPEG/SE-3D34D0C3-5239-4E62-9FE0-C9B5E856E0B3.jpg?type=w800"
+          }
+        ],
+        "estimatedBreakdown": "까라비네로 + 크로켓 + 소꼬리찜 + 해산물 타파스 + 와인",
+        "estimatedTotal": "약 €180~220 (약 27~33만원 · 1인 ~€50)"
+      },
+      "quimet": {
+        "id": "quimet",
+        "name": "🇪🇸 Quimet & Quimet 끼멧 이 끼멧 (★4.5)",
+        "subtitle": "포블레섹 1914년 전통 스탠딩 타파스 · 선택 후보",
+        "orderTip": "가볍게 서서 몬타디토(한입 타파스) 2~3개와 하우스 베르무트 한 잔 즐기는 감성 맛집입니다.",
+        "items": [
+          {
+            "cat": "시그니처",
+            "name": "훈제연어 · 요거트 · 트러플꿀 몬타디토",
+            "local": "Montadito de salmón, yogur y miel trufada",
+            "price": "€5.50",
+            "desc": "바삭한 크래커 위에 훈제연어·상큼한 요거트·트러플 꿀을 얹은 전설의 한입 타파스!",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODA4MjZfMTk1%2FMDAxNTM1Mjg4NTQ4MDc5.mJamAWtcXAS08DfcmW-_8tEXWevrnwnih6Z-kKaBbDwg.yeKM0IG4n7i2ArFqiFo-K2DXo5bgHhjrdTyT91RtUHAg.JPEG.musoi99%2F%25C8%25C6%25C1%25A6%25BF%25AC%25BE%25EE_%25C4%25AB%25B3%25AA%25C6%25E4_%25B7%25B9%25BD%25C7%25C7%25C7_%25289%2529.jpg&type=sc960_832"
+          },
+          {
+            "cat": "타파스",
+            "name": "프리미엄 홍합 · 해산물 핀초스 모둠",
+            "local": "Conservas y montaditos variados",
+            "price": "€5~8",
+            "desc": "스페인 최고급 해산물 통조림(홍합·조개·문어)에 올리브·고추를 곁들인 별미.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA2MjhfMTc2%2FMDAxNjg3OTYwMTc4NDYw.I9qYm3LuzrP71xccqW7Crj-oS2nU90DZIvkAPOEBWZYg.9GRn7eyVlj1eiVbqzURbLLS2l_v59i0-ZS66gkbiKI0g.JPEG.hiu1214%2FIMG_7815.jpg&type=sc960_832"
+          },
+          {
+            "cat": "음료",
+            "name": "하우스 생 베르무트 (Vermut)",
+            "local": "Vermut de la casa",
+            "price": "€3.50",
+            "desc": "오렌지 슬라이스와 올리브를 띄워 시원하게 마시는 바르셀로나 식전주.",
+            "image": "https://search.pstatic.net/sunny/?src=https%3A%2F%2Fimg1.kakaocdn.net%2Fthumb%2FR1280x0.fwebp%2F%3Ffname%3Dhttp%3A%2F%2Ft1.kakaocdn.net%2Fbrunch%2Fservice%2Fuser%2FgfbO%2Fimage%2FjGqk7irSkJ7QCHtBJxUjovJHjC4&type=sc960_832"
+          }
+        ],
+        "estimatedBreakdown": "몬타디토·핀초스 8~10개 + 베르무트 4잔 기준",
+        "estimatedTotal": "약 €55~70 (약 8~11만원 · 1인 ~€16)"
+      },
+      "asian-paris": {
+        "id": "asian-paris",
+        "name": "🍜 파리 아시안 국물 맛집 (Pho 14 · Song Heng)",
+        "subtitle": "프렌치가 물릴 때 따뜻한 국물 & 볶음면 대안",
+        "orderTip": "뜨끈한 국물이 생각날 때! 소고기 쌀국수(Phở đặc biệt)와 바삭한 넴(튀김만두) 조합이 최고입니다.",
+        "items": [
+          {
+            "cat": "국물 메인",
+            "name": "스페셜 소고기 쌀국수 (Pho 14)",
+            "local": "Phở đặc biệt (Spécial)",
+            "price": "€13~15",
+            "desc": "진하게 우려낸 소고기 육수에 양지·차돌·완자가 푸짐하게 들어간 파리 13구 최고 인기 쌀국수.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20131220_221%2Fkshrx7_1387526812825JQ1wU_JPEG%2FPho_14_%25286%2529.jpg&type=sc960_832"
+          },
+          {
+            "cat": "비빔면",
+            "name": "분보싸오 (Song Heng)",
+            "local": "Bò bún",
+            "price": "€12",
+            "desc": "새콤달콤한 느억맘 소스에 볶은 소고기·쌀국수·땅콩·바삭한 넴을 비벼 먹는 인기 메뉴.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20130121_116%2Fhoneyhyoni_1358780032695RBz8k_JPEG%2FDSC01867.jpg&type=sc960_832"
+          },
+          {
+            "cat": "사이드",
+            "name": "베트남 바삭 튀김만두 (넴)",
+            "local": "Nems au porc / crevettes",
+            "price": "€7",
+            "desc": "상추·민트에 싸서 소스에 찍어 먹는 겉바속촉 에피타이저.",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEwMzFfMTcz%2FMDAxNzYxOTE1NDA3MDQ2.TO6Q4_ZvIk7R3d5sxsojjzC7A3lytIDdfXSqSqm4f5Qg.LVW1P05G_xFzARjxEcxGLA8k2OiCz64NxYCLMjth6xAg.JPEG%2F900%25A3%25DF20251029%25A3%25DF192332.jpg&type=sc960_832"
+          }
+        ],
+        "estimatedBreakdown": "쌀국수·분보싸오 4그릇 + 넴 2접시 + 음료 기준",
+        "estimatedTotal": "약 €65~80 (약 10~12만원 · 1인 ~€18)"
+      }
     }
   },
   "shopping": {
