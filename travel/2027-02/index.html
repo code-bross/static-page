@@ -998,6 +998,7 @@ function renderItinerary(itinerary) {
         const extras = item.extraImages || [];
         inlineVisualHtml = `
           <div class="spot-visual-box">
+            ${resvBoxHtml}
             <div class="attr-photo-grid">
               <figure class="photo-tile" onclick="openImageLightbox('${safeEsc(item.image)}', '${safeEsc(item.imageAlt || item.title)}')">
                 <span class="photo-badge spot">📸 대표 사진</span>
@@ -1125,10 +1126,13 @@ function renderBookings(bookings) {
       const ghostClass = b.type === "ghost" ? " ghost" : "";
       return `<a class="btn${ghostClass}" href="${b.url}" target="_blank" rel="noopener">${b.label}</a>`;
     }).join("");
+    const statusBadge = item.status === "confirmed"
+      ? ` ${buildConfirmedBadgeHtml(item.badge || "✅ 예약완료", item.proofImage, item.proofCaption)}`
+      : "";
 
     return `
       <div class="card">
-        <h3>${item.title}</h3>
+        <h3>${item.title}${statusBadge}</h3>
         <p>${item.desc}</p>
         <div class="btnrow">${btnRow}</div>
       </div>
