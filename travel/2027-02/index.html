@@ -114,6 +114,25 @@ ul.tl .what small{display:block;color:var(--muted);font-size:13.5px;line-height:
 .transfer-note{width:100%;font-size:12px;color:var(--muted);margin-top:-2px}
 .tt-transfer-line{margin-top:4px;font-size:12px;color:var(--muted);padding:3px 7px;border-radius:6px;background:var(--surface2);display:inline-block}
 .tt-transfer-line b{color:var(--ink)}
+.app-card{display:flex;flex-direction:column;gap:8px}
+.app-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.app-head h3{margin:0;font-size:17px}
+.app-pill{font-size:11.5px;font-weight:800;padding:3px 9px;border-radius:999px;background:var(--chip);color:var(--navy);border:1px solid var(--line)}
+.app-pill.primary{background:#dbeafe;color:#1d4ed8;border-color:#93c5fd}
+@media (prefers-color-scheme: dark){.app-pill.primary{background:#1e3a5f;color:#93c5fd;border-color:#2563eb}}
+.app-steps{margin:4px 0 2px;padding-left:18px;font-size:13.5px;line-height:1.58;color:var(--muted)}
+.app-steps li{margin:3px 0}
+.app-steps b{color:var(--ink)}
+.os-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0}
+@media (max-width:680px){.os-grid{grid-template-columns:1fr}}
+.os-box{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:11px 13px}
+.os-box.ios{border-top:3px solid #334155}
+.os-box.android{border-top:3px solid #16a34a}
+@media (prefers-color-scheme: dark){.os-box.ios{border-top-color:#94a3b8}.os-box.android{border-top-color:#4ade80}}
+.os-title{font-weight:800;font-size:14px;color:var(--ink);margin-bottom:5px;display:flex;align-items:center;gap:5px}
+.app-tip{font-size:13px;color:var(--muted);background:var(--surface2);border-left:3.5px solid var(--gold);border-radius:8px;padding:8px 11px;line-height:1.5}
+.app-tip b{color:var(--ink)}
+.app-store-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:4px}
 .rest-head-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:4px}
 .rest-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px}
 .resv-link-btn{display:inline-flex;align-items:center;gap:4px;background:#dc2626;color:#fff!important;text-decoration:none;font-size:13px;font-weight:800;padding:6px 12px;border-radius:8px}
@@ -1252,6 +1271,68 @@ function renderBookings(bookings) {
     </div>
   ` : "";
 
+  const tg = bookings.transportGuide;
+  const transportGuideHtml = tg ? `
+    <h2>${tg.title}</h2>
+    <p class="sub">${tg.subtitle}</p>
+    ${(tg.preFlightTips && tg.preFlightTips.length) ? `
+      <div class="note" style="margin:0 0 14px">
+        <b>🚨 출국 전 한국에서 반드시 끝낼 3가지</b>
+        <ul class="app-steps" style="margin-top:6px">
+          ${tg.preFlightTips.map(t => `<li>${t}</li>`).join("")}
+        </ul>
+      </div>
+    ` : ""}
+    <h3 style="margin:14px 0 8px;font-size:17px;font-family:'Noto Serif KR',serif">🚕 나라별 택시 · 차량 호출 앱 (4인 가족 기준)</h3>
+    <div class="grid">
+      ${(tg.taxiApps || []).map(app => `
+        <div class="card app-card" style="margin-bottom:0">
+          <div class="app-head">
+            <h3>${app.name}</h3>
+            <span class="app-pill${app.primary ? " primary" : ""}">${app.badge}</span>
+          </div>
+          <p style="font-size:13.5px;margin:0;color:var(--muted)">${app.desc}</p>
+          <ol class="app-steps">
+            ${(app.steps || []).map(s => `<li>${s}</li>`).join("")}
+          </ol>
+          ${app.tip ? `<div class="app-tip">💡 ${app.tip}</div>` : ""}
+          <div class="app-store-row">
+            ${app.iosUrl ? `<a class="mapbtn" style="margin-top:0" href="${app.iosUrl}" target="_blank" rel="noopener">🍎 iOS 설치</a>` : ""}
+            ${app.androidUrl ? `<a class="mapbtn" style="margin-top:0" href="${app.androidUrl}" target="_blank" rel="noopener">🤖 Android 설치</a>` : ""}
+          </div>
+        </div>
+      `).join("")}
+    </div>
+    <h3 style="margin:18px 0 8px;font-size:17px;font-family:'Noto Serif KR',serif">🚇 나라별 대중교통 앱 &amp; 교통카드 (iOS / Android 설치·가입)</h3>
+    ${(tg.transitGuides || []).map(g => `
+      <div class="card app-card">
+        <div class="app-head">
+          <h3>${g.title}</h3>
+          <span class="app-pill primary">${g.badge}</span>
+        </div>
+        <p style="font-size:13.5px;margin:0;color:var(--muted)">${g.summary}</p>
+        <div class="os-grid">
+          <div class="os-box ios">
+            <div class="os-title">🍎 iOS (아이폰) 설치 · 등록 방법</div>
+            <ol class="app-steps">
+              ${(g.iosSteps || []).map(s => `<li>${s}</li>`).join("")}
+            </ol>
+          </div>
+          <div class="os-box android">
+            <div class="os-title">🤖 Android (갤럭시 등) 설치 · 등록 방법</div>
+            <ol class="app-steps">
+              ${(g.androidSteps || []).map(s => `<li>${s}</li>`).join("")}
+            </ol>
+          </div>
+        </div>
+        ${g.familyTip ? `<div class="app-tip">👨‍👩‍👧‍👦 <b>4인 가족 실전 팁:</b> ${g.familyTip}</div>` : ""}
+        <div class="app-store-row">
+          ${(g.links || []).map(l => `<a class="mapbtn" style="margin-top:0" href="${l.url}" target="_blank" rel="noopener">${l.label}</a>`).join("")}
+        </div>
+      </div>
+    `).join("")}
+  ` : "";
+
   panel.innerHTML = `
     <h2>✈️ 항공편 일정 · 승객별 티켓</h2>
     <p class="sub">티켓을 누르면 해당 승객의 원본 항공권 또는 탑승권을 크게 볼 수 있습니다.</p>
@@ -1265,6 +1346,7 @@ function renderBookings(bookings) {
     <p class="sub">${bookings.subtitle}</p>
     <div class="grid">${cardsHtml}</div>
     ${restResvHtml}
+    ${transportGuideHtml}
     <h2>${bookings.checklistTitle}</h2>
     <div class="card">
       <ul class="check">${checklistHtml}</ul>

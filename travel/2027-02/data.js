@@ -1,4 +1,4 @@
-(typeof window !== "undefined" ? window : (typeof global !== "undefined" ? global : this)).TRAVEL_DATA = {
+window.TRAVEL_DATA = {
   "meta": {
     "route": "Paris → Barcelona · 2027.02.06 – 02.14",
     "title": "파리·바르셀로나 9일 여행 일정",
@@ -4582,10 +4582,177 @@
         "done": false
       },
       {
+        "text": "<b>출국 전 필수 교통 앱 설치 &amp; 카드 등록 (한국 유심 상태에서 SMS 인증 완료)</b> — 택시(Uber·Bolt·G7·FreeNow) + 대중교통(파리 Apple지갑/IDFM · 바르셀로나 TMB App · 길찾기 Citymapper)",
+        "done": false
+      },
+      {
         "text": "유럽 겨울(2월) 방한 준비 — 파리 2월 평균 3~8℃, 우산·방수 신발",
         "done": false
       }
     ],
+    "transportGuide": {
+      "title": "🚕🚇 나라별 택시앱 &amp; 대중교통 앱 설치 · 회원가입 가이드",
+      "subtitle": "프랑스(파리)와 스페인(바르셀로나)에서 4인 가족이 바로 쓸 수 있도록 택시 호출 앱과 안드로이드/iOS 대중교통 앱의 설치·회원가입·카드등록 방법을 정리했습니다.",
+      "preFlightTips": [
+        "<b>한국에서 유심·번호 유지 상태로 SMS 인증 완료:</b> 유럽 현지 eSIM/데이터 유심으로 교체하면 한국 번호(<code>+82</code>) 문자 인증이 어려워 가입이 막힙니다. <b>출발 전 한국에서 모든 앱의 회원가입을 끝내세요.</b>",
+        "<b>해외결제 카드 미리 등록:</b> 트래블월렛·트래블로그 또는 해외결제 가능 Visa/Master 카드를 등록해 두고, 카드사 앱에서 <b>해외 원화결제(DCC) 차단</b> 및 해외 온라인 결제 허용을 확인하세요.",
+        "<b>4인 탑승 차량 선택 요령:</b> 짐 없는 시내 이동은 일반 4인승(UberX·FreeNow 일반 택시: 앞좌석 1 + 뒷좌석 3)으로 충분합니다. 단, <b>캐리어가 있는 날은 반드시 UberXL / G7 Van / FreeNow 6인승</b>을 호출하세요."
+      ],
+      "taxiApps": [
+        {
+          "name": "🚕 Uber (우버)",
+          "badge": "🇫🇷🇪🇸 파리·바르셀로나 공통 1순위",
+          "primary": true,
+          "desc": "파리(시내·베르사유)와 바르셀로나 모두 가장 안정적으로 호출되는 메인 앱. 4인 이동 시 메트로 4인 요금과 큰 차이 없이 문 앞까지 편하게 이동할 수 있습니다.",
+          "steps": [
+            "<b>설치 &amp; 가입:</b> 한국 휴대폰 번호(국가번호 <code>+82</code>, 맨 앞 0 제외) 입력 → SMS 인증 → 이메일·영문 이름 등록.",
+            "<b>결제 카드 등록:</b> <code>계정 → 지갑 → 결제 수단 추가</code>에서 트래블월렛/트래블로그 또는 해외결제 카드 등록.",
+            "<b>호출 방법:</b> 목적지 입력 → <b>UberX</b>(일반 4인) 또는 짐 많을 때 <b>UberXL/Van</b> 선택 → 확정 요금 확인 후 호출."
+          ],
+          "tip": "바르셀로나에서는 우버 앱 안에서도 현지 공식 택시(Taxi) 옵션을 함께 호출할 수 있습니다.",
+          "iosUrl": "https://apps.apple.com/app/uber-request-a-ride/id368677368",
+          "androidUrl": "https://play.google.com/store/apps/details?id=com.ubercab"
+        },
+        {
+          "name": "🟢 Bolt (볼트)",
+          "badge": "🇫🇷 파리 가성비 1순위 · 🇪🇸 지원",
+          "primary": true,
+          "desc": "파리에서 우버보다 10~20% 저렴한 경우가 많고 배차도 빠른 필수 비교 앱. 피크타임·비 오는 날 우버 할증이 붙을 때 요금 비교용으로 꼭 함께 깔아두세요.",
+          "steps": [
+            "<b>설치 &amp; 가입:</b> 한국 번호(<code>+82</code>) SMS 인증 → 영문 이름·이메일 입력으로 1분 가입.",
+            "<b>결제 카드 등록:</b> 좌측 메뉴 <code>Payment → Add debit/credit card</code>에서 해외결제 카드 등록 (Apple Pay/Google Pay도 가능).",
+            "<b>활용 팁:</b> 신규 가입 시 첫 1~3회 할인 쿠폰이 자동 적용되는 경우가 많아 파리 도착 직후부터 유용합니다."
+          ],
+          "tip": "호출 전 Uber와 Bolt 두 앱에 같은 목적지를 찍어 요금·대기시간을 비교한 뒤 더 유리한 쪽을 선택하세요.",
+          "iosUrl": "https://apps.apple.com/app/bolt-request-a-ride/id675033630",
+          "androidUrl": "https://play.google.com/store/apps/details?id=ee.mtakso.client"
+        },
+        {
+          "name": "🇫🇷 G7 Taxi (파리 공식 택시)",
+          "badge": "🇫🇷 파리 전용 · 버스전용차로",
+          "primary": false,
+          "desc": "파리 최대 공식 택시 앱. 우버·볼트가 못 타는 <b>버스 전용차로(Bus Lane)</b>를 이용할 수 있어 러시아워에 빠르고, 공항 정액제 및 대형 밴 예약에 강합니다.",
+          "steps": [
+            "<b>설치 &amp; 언어 설정:</b> 앱 실행 후 언어 <code>English</code> 선택 → <code>Create an account</code>.",
+            "<b>회원가입:</b> 이메일 + 한국 번호(<code>+82</code>) 인증 → 영문 이름 입력.",
+            "<b>결제 설정:</b> 앱 내 카드 자동결제 등록 또는 탑승 후 차량 카드 단말기 결제 선택 가능."
+          ],
+          "tip": "파리 시내→오를리(ORY) 공항 공식 정액제(좌안 €36 / 우안 €44) 및 대형 캐리어 4개 적재용 <b>G7 Van</b> 사전 예약에 최적입니다.",
+          "iosUrl": "https://apps.apple.com/app/g7-taxi/id380259202",
+          "androidUrl": "https://play.google.com/store/apps/details?id=fr.taxisg7.grandpublic"
+        },
+        {
+          "name": "🇪🇸 FreeNow (프리나우)",
+          "badge": "🇪🇸 바르셀로나 1순위 공식 택시",
+          "primary": true,
+          "desc": "바르셀로나 현지 공식 노랑·검정 택시 호출 1위 앱. 바르셀로나는 우버보다 공식 택시 비중이 훨씬 높아 구엘 공원 언덕길·야간 식당 이동 시 배차가 가장 빠릅니다.",
+          "steps": [
+            "<b>설치 &amp; 가입:</b> 한국 번호(<code>+82</code>) SMS 인증 → 이메일·비밀번호·영문 이름 등록.",
+            "<b>결제 카드 등록:</b> 우측 상단 프로필 → <code>Payment → Add payment method</code>에 해외결제 카드 등록.",
+            "<b>호출 옵션:</b> <b>Taxi (Metered · 미터기)</b> 또는 확정 요금 선택 후 호출. 하차 시 앱 자동결제로 잔돈 걱정 없음."
+          ],
+          "tip": "바르셀로나 길거리에서 지붕에 <b>초록불</b>이 켜진 노랑·검정 공식 택시는 손 들어 타도 100% 카드 결제가 가능합니다.",
+          "iosUrl": "https://apps.apple.com/app/freenow-taxi-more/id357852748",
+          "androidUrl": "https://play.google.com/store/apps/details?id=taxi.android.client"
+        }
+      ],
+      "transitGuides": [
+        {
+          "title": "🇫🇷 파리 대중교통 — Île-de-France Mobilités (IDFM) · Bonjour RATP",
+          "badge": "단일요금 €2.50 · 모바일 NFC 지원",
+          "summary": "파리는 종이 티켓이 폐지되고 <b>메트로·RER·트램 전 구역 1회 €2.50 통합권</b>(공항 제외)으로 개편되었습니다. iOS는 Apple 지갑, Android는 IDFM 앱으로 스마트폰을 바로 교통카드처럼 태그할 수 있습니다.",
+          "iosSteps": [
+            "<b>가장 쉬운 방법 (회원가입 불필요):</b> 아이폰 기본 <code>지갑(Wallet)</code> 앱 열기 → 우측 상단 <code>+</code> → <code>교통 카드</code> → <code>프랑스</code> → <b>Navigo</b> 선택.",
+            "<b>티켓 충전:</b> <code>Metro-Train-RER Ticket (€2.50)</code> 필요한 장수만큼 선택 후 Apple Pay로 결제 (별도 앱 없이 즉시 발급).",
+            "<b>앱 사용 시:</b> <code>Île-de-France Mobilités</code> 또는 <code>Bonjour RATP</code> 설치 → <code>Purchase → On my iPhone</code>으로 구매해도 Apple 지갑에 자동 연동.",
+            "<b>개찰구 통과:</b> <code>익스프레스 교통 카드</code>를 켜두면 화면을 켜거나 Face ID 없이 아이폰 상단을 개찰구에 대면 바로 통과!"
+          ],
+          "androidSteps": [
+            "<b>필수 앱 2개 설치:</b> Play 스토어에서 <code>Île-de-France Mobilités</code> (또는 <code>Bonjour RATP</code>) + 보조 앱 <code>My Navigo Tickets</code> 함께 설치.",
+            "<b>회원가입:</b> 앱 내 <code>Purchase → On my phone</code> 진입 시 <b>Île-de-France Mobilités Connect</b> 계정 생성 (이메일 인증).",
+            "<b>NFC 설정 &amp; 구매:</b> 휴대폰 설정에서 <code>NFC 기본 모드</code> 켜기 → 해외결제 카드/Google Pay로 <code>Metro-Train-RER Ticket (€2.50)</code> 구매.",
+            "<b>개찰구 통과:</b> 화면이 켜진 상태에서 스마트폰 뒷면(NFC 안테나)을 개찰구 보라색 리더기에 태그."
+          ],
+          "familyTip": "모바일 교통카드는 <b>1인 1스마트폰</b> 원칙(1대로 4명 연속 태그 불가)입니다. 4명 각자 폰에 충전해 두면 실물 카드값(장당 €2)을 아낄 수 있고, 스마트폰 사용이 번거로운 분만 역 키오스크에서 실물 <b>Navigo Easy(€2)</b>를 구매해 충전해 드리면 됩니다.",
+          "links": [
+            {
+              "label": "🍎 IDFM (iOS)",
+              "url": "https://apps.apple.com/app/ile-de-france-mobilites/id484527651"
+            },
+            {
+              "label": "🤖 IDFM (Android)",
+              "url": "https://play.google.com/store/apps/details?id=com.applidium.vianavigo"
+            },
+            {
+              "label": "🍎 Bonjour RATP",
+              "url": "https://apps.apple.com/app/bonjour-ratp/id507107090"
+            },
+            {
+              "label": "🤖 Bonjour RATP",
+              "url": "https://play.google.com/store/apps/details?id=com.fabernovel.ratp"
+            }
+          ]
+        },
+        {
+          "title": "🇪🇸 바르셀로나 대중교통 — TMB App · T-mobilitat (T-Familiar / T-Casual)",
+          "badge": "4인 공유 T-Familiar 8회 ~€11.05",
+          "summary": "바르셀로나 지하철·버스는 <b>T-mobilitat</b> 카드로 탑승합니다. <b>T-Casual(10회권, ~€12.55)은 1인 전용</b>이지만, <b>T-Familiar(8회권, ~€11.05)은 4인 가족이 1장으로 돌려쓰기 가능</b>해 짧은 일정에 가장 유리합니다.",
+          "iosSteps": [
+            "<b>⚠️ 아이폰 중요 주의:</b> 아이폰(iOS)은 현재 T-mobilitat <b>모바일 NFC 직접 태그를 지원하지 않습니다.</b>",
+            "<b>권장 설치:</b> <code>TMB App</code>만 설치해 실시간 노선·도착 시간 확인 및 실물 카드 잔액 조회·충전용으로 사용하세요 (회원가입 선택).",
+            "<b>티켓 구매 (가장 간편):</b> 바르셀로나 지하철역 자동발매기(영어 지원)에서 무명 종이형 <b>T-mobilitat 카드(발급비 €1)</b> 구매 후 <code>T-Familiar (8회, 다인 공유)</code> 또는 <code>T-Casual (10회, 1인용)</code> 충전.",
+            "<b>충전 팁:</b> 실물 카드를 아이폰 상단에 대면 <code>TMB App</code>에서 잔여 횟수 확인 및 카드 재충전이 가능합니다."
+          ],
+          "androidSteps": [
+            "<b>앱 설치:</b> Play 스토어에서 <code>TMB App</code>과 <code>T-mobilitat</code> 앱 설치 (모바일 NFC 직접 태그 지원).",
+            "<b>회원가입 (JoTMBé):</b> <code>TMB App</code> 실행 → <code>Sign up (JoTMBé)</code> → 이메일·비밀번호·<b>여권번호(Passport)</b> 입력해 본인 인증.",
+            "<b>가상카드 발급:</b> 앱 내 <code>T-mobilitat → Virtual card</code> 선택 → 발급비 €1 결제 후 <code>T-Familiar</code> 또는 <code>T-Casual</code> 충전.",
+            "<b>간편 대안:</b> 여권 인증이 번거로우면 아이폰과 동일하게 지하철역 자동발매기에서 실물 종이 카드(€1)를 사서 쓰는 것이 1분 만에 끝나 훨씬 간편합니다!"
+          ],
+          "familyTip": "바르셀로나 일정은 도보·택시 비중이 높으므로, 공항/시내 지하철역 발매기에서 <b>실물 T-mobilitat 카드 1장(€1) + T-Familiar 8회권(약 €11.05)</b>을 구매해 4명이 개찰구 통과 후 뒤 사람에게 넘겨 찍는 방식이 가입 절차 없이 가장 빠르고 저렴합니다!",
+          "links": [
+            {
+              "label": "🍎 TMB App (iOS)",
+              "url": "https://apps.apple.com/app/tmb-app/id1032761614"
+            },
+            {
+              "label": "🤖 TMB App (Android)",
+              "url": "https://play.google.com/store/apps/details?id=cat.tmb.tmbapp"
+            },
+            {
+              "label": "🤖 T-mobilitat (Android)",
+              "url": "https://play.google.com/store/apps/details?id=cat.atm.tmobilitat"
+            }
+          ]
+        },
+        {
+          "title": "🗺️ 유럽 대중교통 길찾기 필수 앱 — Citymapper (시티매퍼)",
+          "badge": "🇫🇷🇪🇸 공통 · 회원가입 불필요",
+          "summary": "구글맵보다 한 단계 더 세밀하게 <b>몇 번 출구로 나갈지, 환승하기 가장 좋은 지하철 칸 위치(앞/중간/뒤), 실시간 파업·지연 우회 경로</b>까지 한국어로 안내해 주는 유럽 여행 필수 앱입니다.",
+          "iosSteps": [
+            "App Store에서 <code>Citymapper</code> 설치 → <b>회원가입 없이</b> 바로 사용 가능.",
+            "파리 도착 시 도시를 <code>Paris</code>로, 바르셀로나 도착 시 <code>Barcelona</code>로 전환.",
+            "출발지·목적지 입력 후 <code>GO</code>를 누르면 하차 정거장 알림까지 푸시로 안내."
+          ],
+          "androidSteps": [
+            "Play 스토어에서 <code>Citymapper</code> 설치 → <b>회원가입 없이</b> 바로 사용 가능.",
+            "구글맵에서 저장해 둔 <code>2027-02 유럽여행</code> 장소의 주소를 복사해 넣으면 최적 메트로·버스·도보 조합을 즉시 비교.",
+            "위치 권한을 허용해 두면 환승역·하차역 접근 시 진동으로 알려줍니다."
+          ],
+          "familyTip": "부모님·가족과 이동할 때 <b>‘계단 적은 경로 / 버스 우선’</b> 필터를 켜면 엘리베이터 없는 파리 메트로 계단을 피할 수 있어 매우 유용합니다.",
+          "links": [
+            {
+              "label": "🍎 Citymapper (iOS)",
+              "url": "https://apps.apple.com/app/citymapper-all-your-transit/id469463298"
+            },
+            {
+              "label": "🤖 Citymapper (Android)",
+              "url": "https://play.google.com/store/apps/details?id=com.citymapper.app.release"
+            }
+          ]
+        }
+      ]
+    },
     "restaurantReservations": {
       "title": "🍽️ 파리 · 바르셀로나 식당 예약 & 웨이팅 가이드 (4인 기준)",
       "subtitle": "출발 3~4주 전(2027년 1월 초~중순)부터 인기 식당 순으로 온라인 예약창이 열립니다. 온라인 마감이 떴거나 전화 예약이 필요할 때는 아래 호텔 프런트 요청 문구를 활용하세요.",
