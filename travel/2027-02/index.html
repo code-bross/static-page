@@ -72,21 +72,32 @@ ul.tl .what small{display:block;color:var(--muted);font-size:13.5px;line-height:
 .tag.book{background:#fde8e2;color:var(--warn)}
 .tag.incl{background:#e2f2e7;color:var(--ok)}
 .tag.resv-req{background:#dc2626;color:#fff;box-shadow:0 2px 6px rgba(220,38,38,.25)}
+.tag.resv-done{background:#15803d;color:#fff;box-shadow:0 2px 6px rgba(21,128,61,.25)}
+.tag.resv-done-btn{border:none;cursor:pointer;font-family:inherit;line-height:inherit;transition:transform .12s,opacity .15s}
+.tag.resv-done-btn:hover{opacity:.9;transform:translateY(-1px)}
 .tag.resv-walkin{background:#fff3dc;color:#9a5b00;border:1px solid #f3d999}
 .tag.resv-none{background:var(--chip);color:var(--muted)}
-@media (prefers-color-scheme: dark){.tag.book{background:#4a2a24}.tag.incl{background:#1f3a2a}.tag.resv-req{background:#ef4444;color:#fff}.tag.resv-walkin{background:#3a2e18;color:#f6c768;border-color:#5c4822}}
+@media (prefers-color-scheme: dark){.tag.book{background:#4a2a24}.tag.incl{background:#1f3a2a}.tag.resv-req{background:#ef4444;color:#fff}.tag.resv-done{background:#16a34a;color:#fff}.tag.resv-walkin{background:#3a2e18;color:#f6c768;border-color:#5c4822}}
 .resv-guide-box{margin:8px 0;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);font-size:13.5px;line-height:1.55}
 .resv-guide-box.required{background:#fff5f3;border-color:#f8b4a6;border-left:4px solid #dc2626}
+.resv-guide-box.confirmed{background:#f0fdf4;border-color:#86efac;border-left:4px solid #15803d}
 .resv-guide-box.walkin{background:#fffaf0;border-color:#f3d999;border-left:4px solid #d97706}
-@media (prefers-color-scheme: dark){.resv-guide-box.required{background:#2d1c1c;border-color:#6b2c2c;border-left-color:#ef4444}.resv-guide-box.walkin{background:#2a2316;border-color:#5c4822;border-left-color:#f59e0b}}
+@media (prefers-color-scheme: dark){.resv-guide-box.required{background:#2d1c1c;border-color:#6b2c2c;border-left-color:#ef4444}.resv-guide-box.confirmed{background:#14281d;border-color:#166534;border-left-color:#22c55e}.resv-guide-box.walkin{background:#2a2316;border-color:#5c4822;border-left-color:#f59e0b}}
 .resv-guide-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:3px}
 .resv-when{font-weight:800;color:var(--ink)}
 .resv-guide-box.required .resv-when{color:#b91c1c}
-@media (prefers-color-scheme: dark){.resv-guide-box.required .resv-when{color:#fca5a5}}
+.resv-guide-box.confirmed .resv-when{color:#15803d}
+@media (prefers-color-scheme: dark){.resv-guide-box.required .resv-when{color:#fca5a5}.resv-guide-box.confirmed .resv-when{color:#86efac}}
 .resv-tip{color:var(--muted);font-size:13px}
+.menu-guide-box{margin:8px 0 2px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);font-size:13px;line-height:1.55}
+.menu-guide-title{font-weight:800;color:var(--ink);margin-bottom:5px;font-size:13.5px}
+.menu-guide-list{margin:0;padding-left:16px;color:var(--muted)}
+.menu-guide-list li{margin:3px 0}
+.menu-guide-list b{color:var(--ink)}
 .rest-head-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:4px}
 .rest-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px}
 .resv-link-btn{display:inline-flex;align-items:center;gap:4px;background:#dc2626;color:#fff!important;text-decoration:none;font-size:13px;font-weight:800;padding:6px 12px;border-radius:8px}
+.resv-guide-box.confirmed .resv-link-btn,.resv-link-btn.confirmed{background:#15803d}
 .resv-link-btn:hover{opacity:.92}
 .note{background:var(--surface2);border-radius:12px;padding:12px 15px;font-size:14.5px;margin:12px 0}
 .note b{color:var(--accent)}
@@ -293,8 +304,9 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
 .tt-desc-col{color:var(--ink);font-size:13.5px}
 .tt-desc-col .tt-sub{color:var(--muted);display:block;margin-top:2px}
 .tt-resv-note{display:inline-block;margin-top:4px;font-size:12.5px;font-weight:800;color:#b91c1c;background:#fff5f3;border:1px solid #f8b4a6;padding:1px 7px;border-radius:6px}
+.tt-resv-note.confirmed{color:#15803d;background:#f0fdf4;border-color:#86efac}
 .tt-resv-note.walkin{color:#9a5b00;background:#fffaf0;border-color:#f3d999}
-@media (prefers-color-scheme: dark){.tt-resv-note{color:#fca5a5;background:#2d1c1c;border-color:#6b2c2c}.tt-resv-note.walkin{color:#f6c768;background:#2a2316;border-color:#5c4822}}
+@media (prefers-color-scheme: dark){.tt-resv-note{color:#fca5a5;background:#2d1c1c;border-color:#6b2c2c}.tt-resv-note.confirmed{color:#86efac;background:#14281d;border-color:#166534}.tt-resv-note.walkin{color:#f6c768;background:#2a2316;border-color:#5c4822}}
 .tt-inline-links{display:inline-flex;flex-wrap:wrap;gap:6px;margin-top:4px}
 .tt-inline-links a,.tt-inline-links button{font:inherit;font-size:12px;font-weight:700;color:var(--accent);background:none;border:none;padding:0;cursor:pointer;text-decoration:underline}
 .tt-day-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
@@ -758,6 +770,16 @@ function stripTagsText(str) {
   return String(str || "").replace(/<[^>]*>/g, "").trim();
 }
 
+function buildConfirmedBadgeHtml(label, proofImage, proofCaption, extraStyle = "") {
+  const esc = s => String(s || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  const styleAttr = extraStyle ? ` style="${extraStyle}"` : "";
+  const text = label || "✅ 예약완료";
+  if (proofImage) {
+    return `<button type="button" class="tag resv-done resv-done-btn"${styleAttr} onclick="event.stopPropagation(); openImageLightbox('${esc(proofImage)}', '${esc(proofCaption || text)}')" title="클릭하여 예약 확인서 보기">${text}</button>`;
+  }
+  return `<span class="tag resv-done"${styleAttr}>${text}</span>`;
+}
+
 function buildTextTableRowsHtml(items, forItineraryMap = false) {
   const safeEsc = s => String(s || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   return items.map(item => {
@@ -767,15 +789,17 @@ function buildTextTableRowsHtml(items, forItineraryMap = false) {
     const resv = item.reservation || null;
     const tagsHtml = (item.tags || []).map(t => `<span class="tag ${t.type}">${t.text}</span>`).join("");
     const resvTag = resv
-      ? resv.status === "required"
-        ? `<span class="tag resv-req">${resv.badge || "📅 예약 필요"}</span>`
-        : resv.status === "walkin"
-          ? `<span class="tag resv-walkin">${resv.badge || "🚶 예약 불가·워크인"}</span>`
-          : ""
+      ? resv.status === "confirmed"
+        ? buildConfirmedBadgeHtml(resv.badge || "✅ 예약완료", resv.proofImage, resv.proofCaption)
+        : resv.status === "required"
+          ? `<span class="tag resv-req">${resv.badge || "📅 예약 필요"}</span>`
+          : resv.status === "walkin"
+            ? `<span class="tag resv-walkin">${resv.badge || "🚶 예약 불가·워크인"}</span>`
+            : ""
       : "";
 
-    const resvMemoHtml = resv && (resv.status === "required" || resv.status === "walkin")
-      ? `<div><span class="tt-resv-note ${resv.status === "walkin" ? "walkin" : ""}">⏰ ${resv.when}</span></div>`
+    const resvMemoHtml = resv && (resv.status === "confirmed" || resv.status === "required" || resv.status === "walkin")
+      ? `<div><span class="tt-resv-note ${resv.status === "confirmed" ? "confirmed" : resv.status === "walkin" ? "walkin" : ""}">${resv.status === "confirmed" ? "✅" : "⏰"} ${resv.when}</span></div>`
       : "";
 
     const linksArr = [];
@@ -881,17 +905,21 @@ function renderItinerary(itinerary) {
 
       const resv = item.reservation || null;
       const resvTitleBadgeHtml = resv
-        ? resv.status === "required"
-          ? ` <span class="tag resv-req">${resv.badge || "📅 예약 필요"}</span>`
-          : resv.status === "walkin"
-            ? ` <span class="tag resv-walkin">${resv.badge || "🚶 예약 불가 · 워크인"}</span>`
-            : ` <span class="tag resv-none">${resv.badge || "예약 불필요"}</span>`
+        ? resv.status === "confirmed"
+          ? ` ${buildConfirmedBadgeHtml(resv.badge || "✅ 예약완료", resv.proofImage, resv.proofCaption)}`
+          : resv.status === "required"
+            ? ` <span class="tag resv-req">${resv.badge || "📅 예약 필요"}</span>`
+            : resv.status === "walkin"
+              ? ` <span class="tag resv-walkin">${resv.badge || "🚶 예약 불가 · 워크인"}</span>`
+              : ` <span class="tag resv-none">${resv.badge || "예약 불필요"}</span>`
         : "";
       const resvBoxHtml = resv ? `
         <div class="resv-guide-box ${resv.status || ""}">
           <div class="resv-guide-top">
-            <span class="tag ${resv.status === "required" ? "resv-req" : resv.status === "walkin" ? "resv-walkin" : "resv-none"}" style="margin-left:0">${resv.badge || (resv.status === "required" ? "📅 예약 필요" : "안내")}</span>
-            <span class="resv-when">⏰ 권장 예약 시기: ${resv.when}</span>
+            ${resv.status === "confirmed"
+              ? buildConfirmedBadgeHtml(resv.badge || "✅ 예약완료", resv.proofImage, resv.proofCaption, "margin-left:0")
+              : `<span class="tag ${resv.status === "required" ? "resv-req" : resv.status === "walkin" ? "resv-walkin" : "resv-none"}" style="margin-left:0">${resv.badge || (resv.status === "required" ? "📅 예약 필요" : "안내")}</span>`}
+            <span class="resv-when">${resv.status === "confirmed" ? "✅ 예약 확정:" : "⏰ 권장 예약 시기:"} ${resv.when}</span>
             ${resv.url ? `<a class="resv-link-btn" href="${resv.url}" target="_blank" rel="noopener">${resv.urlLabel || "🗓️ 예약 페이지"}</a>` : ""}
           </div>
           ${resv.tip ? `<div class="resv-tip">• ${resv.tip}</div>` : ""}
@@ -953,6 +981,14 @@ function renderItinerary(itinerary) {
                 </figure>
               `).join("")}
             </div>
+            ${item.recommendedMenu && item.recommendedMenu.length ? `
+              <div class="menu-guide-box">
+                <div class="menu-guide-title">🍽️ 추천 주문 가이드 (4인 기준)</div>
+                <ul class="menu-guide-list">
+                  ${item.recommendedMenu.map(m => `<li><b>${m.category}</b>: ${m.items}</li>`).join("")}
+                </ul>
+              </div>
+            ` : ""}
           </div>
         `;
         detailPhotoHtml = `
@@ -1149,7 +1185,7 @@ function renderBookings(bookings) {
               <tr>
                 <td style="font-weight:700;white-space:nowrap">${r.when}</td>
                 <td style="font-weight:700">${r.name}</td>
-                <td><span class="tag ${r.statusType === "req" ? "resv-req" : "resv-walkin"}" style="margin-left:0">${r.status}</span></td>
+                <td>${r.statusType === "confirmed" ? buildConfirmedBadgeHtml(r.status, r.proofImage, r.proofCaption, "margin-left:0") : `<span class="tag ${r.statusType === "req" ? "resv-req" : "resv-walkin"}" style="margin-left:0">${r.status}</span>`}</td>
                 <td style="font-size:13.5px;color:var(--muted)">
                   ${r.note}
                   ${r.url ? ` <a class="mapbtn" style="margin-left:4px;margin-top:4px;display:inline-flex" href="${r.url}" target="_blank" rel="noopener">${r.urlLabel || "🗓️ 예약"}</a>` : ""}
@@ -1216,14 +1252,24 @@ function renderFoodAndBudget(fb) {
   const renderDiningCard = (r, isCafeCard = false) => {
     const resv = r.reservation || null;
     const resvBadge = resv
-      ? `<span class="tag ${resv.status === "required" ? "resv-req" : resv.status === "walkin" ? "resv-walkin" : "resv-none"}" style="margin-left:0">${resv.badge || (resv.status === "required" ? "📅 예약 필요" : "안내")}</span>`
+      ? resv.status === "confirmed"
+        ? buildConfirmedBadgeHtml(resv.badge || "✅ 예약완료", resv.proofImage, resv.proofCaption, "margin-left:0")
+        : `<span class="tag ${resv.status === "required" ? "resv-req" : resv.status === "walkin" ? "resv-walkin" : "resv-none"}" style="margin-left:0">${resv.badge || (resv.status === "required" ? "📅 예약 필요" : "안내")}</span>`
       : "";
     const resvCardBox = resv ? `
       <div class="resv-guide-box ${resv.status || ""}">
         <div class="resv-guide-top">
-          <span class="resv-when">⏰ ${resv.status === "required" ? "권장 예약 시기:" : "이용 팁:"} ${resv.when}</span>
+          <span class="resv-when">${resv.status === "confirmed" ? "✅ 예약 확정:" : resv.status === "required" ? "⏰ 권장 예약 시기:" : "⏰ 이용 팁:"} ${resv.when}</span>
         </div>
         ${resv.tip ? `<div class="resv-tip">• ${resv.tip}</div>` : ""}
+      </div>
+    ` : "";
+    const menuGuideCardHtml = r.recommendedMenu && r.recommendedMenu.length ? `
+      <div class="menu-guide-box">
+        <div class="menu-guide-title">🍽️ 추천 주문 가이드 (4인 기준)</div>
+        <ul class="menu-guide-list">
+          ${r.recommendedMenu.map(m => `<li><b>${m.category}</b>: ${m.items}</li>`).join("")}
+        </ul>
       </div>
     ` : "";
     const entBadge = isCafeCard ? "☕ 매장 외관" : "🏪 음식점 입구";
@@ -1255,12 +1301,13 @@ function renderFoodAndBudget(fb) {
         <h3>${r.name}</h3>
         ${resvCardBox}
         ${restPhotos}
+        ${menuGuideCardHtml}
         <p>${r.desc}</p>
         <div class="rest-actions">
           <a href="${r.url}" target="_blank" rel="noopener">📍 구글맵에서 보기 →</a>
           ${extraLinksHtml}
           ${r.shortsUrl ? `<a class="shortsbtn" href="${r.shortsUrl}" target="_blank" rel="noopener" title="${safeEsc(r.shortsTitle || '쇼츠 영상 보기')}">${r.shortsLabel || "▶ 쇼츠 보기"}</a>` : ""}
-          ${resv && resv.url ? `<a class="resv-link-btn" href="${resv.url}" target="_blank" rel="noopener">${resv.urlLabel || "🗓️ 공식 예약하기 →"}</a>` : ""}
+          ${resv && resv.url ? `<a class="resv-link-btn${resv.status === "confirmed" ? " confirmed" : ""}" href="${resv.url}" target="_blank" rel="noopener">${resv.urlLabel || "🗓️ 공식 예약하기 →"}</a>` : ""}
         </div>
       </div>
     `;
@@ -1279,7 +1326,7 @@ function renderFoodAndBudget(fb) {
           <tr>
             <td style="white-space:nowrap"><b>${row.date}</b></td>
             <td><b>${row.name}</b></td>
-            <td style="white-space:nowrap"><span class="tag ${row.status === "required" ? "resv-req" : "resv-walkin"}" style="margin-left:0">${row.badge}</span></td>
+            <td style="white-space:nowrap">${row.status === "confirmed" ? buildConfirmedBadgeHtml(row.badge, row.proofImage, row.proofCaption, "margin-left:0") : `<span class="tag ${row.status === "required" ? "resv-req" : "resv-walkin"}" style="margin-left:0">${row.badge}</span>`}</td>
             <td>${row.when}</td>
           </tr>
         `).join("")}

@@ -258,50 +258,75 @@
             "detail": "La Motte-Picquet – Grenelle 메트로역(6·8·10호선) 바로 앞에 위치해 교통이 매우 편리하며, 객실 내 전자레인지·싱크대·식기가 갖춰져 있어 어머니와 아침·야식 챙기기에 최적입니다."
           },
           {
-            "time": "19:00",
-            "title": "저녁 식사 — 호텔 근처 비스트로",
-            "tags": [],
-            "desc": "첫날은 무리하지 않고 도보 5~10분 거리(Le Café du Commerce 등)에서 가벼운 저녁. 크레페·수프·스테이크 중 선택. 식당 탭의 후보들도 참고하세요.",
+            "time": "19:15",
+            "title": "저녁 식사 — Le Café du Commerce (4인 예약)",
+            "tags": [
+              {
+                "type": "incl",
+                "text": "4인 · 19:15"
+              }
+            ],
+            "desc": "호텔(Citadines) 도보 5분, 1921년 개업 3층 아트리움 정원 브라세리 'Le Café du Commerce' 19:15 성인 4명 예약 확정! 전식으로 따뜻한 어니언 수프·부르고뉴 에스카르고를 나누고, 메인으로 오리 다리 콩피·스테이크 프리트·관자 버르블랑·토요일 한정 양다리 로스트(Gigot d'agneau), 디저트로 크렘 브륄레·프로피테롤을 추천합니다.",
             "links": [
               {
                 "url": "https://www.google.com/maps/search/?api=1&query=Le+Cafe+du+Commerce+Paris",
                 "text": "📍 카페 뒤 코메르스 구글맵"
               },
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Citadines%20Tour%20Eiffel%20Paris",
-                "text": "📍 파리 호텔 구글맵"
+                "url": "https://www.lecafeducommerce.com/la-carte/",
+                "text": "📜 공식 메뉴판"
               }
             ],
             "id": "day-1-stop-5",
             "lat": 48.8445,
             "lng": 2.2932,
             "photoQuery": "Le Cafe du Commerce Paris",
-            "photoLabel": "호텔 인근 비스트로",
+            "photoLabel": "Le Café du Commerce",
             "isRestaurant": true,
-            "restaurantName": "Le Café du Commerce (호텔 도보권 100년 전통 비스트로 후보)",
+            "restaurantName": "Le Café du Commerce (2/6 19:15 · 4인 예약완료 · 1921년 전통 브라세리)",
             "reservation": {
-              "status": "required",
-              "badge": "📅 예약 필요",
-              "when": "출발 2~3주 전 (2027년 1월 중순~하순)",
-              "tip": "토요일 저녁이라 현지인 손님이 많습니다. 장거리 비행 직후 추위에 줄 서지 않도록 공식 웹 예약 권장 (항공 도착 여유 고려 19:15~19:30 슬롯 추천)",
-              "url": "https://www.sevenrooms.com/reservations/cafeducommerce",
-              "urlLabel": "🗓️ 공식 예약 페이지"
+              "status": "confirmed",
+              "badge": "✅ 예약완료",
+              "proofImage": "images/resv_cafe_du_commerce.png",
+              "proofCaption": "Le Café du Commerce 예약 확인서 · 2027.02.06 (토) 19:15 · 4명 (youngkil kang)",
+              "when": "2027.02.06 (토) 19:15 · 성인 4명 예약 완료",
+              "tip": "호텔에서 도보 약 5분 거리(51 Rue du Commerce). 예약 10분 전 도착 권장 · 토요일 방문이라 주말 한정 스페셜(양다리 로스트 & 그라탱 도피누아) 주문 가능!",
+              "url": "https://www.lecafeducommerce.com/la-carte/",
+              "urlLabel": "📜 공식 메뉴 보기"
             },
             "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20160310_176%2Feverafter21_14575938794683xmMc_JPEG%2FIMG_0873.JPG&type=sc960_832",
             "storeAlt": "Le Café du Commerce 비스트로 입구 외관",
             "dishes": [
               {
-                "name": "스테이크 프리트 (Steak Frites)",
-                "desc": "육즙 가득한 프렌치 등심 스테이크와 바삭한 감자튀김",
+                "name": "스테이크 프리트 (Pavé de rumsteak / Filet de bœuf)",
+                "desc": "하우스 시그니처 소스 등심(€21) 또는 허브버터 안심(€28.80) + 수제 감자튀김",
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjhfMTky%2FMDAxNzkwNTU5NzE5NDI1.wTKqgcX1Y43hriwwUO_RfUr6-Mayv8uHwCY3r7BpjAUg.AwxVKcJexWf5uV91fjcoqt0dum0O4BWuOPChTPxrwnsg.JPEG%2FbAi0idc8E1nsOrdgDqMNttpt2ZTMlwWDTREN1BtXTF7lmA6AaS4TeK3KLabZEUd8NEdnugvP3krr.jpg&type=sc960_832"
               },
               {
-                "name": "프렌치 어니언 수프 (Soupe à l'oignon)",
-                "desc": "장거리 비행 피로를 녹여주는 따뜻한 치즈 그라탱 양파 수프",
+                "name": "프렌치 어니언 수프 (Soupe à l'oignon gratinée · €9)",
+                "desc": "장거리 비행 피로를 녹여주는 따뜻한 치즈 그라탱 전통 양파 수프",
                 "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fshop1.phinf.naver.net%2F20231211_165%2F1702290243815IQOQa_JPEG%2F103426023460406417_485292209.JPG&type=sc960_832"
               }
             ],
-            "detail": "호텔 도보권 대표 프렌치 비스트로(Le Café du Commerce 등) 입구와 대표 메뉴 참고 사진입니다. 당일 컨디션에 맞춰 가까운 식당을 선택하세요."
+            "recommendedMenu": [
+              {
+                "category": "전식 (4인 쉐어 추천)",
+                "items": "프렌치 어니언 수프(Soupe à l'oignon gratinée · €9), 부르고뉴 야생 에스카르고(Escargots de Bourgogne · 6개 €12 / 12개 €18.50 — 허브갈릭버터에 바게트 찍어 먹기), 외프 마요네즈(Œufs durs mayonnaise · €6.50)"
+              },
+              {
+                "category": "메인 (시그니처 4종)",
+                "items": "오리 다리 콩피(Confit de canard, pommes persillées · €16.80 · 겉바속촉 가성비 최상), 하우스소스 등심/안심 스테이크 프리트(Pavé de rumsteak €21 / Filet de bœuf €28.80), 가리비 관자 버르블랑(Noix de Saint-Jacques au beurre blanc · €25 · 담백한 해산물 추천)"
+              },
+              {
+                "category": "⭐ 토요일 한정 스페셜",
+                "items": "양다리 로스트 & 감자 그라탱(Gigot d'agneau, jus au thym, gratin dauphinois · €24) — 토·일 주말에만 나오는 시그니처 메뉴"
+              },
+              {
+                "category": "디저트 (2~3개 쉐어)",
+                "items": "부르봉 바닐라 크렘 브륄레(Crème brûlée · €8.20), 프로피테롤 초콜릿 소스(Profiteroles · €10), 카페 구르망(Le Café Gourmand · €9.20)"
+              }
+            ],
+            "detail": "1921년부터 이어온 3층 유리 천장 아트리움 브라세리 Le Café du Commerce(51 Rue du Commerce) 19:15 4인 예약 확정 일정입니다. 전식 2~3개 + 메인 4개(오리 콩피·스테이크·관자·토요일 한정 양다리 로스트) + 디저트 2개 조합으로 시키면 4인 가족이 프렌치 클래식을 다양하게 맛볼 수 있어요. (표기 가격은 공식 메뉴판 기준이며 현지 방문 시 변동 가능)"
           },
           {
             "time": "20:30",
@@ -388,7 +413,7 @@
           }
         ],
         "tip": "💡 첫날 팁: 호텔 바로 옆 코메르스 쇼핑거리(Rue du Commerce) 모노프리에서 물·간식을 사고, 21:00 정각 에펠탑 스파클링만 가볍게 본 뒤 21:40 숙소로 복귀해 푹 쉬세요.",
-        "route": "CDG → Citadines 체크인(코메르스 거리) → Le Café du Commerce 저녁 → 21:00 화이트 에펠 야경 → 21:40 Citadines 숙소 복귀."
+        "route": "CDG → Citadines 체크인(코메르스 거리) → 19:15 Le Café du Commerce 저녁(4인 예약완료) → 21:00 화이트 에펠 야경 → 21:40 Citadines 숙소 복귀."
       },
       {
         "dayNum": "DAY 2",
@@ -3901,13 +3926,15 @@
       "subtitle": "출발 3~4주 전(2027년 1월 초~중순)부터 인기 식당 순으로 온라인 예약창이 열립니다. 온라인 마감이 떴거나 전화 예약이 필요할 때는 아래 호텔 프런트 요청 문구를 활용하세요.",
       "items": [
         {
-          "when": "2/6 (토) 저녁",
-          "name": "🇫🇷 Le Café du Commerce · Breizh Café",
-          "status": "✅ 온라인 예약 권장",
-          "statusType": "req",
-          "note": "출발 2~3주 전 예약 권장 (Le Relais de l'Entrecôte 선택 시 예약 불가 → 18:15 오픈런)",
-          "url": "https://www.google.com/maps/search/?api=1&query=Le+Cafe+du+Commerce+Paris",
-          "urlLabel": "🔗 예약·지도"
+          "when": "2/6 (토) 19:15",
+          "name": "🇫🇷 Le Café du Commerce (4명)",
+          "status": "✅ 예약완료",
+          "statusType": "confirmed",
+          "proofImage": "images/resv_cafe_du_commerce.png",
+          "proofCaption": "Le Café du Commerce 예약 확인서 · 2027.02.06 (토) 19:15 · 4명 (youngkil kang)",
+          "note": "2/6(토) 19:15 성인 4명 예약 확정! 호텔 도보 5분 · 추천 메뉴: 어니언 수프·에스카르고·오리 다리 콩피·스테이크 프리트·관자 버르블랑·토요일 한정 양다리 로스트·크렘 브륄레",
+          "url": "https://www.lecafeducommerce.com/la-carte/",
+          "urlLabel": "📜 공식 메뉴판"
         },
         {
           "when": "2/7 (일) 점심",
@@ -4308,8 +4335,17 @@
           "when": "출발 2~3주 전 (1월 중순~하순) · 오후 구엘 공원 입장 전 첫 타임(13:00 확인) 예약"
         },
         {
-          "date": "2/6 (토) · 2/8 (월) 저녁",
-          "name": "🇫🇷 Le Café du Commerce · Breizh Café (or Entrecôte 오픈런)",
+          "date": "2/6 (토) 19:15",
+          "name": "🇫🇷 Le Café du Commerce (4명)",
+          "status": "confirmed",
+          "badge": "✅ 예약완료",
+          "proofImage": "images/resv_cafe_du_commerce.png",
+          "proofCaption": "Le Café du Commerce 예약 확인서 · 2027.02.06 (토) 19:15 · 4명 (youngkil kang)",
+          "when": "2027.02.06 (토) 19:15 성인 4명 예약 완료 · 호텔 도보 5분 (51 Rue du Commerce)"
+        },
+        {
+          "date": "2/8 (월) 저녁",
+          "name": "🇫🇷 Breizh Café (or Entrecôte 오픈런)",
           "status": "required",
           "badge": "📅 예약 필요",
           "when": "출발 2~3주 전 (1월 중순~하순) · Le Relais de l'Entrecôte 선택 시 18:15 워크인"
@@ -4642,23 +4678,68 @@
         ]
       },
       {
-        "area": "PARIS · 15구 호텔 도보권 & 스테이크·크레페리 (2/6 · 2/8 저녁)",
-        "name": "Le Café du Commerce · Breizh Café · Le Relais de l'Entrecôte",
+        "area": "PARIS · 15구 호텔 도보 5분 (2/6 토 19:15 확정)",
+        "name": "Le Café du Commerce — 1921년 정원 브라세리 (4명 예약)",
+        "reservation": {
+          "status": "confirmed",
+          "badge": "✅ 예약완료",
+          "proofImage": "images/resv_cafe_du_commerce.png",
+          "proofCaption": "Le Café du Commerce 예약 확인서 · 2027.02.06 (토) 19:15 · 4명 (youngkil kang)",
+          "when": "2027.02.06 (토) 19:15 · 성인 4명 예약 완료",
+          "tip": "호텔(Citadines) 도보 5분 거리(51 Rue du Commerce). 토요일 방문이라 주말 한정 스페셜 '양다리 로스트 & 그라탱 도피누아' 주문 가능!",
+          "url": "https://www.lecafeducommerce.com/la-carte/",
+          "urlLabel": "📜 공식 메뉴판 보기 →"
+        },
+        "desc": "파리 숙소(Citadines) 도보 5분, 3층 유리 천장 아트리움이 아름다운 100년 전통 정통 프렌치 브라세리. 장거리 비행 직후 첫날 저녁으로 최적이며 전식·메인·디저트 모두 클래식 프렌치 구성이 탄탄합니다.",
+        "url": "https://www.google.com/maps/search/?api=1&query=Le+Cafe+du+Commerce+Paris",
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20160310_176%2Feverafter21_14575938794683xmMc_JPEG%2FIMG_0873.JPG&type=sc960_832",
+        "dishes": [
+          {
+            "name": "스테이크 프리트 (등심 €21 / 안심 €28.80)",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjhfMTky%2FMDAxNzkwNTU5NzE5NDI1.wTKqgcX1Y43hriwwUO_RfUr6-Mayv8uHwCY3r7BpjAUg.AwxVKcJexWf5uV91fjcoqt0dum0O4BWuOPChTPxrwnsg.JPEG%2FbAi0idc8E1nsOrdgDqMNttpt2ZTMlwWDTREN1BtXTF7lmA6AaS4TeK3KLabZEUd8NEdnugvP3krr.jpg&type=sc960_832"
+          },
+          {
+            "name": "프렌치 어니언 수프 (Soupe à l'oignon · €9)",
+            "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fshop1.phinf.naver.net%2F20231211_165%2F1702290243815IQOQa_JPEG%2F103426023460406417_485292209.JPG&type=sc960_832"
+          }
+        ],
+        "recommendedMenu": [
+          {
+            "category": "전식 (쉐어 추천)",
+            "items": "어니언 수프(€9), 부르고뉴 야생 에스카르고(6개 €12 / 12개 €18.50), 외프 마요네즈(€6.50)"
+          },
+          {
+            "category": "메인 (시그니처)",
+            "items": "오리 다리 콩피(Confit de canard · €16.80), 하우스소스 등심/안심 스테이크 프리트(€21 / €28.80), 가리비 관자 버르블랑(€25)"
+          },
+          {
+            "category": "⭐ 토요일 한정",
+            "items": "양다리 로스트 & 감자 그라탱(Gigot d'agneau, gratin dauphinois · €24)"
+          },
+          {
+            "category": "디저트",
+            "items": "부르봉 바닐라 크렘 브륄레(€8.20), 프로피테롤 초콜릿 소스(€10), 카페 구르망(€9.20)"
+          }
+        ]
+      },
+      {
+        "area": "PARIS · 스테이크 & 메밀 크레페리 (2/8 월 저녁 후보)",
+        "name": "Breizh Café · Le Relais de l'Entrecôte",
         "reservation": {
           "status": "required",
           "badge": "📅 예약 필요 (Entrecôte는 워크인)",
-          "when": "출발 2~3주 전 (Commerce·Breizh 예약 / Entrecôte는 18:15 오픈런)",
+          "when": "출발 2~3주 전 (Breizh 예약 / Entrecôte는 18:15 오픈런)",
           "tip": "단일 메뉴 비밀 허브버터 스테이크 맛집 Le Relais de l'Entrecôte(론지 강추)는 예약 불가이므로 저녁 오픈 15분 전 방문 시 1회전으로 바로 입장합니다"
         },
-        "desc": "파리 숙소(Citadines) 도보권 100년 정원 브라세리 Le Café du Commerce, 유기농 메밀 갈레트 Breizh Café, 그리고 두 번 나눠 서빙해 주는 비밀소스 스테이크 Le Relais de l'Entrecôte.",
-        "url": "https://www.google.com/maps/search/?api=1&query=Le+Cafe+du+Commerce+Paris",
+        "desc": "유기농 메밀 갈레트 Breizh Café, 그리고 두 번 나눠 서빙해 주는 비밀소스 스테이크 Le Relais de l'Entrecôte.",
+        "url": "https://www.google.com/maps/search/?api=1&query=Breizh+Cafe+Paris",
         "extraLinks": [
           {
             "text": "🥩 Le Relais de l'Entrecôte",
             "url": "https://www.google.com/maps/search/?api=1&query=Le+Relais+de+l'Entrecote+Marbeuf+Paris"
           }
         ],
-        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20160310_176%2Feverafter21_14575938794683xmMc_JPEG%2FIMG_0873.JPG&type=sc960_832",
+        "storeImage": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMjlfMTQy%2FMDAxNzkzMjY3MTA4NDgw.oKzFZN-earl559nECRgxlOIHRRwr2a8my2HKJOCsZkEg.2Q-diM3rL6pp-T0YUY8vh9TW3qGp6Hg_TdyuRDbrUBMg.JPEG%2F900_20260131_201340.jpg&type=sc960_832",
         "dishes": [
           {
             "name": "비밀 허브버터 소스 스테이크 (Entrecôte)",
