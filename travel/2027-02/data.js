@@ -7656,6 +7656,10 @@ window.TRAVEL_DATA = {
       {
         "id": "hotel",
         "label": "🏨 호텔 · 긴급"
+      },
+      {
+        "id": "compliment",
+        "label": "✨ 칭찬 · 아부 멘트"
       }
     ],
     "items": [
@@ -8110,6 +8114,366 @@ window.TRAVEL_DATA = {
         "sub": "온라인 예약이 마감됐을 때 호텔 프런트에 식당명·시간을 보여주며 요청",
         "sceneImage": "images/scenes/hotel-phone-resv.svg",
         "sceneLabel": "바르셀로나 호텔 프런트 예약 부탁 시"
+      },
+      {
+        "lang": "fr-FR",
+        "cat": "compliment",
+        "ko": "정말 멋지시네요! 스타일이 최고예요!",
+        "original": "Vous êtes très élégant(e) ! J'adore votre style !",
+        "pronunciation": "부 제트 트레 젤레강(뜨)! 자도르 보트르 스틸!",
+        "sub": "패션·분위기 칭찬에 약한 파리지앵에게 최고의 아이스브레이킹!",
+        "sceneImage": "images/scenes/compliment-stylish.svg",
+        "sceneLabel": "부티크·식당 직원의 패션이나 분위기를 칭찬할 때"
+      },
+      {
+        "lang": "fr-FR",
+        "cat": "compliment",
+        "ko": "너무 예쁘시네요! / 정말 아름다워요!",
+        "original": "Vous êtes magnifique !",
+        "pronunciation": "부 제트 마니피크!",
+        "sub": "사람은 물론 가게 인테리어·음식 플레이팅에도 두루 쓰이는 만능 찬사",
+        "sceneImage": "images/scenes/compliment-pretty.svg",
+        "sceneLabel": "상대방이나 가게·음식이 정말 예쁠 때"
+      },
+      {
+        "lang": "fr-FR",
+        "cat": "compliment",
+        "ko": "정말 친절하시네요! 덕분에 기분이 최고예요",
+        "original": "Vous êtes vraiment très gentil(le), merci beaucoup !",
+        "pronunciation": "부 제트 브레망 트레 장띠(유), 메르시 보꾸!",
+        "sub": "도움을 받았을 때 이 한마디면 미소와 함께 서비스가 훨씬 부드러워집니다",
+        "sceneImage": "images/scenes/compliment-kind.svg",
+        "sceneLabel": "호텔·매장·식당에서 친절한 응대를 받았을 때"
+      },
+      {
+        "lang": "fr-FR",
+        "cat": "compliment",
+        "ko": "이 가게가 파리에서 제일 예뻐요!",
+        "original": "Votre boutique est la plus belle de Paris !",
+        "pronunciation": "보트르 부띠끄 에 라 플뤼 벨 드 파리!",
+        "sub": "소품숍·편집숍·베이커리 사장님 기분을 단번에 올려주는 필살 멘트",
+        "sceneImage": "images/scenes/compliment-shop.svg",
+        "sceneLabel": "마레지구·로컬 상점 사장님께 호감을 살 때"
+      },
+      {
+        "lang": "fr-FR",
+        "cat": "compliment",
+        "ko": "사장님(셰프님)이 최고예요! 또 올게요!",
+        "original": "Vous êtes le meilleur ! Je reviendrai !",
+        "pronunciation": "부 제트 르 메이외르! 즈 흐비앙드레!",
+        "sub": "여성분께는 'la meilleure(라 메이외르)'로 바꿔 말하면 완벽합니다",
+        "sceneImage": "images/scenes/compliment-best.svg",
+        "sceneLabel": "만족스러운 식사나 쇼핑 후 기분 좋게 인사할 때"
+      },
+      {
+        "lang": "es-ES",
+        "cat": "compliment",
+        "ko": "정말 멋지시네요! 스타일이 최고예요!",
+        "original": "¡Qué elegante! ¡Me encanta tu estilo!",
+        "pronunciation": "께 엘레간떼! 메 엔깐따 뚜 에스띨로!",
+        "sub": "유쾌한 스페인 현지인들에게 웃으며 건네면 바로 친해지는 멘트",
+        "sceneImage": "images/scenes/compliment-stylish.svg",
+        "sceneLabel": "부티크·레스토랑 직원의 스타일을 칭찬할 때"
+      },
+      {
+        "lang": "es-ES",
+        "cat": "compliment",
+        "ko": "너무 예쁘시네요! / 정말 아름다워요!",
+        "original": "¡Qué guapa! / ¡Qué bonito!",
+        "pronunciation": "께 과빠! / 께 보니또!",
+        "sub": "여성분께 '¡Qué guapa!', 남성분께 '¡Qué guapo!', 물건·장소는 '¡Qué bonito!'",
+        "sceneImage": "images/scenes/compliment-pretty.svg",
+        "sceneLabel": "상대방이나 가게·물건이 너무 예쁠 때"
+      },
+      {
+        "lang": "es-ES",
+        "cat": "compliment",
+        "ko": "정말 친절하시네요! 정말 감사합니다",
+        "original": "¡Eres muy amable, muchísimas gracias!",
+        "pronunciation": "에레스 무이 아마블레, 무치시마스 그라시아스!",
+        "sub": "정중하게 말할 땐 'Es usted muy amable(에스 우스떼드 무이 아마블레)'",
+        "sceneImage": "images/scenes/compliment-kind.svg",
+        "sceneLabel": "친절한 안내나 배려를 받았을 때"
+      },
+      {
+        "lang": "es-ES",
+        "cat": "compliment",
+        "ko": "이 가게가 바르셀로나에서 제일 예뻐요!",
+        "original": "¡Esta tienda es la más bonita de Barcelona!",
+        "pronunciation": "에스따 띠엔다 에스 라 마스 보니따 데 바르셀로나!",
+        "sub": "고딕지구·보른지구 로컬 편집숍이나 기념품 가게에서 효과 만점!",
+        "sceneImage": "images/scenes/compliment-shop.svg",
+        "sceneLabel": "바르셀로나 로컬 상점·카페에서 칭찬할 때"
+      },
+      {
+        "lang": "es-ES",
+        "cat": "compliment",
+        "ko": "사장님(셰프님)이 최고예요! 또 올게요!",
+        "original": "¡Eres el mejor! ¡Volveré pronto!",
+        "pronunciation": "에레스 엘 메호르! 볼베레 프론또!",
+        "sub": "여성분께는 '¡Eres la mejor!(에레스 라 메호르!)'",
+        "sceneImage": "images/scenes/compliment-best.svg",
+        "sceneLabel": "기분 좋게 식사나 쇼핑을 마치고 나올 때"
+      },
+      {
+        "lang": "fr-FR",
+        "cat": "shop",
+        "ko": "조금만 깎아주실 수 있나요? (할인 부탁)",
+        "original": "Vous pouvez faire un petit geste, s'il vous plaît ?",
+        "pronunciation": "부 뿌베 페르 앙 쁘띠 제스트, 실 부 플레?",
+        "sub": "직역은 '작은 호의를 베풀어 줄 수 있나요?' — 벼룩시장·소품숍에서 부드러운 흥정 표현",
+        "sceneImage": "images/scenes/shop-discount.svg",
+        "sceneLabel": "시장·로컬 숍에서 정중하게 할인을 부탁할 때"
+      },
+      {
+        "lang": "fr-FR",
+        "cat": "shop",
+        "ko": "여러 개 사면 할인해 주시나요?",
+        "original": "Si j'en prends plusieurs, vous faites un prix ?",
+        "pronunciation": "시 장 프랑 플뤼지외르, 부 페트 앙 프리?",
+        "sub": "기념품·비누·과자 등을 가족 선물용으로 묶음 구매할 때 유용합니다",
+        "sceneImage": "images/scenes/shop-bundle.svg",
+        "sceneLabel": "선물용으로 여러 개를 한꺼번에 살 때"
+      },
+      {
+        "lang": "fr-FR",
+        "cat": "shop",
+        "ko": "한 치수 큰 / 작은 사이즈 있나요?",
+        "original": "Vous avez la taille au-dessus / en dessous ?",
+        "pronunciation": "부 자베 라 따이 오 드쉬 / 앙 드수?",
+        "sub": "au-dessus(큰 사이즈) / en dessous(작은 사이즈)",
+        "sceneImage": "images/scenes/shop-size.svg",
+        "sceneLabel": "의류·신발 매장에서 다른 사이즈를 찾을 때"
+      },
+      {
+        "lang": "fr-FR",
+        "cat": "shop",
+        "ko": "입어봐도 될까요?",
+        "original": "Je peux l'essayer, s'il vous plaît ?",
+        "pronunciation": "즈 푀 레쎄예, 실 부 플레?",
+        "sub": "피팅룸은 'la cabine d'essayage(라 까빈 데쎄야주)'",
+        "sceneImage": "images/scenes/shop-fitting.svg",
+        "sceneLabel": "옷가게에서 시착을 요청할 때"
+      },
+      {
+        "lang": "fr-FR",
+        "cat": "shop",
+        "ko": "진열품 말고 새 상품으로 주실 수 있나요?",
+        "original": "Vous en avez un neuf en stock ?",
+        "pronunciation": "부 잔 나베 앙 뇌프 앙 스똑?",
+        "sub": "명품·가방·가죽 제품 구매 시 꼭 물어보면 좋은 실전 문구",
+        "sceneImage": "images/scenes/shop-newstock.svg",
+        "sceneLabel": "디스플레이 제품 대신 새 재고를 요청할 때"
+      },
+      {
+        "lang": "es-ES",
+        "cat": "shop",
+        "ko": "조금만 깎아주실 수 있나요? (할인 부탁)",
+        "original": "¿Me puedes hacer un pequeño descuento, por favor?",
+        "pronunciation": "메 뿌에데스 아세르 운 뻬께뇨 데스꾸엔또, 뽀르 파보르?",
+        "sub": "시장·기념품 가게에서 미소 지으며 말하면 기분 좋게 흥정할 수 있어요",
+        "sceneImage": "images/scenes/shop-discount.svg",
+        "sceneLabel": "시장·기념품 숍에서 할인을 부탁할 때"
+      },
+      {
+        "lang": "es-ES",
+        "cat": "shop",
+        "ko": "여러 개 사면 할인해 주시나요?",
+        "original": "Si llevo varios, ¿me haces un mejor precio?",
+        "pronunciation": "시 예보 바리오스, 메 아세스 운 메호르 프레시오?",
+        "sub": "올리브오일·뚜론·기념품 등을 묶음 구매할 때 딱 좋은 표현",
+        "sceneImage": "images/scenes/shop-bundle.svg",
+        "sceneLabel": "여러 개를 함께 구매하며 할인을 물을 때"
+      },
+      {
+        "lang": "es-ES",
+        "cat": "shop",
+        "ko": "더 큰 / 작은 사이즈 있나요?",
+        "original": "¿Tiene una talla más grande / más pequeña?",
+        "pronunciation": "띠에네 우나 따야 마스 그란데 / 마스 뻬께냐?",
+        "sub": "자라·마시모두띠·망고 등 스페인 의류 매장 필수 표현!",
+        "sceneImage": "images/scenes/shop-size.svg",
+        "sceneLabel": "의류·신발 매장에서 사이즈를 문의할 때"
+      },
+      {
+        "lang": "es-ES",
+        "cat": "shop",
+        "ko": "입어봐도 될까요?",
+        "original": "¿Me lo puedo probar, por favor?",
+        "pronunciation": "메 로 뿌에도 프로바르, 뽀르 파보르?",
+        "sub": "피팅룸은 'los probadores(로스 프로바도레스)'",
+        "sceneImage": "images/scenes/shop-fitting.svg",
+        "sceneLabel": "매장에서 옷을 입어보고 싶을 때"
+      },
+      {
+        "lang": "es-ES",
+        "cat": "shop",
+        "ko": "새 상품(창고 재고)으로 주실 수 있나요?",
+        "original": "¿Tiene uno nuevo en almacén?",
+        "pronunciation": "띠에네 우노 누에보 엔 알마센?",
+        "sub": "가방·신발·선물용 제품 살 때 진열품 대신 새 제품을 요청하는 문구",
+        "sceneImage": "images/scenes/shop-newstock.svg",
+        "sceneLabel": "진열 상품 대신 새 재고를 받고 싶을 때"
+      },
+      {
+        "lang": "fr-FR",
+        "cat": "food",
+        "ko": "창가(테라스) 자리에 앉을 수 있나요?",
+        "original": "On peut s'asseoir près de la fenêtre / en terrasse ?",
+        "pronunciation": "옹 푀 싸쑤아르 프레 드 라 프네트르 / 앙 떼라스?",
+        "sub": "분위기 좋은 창가나 테라스 좌석을 원할 때 정중히 요청해 보세요",
+        "sceneImage": "images/scenes/food-window.svg",
+        "sceneLabel": "레스토랑·카페에서 원하는 좌석을 요청할 때"
+      },
+      {
+        "lang": "fr-FR",
+        "cat": "food",
+        "ko": "고수는 빼주세요",
+        "original": "Sans coriandre, s'il vous plaît.",
+        "pronunciation": "쌍 꼬리앙드르, 실 부 플레.",
+        "sub": "못 먹는 재료 앞에 'Sans(쌍 ~없이)'만 붙이면 됩니다 (예: Sans fromage 치즈 빼고)",
+        "sceneImage": "images/scenes/food-nocilantro.svg",
+        "sceneLabel": "못 먹는 식재료를 빼달라고 부탁할 때"
+      },
+      {
+        "lang": "fr-FR",
+        "cat": "food",
+        "ko": "나눠 먹을 앞접시 4개 주실 수 있나요?",
+        "original": "On peut avoir quatre petites assiettes pour partager ?",
+        "pronunciation": "옹 푀 따부아르 꺄트르 쁘띠뜨 자시에뜨 뿌르 빠르따제?",
+        "sub": "4인 가족이 여러 요리를 시켜 나눠 먹을 때 아주 유용합니다",
+        "sceneImage": "images/scenes/food-plates.svg",
+        "sceneLabel": "여러 요리를 함께 나눠 먹을 앞접시가 필요할 때"
+      },
+      {
+        "lang": "fr-FR",
+        "cat": "food",
+        "ko": "남은 음식 포장해 주실 수 있나요?",
+        "original": "Je peux emporter le reste, s'il vous plaît ?",
+        "pronunciation": "즈 푀 장뽀르떼 르 레스트, 실 부 플레?",
+        "sub": "프랑스에서도 요즘은 'un doggy bag(앙 도기 백)'도 잘 통합니다",
+        "sceneImage": "images/scenes/food-doggybag.svg",
+        "sceneLabel": "식사 후 남은 음식을 포장해 가고 싶을 때"
+      },
+      {
+        "lang": "es-ES",
+        "cat": "food",
+        "ko": "창가(테라스) 자리에 앉을 수 있나요?",
+        "original": "¿Podemos sentarnos junto a la ventana / en la terraza?",
+        "pronunciation": "뽀데모스 센따르노스 훈또 아 라 벤따나 / 엔 라 떼라사?",
+        "sub": "바르셀로나의 햇살 좋은 테라스 좌석을 부탁할 때!",
+        "sceneImage": "images/scenes/food-window.svg",
+        "sceneLabel": "식당·카페에서 창가나 야외 자리를 원할 때"
+      },
+      {
+        "lang": "es-ES",
+        "cat": "food",
+        "ko": "고수는 빼주세요",
+        "original": "Sin cilantro, por favor.",
+        "pronunciation": "신 실란뜨로, 뽀르 파보르.",
+        "sub": "'Sin(신 ~없이)' + 재료명 (예: Sin ajo 마늘 빼고, Sin picante 안 맵게)",
+        "sceneImage": "images/scenes/food-nocilantro.svg",
+        "sceneLabel": "특정 재료를 빼달라고 주문할 때"
+      },
+      {
+        "lang": "es-ES",
+        "cat": "food",
+        "ko": "나눠 먹을 앞접시 4개 주실 수 있나요?",
+        "original": "¿Nos puede traer cuatro platos para compartir?",
+        "pronunciation": "노스 뿌에데 뜨라에르 꾸아뜨로 플라또스 빠라 꼼빠르띠르?",
+        "sub": "타파스·빠에야를 4명이 나눠 먹는 바르셀로나 식당 필수 문장!",
+        "sceneImage": "images/scenes/food-plates.svg",
+        "sceneLabel": "타파스·요리를 나눠 먹을 앞접시가 필요할 때"
+      },
+      {
+        "lang": "es-ES",
+        "cat": "food",
+        "ko": "남은 음식 포장해 주실 수 있나요?",
+        "original": "¿Me lo puede poner para llevar, por favor?",
+        "pronunciation": "메 로 뿌에데 뽀네르 빠라 예바르, 뽀르 파보르?",
+        "sub": "양이 많은 스페인 요리가 남았을 때 부담 없이 요청해 보세요",
+        "sceneImage": "images/scenes/food-doggybag.svg",
+        "sceneLabel": "남은 음식을 포장해 가고 싶을 때"
+      },
+      {
+        "lang": "fr-FR",
+        "cat": "hotel",
+        "ko": "와이파이 비밀번호가 뭐예요?",
+        "original": "Quel est le mot de passe du Wi-Fi ?",
+        "pronunciation": "껠 레 르 모 드 빠스 뒤 위피?",
+        "sub": "프랑스어에서는 Wi-Fi를 '위피'라고 발음합니다",
+        "sceneImage": "images/scenes/hotel-wifi.svg",
+        "sceneLabel": "호텔 체크인 후 Wi-Fi 비밀번호를 물을 때"
+      },
+      {
+        "lang": "fr-FR",
+        "cat": "hotel",
+        "ko": "수건 좀 더 주실 수 있나요?",
+        "original": "Pourriez-vous nous apporter des serviettes supplémentaires ?",
+        "pronunciation": "뿌리에 부 누 자뽀르떼 데 세르비에뜨 쉬플레망떼르?",
+        "sub": "생수는 'de l'eau(드 로)', 베개는 'un oreiller(앙 노레이예)'",
+        "sceneImage": "images/scenes/hotel-towels.svg",
+        "sceneLabel": "객실에 수건·어메니티 추가를 요청할 때"
+      },
+      {
+        "lang": "fr-FR",
+        "cat": "hotel",
+        "ko": "레이트 체크아웃(퇴실 연장) 가능한가요?",
+        "original": "Est-il possible de faire un départ tardif ?",
+        "pronunciation": "에띨 뽀씨블 드 페르 앙 데빠르 따르디프?",
+        "sub": "추가 요금 여부는 'Est-ce gratuit ?(에스 그라뛰이?)'로 확인하세요",
+        "sceneImage": "images/scenes/hotel-latecheckout.svg",
+        "sceneLabel": "체크아웃 시간을 늦출 수 있는지 문의할 때"
+      },
+      {
+        "lang": "fr-FR",
+        "cat": "hotel",
+        "ko": "캐리어 있는 4명용 큰 택시 불러주실 수 있나요?",
+        "original": "Pouvez-vous appeler un grand taxi pour 4 personnes avec valises ?",
+        "pronunciation": "뿌베 부 아쁠레 앙 그랑 딱시 뿌르 꺄트르 뻬르쏜 아벡 발리즈?",
+        "sub": "공항·기차역 이동 시 4인+캐리어면 밴형 택시(Grand Taxi) 요청이 필수!",
+        "sceneImage": "images/scenes/hotel-taxi.svg",
+        "sceneLabel": "호텔 프런트에 4인 대형 택시 호출을 부탁할 때"
+      },
+      {
+        "lang": "es-ES",
+        "cat": "hotel",
+        "ko": "와이파이 비밀번호가 뭐예요?",
+        "original": "¿Cuál es la contraseña del Wi-Fi?",
+        "pronunciation": "꾸알 에스 라 꼰뜨라세냐 델 위피?",
+        "sub": "스페인에서도 Wi-Fi는 '위피'라고 발음하면 바로 알아듣습니다",
+        "sceneImage": "images/scenes/hotel-wifi.svg",
+        "sceneLabel": "호텔·카페에서 Wi-Fi 비밀번호를 물을 때"
+      },
+      {
+        "lang": "es-ES",
+        "cat": "hotel",
+        "ko": "수건 좀 더 주실 수 있나요?",
+        "original": "¿Nos podría traer más toallas, por favor?",
+        "pronunciation": "노스 뽀드리아 뜨라에르 마스 또아야스, 뽀르 파보르?",
+        "sub": "생수는 'más agua(마스 아과)', 베개는 'otra almohada(오뜨라 알모아다)'",
+        "sceneImage": "images/scenes/hotel-towels.svg",
+        "sceneLabel": "호텔 객실에 수건을 추가 요청할 때"
+      },
+      {
+        "lang": "es-ES",
+        "cat": "hotel",
+        "ko": "레이트 체크아웃(퇴실 연장) 가능한가요?",
+        "original": "¿Es posible hacer late check-out?",
+        "pronunciation": "에스 뽀시블레 아세르 레이트 체크아웃?",
+        "sub": "체크아웃 전날 저녁이나 아침에 미리 문의하면 성공률이 높습니다",
+        "sceneImage": "images/scenes/hotel-latecheckout.svg",
+        "sceneLabel": "퇴실 시간 연장이 가능한지 물어볼 때"
+      },
+      {
+        "lang": "es-ES",
+        "cat": "hotel",
+        "ko": "캐리어 있는 4명용 큰 택시 불러주실 수 있나요?",
+        "original": "¿Puede pedir un taxi grande para 4 personas con maletas?",
+        "pronunciation": "뿌에데 뻬디르 운 딱시 그란데 빠라 꾸아뜨로 뻬르소나스 꼰 말레따스?",
+        "sub": "바르셀로나 공항 이동 시 4인+대형 캐리어용 밴 택시 요청에 딱 맞습니다",
+        "sceneImage": "images/scenes/hotel-taxi.svg",
+        "sceneLabel": "호텔 프런트에 4인 대형 택시 호출을 부탁할 때"
       }
     ]
   },

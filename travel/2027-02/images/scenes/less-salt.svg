@@ -1,17 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#F8FAFC"/>
-      <stop offset="100%" stop-color="#E2E8F0"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF2F2"/>
+      <stop offset="100%" stop-color="#FFF7ED"/>
     </linearGradient>
+    <clipPath id="clip"><rect width="320" height="180" rx="14"/></clipPath>
   </defs>
-  <rect width="120" height="120" rx="22" fill="url(#bg)"/>
+  <g clip-path="url(#clip)">
+    <rect width="320" height="180" fill="url(#bg)"/>
+    
+  <rect x="0" y="128" width="320" height="52" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
   
-    <rect x="40" y="38" width="40" height="54" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="3"/>
-    <rect x="46" y="24" width="28" height="14" rx="6" fill="#94A3B8" stroke="#475569" stroke-width="2.5"/>
-    <text x="60" y="70" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="800" fill="#475569">SALT</text>
-    <circle cx="84" cy="40" r="18" fill="#FEF2F2" stroke="#DC2626" stroke-width="3.5"/>
-    <line x1="74" y1="30" x2="94" y2="50" stroke="#DC2626" stroke-width="3.5" stroke-linecap="round"/>
-    <line x1="94" y1="30" x2="74" y2="50" stroke="#DC2626" stroke-width="3.5" stroke-linecap="round"/>
+    <g>
+      <path d="M58,154 Q58,108 80,106 Q102,108 102,154 Z" fill="#059669"/>
+      
+      <path d="M94,112 Q108,102 110,90" fill="none" stroke="#059669" stroke-width="8" stroke-linecap="round"/><circle cx="110" cy="88" r="4.5" fill="#FCD5B5"/>
+      <rect x="76" y="98" width="8" height="10" rx="3" fill="#FCD5B5"/>
+      <circle cx="80" cy="86" r="14" fill="#FCD5B5"/>
+      <path d="M66,84 Q67,69 82,71 Q94,72 93,82 Q80,77 66,84 Z" fill="#1E293B"/>
+      <circle cx="84" cy="85" r="1.8" fill="#1E293B"/>
+      <circle cx="86" cy="89" r="2.2" fill="#FCA5A5" opacity="0.6"/>
+      <path d="M81,92 Q85,95 88,91" fill="none" stroke="#7C2D12" stroke-width="1.8" stroke-linecap="round"/>
+      
+    </g>
   
+    <g>
+      <path d="M218,154 Q218,108 240,106 Q262,108 262,154 Z" fill="#FFFFFF"/>
+      <path d="M227,114 L253,114 L255,152 L225,152 Z" fill="#FFFFFF" opacity="0.92"/><rect x="233" y="122" width="14" height="10" rx="2" fill="#E2E8F0"/>
+      <path d="M226,112 Q214,120 210,116" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/><circle cx="209" cy="116" r="4.5" fill="#FCD5B5"/>
+      <rect x="236" y="98" width="8" height="10" rx="3" fill="#FCD5B5"/>
+      <circle cx="240" cy="86" r="14" fill="#FCD5B5"/>
+      <path d="M226,84 Q227,69 238,71 Q254,72 253,82 Q240,77 226,84 Z" fill="#44403C"/>
+      <circle cx="236" cy="85" r="1.8" fill="#1E293B"/>
+      <circle cx="234" cy="89" r="2.2" fill="#FCA5A5" opacity="0.6"/>
+      <path d="M239,92 Q235,95 232,91" fill="none" stroke="#7C2D12" stroke-width="1.8" stroke-linecap="round"/>
+      <ellipse cx="240" cy="70" rx="15" ry="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/><rect x="229" y="71" width="22" height="7" rx="2" fill="#FFFFFF"/>
+    </g>
+  <rect x="148" y="96" width="24" height="36" rx="5" fill="#F8FAFC" stroke="#64748B" stroke-width="2"/>
+  <rect x="150" y="88" width="20" height="10" rx="3" fill="#94A3B8"/>
+  <line x1="140" y1="90" x2="180" y2="132" stroke="#EF4444" stroke-width="4" stroke-linecap="round"/>
+  
+    <g>
+      <rect x="92" y="18" width="134" height="28" rx="10" fill="#FFFFFF" stroke="#EF4444" stroke-width="2"/>
+      <polygon points="108,45 100,55 118,45" fill="#FFFFFF" stroke="#EF4444" stroke-width="2" stroke-linejoin="round"/>
+      <rect x="109" y="43" width="9" height="4" fill="#FFFFFF"/>
+      <text x="159.0" y="36.0" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="800" fill="#B91C1C">Poco sal! (덜 짜게)</text>
+    </g>
+
+  </g>
 </svg>

@@ -1,17 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FEF2F2"/>
-      <stop offset="100%" stop-color="#FCE7F3"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF1F2"/>
+      <stop offset="100%" stop-color="#FFE4E6"/>
     </linearGradient>
+    <clipPath id="clip"><rect width="320" height="180" rx="14"/></clipPath>
   </defs>
-  <rect width="120" height="120" rx="22" fill="url(#bg)"/>
+  <g clip-path="url(#clip)">
+    <rect width="320" height="180" fill="url(#bg)"/>
+    
+  <rect x="0" y="134" width="320" height="46" fill="#FCE7F3"/>
+  <circle cx="160" cy="86" r="56" fill="#FFFFFF" opacity="0.6"/>
+  <path d="M160,64 C154,54 140,56 140,68 C140,79 160,92 160,92 C160,92 180,79 180,68 C180,56 166,54 160,64 Z" fill="#F43F5E"/>
   
-    <path d="M60 92 C28 70 22 48 34 34 C43 24 55 28 60 38 C65 28 77 24 86 34 C98 48 92 70 60 92 Z" fill="#F43F5E"/>
-    <path d="M44 42 C41 42 38 46 39 51" fill="none" stroke="#FFE4E6" stroke-width="4" stroke-linecap="round"/>
-    <circle cx="26" cy="26" r="4" fill="#FB7185" opacity="0.6"/>
-    <circle cx="96" cy="28" r="3" fill="#F43F5E" opacity="0.5"/>
-    <circle cx="94" cy="88" r="4.5" fill="#FDA4AF" opacity="0.7"/>
-    <text x="60" y="67" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">THANKS</text>
+    <g>
+      <path d="M70,162 Q70,116 92,114 Q114,116 114,162 Z" fill="#2563EB"/>
+      
+      <path d="M106,120 Q120,110 122,98" fill="none" stroke="#2563EB" stroke-width="8" stroke-linecap="round"/><circle cx="122" cy="96" r="4.5" fill="#FCD5B5"/>
+      <rect x="88" y="106" width="8" height="10" rx="3" fill="#FCD5B5"/>
+      <circle cx="92" cy="94" r="14" fill="#FCD5B5"/>
+      <path d="M78,92 Q79,77 94,79 Q106,80 105,90 Q92,85 78,92 Z" fill="#1F2937"/>
+      <circle cx="96" cy="93" r="1.8" fill="#1E293B"/>
+      <circle cx="98" cy="97" r="2.2" fill="#FCA5A5" opacity="0.6"/>
+      <path d="M93,100 Q97,103 100,99" fill="none" stroke="#7C2D12" stroke-width="1.8" stroke-linecap="round"/>
+      
+    </g>
   
+    <g>
+      <path d="M206,162 Q206,116 228,114 Q250,116 250,162 Z" fill="#E11D48"/>
+      
+      <path d="M214,120 Q200,110 198,98" fill="none" stroke="#E11D48" stroke-width="8" stroke-linecap="round"/><circle cx="198" cy="96" r="4.5" fill="#FCD5B5"/>
+      <rect x="224" y="106" width="8" height="10" rx="3" fill="#FCD5B5"/>
+      <circle cx="228" cy="94" r="14" fill="#FCD5B5"/>
+      <path d="M214,92 Q215,77 226,79 Q242,80 241,90 Q228,85 214,92 Z" fill="#44403C"/>
+      <circle cx="224" cy="93" r="1.8" fill="#1E293B"/>
+      <circle cx="222" cy="97" r="2.2" fill="#FCA5A5" opacity="0.6"/>
+      <path d="M227,100 Q223,103 220,99" fill="none" stroke="#7C2D12" stroke-width="1.8" stroke-linecap="round"/>
+      
+    </g>
+  
+    <g>
+      <rect x="110" y="18" width="100" height="28" rx="10" fill="#FFFFFF" stroke="#E11D48" stroke-width="2"/>
+      <polygon points="126,45 118,55 136,45" fill="#FFFFFF" stroke="#E11D48" stroke-width="2" stroke-linejoin="round"/>
+      <rect x="127" y="43" width="9" height="4" fill="#FFFFFF"/>
+      <text x="160.0" y="36.0" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="800" fill="#9F1239">Merci! Gracias!</text>
+    </g>
+
+  </g>
 </svg>

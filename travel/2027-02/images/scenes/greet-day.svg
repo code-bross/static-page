@@ -1,25 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FFF7ED"/>
-      <stop offset="100%" stop-color="#FFEDD5"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
     </linearGradient>
+    <clipPath id="clip"><rect width="320" height="180" rx="14"/></clipPath>
   </defs>
-  <rect width="120" height="120" rx="22" fill="url(#bg)"/>
+  <g clip-path="url(#clip)">
+    <rect width="320" height="180" fill="url(#bg)"/>
+    
+  <circle cx="275" cy="34" r="18" fill="#FBBF24"/>
+  <rect x="0" y="135" width="320" height="45" fill="#E7E5E4"/>
+  <rect x="18" y="22" width="135" height="120" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="3"/>
+  <rect x="30" y="34" width="52" height="96" rx="3" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <rect x="90" y="34" width="52" height="60" rx="3" fill="#BAE6FD" stroke="#D97706" stroke-width="2"/>
+  <g><rect x="0" y="0" width="20" height="22" fill="#EA580C"/><circle cx="10" cy="22" r="10" fill="#EA580C"/><rect x="20" y="0" width="20" height="22" fill="#FFF7ED"/><circle cx="30" cy="22" r="10" fill="#FFF7ED"/><rect x="40" y="0" width="20" height="22" fill="#EA580C"/><circle cx="50" cy="22" r="10" fill="#EA580C"/><rect x="60" y="0" width="20" height="22" fill="#FFF7ED"/><circle cx="70" cy="22" r="10" fill="#FFF7ED"/><rect x="80" y="0" width="20" height="22" fill="#EA580C"/><circle cx="90" cy="22" r="10" fill="#EA580C"/><rect x="100" y="0" width="20" height="22" fill="#FFF7ED"/><circle cx="110" cy="22" r="10" fill="#FFF7ED"/><rect x="120" y="0" width="20" height="22" fill="#EA580C"/><circle cx="130" cy="22" r="10" fill="#EA580C"/><rect x="140" y="0" width="20" height="22" fill="#FFF7ED"/><circle cx="150" cy="22" r="10" fill="#FFF7ED"/><rect x="160" y="0" width="20" height="22" fill="#EA580C"/><circle cx="170" cy="22" r="10" fill="#EA580C"/><rect x="180" y="0" width="20" height="22" fill="#FFF7ED"/><circle cx="190" cy="22" r="10" fill="#FFF7ED"/><rect x="200" y="0" width="20" height="22" fill="#EA580C"/><circle cx="210" cy="22" r="10" fill="#EA580C"/><rect x="220" y="0" width="20" height="22" fill="#FFF7ED"/><circle cx="230" cy="22" r="10" fill="#FFF7ED"/><rect x="240" y="0" width="20" height="22" fill="#EA580C"/><circle cx="250" cy="22" r="10" fill="#EA580C"/><rect x="260" y="0" width="20" height="22" fill="#FFF7ED"/><circle cx="270" cy="22" r="10" fill="#FFF7ED"/><rect x="280" y="0" width="20" height="22" fill="#EA580C"/><circle cx="290" cy="22" r="10" fill="#EA580C"/><rect x="300" y="0" width="20" height="22" fill="#FFF7ED"/><circle cx="310" cy="22" r="10" fill="#FFF7ED"/></g>
   
-    <circle cx="88" cy="30" r="13" fill="#FBBF24"/>
-    <g stroke="#F59E0B" stroke-width="3" stroke-linecap="round">
-      <line x1="88" y1="10" x2="88" y2="14"/><line x1="88" y1="46" x2="88" y2="50"/>
-      <line x1="68" y1="30" x2="72" y2="30"/><line x1="104" y1="30" x2="108" y2="30"/>
-      <line x1="74" y1="16" x2="77" y2="19"/><line x1="99" y1="41" x2="102" y2="44"/>
+    <g>
+      <path d="M70,160 Q70,114 92,112 Q114,114 114,160 Z" fill="#2563EB"/>
+      
+      <path d="M106,118 Q120,108 122,96" fill="none" stroke="#2563EB" stroke-width="8" stroke-linecap="round"/><circle cx="122" cy="94" r="4.5" fill="#FCD5B5"/>
+      <rect x="88" y="104" width="8" height="10" rx="3" fill="#FCD5B5"/>
+      <circle cx="92" cy="92" r="14" fill="#FCD5B5"/>
+      <path d="M78,90 Q79,75 94,77 Q106,78 105,88 Q92,83 78,90 Z" fill="#292524"/>
+      <circle cx="96" cy="91" r="1.8" fill="#1E293B"/>
+      <circle cx="98" cy="95" r="2.2" fill="#FCA5A5" opacity="0.6"/>
+      <path d="M93,98 Q97,101 100,97" fill="none" stroke="#7C2D12" stroke-width="1.8" stroke-linecap="round"/>
+      <ellipse cx="90" cy="79" rx="16" ry="7" fill="#BE123C"/><rect x="90" y="71" width="3" height="4" rx="1" fill="#881337"/>
     </g>
-    <rect x="20" y="38" width="46" height="62" rx="6" fill="#C2410C"/>
-    <rect x="25" y="43" width="36" height="52" rx="3" fill="#FED7AA"/>
-    <rect x="30" y="49" width="26" height="22" rx="2" fill="#FFFBEB"/>
-    <circle cx="55" cy="79" r="3" fill="#9A3412"/>
-    <rect x="52" y="64" width="52" height="32" rx="14" fill="#FFFFFF" stroke="#EA580C" stroke-width="3"/>
-    <polygon points="62,95 56,105 72,96" fill="#FFFFFF" stroke="#EA580C" stroke-width="3" stroke-linejoin="round"/>
-    <rect x="59" y="92" width="14" height="5" fill="#FFFFFF"/>
-    <text x="78" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="800" fill="#C2410C">HI!</text>
   
+    <g>
+      <path d="M200,164 Q200,118 222,116 Q244,118 244,164 Z" fill="#0F766E"/>
+      <path d="M209,124 L235,124 L237,162 L207,162 Z" fill="#FFFFFF" opacity="0.92"/><rect x="215" y="132" width="14" height="10" rx="2" fill="#E2E8F0"/>
+      <path d="M208,122 Q194,112 192,100" fill="none" stroke="#0F766E" stroke-width="8" stroke-linecap="round"/><circle cx="192" cy="98" r="4.5" fill="#FCD5B5"/>
+      <rect x="218" y="108" width="8" height="10" rx="3" fill="#FCD5B5"/>
+      <circle cx="222" cy="96" r="14" fill="#FCD5B5"/>
+      <path d="M208,94 Q209,79 220,81 Q236,82 235,92 Q222,87 208,94 Z" fill="#57534E"/>
+      <circle cx="218" cy="95" r="1.8" fill="#1E293B"/>
+      <circle cx="216" cy="99" r="2.2" fill="#FCA5A5" opacity="0.6"/>
+      <path d="M221,102 Q217,105 214,101" fill="none" stroke="#7C2D12" stroke-width="1.8" stroke-linecap="round"/>
+      
+    </g>
+  
+    <g>
+      <rect x="118" y="34" width="90" height="28" rx="10" fill="#FFFFFF" stroke="#EA580C" stroke-width="2"/>
+      <polygon points="134,61 126,71 144,61" fill="#FFFFFF" stroke="#EA580C" stroke-width="2" stroke-linejoin="round"/>
+      <rect x="135" y="59" width="9" height="4" fill="#FFFFFF"/>
+      <text x="163.0" y="52.0" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="800" fill="#C2410C">Bonjour!</text>
+    </g>
+
+  </g>
 </svg>

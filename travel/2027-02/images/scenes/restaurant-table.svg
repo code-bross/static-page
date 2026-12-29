@@ -1,19 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#FFFBEB"/>
       <stop offset="100%" stop-color="#FEF3C7"/>
     </linearGradient>
+    <clipPath id="clip"><rect width="320" height="180" rx="14"/></clipPath>
   </defs>
-  <rect width="120" height="120" rx="22" fill="url(#bg)"/>
+  <g clip-path="url(#clip)">
+    <rect width="320" height="180" fill="url(#bg)"/>
+    
+  <rect x="0" y="136" width="320" height="44" fill="#FDE68A"/>
+  <rect x="172" y="108" width="96" height="10" rx="4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+  <rect x="216" y="118" width="8" height="32" fill="#92400E"/>
+  <rect x="158" y="112" width="16" height="34" rx="3" fill="#B45309"/>
+  <rect x="266" y="112" width="16" height="34" rx="3" fill="#B45309"/>
+  <ellipse cx="220" cy="105" rx="14" ry="4" fill="#FCA5A5"/>
   
-    <rect x="24" y="54" width="72" height="12" rx="6" fill="#B45309"/>
-    <line x1="36" y1="66" x2="36" y2="96" stroke="#92400E" stroke-width="5" stroke-linecap="round"/>
-    <line x1="84" y1="66" x2="84" y2="96" stroke="#92400E" stroke-width="5" stroke-linecap="round"/>
-    <rect x="14" y="64" width="12" height="32" rx="4" fill="#D97706"/>
-    <rect x="94" y="64" width="12" height="32" rx="4" fill="#D97706"/>
-    <circle cx="44" cy="42" r="7" fill="#F59E0B"/><circle cx="60" cy="42" r="7" fill="#F59E0B"/><circle cx="76" cy="42" r="7" fill="#F59E0B"/>
-    <rect x="34" y="16" width="52" height="20" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
-    <text x="60" y="30" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="800" fill="#B45309">TABLE ×4</text>
+    <g>
+      <path d="M54,162 Q54,116 76,114 Q98,116 98,162 Z" fill="#EA580C"/>
+      
+      <path d="M90,120 Q104,110 106,98" fill="none" stroke="#EA580C" stroke-width="8" stroke-linecap="round"/><circle cx="106" cy="96" r="4.5" fill="#FCD5B5"/>
+      <rect x="72" y="106" width="8" height="10" rx="3" fill="#FCD5B5"/>
+      <circle cx="76" cy="94" r="14" fill="#FCD5B5"/>
+      <path d="M62,92 Q63,77 78,79 Q90,80 89,90 Q76,85 62,92 Z" fill="#292524"/>
+      <circle cx="80" cy="93" r="1.8" fill="#1E293B"/>
+      <circle cx="82" cy="97" r="2.2" fill="#FCA5A5" opacity="0.6"/>
+      <path d="M77,100 Q81,103 84,99" fill="none" stroke="#7C2D12" stroke-width="1.8" stroke-linecap="round"/>
+      
+    </g>
   
+    <g>
+      <path d="M122,162 Q122,116 144,114 Q166,116 166,162 Z" fill="#1E293B"/>
+      <path d="M131,122 L157,122 L159,160 L129,160 Z" fill="#FFFFFF" opacity="0.92"/><rect x="137" y="130" width="14" height="10" rx="2" fill="#E2E8F0"/>
+      <path d="M130,120 Q118,128 114,124" fill="none" stroke="#1E293B" stroke-width="8" stroke-linecap="round"/><circle cx="113" cy="124" r="4.5" fill="#FCD5B5"/>
+      <rect x="140" y="106" width="8" height="10" rx="3" fill="#FCD5B5"/>
+      <circle cx="144" cy="94" r="14" fill="#FCD5B5"/>
+      <path d="M130,92 Q131,77 142,79 Q158,80 157,90 Q144,85 130,92 Z" fill="#475569"/>
+      <circle cx="140" cy="93" r="1.8" fill="#1E293B"/>
+      <circle cx="138" cy="97" r="2.2" fill="#FCA5A5" opacity="0.6"/>
+      <path d="M143,100 Q139,103 136,99" fill="none" stroke="#7C2D12" stroke-width="1.8" stroke-linecap="round"/>
+      
+    </g>
+  
+    <g>
+      <rect x="84" y="24" width="118" height="28" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+      <polygon points="100,51 92,61 110,51" fill="#FFFFFF" stroke="#D97706" stroke-width="2" stroke-linejoin="round"/>
+      <rect x="101" y="49" width="9" height="4" fill="#FFFFFF"/>
+      <text x="143.0" y="42.0" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="800" fill="#92400E">Table pour 4!</text>
+    </g>
+
+  </g>
 </svg>

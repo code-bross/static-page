@@ -1,14 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#F5F3FF"/>
-      <stop offset="100%" stop-color="#EDE9FE"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
     </linearGradient>
+    <clipPath id="clip"><rect width="320" height="180" rx="14"/></clipPath>
   </defs>
-  <rect width="120" height="120" rx="22" fill="url(#bg)"/>
+  <g clip-path="url(#clip)">
+    <rect width="320" height="180" fill="url(#bg)"/>
+    
+  <rect x="0" y="128" width="320" height="52" fill="#92400E"/>
   
-    <path d="M32 30c-6 6-6 18 4 32s24 24 38 22c6-1 11-6 13-11l-12-9c-3 3-6 4-9 2-6-4-14-12-18-18-2-3-1-6 2-9l-9-12c-4 1-7 2-9 3z" fill="#7C3AED" stroke="#4C1D95" stroke-width="3" stroke-linejoin="round"/>
-    <rect x="60" y="20" width="44" height="30" rx="10" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2.5"/>
-    <text x="82" y="39" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="800" fill="#5B21B6">예약 4인</text>
+    <g>
+      <path d="M60,156 Q60,110 82,108 Q104,110 104,156 Z" fill="#2563EB"/>
+      
+      <path d="M96,114 Q108,122 112,118" fill="none" stroke="#2563EB" stroke-width="8" stroke-linecap="round"/><circle cx="113" cy="118" r="4.5" fill="#FCD5B5"/>
+      <rect x="78" y="100" width="8" height="10" rx="3" fill="#FCD5B5"/>
+      <circle cx="82" cy="88" r="14" fill="#FCD5B5"/>
+      <path d="M68,86 Q69,71 84,73 Q96,74 95,84 Q82,79 68,86 Z" fill="#1E293B"/>
+      <circle cx="86" cy="87" r="1.8" fill="#1E293B"/>
+      <circle cx="88" cy="91" r="2.2" fill="#FCA5A5" opacity="0.6"/>
+      <path d="M83,94 Q87,97 90,93" fill="none" stroke="#7C2D12" stroke-width="1.8" stroke-linecap="round"/>
+      
+    </g>
   
+    <g>
+      <path d="M210,156 Q210,110 232,108 Q254,110 254,156 Z" fill="#1E293B"/>
+      
+      <path d="M218,114 Q206,122 202,118" fill="none" stroke="#1E293B" stroke-width="8" stroke-linecap="round"/><circle cx="201" cy="118" r="4.5" fill="#FCD5B5"/>
+      <rect x="228" y="100" width="8" height="10" rx="3" fill="#FCD5B5"/>
+      <circle cx="232" cy="88" r="14" fill="#FCD5B5"/>
+      <path d="M218,86 Q219,71 230,73 Q246,74 245,84 Q232,79 218,86 Z" fill="#334155"/>
+      <circle cx="228" cy="87" r="1.8" fill="#1E293B"/>
+      <circle cx="226" cy="91" r="2.2" fill="#FCA5A5" opacity="0.6"/>
+      <path d="M231,94 Q227,97 224,93" fill="none" stroke="#7C2D12" stroke-width="1.8" stroke-linecap="round"/>
+      
+    </g>
+  <path d="M206,82 Q198,94 206,106" fill="none" stroke="#0F172A" stroke-width="5" stroke-linecap="round"/>
+  <rect x="140" y="106" width="36" height="24" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="158" y="122" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="800" fill="#92400E">19:30</text>
+  
+    <g>
+      <rect x="84" y="18" width="152" height="28" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+      <polygon points="100,45 92,55 110,45" fill="#FFFFFF" stroke="#2563EB" stroke-width="2" stroke-linejoin="round"/>
+      <rect x="101" y="43" width="9" height="4" fill="#FFFFFF"/>
+      <text x="160.0" y="36.0" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="800" fill="#1E40AF">식당 전화 예약 부탁해요</text>
+    </g>
+
+  </g>
 </svg>

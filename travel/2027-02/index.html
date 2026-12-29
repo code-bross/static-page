@@ -205,9 +205,26 @@ button.mapbtn{font-family:inherit;line-height:inherit;text-align:left;cursor:poi
 .lang-chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
 .phrase-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
 .phrase-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:15px 16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px}
-.phrase-top{display:flex;align-items:center;gap:11px}
-.phrase-scene{width:62px;height:62px;border-radius:13px;flex-shrink:0;overflow:hidden;border:1px solid var(--line);background:var(--surface2);display:flex;align-items:center;justify-content:center}
-.phrase-scene img{width:100%;height:100%;object-fit:cover;display:block}
+.phrase-top{display:flex;flex-direction:column;align-items:stretch;gap:10px}
+.lang-search-wrap{display:flex;align-items:center;gap:8px;margin-bottom:12px;position:relative;max-width:520px}
+.lang-search-box{position:relative;flex:1;display:flex;align-items:center}
+.lang-search-icon{position:absolute;left:13px;font-size:15px;pointer-events:none;opacity:.75}
+.lang-search-input{width:100%;appearance:none;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:14px;font-weight:600;padding:10px 36px 10px 38px;border-radius:12px;transition:border-color .15s ease,box-shadow .15s ease}
+.lang-search-input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(37,99,235,.12)}
+.lang-search-clear{position:absolute;right:8px;appearance:none;border:none;background:var(--surface2);color:var(--muted);width:24px;height:24px;border-radius:50%;font-size:12px;font-weight:800;cursor:pointer;display:none;align-items:center;justify-content:center}
+.lang-search-clear.show{display:inline-flex}
+.lang-search-count{font-size:12.5px;font-weight:700;color:var(--muted);white-space:nowrap}
+.phrase-empty{grid-column:1/-1;text-align:center;padding:32px 16px;background:var(--surface);border:1px dashed var(--line);border-radius:14px;color:var(--muted);font-size:14px}
+.phrase-empty button{margin-top:10px;appearance:none;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;cursor:pointer}
+.phrase-scene{position:relative;width:100%;aspect-ratio:16/9;border-radius:11px;overflow:hidden;border:1px solid var(--line);background:#0f172a;display:block}
+.phrase-scene img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
+.phrase-card:hover .phrase-scene img{transform:scale(1.04)}
+.phrase-scene::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(15,23,42,.82) 0%,rgba(15,23,42,.22) 48%,rgba(15,23,42,.08) 100%);pointer-events:none}
+.phrase-scene-top{position:absolute;top:9px;left:9px;right:9px;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:6px;pointer-events:none}
+.phrase-scene-pill{font-size:11px;font-weight:800;color:#fff;background:rgba(15,23,42,.58);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.22);padding:3px 9px;border-radius:999px;letter-spacing:.01em}
+.phrase-scene-caption{position:absolute;left:11px;right:11px;bottom:9px;z-index:2;pointer-events:none;display:flex;flex-direction:column;gap:2px}
+.phrase-scene-loc{font-size:12px;font-weight:700;color:rgba(255,255,255,.95);text-shadow:0 1px 4px rgba(0,0,0,.6);line-height:1.35}
+.phrase-scene-quote{font-size:11.5px;font-weight:600;color:rgba(255,255,255,.82);text-shadow:0 1px 4px rgba(0,0,0,.6);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .phrase-head-info{min-width:0;flex:1;display:flex;flex-direction:column;gap:4px}
 .phrase-ko{font-size:15px;font-weight:800;color:var(--ink);line-height:1.35}
 .phrase-when{font-size:12px;font-weight:700;color:var(--accent);line-height:1.35}
@@ -2494,6 +2511,7 @@ document.addEventListener("keydown", e => {
 
 let activePhraseCat = "all";
 let activePhraseLang = "all";
+let activePhraseQuery = "";
 let activeSpeakBtn = null;
 
 function stopPhraseSpeech() {
@@ -2555,12 +2573,6 @@ function renderLanguageTab(tp) {
   const langMap = Object.fromEntries((data.languages || []).map(l => [l.code, l.label]));
   const showLangFilter = (data.languages || []).length > 1;
 
-  const filtered = (data.items || []).filter(item => {
-    if (showLangFilter && activePhraseLang !== "all" && item.lang !== activePhraseLang) return false;
-    if (activePhraseCat !== "all" && item.cat !== activePhraseCat) return false;
-    return true;
-  });
-
   const langChipsHtml = showLangFilter ? `
     <div class="lang-controls" role="group" aria-label="언어 필터">
       ${data.languages.map(l => `<button type="button" class="lang-chip" data-phrase-lang="${l.code}" aria-pressed="${activePhraseLang === l.code}">${l.label}</button>`).join("")}
@@ -2574,40 +2586,137 @@ function renderLanguageTab(tp) {
     </div>
   `;
 
-  const cardsHtml = filtered.map(item => `
-    <article class="phrase-card">
-      <div class="phrase-top">
-        ${item.sceneImage ? `<div class="phrase-scene"><img src="${escAttr(item.sceneImage)}" alt="${escAttr(item.sceneLabel || item.ko)}" loading="lazy"/></div>` : ""}
-        <div class="phrase-head-info">
-          <div class="phrase-ko">${item.ko}</div>
-          ${item.sceneLabel ? `<div class="phrase-when">📍 ${item.sceneLabel}</div>` : ""}
-          <div class="phrase-badges">
-            ${showLangFilter ? `<span class="phrase-badge">${item.lang === "fr-FR" ? "🇫🇷 프랑스어" : item.lang === "es-ES" ? "🇪🇸 스페인어" : langMap[item.lang] || item.lang}</span>` : ""}
-            <span class="phrase-badge">${catMap[item.cat] || item.cat}</span>
-          </div>
-        </div>
-      </div>
-      <div class="phrase-box">
-        <div class="phrase-text-wrap">
-          <div class="phrase-orig">${item.original}</div>
-          <div class="phrase-pron">${item.pronunciation}</div>
-          ${item.sub ? `<div class="phrase-sub">${item.sub}</div>` : ""}
-        </div>
-        <div class="phrase-actions">
-          <button type="button" class="speak-btn" aria-label="원문 발음 듣기" title="원문 발음 듣기" data-speak-text="${escAttr(item.original)}" data-speak-lang="${escAttr(item.lang)}">🔊</button>
-          <button type="button" class="copy-mini-btn" data-copy-text="${escAttr(item.original)}">복사</button>
-        </div>
-      </div>
-    </article>
-  `).join("");
-
   panel.innerHTML = `
     <h2>${data.title}</h2>
     <p class="sub">${data.subtitle}</p>
+    <div class="lang-search-wrap">
+      <div class="lang-search-box">
+        <span class="lang-search-icon" aria-hidden="true">🔍</span>
+        <input type="search" id="phrase-search-input" class="lang-search-input" placeholder="상황·단어 검색 (예: 깎아, 택시, 와이파이, 고수, 예쁘, merci)" value="${escAttr(activePhraseQuery)}" autocomplete="off" />
+        <button type="button" id="phrase-search-clear" class="lang-search-clear${activePhraseQuery ? " show" : ""}" aria-label="검색어 지우기">✕</button>
+      </div>
+      <span id="phrase-search-count" class="lang-search-count"></span>
+    </div>
     ${langChipsHtml}
     ${catChipsHtml}
-    <div class="phrase-grid">${cardsHtml}</div>
+    <div id="phrase-results" class="phrase-grid"></div>
   `;
+
+  const renderCards = () => {
+    const grid = panel.querySelector("#phrase-results");
+    const countEl = panel.querySelector("#phrase-search-count");
+    const clearBtn = panel.querySelector("#phrase-search-clear");
+    if (!grid) return;
+
+    const tokens = activePhraseQuery.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    if (clearBtn) clearBtn.classList.toggle("show", tokens.length > 0);
+
+    const filtered = (data.items || []).filter(item => {
+      if (showLangFilter && activePhraseLang !== "all" && item.lang !== activePhraseLang) return false;
+      if (activePhraseCat !== "all" && item.cat !== activePhraseCat) return false;
+      if (tokens.length > 0) {
+        const hay = [
+          item.ko, item.original, item.pronunciation, item.sub,
+          item.sceneLabel, catMap[item.cat] || ""
+        ].join(" ").toLowerCase();
+        if (!tokens.every(t => hay.includes(t))) return false;
+      }
+      return true;
+    });
+
+    if (countEl) countEl.textContent = `${filtered.length}개 표현`;
+
+    if (filtered.length === 0) {
+      grid.innerHTML = `
+        <div class="phrase-empty">
+          <div>"<strong>${escAttr(activePhraseQuery)}</strong>"에 맞는 여행 표현이 없어요.</div>
+          <button type="button" id="phrase-reset-search">전체 표현 다시 보기</button>
+        </div>
+      `;
+      const resetBtn = grid.querySelector("#phrase-reset-search");
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => {
+          activePhraseQuery = "";
+          activePhraseCat = "all";
+          activePhraseLang = "all";
+          renderLanguageTab(data);
+        });
+      }
+      return;
+    }
+
+    grid.innerHTML = filtered.map(item => {
+      const cityTag = item.lang === "fr-FR" ? "🇫🇷 파리 현장" : item.lang === "es-ES" ? "🇪🇸 바르셀로나 현장" : (langMap[item.lang] || item.lang);
+      const catTag = catMap[item.cat] || item.cat;
+      return `
+        <article class="phrase-card">
+          <div class="phrase-top">
+            ${item.sceneImage ? `
+              <div class="phrase-scene">
+                <img src="${escAttr(item.sceneImage)}" alt="${escAttr(item.sceneLabel || item.ko)}" loading="lazy"/>
+                <div class="phrase-scene-top">
+                  <span class="phrase-scene-pill">${cityTag}</span>
+                  <span class="phrase-scene-pill">${catTag}</span>
+                </div>
+                ${item.sceneLabel ? `
+                  <div class="phrase-scene-caption">
+                    <div class="phrase-scene-loc">📍 ${item.sceneLabel}</div>
+                    <div class="phrase-scene-quote">“${escAttr(item.original)}”</div>
+                  </div>
+                ` : ""}
+              </div>
+            ` : ""}
+            <div class="phrase-head-info">
+              <div class="phrase-ko">${item.ko}</div>
+            </div>
+          </div>
+          <div class="phrase-box">
+            <div class="phrase-text-wrap">
+              <div class="phrase-orig">${item.original}</div>
+              <div class="phrase-pron">${item.pronunciation}</div>
+              ${item.sub ? `<div class="phrase-sub">${item.sub}</div>` : ""}
+            </div>
+            <div class="phrase-actions">
+              <button type="button" class="speak-btn" aria-label="원문 발음 듣기" title="원문 발음 듣기" data-speak-text="${escAttr(item.original)}" data-speak-lang="${escAttr(item.lang)}">🔊</button>
+              <button type="button" class="copy-mini-btn" data-copy-text="${escAttr(item.original)}">복사</button>
+            </div>
+          </div>
+        </article>
+      `;
+    }).join("");
+
+    grid.querySelectorAll("[data-speak-text]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        speakPhrase(btn.dataset.speakText, btn.dataset.speakLang, btn);
+      });
+    });
+    grid.querySelectorAll("[data-copy-text]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        copyPhraseText(btn.dataset.copyText, btn);
+      });
+    });
+  };
+
+  renderCards();
+
+  const searchInput = panel.querySelector("#phrase-search-input");
+  const clearBtn = panel.querySelector("#phrase-search-clear");
+  if (searchInput) {
+    searchInput.addEventListener("input", e => {
+      activePhraseQuery = e.target.value;
+      renderCards();
+    });
+  }
+  if (clearBtn) {
+    clearBtn.addEventListener("click", () => {
+      activePhraseQuery = "";
+      if (searchInput) {
+        searchInput.value = "";
+        searchInput.focus();
+      }
+      renderCards();
+    });
+  }
 
   panel.querySelectorAll("[data-phrase-lang]").forEach(btn => {
     btn.addEventListener("click", () => {
@@ -2619,16 +2728,6 @@ function renderLanguageTab(tp) {
     btn.addEventListener("click", () => {
       activePhraseCat = btn.dataset.phraseCat;
       renderLanguageTab(data);
-    });
-  });
-  panel.querySelectorAll("[data-speak-text]").forEach(btn => {
-    btn.addEventListener("click", () => {
-      speakPhrase(btn.dataset.speakText, btn.dataset.speakLang, btn);
-    });
-  });
-  panel.querySelectorAll("[data-copy-text]").forEach(btn => {
-    btn.addEventListener("click", () => {
-      copyPhraseText(btn.dataset.copyText, btn);
     });
   });
 }

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ECFDF5"/>
+      <stop offset="100%" stop-color="#D1FAE5"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="320" height="180" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="320" height="180" fill="url(#bg)"/>
+    
+      <rect x="0" y="126" width="320" height="54" fill="#ECFDF5"/>
+      <g>
+      <path d="M54,156 Q54,110 76,108 Q98,110 98,156 Z" fill="#059669"/>
+      <path d="M90,114 Q102,122 106,118" fill="none" stroke="#059669" stroke-width="8" stroke-linecap="round"/><circle cx="107" cy="118" r="4.5" fill="#FCD5B5"/>
+      <rect x="72" y="100" width="8" height="10" rx="3" fill="#FCD5B5"/>
+      <circle cx="76" cy="88" r="14" fill="#FCD5B5"/>
+      <path d="M62,86 Q63,71 78,73 Q90,74 89,84 Q76,79 62,86 Z" fill="#1E293B"/>
+      <circle cx="80" cy="87" r="1.8" fill="#1E293B"/>
+      <circle cx="82" cy="91" r="2.2" fill="#FCA5A5" opacity="0.6"/>
+      <path d="M77,94 Q81,97 84,93" fill="none" stroke="#7C2D12" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+      <g>
+      <path d="M222,156 Q222,110 244,108 Q266,110 266,156 Z" fill="#1E293B"/>
+      <path d="M231,116 L257,116 L259,154 L229,154 Z" fill="#FFFFFF" opacity="0.92"/><path d="M230,114 Q218,122 214,118" fill="none" stroke="#1E293B" stroke-width="8" stroke-linecap="round"/><circle cx="213" cy="118" r="4.5" fill="#FCD5B5"/>
+      <rect x="240" y="100" width="8" height="10" rx="3" fill="#FCD5B5"/>
+      <circle cx="244" cy="88" r="14" fill="#FCD5B5"/>
+      <path d="M230,86 Q231,71 242,73 Q258,74 257,84 Q244,79 230,86 Z" fill="#44403C"/>
+      <circle cx="240" cy="87" r="1.8" fill="#1E293B"/>
+      <circle cx="238" cy="91" r="2.2" fill="#FCA5A5" opacity="0.6"/>
+      <path d="M243,94 Q239,97 236,93" fill="none" stroke="#7C2D12" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+      <rect x="136" y="102" width="48" height="30" rx="5" fill="#FFFFFF" stroke="#059669" stroke-width="2.5"/>
+      <path d="M134,102 L144,88 L176,88 L186,102 Z" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+      <g>
+      <rect x="82" y="16" width="156" height="28" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+      <polygon points="98,43 90,53 108,43" fill="#FFFFFF" stroke="#059669" stroke-width="2" stroke-linejoin="round"/>
+      <rect x="99" y="41" width="9" height="4" fill="#FFFFFF"/>
+      <text x="160.0" y="34.0" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="800" fill="#065F46">남은 음식 포장해 주세요!</text>
+    </g>
+    
+  </g>
+</svg>

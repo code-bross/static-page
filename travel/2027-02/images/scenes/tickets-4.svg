@@ -1,15 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FDF2F8"/>
-      <stop offset="100%" stop-color="#FCE7F3"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#E0E7FF"/>
     </linearGradient>
+    <clipPath id="clip"><rect width="320" height="180" rx="14"/></clipPath>
   </defs>
-  <rect width="120" height="120" rx="22" fill="url(#bg)"/>
+  <g clip-path="url(#clip)">
+    <rect width="320" height="180" fill="url(#bg)"/>
+    
+  <rect x="0" y="132" width="320" height="48" fill="#E2E8F0"/>
+  <rect x="184" y="34" width="108" height="100" rx="8" fill="#FFFFFF" stroke="#6366F1" stroke-width="2.5"/>
+  <rect x="196" y="46" width="84" height="46" rx="4" fill="#EEF2FF"/>
+  <text x="238" y="66" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="800" fill="#4338CA">TICKET × 4</text>
   
-    <rect x="20" y="30" width="66" height="40" rx="8" transform="rotate(-10 53 50)" fill="#F472B6" stroke="#BE185D" stroke-width="2.5"/>
-    <rect x="30" y="44" width="68" height="42" rx="8" fill="#FFFFFF" stroke="#BE185D" stroke-width="3"/>
-    <line x1="76" y1="44" x2="76" y2="86" stroke="#BE185D" stroke-width="2.5" stroke-dasharray="4 4"/>
-    <text x="53" y="70" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="800" fill="#9D174D">TICKET ×4</text>
+    <g>
+      <path d="M54,162 Q54,116 76,114 Q98,116 98,162 Z" fill="#7C3AED"/>
+      
+      <path d="M90,120 Q102,128 106,124" fill="none" stroke="#7C3AED" stroke-width="8" stroke-linecap="round"/><circle cx="107" cy="124" r="4.5" fill="#FCD5B5"/>
+      <rect x="72" y="106" width="8" height="10" rx="3" fill="#FCD5B5"/>
+      <circle cx="76" cy="94" r="14" fill="#FCD5B5"/>
+      <path d="M62,92 Q63,77 78,79 Q90,80 89,90 Q76,85 62,92 Z" fill="#1E293B"/>
+      <circle cx="80" cy="93" r="1.8" fill="#1E293B"/>
+      <circle cx="82" cy="97" r="2.2" fill="#FCA5A5" opacity="0.6"/>
+      <path d="M77,100 Q81,103 84,99" fill="none" stroke="#7C2D12" stroke-width="1.8" stroke-linecap="round"/>
+      
+    </g>
   
+    <g>
+      <path d="M216,160 Q216,114 238,112 Q260,114 260,160 Z" fill="#4338CA"/>
+      
+      <path d="M224,118 Q212,126 208,122" fill="none" stroke="#4338CA" stroke-width="8" stroke-linecap="round"/><circle cx="207" cy="122" r="4.5" fill="#FCD5B5"/>
+      <rect x="234" y="104" width="8" height="10" rx="3" fill="#FCD5B5"/>
+      <circle cx="238" cy="92" r="14" fill="#FCD5B5"/>
+      <path d="M224,90 Q225,75 236,77 Q252,78 251,88 Q238,83 224,90 Z" fill="#334155"/>
+      <circle cx="234" cy="91" r="1.8" fill="#1E293B"/>
+      <circle cx="232" cy="95" r="2.2" fill="#FCA5A5" opacity="0.6"/>
+      <path d="M237,98 Q233,101 230,97" fill="none" stroke="#7C2D12" stroke-width="1.8" stroke-linecap="round"/>
+      
+    </g>
+  <rect x="120" y="96" width="44" height="24" rx="4" fill="#FDE047" stroke="#CA8A04" stroke-width="2" transform="rotate(-8 142 108)"/>
+  <text x="142" y="112" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="800" fill="#854D0E">4 ADULTS</text>
+  
+    <g>
+      <rect x="78" y="18" width="118" height="28" rx="10" fill="#FFFFFF" stroke="#6366F1" stroke-width="2"/>
+      <polygon points="94,45 86,55 104,45" fill="#FFFFFF" stroke="#6366F1" stroke-width="2" stroke-linejoin="round"/>
+      <rect x="95" y="43" width="9" height="4" fill="#FFFFFF"/>
+      <text x="137.0" y="36.0" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="800" fill="#3730A3">성인 4장 주세요!</text>
+    </g>
+
+  </g>
 </svg>
