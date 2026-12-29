@@ -537,6 +537,14 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
 .offline-row button{border:0;cursor:pointer;font:inherit}
 .offline-status{font-size:13.5px;color:var(--muted)}
 .net-pill{display:inline-block;font-size:12.5px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--chip)}
+.tip-table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:6px}
+.tip-table th,.tip-table td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.tip-table td small{display:block;color:var(--muted);font-size:12.5px;font-weight:400}
+.tip-table .tip-amt{white-space:nowrap;font-weight:800;color:var(--accent)}
+@media(max-width:520px){.tip-table .tip-amt{white-space:normal;min-width:88px}}
+.tip-list{margin:6px 0 12px;padding-left:20px;font-size:14px}
+.tip-list li{margin:5px 0}
+.tip-pron{color:var(--muted);font-size:13px}
 #panel-essentials .muted{color:var(--muted)}
 .net-pill.off{background:var(--warn);color:#fff}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
@@ -1626,6 +1634,28 @@ function renderBookings(bookings) {
     `).join("")}
   ` : "";
 
+  const tip = bookings.tippingGuide;
+  const tippingHtml = tip ? `
+    <h2>${tip.title}</h2>
+    <p class="sub">${tip.subtitle}</p>
+    <div class="grid">${tip.cities.map(c => `
+      <div class="card">
+        <h3>${c.city}</h3>
+        <p>${c.summary}</p>
+        <table class="tip-table">
+          <thead><tr><th>상황</th><th>팁</th></tr></thead>
+          <tbody>${c.rows.map(r => `<tr><td><b>${r.situation}</b><small>${r.note}</small></td><td class="tip-amt">${r.tip}</td></tr>`).join("")}</tbody>
+        </table>
+      </div>`).join("")}
+    </div>
+    <div class="card">
+      <h3>💡 결제할 때 알아두기</h3>
+      <ul class="tip-list">${tip.tips.map(t => `<li>${t}</li>`).join("")}</ul>
+      <h3>🗣️ 팁 줄 때 한마디</h3>
+      <ul class="tip-list">${tip.phrases.map(p => `<li>${p.lang} <b>${p.text}</b> <span class="tip-pron">[${p.pron}]</span> — ${p.ko}</li>`).join("")}</ul>
+    </div>
+  ` : "";
+
   panel.innerHTML = `
     <h2>✈️ 항공편 일정 · 승객별 티켓</h2>
     <p class="sub">티켓을 누르면 해당 승객의 원본 항공권 또는 탑승권을 크게 볼 수 있습니다.</p>
@@ -1640,6 +1670,7 @@ function renderBookings(bookings) {
     <div class="grid">${cardsHtml}</div>
     ${restResvHtml}
     ${transportGuideHtml}
+    ${tippingHtml}
     <h2>${bookings.checklistTitle}</h2>
     <div class="card">
       <ul class="check">${checklistHtml}</ul>
