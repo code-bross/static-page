@@ -4,7 +4,13 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
 <meta name="color-scheme" content="light dark"/>
-<link rel="icon" href="data:,"/>
+<link rel="icon" href="icons/icon-192.png"/>
+<link rel="manifest" href="manifest.webmanifest"/>
+<meta name="theme-color" content="#22405c"/>
+<link rel="apple-touch-icon" href="icons/icon-192.png"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-title" content="파리·바르셀로나"/>
 <title>파리·바르셀로나 9일 여행 일정</title>
 <meta name="description" content="파리와 바르셀로나 9일 여행: 날짜별 동선 지도, 장소 사진, 관람 설명과 예약 안내."/>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
@@ -482,6 +488,57 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
 @media(max-width:580px){.masterpiece-card{flex-direction:column}.masterpiece-img{width:100%;height:176px}}
 @media(max-width:680px){.rest-photo-grid,.rest-card-photos{grid-template-columns:1fr 1fr}.rest-photo-grid .photo-tile:first-child,.rest-card-photos .photo-tile:first-child{grid-column:1 / -1}.rest-photo-grid .photo-tile:first-child img,.rest-card-photos .photo-tile:first-child img{height:146px}}
 @media(max-width:960px){.trip-layout{grid-template-columns:minmax(0,1fr)}.map-card{position:static;grid-row:1}#trip-map{height:280px}}
+
+/* Hero reminders */
+.reminders{margin:10px 0 0;padding:12px 14px;border-radius:14px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
+.reminders-head{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:800;font-size:14.5px;margin-bottom:6px}
+.reminders-head a{font-size:13px;font-weight:600;color:var(--accent)}
+.reminders ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.reminders li{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.5}
+.rem-badge{flex:0 0 auto;min-width:58px;text-align:center;font-weight:800;font-size:12.5px;border-radius:999px;padding:2px 8px;background:var(--chip);color:var(--ink)}
+.rem-badge.soon{background:#f6d77a;color:#3d2a00}
+.rem-badge.over{background:var(--warn);color:#fff}
+.rem-badge.fixed{outline:2px solid var(--accent);outline-offset:-2px}
+.rem-text small{display:block;color:var(--muted);font-size:12px}
+/* Walking box */
+.walk-box{margin-top:12px;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--surface2);font-size:13.5px;line-height:1.6}
+.walk-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-weight:800}
+.walk-level{font-size:12.5px;padding:2px 9px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.walk-level.high{border-color:var(--warn);color:var(--warn)}
+.walk-bar{height:7px;border-radius:99px;background:var(--line);margin:8px 0;overflow:hidden}
+.walk-bar span{display:block;height:100%;background:linear-gradient(90deg,var(--ok),var(--gold),var(--warn))}
+.walk-box ul{margin:6px 0 0;padding-left:18px}
+.walk-box .walk-tip{margin-top:6px;color:var(--muted)}
+/* Essentials tab */
+.ess-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.ess-weather{border-radius:14px;padding:14px;background:var(--surface2);border:1px solid var(--line)}
+.ess-temp{font-family:"Fraunces",serif;font-size:28px;font-weight:700;line-height:1.2}
+.ess-temp small{font-family:"Noto Sans KR",sans-serif;font-size:13px;color:var(--muted);font-weight:500}
+.ess-meta{font-size:13px;color:var(--muted);margin:4px 0}
+.ess-src{font-size:12px;color:var(--muted);margin-top:8px}
+.pack-progress{font-size:13px;color:var(--muted);margin:0 0 8px}
+.pack-group h4{margin:10px 0 6px;font-size:14.5px}
+.pack-group label{display:flex;gap:8px;align-items:flex-start;padding:5px 0;font-size:14px;cursor:pointer}
+.pack-group input{margin-top:4px;width:17px;height:17px;accent-color:var(--ok)}
+.pack-group label.done span{text-decoration:line-through;color:var(--muted)}
+.emg-group h4{margin:12px 0 6px;font-size:14.5px}
+.emg-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px dashed var(--line);font-size:14px}
+.emg-item small{display:block;color:var(--muted);font-size:12.5px}
+.emg-call{flex:0 0 auto;font-weight:800;text-decoration:none;background:var(--navy);color:#fff!important;padding:6px 11px;border-radius:10px;font-size:13.5px;white-space:nowrap}
+@media (prefers-color-scheme: dark){.emg-call{background:#2c435c}}
+.emg-112{background:var(--warn)!important}
+.ess-steps{margin:6px 0 0;padding-left:20px}
+.ess-steps li{margin:5px 0;font-size:14px}
+.air-opt{border-top:1px dashed var(--line);padding:10px 0;font-size:14px}
+.air-opt b.cost{color:var(--accent)}
+.walk-table{width:100%;border-collapse:collapse;font-size:13.5px}
+.walk-table th,.walk-table td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left}
+.offline-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.offline-row button{border:0;cursor:pointer;font:inherit}
+.offline-status{font-size:13.5px;color:var(--muted)}
+.net-pill{display:inline-block;font-size:12.5px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--chip)}
+#panel-essentials .muted{color:var(--muted)}
+.net-pill.off{background:var(--warn);color:#fff}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{nav.tabs,.date-filters,.map-card,.place-detail,.mode-toggle-btn,.day-table-toggle,.no-print{display:none!important}.trip-layout{display:block}.day,.tt-day-card{box-shadow:none;break-inside:avoid}}
 </style>
@@ -502,6 +559,7 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
   <button role="tab" aria-selected="false" data-tab="language">🗣️ 여행 언어</button>
   <button role="tab" aria-selected="false" data-tab="videos">🎬 사전 영상 참고</button>
   <button role="tab" aria-selected="false" data-tab="timetable">📋 타임테이블 표</button>
+  <button role="tab" aria-selected="false" data-tab="essentials">🧳 안전·준비</button>
 </nav>
 
 <!-- 일정표 -->
@@ -562,6 +620,11 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
 
 <!-- 타임테이블 표 (글 전용 날짜별 요약표) -->
 <section class="panel" id="panel-timetable" role="tabpanel">
+  <!-- Rendered dynamically -->
+</section>
+
+<!-- 안전·준비 (날씨·짐·긴급연락처·오프라인) -->
+<section class="panel" id="panel-essentials" role="tabpanel">
   <!-- Rendered dynamically -->
 </section>
 
@@ -934,6 +997,7 @@ function renderHero(meta) {
         <small>${meta.dday.depositNote || meta.dday.depositStatus || ""}</small>
       </div>
     </div>
+    ${renderReminders()}
   `;
 }
 
@@ -1391,6 +1455,7 @@ function renderItinerary(itinerary) {
         ${isCardTable ? timelineHtml : `<ul class="tl">${timelineHtml}</ul>`}
         ${tipHtml}
         ${dailyBudgetHtml}
+        ${renderWalkingBox(day.walking, day.dayNum)}
       </article>
     `;
   });
@@ -2779,6 +2844,258 @@ function renderVideosTab(rv) {
   panel.innerHTML = html;
 }
 
+// ===== D-day reminders (hero) =====
+function daysUntil(dateStr) {
+  const [y, m, d] = dateStr.split("-").map(Number);
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  return Math.round((new Date(y, m - 1, d) - today) / 86400000);
+}
+
+function renderReminders() {
+  const list = ((travelData && travelData.bookings && travelData.bookings.checklist) || [])
+    .filter(c => !c.done && c.due)
+    .sort((a, b) => a.due.localeCompare(b.due));
+  const depart = travelData && travelData.meta && travelData.meta.dday && travelData.meta.dday.targetDate;
+  if (!list.length || (depart && new Date(depart) < new Date())) return "";
+  const shown = list.slice(0, 4);
+  const items = shown.map(c => {
+    const n = daysUntil(c.due);
+    const cls = n < 0 ? "over" : (n <= (c.dueType === "fixed" ? 30 : 14) ? "soon" : "");
+    const badge = n < 0 ? "기한 지남" : (n === 0 ? "오늘" : "D-" + n);
+    const [, mm, dd] = c.due.split("-");
+    const kind = c.dueType === "fixed" ? "마감" : "권장";
+    return `<li><span class="rem-badge ${cls}${c.dueType === "fixed" ? " fixed" : ""}">${badge}</span>
+      <span class="rem-text">${c.text}<small>${Number(mm)}/${Number(dd)} ${kind}${c.dueNote ? " · " + c.dueNote : ""}</small></span></li>`;
+  }).join("");
+  const more = list.length > shown.length ? ` 외 ${list.length - shown.length}건` : "";
+  return `<div class="reminders" aria-label="출발 전 남은 할 일">
+    <div class="reminders-head"><span>⏰ 출발 전 남은 할 일 ${list.length}건</span><a href="?tab=booking">전체 보기${more} →</a></div>
+    <ul>${items}</ul>
+  </div>`;
+}
+
+// ===== Walking load per day =====
+const WALK_MAX_STEPS = 16000;
+function renderWalkingBox(w, dayNum) {
+  if (!w) return "";
+  const pct = Math.min(100, Math.round(w.steps / WALK_MAX_STEPS * 100));
+  return `<div class="walk-box">
+    <div class="walk-head">🚶 ${dayNum} 예상 도보 약 ${w.km}km · 약 ${w.steps.toLocaleString("ko-KR")}보
+      <span class="walk-level ${w.level}">${w.levelLabel}</span></div>
+    <div class="walk-bar" aria-hidden="true"><span style="width:${pct}%"></span></div>
+    <b>🪑 쉬어가는 곳</b>
+    <ul>${(w.restPoints || []).map(r => `<li>${r}</li>`).join("")}</ul>
+    ${w.tip ? `<div class="walk-tip">👵 장모님 체크: ${w.tip}</div>` : ""}
+  </div>`;
+}
+
+// ===== Essentials tab =====
+const PACK_STORAGE_KEY = "trip-2027-02-packing";
+const OFFLINE_STORAGE_KEY = "trip-2027-02-offline";
+const CORE_CACHE = "trip-2027-02-core";
+const MEDIA_CACHE = "trip-2027-02-media";
+const OFFLINE_CORE_FILES = ["./", "index.html", "data.js", "data.json", "images_base64.js", "ticket.html", "tickets_base64.js", "manifest.webmanifest", "sw.js", "icons/icon-192.png", "icons/icon-512.png"];
+let deferredInstallPrompt = null;
+
+function telHref(num) { return "tel:" + num.replace(/[^\d+]/g, ""); }
+
+function collectLocalAssets(includeAudio) {
+  const text = JSON.stringify(travelData || {});
+  const re = /(?:^|["'(=\s])(?:\.\/)?((?:images|audio)\/[^"'()\s?#\\]+?\.(?:jpe?g|png|webp|gif|svg|m4a|mp3))/gi;
+  const images = new Set(), audio = new Set();
+  let m;
+  while ((m = re.exec(text))) (m[1].startsWith("audio/") ? audio : images).add(m[1]);
+  document.querySelectorAll('img[src^="images/"]').forEach(img => images.add(img.getAttribute("src")));
+  return { images: [...images], audio: includeAudio ? [...audio] : [], audioCount: audio.size };
+}
+
+async function saveForOffline(includeAudio) {
+  const statusEl = document.getElementById("offline-status");
+  const buttons = document.querySelectorAll("[data-offline-save]");
+  if (!("caches" in window)) { statusEl.textContent = "이 브라우저는 오프라인 저장을 지원하지 않습니다."; return; }
+  if (!navigator.onLine) { statusEl.textContent = "인터넷에 연결된 상태에서 눌러 주세요."; return; }
+  buttons.forEach(b => b.disabled = true);
+  const assets = collectLocalAssets(includeAudio);
+  const jobs = [
+    ...OFFLINE_CORE_FILES.map(u => [CORE_CACHE, u]),
+    ...assets.images.map(u => [MEDIA_CACHE, u]),
+    ...assets.audio.map(u => [MEDIA_CACHE, u])
+  ];
+  let done = 0, failed = 0;
+  const caches_ = { [CORE_CACHE]: await caches.open(CORE_CACHE), [MEDIA_CACHE]: await caches.open(MEDIA_CACHE) };
+  const queue = jobs.slice();
+  async function worker() {
+    while (queue.length) {
+      const [cacheName, url] = queue.shift();
+      try {
+        const res = await fetch(url, { cache: "reload" });
+        if (!res.ok) throw new Error(res.status);
+        await caches_[cacheName].put(url, res);
+      } catch { failed++; }
+      done++;
+      statusEl.textContent = `저장 중… ${done} / ${jobs.length}`;
+    }
+  }
+  await Promise.all(Array.from({ length: 6 }, worker));
+  const info = { at: new Date().toISOString(), files: done - failed, failed, audio: includeAudio };
+  try { localStorage.setItem(OFFLINE_STORAGE_KEY, JSON.stringify(info)); } catch {}
+  buttons.forEach(b => b.disabled = false);
+  updateOfflineStatus();
+}
+
+function updateOfflineStatus() {
+  const statusEl = document.getElementById("offline-status");
+  const netEl = document.getElementById("net-pill");
+  if (netEl) {
+    netEl.textContent = navigator.onLine ? "🟢 온라인" : "🔴 오프라인";
+    netEl.classList.toggle("off", !navigator.onLine);
+  }
+  if (!statusEl) return;
+  let info = null;
+  try { info = JSON.parse(localStorage.getItem(OFFLINE_STORAGE_KEY) || "null"); } catch {}
+  if (!info) { statusEl.textContent = "아직 저장하지 않았습니다."; return; }
+  const t = new Date(info.at);
+  const when = `${t.getMonth() + 1}/${t.getDate()} ${String(t.getHours()).padStart(2, "0")}:${String(t.getMinutes()).padStart(2, "0")}`;
+  statusEl.textContent = `✅ ${when} 저장 완료 · ${info.files}개 파일${info.audio ? " (도슨트 음성 포함)" : ""}${info.failed ? ` · ${info.failed}개 실패 (다시 눌러 주세요)` : ""}`;
+}
+
+function renderEssentials(ess, itinerary) {
+  const panel = document.getElementById("panel-essentials");
+  if (!panel || !ess) return;
+
+  const weatherHtml = ess.weather.cities.map(c => `
+    <div class="ess-weather">
+      <b>${c.city}</b> <small>${c.dates}</small>
+      <div class="ess-temp">${c.low}° ~ ${c.high}° <small>평균 최저 ~ 최고</small></div>
+      <div class="ess-meta">☔ 2월 비 오는 날 평균 ${c.rainDays}일 · ${c.sunlight}</div>
+      <div>${c.note}</div>
+    </div>`).join("");
+
+  let packed = {};
+  try { packed = JSON.parse(localStorage.getItem(PACK_STORAGE_KEY) || "{}"); } catch {}
+  const totalPack = ess.packing.groups.reduce((n, g) => n + g.items.length, 0);
+  const packHtml = ess.packing.groups.map((g, gi) => `
+    <div class="pack-group"><h4>${g.name}</h4>
+      ${g.items.map((it, ii) => {
+        const id = gi + "-" + ii;
+        return `<label class="${packed[id] ? "done" : ""}"><input type="checkbox" data-pack-id="${id}" ${packed[id] ? "checked" : ""}/><span>${it}</span></label>`;
+      }).join("")}
+    </div>`).join("");
+
+  const emgHtml = ess.emergency.groups.map(g => `
+    <div class="emg-group"><h4>${g.name}</h4>
+      ${g.items.map(it => `<div class="emg-item">
+        <div>${it.label}${it.note ? `<small>${it.note}</small>` : ""}</div>
+        ${it.number ? `<a class="emg-call${it.number === "112" ? " emg-112" : ""}" href="${telHref(it.number)}">📞 ${it.number}</a>` : ""}
+      </div>`).join("")}
+    </div>`).join("");
+
+  const pl = ess.emergency.passportLoss;
+  const air = ess.airportBackup;
+  const walkRows = (itinerary.days || []).filter(d => d.walking).map(d => `
+    <tr><td><b>${d.dayNum}</b></td><td>${d.walking.km}km</td><td>${d.walking.steps.toLocaleString("ko-KR")}보</td><td>${d.walking.levelLabel}</td></tr>`).join("");
+  const assets = collectLocalAssets(true);
+
+  panel.innerHTML = `
+    <h2>${ess.title}</h2>
+    <p class="muted">${ess.subtitle}</p>
+
+    <section class="card" id="offline-card">
+      <h3>${ess.offline.title} <span class="net-pill" id="net-pill"></span></h3>
+      <p>${ess.offline.desc}</p>
+      <div class="offline-row">
+        <button type="button" class="btn" data-offline-save="basic">📥 오프라인 저장 (일정·예약·사진)</button>
+        <button type="button" class="btn ghost" data-offline-save="audio">🎧 도슨트 음성 ${assets.audioCount}개까지 저장 (+약 24MB)</button>
+        <button type="button" class="btn ghost" id="install-app" hidden>📲 홈 화면에 앱 설치</button>
+      </div>
+      <div class="offline-status" id="offline-status" role="status"></div>
+      <ul class="ess-steps">${ess.offline.notes.map(n => `<li>${n}</li>`).join("")}</ul>
+    </section>
+
+    <section class="card">
+      <h3>${ess.weather.title}</h3>
+      <div class="ess-grid">${weatherHtml}</div>
+      <div class="ess-src">출처: ${ess.weather.source} · 실제 날씨는 출발 1주 전 예보를 확인하세요.</div>
+    </section>
+
+    <section class="card">
+      <h3>${ess.power.title}</h3>
+      <ul class="ess-steps">${ess.power.items.map(i => `<li>${i}</li>`).join("")}</ul>
+    </section>
+
+    <section class="card">
+      <h3>${ess.packing.title}</h3>
+      <p class="pack-progress" id="pack-progress"></p>
+      <div class="ess-grid">${packHtml}</div>
+    </section>
+
+    <section class="card">
+      <h3>${ess.emergency.title}</h3>
+      ${emgHtml}
+      <div class="ess-src">출처: ${ess.emergency.source}</div>
+    </section>
+
+    <section class="card">
+      <h3>${pl.title}</h3>
+      <ol class="ess-steps">${pl.steps.map(s => `<li>${s}</li>`).join("")}</ol>
+      <div class="daytip">💡 ${pl.tip}</div>
+    </section>
+
+    <section class="card">
+      <h3>${air.title}</h3>
+      <p>${air.planA}</p>
+      <p class="muted">${air.whenToUse}</p>
+      ${air.options.map(o => `<div class="air-opt"><b>${o.name}</b><br>${o.detail}<br><b class="cost">${o.cost}</b><br><small class="muted">${o.why}</small></div>`).join("")}
+    </section>
+
+    <section class="card">
+      <h3>🚶 날짜별 걷는 양 (장모님 동선 체크)</h3>
+      <table class="walk-table">
+        <thead><tr><th>일정</th><th>거리</th><th>걸음 수</th><th>강도</th></tr></thead>
+        <tbody>${walkRows}</tbody>
+      </table>
+      <div class="ess-src">관람·쇼핑 중 실내 이동을 포함한 추정치입니다 (1km ≈ 1,350~1,400보). 쉬어가는 곳은 일정표 각 날짜 카드 아래에 있습니다.</div>
+    </section>
+  `;
+
+  const updatePackProgress = () => {
+    const n = Object.values(packed).filter(Boolean).length;
+    document.getElementById("pack-progress").textContent = `${n} / ${totalPack} 준비 완료`;
+  };
+  updatePackProgress();
+  panel.querySelectorAll("[data-pack-id]").forEach(cb => cb.addEventListener("change", () => {
+    packed[cb.dataset.packId] = cb.checked;
+    cb.closest("label").classList.toggle("done", cb.checked);
+    try { localStorage.setItem(PACK_STORAGE_KEY, JSON.stringify(packed)); } catch {}
+    updatePackProgress();
+  }));
+
+  panel.querySelectorAll("[data-offline-save]").forEach(btn =>
+    btn.addEventListener("click", () => saveForOffline(btn.dataset.offlineSave === "audio")));
+  const installBtn = document.getElementById("install-app");
+  if (deferredInstallPrompt) installBtn.hidden = false;
+  installBtn.addEventListener("click", async () => {
+    if (!deferredInstallPrompt) return;
+    deferredInstallPrompt.prompt();
+    await deferredInstallPrompt.userChoice.catch(() => {});
+    deferredInstallPrompt = null;
+    installBtn.hidden = true;
+  });
+  updateOfflineStatus();
+}
+
+window.addEventListener("online", updateOfflineStatus);
+window.addEventListener("offline", updateOfflineStatus);
+window.addEventListener("beforeinstallprompt", e => {
+  e.preventDefault();
+  deferredInstallPrompt = e;
+  const btn = document.getElementById("install-app");
+  if (btn) btn.hidden = false;
+});
+if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+}
+
 // Master Initialization on window load (wedding/honeymoon pattern)
 window.onload = function() {
   loadVouchers();
@@ -2793,6 +3110,7 @@ window.onload = function() {
       renderLanguageTab(travelData.travelPhrases);
       renderVideosTab(travelData.referenceVideos);
       renderTimetable(travelData.itinerary);
+      renderEssentials(travelData.travelEssentials, travelData.itinerary);
       renderFooter(travelData.meta.footer);
       updateDDay(travelData.meta.dday.targetDate);
     }

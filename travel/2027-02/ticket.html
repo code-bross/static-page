@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="ko">
 <head>
+<link rel="manifest" href="manifest.webmanifest"/>
+<meta name="theme-color" content="#22405c"/>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
@@ -69,6 +71,11 @@ if (!ticket || !image) {
     event.currentTarget.setAttribute("aria-pressed", String(zoomed));
     event.currentTarget.textContent = zoomed ? "화면 너비에 맞추기" : "원본 크기로 보기";
   });
+}
+</script>
+<script>
+if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 }
 </script>
 </body>
