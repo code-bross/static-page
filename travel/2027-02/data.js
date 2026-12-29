@@ -634,7 +634,9 @@ window.TRAVEL_DATA = {
                 "img": "images/day2_louvre_pyramid.jpg",
                 "imgCaption": "루브르 유리 피라미드 (Pyramide du Louvre, 1989)"
               }
-            ]
+            ],
+            "routeGuide": "louvre",
+            "routeMap": "ground"
           },
           {
             "time": "09:00",
@@ -734,7 +736,9 @@ window.TRAVEL_DATA = {
                 "img": "images/docent/day-2-stop-3-s4.jpg",
                 "imgCaption": "다비드 〈나폴레옹 대관식〉 (루브르 드농관)"
               }
-            ]
+            ],
+            "routeGuide": "louvre",
+            "routeMap": "first"
           },
           {
             "time": "11:50",
@@ -807,7 +811,9 @@ window.TRAVEL_DATA = {
                 "img": "images/docent/day-2-stop-4-s2.jpg",
                 "imgCaption": "루브르 리슐리외관 마를리 안뜰 (Cour Marly)"
               }
-            ]
+            ],
+            "routeGuide": "louvre",
+            "routeMap": "richelieu"
           },
           {
             "time": "12:45",
@@ -9590,6 +9596,212 @@ window.TRAVEL_DATA = {
               "sec": "day-4-stop-7-s4",
               "lat": 48.81875,
               "lng": 2.11292
+            }
+          ]
+        }
+      ]
+    },
+    "louvre": {
+      "title": "루브르 관람 루트보기",
+      "intro": "번호 순서대로 따라가며 핀을 누르면 해당 작품의 도슨트 해설로 연결됩니다. 평면도는 건물 날개 배치만 보여 주는 개략도이고 핀 위치는 대략적입니다. 층 표기는 루브르 공식(0층 = 한국식 1층)이며, 전시실 폐쇄·작품 이동이 잦으니 현장 안내판과 공식 앱을 우선하세요.",
+      "maps": [
+        {
+          "id": "ground",
+          "label": "지하 · 0층",
+          "sub": "피라미드 · 중세 루브르 · 쉴리관",
+          "type": "image",
+          "image": "images/route/louvre_plan.jpg",
+          "w": 1390,
+          "h": 780,
+          "orient": "위쪽 = 북쪽(리볼리 거리) · 아래쪽 = 센강",
+          "credit": "Louvre plan with wings © Paris 16 · CC BY-SA 4.0 · Wikimedia Commons (일부 잘라내고 핀 추가)",
+          "creditUrl": "https://commons.wikimedia.org/wiki/File:Louvre_plan_with_wings.svg",
+          "points": [
+            {
+              "n": "1",
+              "title": "유리 피라미드 · 나폴레옹 홀",
+              "sec": "day-2-stop-2-s2",
+              "x": 572,
+              "y": 380,
+              "note": "지하 안내 데스크 앞 집결 → 쉴리관 입구로"
+            },
+            {
+              "n": "2",
+              "title": "중세 루브르 해자 (쉴리 −1층)",
+              "sec": "day-2-stop-2-s1",
+              "x": 945,
+              "y": 430,
+              "via": [
+                [
+                  760,
+                  375
+                ],
+                [
+                  900,
+                  375
+                ]
+              ],
+              "note": "필리프 2세 요새의 성벽 기단"
+            },
+            {
+              "n": "3",
+              "title": "타니스의 대스핑크스 (쉴리 −1층 · 338실)",
+              "sec": "day-2-stop-3-s0",
+              "x": 950,
+              "y": 570,
+              "note": "이집트관 입구의 화강암 스핑크스"
+            },
+            {
+              "n": "4",
+              "title": "밀로의 비너스 (쉴리 0층 · 345실)",
+              "sec": "day-2-stop-3-s3",
+              "x": 1060,
+              "y": 580,
+              "note": "그리스·로마 조각 → 다루 계단으로 이동"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "label": "1층 드농관",
+          "sub": "니케 · 모나리자 · 프랑스 회화",
+          "type": "image",
+          "image": "images/route/louvre_denon.jpg",
+          "w": 1220,
+          "h": 520,
+          "orient": "위쪽 = 나폴레옹 안뜰(피라미드) · 아래쪽 = 센강",
+          "credit": "Louvre plan with wings © Paris 16 · CC BY-SA 4.0 · Wikimedia Commons (일부 잘라내고 핀 추가)",
+          "creditUrl": "https://commons.wikimedia.org/wiki/File:Louvre_plan_with_wings.svg",
+          "points": [
+            {
+              "n": "1",
+              "title": "사모트라케의 니케 (다루 계단)",
+              "sec": "day-2-stop-3-s2",
+              "x": 580,
+              "y": 120,
+              "note": "계단 꼭대기 · 1층 진입"
+            },
+            {
+              "n": "2",
+              "title": "아폴론 갤러리 (705실)",
+              "sec": "day-2-stop-3-s4",
+              "x": 1120,
+              "y": 300,
+              "via": [
+                [
+                  920,
+                  150
+                ],
+                [
+                  1100,
+                  160
+                ]
+              ],
+              "note": "프랑스 왕실 보석 · 천장화"
+            },
+            {
+              "n": "3",
+              "title": "그랑드 갤러리 · 이탈리아 회화",
+              "sec": "day-2-stop-3-s4",
+              "x": 800,
+              "y": 450,
+              "via": [
+                [
+                  1120,
+                  460
+                ]
+              ],
+              "note": "다빈치·라파엘로의 르네상스 회화"
+            },
+            {
+              "n": "4",
+              "title": "모나리자 · 가나의 혼인잔치 (711실)",
+              "sec": "day-2-stop-3-s1",
+              "x": 536,
+              "y": 320,
+              "via": [
+                [
+                  600,
+                  460
+                ]
+              ],
+              "note": "국가의 방 — 관람 줄 별도"
+            },
+            {
+              "n": "5",
+              "title": "나폴레옹 대관식 (702실 다뤼)",
+              "sec": "day-2-stop-3-s4",
+              "x": 740,
+              "y": 150,
+              "via": [
+                [
+                  536,
+                  180
+                ]
+              ],
+              "note": "다비드의 신고전주의 대작"
+            },
+            {
+              "n": "6",
+              "title": "메두사호의 뗏목 · 민중을 이끄는 자유 (700실 몰리앵)",
+              "sec": "day-2-stop-3-s4",
+              "x": 320,
+              "y": 150,
+              "note": "낭만주의 — 투어 마무리"
+            }
+          ]
+        },
+        {
+          "id": "richelieu",
+          "label": "리슐리외관",
+          "sub": "마를리 안뜰 · 나폴레옹 3세 아파트",
+          "type": "image",
+          "image": "images/route/louvre_richelieu.jpg",
+          "w": 1200,
+          "h": 460,
+          "orient": "위쪽 = 북쪽(리볼리 거리) · 아래쪽 = 나폴레옹 안뜰",
+          "credit": "Louvre plan with wings © Paris 16 · CC BY-SA 4.0 · Wikimedia Commons (일부 잘라내고 핀 추가)",
+          "creditUrl": "https://commons.wikimedia.org/wiki/File:Louvre_plan_with_wings.svg",
+          "points": [
+            {
+              "n": "1",
+              "title": "마를리 안뜰 (0층)",
+              "sec": "day-2-stop-4-s2",
+              "x": 310,
+              "y": 220,
+              "note": "나폴레옹 홀 → 리슐리외 입구로"
+            },
+            {
+              "n": "2",
+              "title": "함무라비 법전 (0층 · 227실)",
+              "sec": "day-2-stop-4-s2",
+              "x": 1020,
+              "y": 260,
+              "via": [
+                [
+                  520,
+                  390
+                ],
+                [
+                  1000,
+                  390
+                ]
+              ],
+              "note": "메소포타미아관"
+            },
+            {
+              "n": "3",
+              "title": "나폴레옹 3세의 아파트 (1층)",
+              "sec": "day-2-stop-4-s1",
+              "x": 320,
+              "y": 380,
+              "via": [
+                [
+                  680,
+                  400
+                ]
+              ],
+              "note": "계단으로 1층 이동 · 그랑 살롱"
             }
           ]
         }
