@@ -202,6 +202,7 @@ footer{color:var(--muted);font-size:13px;margin-top:36px;border-top:1px solid va
 .mapbtn{display:inline-flex;align-items:center;gap:4px;margin-top:6px;background:var(--surface2);border:1px solid var(--line);color:var(--navy)!important;text-decoration:none;font-size:13px;font-weight:700;padding:5px 10px;border-radius:999px}
 .mapbtn:hover,.map-controls button:enabled:hover{background:var(--chip)}
 button.mapbtn{font-family:inherit;line-height:inherit;text-align:left;cursor:pointer}
+button.mapbtn:disabled{opacity:.45;cursor:default}
 .shortsbtn{display:inline-flex;align-items:center;gap:4px;margin-top:6px;background:#fff1f2;border:1px solid #fecdd3;color:#be123c!important;text-decoration:none;font-size:13px;font-weight:700;padding:5px 10px;border-radius:999px;transition:background .15s ease,transform .15s ease}
 .shortsbtn:hover{background:#ffe4e6;transform:translateY(-1px)}
 .rest-actions .shortsbtn{margin-top:0;font-size:13.5px;padding:4px 11px}
@@ -403,7 +404,7 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
 .docent-sec-head h4.docent-h3{margin:0;font-family:"Noto Serif KR",serif;font-size:15px;color:var(--accent);font-weight:700}
 .docent-sec-tts{margin-top:0!important;padding:4px 10px!important;font-size:12px!important}
 .docent-sec-fig{margin:8px 0;border-radius:9px;overflow:hidden;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.08)}
-.docent-sec-fig img{display:block;width:100%;max-height:240px;object-fit:cover;cursor:zoom-in}
+.docent-sec-fig img{display:block;width:auto;height:auto;max-width:100%;max-height:min(60vh,440px);margin:0 auto;object-fit:contain;cursor:zoom-in}
 .docent-sec-cap{padding:5px 9px;font-size:11.5px;color:var(--muted)}
 .docent-sec-audio{width:100%;height:34px;margin:6px 0 8px}
 .vid-country{margin-top:20px}
@@ -426,7 +427,7 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
 .masterpiece-wrap{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}
 .masterpiece-grid{display:flex;flex-direction:column;gap:10px;margin-top:10px}
 .masterpiece-card{display:flex;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:11px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
-.masterpiece-img{width:128px;height:104px;object-fit:cover;border-radius:8px;flex-shrink:0;cursor:zoom-in}
+.masterpiece-img{width:128px;height:128px;object-fit:contain;background:rgba(0,0,0,.18);border-radius:8px;flex-shrink:0;cursor:zoom-in}
 .masterpiece-info{display:flex;flex-direction:column;justify-content:center;min-width:0}
 .masterpiece-title{font-size:14.5px;font-weight:800;color:var(--ink);margin-bottom:2px}
 .masterpiece-artist{font-size:12.5px;color:var(--gold);font-weight:700;margin-bottom:5px}
@@ -436,6 +437,46 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
 .guide-modal-content{background:var(--surface);color:var(--ink);width:100%;max-width:680px;max-height:86vh;overflow-y:auto;border:1px solid var(--line);border-radius:18px;padding:24px;position:relative;box-shadow:0 22px 48px rgba(0,0,0,.35);animation:docentFade .24s ease}
 .modal-close-btn{position:absolute;top:15px;right:16px;background:var(--surface2);border:1px solid var(--line);width:36px;height:36px;border-radius:50%;font-size:21px;line-height:1;color:var(--ink);cursor:pointer}
 .modal-header-title{font-family:"Noto Serif KR",serif;font-size:21px;font-weight:700;color:var(--accent);margin:0 0 10px;padding-right:42px}
+/* 관람 루트보기 */
+.rt-content{max-width:760px;padding:20px}
+.rt-intro{font-size:13px;color:var(--muted);margin:0 0 12px;line-height:1.55}
+.rt-tabs{display:flex;gap:6px;overflow-x:auto;margin-bottom:10px;padding-bottom:2px}
+.rt-tabs button{appearance:none;flex:0 0 auto;border:1.5px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:13.5px;font-weight:800;padding:7px 12px;border-radius:999px;cursor:pointer;line-height:1.25;text-align:left}
+.rt-tabs button small{display:block;font-size:11px;font-weight:600;color:var(--muted)}
+.rt-tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.rt-tabs button[aria-selected="true"] small{color:inherit;opacity:.8}
+.rt-viewer{position:relative;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#ece5d8}
+.rt-scroll{overflow:auto;max-height:52vh;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.rt-stage{position:relative;width:100%;min-width:100%}
+.rt-stage img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none}
+.rt-stage svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.rt-seg{fill:none;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.rt-seg.todo{stroke:#22405c;stroke-width:3;stroke-dasharray:7 6;opacity:.75}
+.rt-seg.done{stroke:#eb6440;stroke-width:5}
+.rt-pin{position:absolute;transform:translate(-50%,-50%);min-width:30px;height:30px;padding:0 6px;border-radius:999px;border:2.5px solid #fff;background:#326a94;color:#fff;font:800 13.5px/1 system-ui,sans-serif;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 10px #0f172a59;transition:transform .15s ease,background .15s ease}
+.rt-pin.done{background:#eb6440}
+.rt-pin.active{background:#eb6440;transform:translate(-50%,-50%) scale(1.28);z-index:2;box-shadow:0 0 0 5px #eb644055,0 4px 14px #0f172a66}
+.rt-pin:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.rt-zoom{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:4px;z-index:3}
+.rt-zoom button{width:34px;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:18px;font-weight:800;cursor:pointer;box-shadow:0 2px 6px #0003}
+.rt-geo{height:52vh;min-height:300px}
+.rt-geo-icon{background:none;border:none}
+.rt-geo-icon .rt-pin{position:static;transform:none}
+.rt-geo-icon .rt-pin.active{transform:scale(1.28)}
+.rt-meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);margin:6px 2px 0}
+.rt-meta a{font-weight:600}
+.rt-card{margin-top:12px;background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.rt-card-title{font-weight:800;font-size:15.5px;margin:0 0 3px}
+.rt-card-title b{color:#eb6440;margin-right:4px}
+.rt-card-sub{font-size:13px;color:var(--muted);margin:0 0 10px;line-height:1.5}
+.rt-card-actions{display:flex;gap:6px;flex-wrap:wrap}
+.rt-course{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-top:12px;font-size:12.5px}
+.rt-course button{appearance:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:12.5px;font-weight:700;padding:4px 9px;border-radius:999px;cursor:pointer}
+.rt-course button.active{background:#eb6440;border-color:#eb6440;color:#fff}
+.rt-course .rt-arrow{color:var(--muted)}
+.docent-sec-card.rt-flash{animation:rtFlash 1.8s ease}
+@keyframes rtFlash{0%,40%{box-shadow:0 0 0 3px #eb6440}100%{box-shadow:0 0 0 0 transparent}}
+@media (prefers-reduced-motion: reduce){.rt-pin,.docent-sec-card.rt-flash{transition:none;animation:none}}
 /* 타임테이블 표 (글 전용 모드 & 상단 타임테이블 탭) */
 .heading-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .mode-toggle-btn{appearance:none;border:1.5px solid var(--navy);background:var(--surface);color:var(--navy);font:inherit;font-size:13.5px;font-weight:800;padding:7px 13px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:5px}
@@ -485,7 +526,7 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
   .tt-time{width:64px;font-size:13px}
   .tt-table th,.tt-table td{padding:8px 6px}
 }
-@media(max-width:580px){.masterpiece-card{flex-direction:column}.masterpiece-img{width:100%;height:176px}}
+@media(max-width:580px){.masterpiece-card{flex-direction:column}.masterpiece-img{width:100%;height:auto;max-height:min(60vh,420px)}}
 @media(max-width:680px){.rest-photo-grid,.rest-card-photos{grid-template-columns:1fr 1fr}.rest-photo-grid .photo-tile:first-child,.rest-card-photos .photo-tile:first-child{grid-column:1 / -1}.rest-photo-grid .photo-tile:first-child img,.rest-card-photos .photo-tile:first-child img{height:146px}}
 @media(max-width:960px){.trip-layout{grid-template-columns:minmax(0,1fr)}.map-card{position:static;grid-row:1}#trip-map{height:280px}}
 
@@ -645,6 +686,13 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
   <div class="guide-modal-content">
     <button type="button" class="modal-close-btn" aria-label="닫기" onclick="closeGuideModal()">×</button>
     <div id="guide-modal-body"></div>
+  </div>
+</div>
+
+<div id="route-modal" class="guide-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="route-modal-title" onclick="closeRouteGuide(event)">
+  <div class="guide-modal-content rt-content">
+    <button type="button" class="modal-close-btn" aria-label="닫기" onclick="closeRouteGuide()">×</button>
+    <div id="route-modal-body"></div>
   </div>
 </div>
 
@@ -1343,8 +1391,12 @@ function renderItinerary(itinerary) {
       const shortsBtnHtml = item.shortsUrl
         ? `<a class="shortsbtn" href="${item.shortsUrl}" target="_blank" rel="noopener" title="${safeEsc(item.shortsTitle || '쇼츠 영상 보기')}">${item.shortsLabel || "▶ 쇼츠 보기"}</a>`
         : "";
-      const linksHtml = ((item.links || []).length > 0 || shortsBtnHtml) ? `
+      const routeBtnHtml = item.routeGuide
+        ? `<button type="button" class="mapbtn" onclick="event.stopPropagation(); openRouteGuide('${item.routeGuide}', '${item.routeMap || ""}')">🗺️ 관람 루트보기</button>`
+        : "";
+      const linksHtml = ((item.links || []).length > 0 || shortsBtnHtml || routeBtnHtml) ? `
         <span class="place-links">
+          ${routeBtnHtml}
           ${(item.links || []).map(l => `<a class="mapbtn" href="${l.url}" target="_blank" rel="noopener">${l.text}</a>`).join("")}
           ${shortsBtnHtml}
         </span>
@@ -2248,7 +2300,7 @@ function renderDocentSections(item) {
     const heading = sec.title || "📌 개요";
     const cap = sec.imgCaption || sec.title || item.title;
     return `
-      <div class="docent-sec-card">
+      <div class="docent-sec-card" data-sec="${sec.id}">
         <div class="docent-sec-head">
           <h4 class="docent-h3">${heading}</h4>
           ${sec.audio ? `
@@ -2479,6 +2531,181 @@ function closeGuideModal(e) {
   document.body.style.overflow = "";
 }
 
+// ===== 관람 루트보기 (평면도/지도 위 번호 핀 + 경로선) =====
+let routeState = null;
+const rtEsc = s => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+const rtItemIdOfSec = secId => secId.replace(/-s\d+$/, "");
+
+function rtDistanceM(a, b) {
+  const R = 6371000, toRad = d => d * Math.PI / 180;
+  const dLat = toRad(b.lat - a.lat), dLng = toRad(b.lng - a.lng);
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(a.lat)) * Math.cos(toRad(b.lat)) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+
+function openRouteGuide(guideId, mapId) {
+  const guide = travelData?.routeGuides?.[guideId];
+  if (!guide) return;
+  stopDocentTTS();
+  const mapIdx = Math.max(0, guide.maps.findIndex(m => m.id === mapId));
+  routeState = { guide, mapIdx, step: 0, zoom: 1, leaflet: null };
+  document.getElementById("route-modal").classList.add("active");
+  document.body.style.overflow = "hidden";
+  renderRouteMap();
+}
+
+function closeRouteGuide(e) {
+  if (e && e.target && e.target.id !== "route-modal" && !e.target.classList.contains("modal-close-btn")) return;
+  document.getElementById("route-modal")?.classList.remove("active");
+  if (routeState?.leaflet) routeState.leaflet.remove();
+  routeState = null;
+  document.body.style.overflow = "";
+}
+
+function switchRouteMap(idx) {
+  if (!routeState) return;
+  if (routeState.leaflet) { routeState.leaflet.remove(); routeState.leaflet = null; }
+  Object.assign(routeState, { mapIdx: idx, step: 0, zoom: 1 });
+  renderRouteMap();
+}
+
+function rtPathPoints(map, i) {
+  const p = map.points[i], prev = map.points[i - 1];
+  return [[prev.x, prev.y], ...(p.via || []), [p.x, p.y]];
+}
+
+function renderRouteMap() {
+  const { guide, mapIdx } = routeState;
+  const map = guide.maps[mapIdx];
+  const body = document.getElementById("route-modal-body");
+  const tabs = guide.maps.map((m, i) => `<button type="button" role="tab" aria-selected="${i === mapIdx}" onclick="switchRouteMap(${i})">${rtEsc(m.label)}<small>${rtEsc(m.sub || "")}</small></button>`).join("");
+  let viewer;
+  if (map.type === "geo") {
+    viewer = `<div class="rt-viewer"><div id="rt-geo" class="rt-geo" role="application" aria-label="${rtEsc(map.label)} 지도"></div></div>`;
+  } else {
+    const segs = map.points.slice(1).map((_, k) => `<polyline class="rt-seg" data-seg="${k + 1}" points="${rtPathPoints(map, k + 1).map(xy => xy.join(",")).join(" ")}"/>`).join("");
+    const pins = map.points.map((p, i) => `<button type="button" class="rt-pin" data-step="${i}" style="left:${(p.x / map.w * 100).toFixed(2)}%;top:${(p.y / map.h * 100).toFixed(2)}%" aria-label="${rtEsc(p.n + ". " + p.title)}" onclick="selectRouteStep(${i})">${rtEsc(p.n)}</button>`).join("");
+    viewer = `
+      <div class="rt-viewer">
+        <div class="rt-zoom"><button type="button" aria-label="확대" onclick="zoomRouteMap(1)">＋</button><button type="button" aria-label="축소" onclick="zoomRouteMap(-1)">－</button></div>
+        <div class="rt-scroll" id="rt-scroll">
+          <div class="rt-stage" id="rt-stage">
+            <img src="${map.image}" alt="${rtEsc(map.label + " 평면도")}" width="${map.w}" height="${map.h}"/>
+            <svg viewBox="0 0 ${map.w} ${map.h}" preserveAspectRatio="none" aria-hidden="true">${segs}</svg>
+            ${pins}
+          </div>
+        </div>
+      </div>`;
+  }
+  const course = map.points.map((p, i) => `${i ? '<span class="rt-arrow">→</span>' : ""}<button type="button" data-course="${i}" onclick="selectRouteStep(${i})">${rtEsc(p.n)}. ${rtEsc(p.title)}</button>`).join("");
+  body.innerHTML = `
+    <h3 class="modal-header-title" id="route-modal-title">🗺️ ${rtEsc(guide.title)}</h3>
+    <p class="rt-intro">${rtEsc(guide.intro || "")}</p>
+    <div class="rt-tabs" role="tablist">${tabs}</div>
+    ${viewer}
+    <div class="rt-meta"><span>${rtEsc(map.orient || "")}</span><span>${map.creditUrl ? `<a href="${map.creditUrl}" target="_blank" rel="noopener">${rtEsc(map.credit)}</a>` : rtEsc(map.credit || "")}</span></div>
+    <div class="rt-card" id="rt-card" aria-live="polite"></div>
+    <div class="rt-course">${course}</div>`;
+  if (map.type === "geo") initRouteGeo(map);
+  selectRouteStep(0, true);
+}
+
+function initRouteGeo(map) {
+  const el = document.getElementById("rt-geo");
+  if (!window.L) {
+    el.innerHTML = `<p class="rt-intro" style="padding:16px">지도를 불러오지 못했습니다(오프라인). 아래 코스 목록과 해설을 이용하세요.</p>`;
+    return;
+  }
+  const lm = L.map(el, { zoomControl: true, scrollWheelZoom: false });
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>', maxZoom: 19
+  }).addTo(lm);
+  const segs = map.points.slice(1).map((p, k) => L.polyline([[map.points[k].lat, map.points[k].lng], [p.lat, p.lng]], { className: "rt-seg" }).addTo(lm));
+  const markers = map.points.map((p, i) => L.marker([p.lat, p.lng], {
+    title: `${p.n}. ${p.title}`,
+    icon: L.divIcon({ className: "rt-geo-icon", html: `<span class="rt-pin" data-step="${i}">${rtEsc(p.n)}</span>`, iconSize: [30, 30], iconAnchor: [15, 15] })
+  }).on("click", () => selectRouteStep(i)).addTo(lm));
+  lm.fitBounds(L.latLngBounds(map.points.map(p => [p.lat, p.lng])), { padding: [40, 40] });
+  routeState.leaflet = lm;
+  routeState.geo = { segs, markers };
+  setTimeout(() => lm.invalidateSize(), 60);
+}
+
+function zoomRouteMap(dir) {
+  if (!routeState) return;
+  const sc = document.getElementById("rt-scroll"), stage = document.getElementById("rt-stage");
+  if (!sc || !stage) return;
+  const cx = (sc.scrollLeft + sc.clientWidth / 2) / sc.scrollWidth, cy = (sc.scrollTop + sc.clientHeight / 2) / sc.scrollHeight;
+  routeState.zoom = Math.min(3, Math.max(1, routeState.zoom + dir * 0.5));
+  stage.style.width = `${routeState.zoom * 100}%`;
+  sc.scrollLeft = cx * sc.scrollWidth - sc.clientWidth / 2;
+  sc.scrollTop = cy * sc.scrollHeight - sc.clientHeight / 2;
+}
+
+function selectRouteStep(i, initial) {
+  if (!routeState) return;
+  const map = routeState.guide.maps[routeState.mapIdx];
+  const n = map.points.length;
+  i = Math.max(0, Math.min(n - 1, i));
+  routeState.step = i;
+  const p = map.points[i];
+  const body = document.getElementById("route-modal-body");
+  body.querySelectorAll(".rt-pin[data-step]").forEach(el => {
+    const s = Number(el.dataset.step);
+    el.classList.toggle("active", s === i);
+    el.classList.toggle("done", s < i);
+  });
+  body.querySelectorAll(".rt-seg").forEach((el, k) => {
+    el.classList.toggle("done", k + 1 <= i);
+    el.classList.toggle("todo", k + 1 > i);
+  });
+  body.querySelectorAll("[data-course]").forEach(el => el.classList.toggle("active", Number(el.dataset.course) === i));
+
+  let moveInfo = "";
+  if (map.type === "geo" && i > 0) {
+    const m = rtDistanceM(map.points[i - 1], p) * 1.25;
+    moveInfo = `이전 지점에서 약 ${m >= 1000 ? (m / 1000).toFixed(1) + "km" : Math.round(m / 10) * 10 + "m"} · 도보 약 ${Math.max(1, Math.round(m / 75))}분`;
+  }
+  const secItem = itemById[rtItemIdOfSec(p.sec)];
+  const sec = secItem?.docent_sections?.find(s => s.id === p.sec);
+  const sub = [p.note, moveInfo, sec ? `해설: ${sec.title}` : ""].filter(Boolean).map(rtEsc).join(" · ");
+  document.getElementById("rt-card").innerHTML = `
+    <p class="rt-card-title"><b>${rtEsc(p.n)}</b>${rtEsc(p.title)}</p>
+    <p class="rt-card-sub">${sub}</p>
+    <div class="rt-card-actions">
+      <button type="button" class="mapbtn" onclick="selectRouteStep(${i - 1})" ${i === 0 ? "disabled" : ""}>◀ 이전</button>
+      ${sec ? `<button type="button" class="mapbtn" onclick="openRouteSection('${p.sec}')">🎧 이 장소 해설 보기</button>` : ""}
+      <button type="button" class="mapbtn" onclick="selectRouteStep(${i + 1})" ${i === n - 1 ? "disabled" : ""}>다음 ▶</button>
+    </div>`;
+
+  if (map.type === "geo") {
+    if (routeState.leaflet && !initial) routeState.leaflet.panTo([p.lat, p.lng]);
+  } else if (!initial || routeState.zoom > 1) {
+    const sc = document.getElementById("rt-scroll");
+    const stage = document.getElementById("rt-stage");
+    if (sc && stage) {
+      sc.scrollTo({
+        left: p.x / map.w * stage.offsetWidth - sc.clientWidth / 2,
+        top: p.y / map.h * stage.offsetHeight - sc.clientHeight / 2,
+        behavior: initial ? "auto" : "smooth"
+      });
+    }
+  }
+}
+
+function openRouteSection(secId) {
+  closeRouteGuide();
+  openGuideModal(rtItemIdOfSec(secId));
+  const card = document.querySelector(`#guide-modal-body .docent-sec-card[data-sec="${secId}"]`);
+  if (!card) return;
+  requestAnimationFrame(() => {
+    card.scrollIntoView({ block: "start", behavior: "smooth" });
+    card.classList.remove("rt-flash");
+    void card.offsetWidth;
+    card.classList.add("rt-flash");
+  });
+}
+
 function openImageLightbox(src, caption) {
   if (!src) return;
   const box = document.getElementById("img-lightbox");
@@ -2609,6 +2836,8 @@ document.addEventListener("keydown", e => {
   if (e.key === "Escape") {
     if (document.getElementById("img-lightbox")?.classList.contains("open")) {
       closeImageLightbox();
+    } else if (document.getElementById("route-modal")?.classList.contains("active")) {
+      closeRouteGuide();
     } else if (menuOpen) {
       closeMenuModal();
     } else {

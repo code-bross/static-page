@@ -2256,7 +2256,7 @@ window.TRAVEL_DATA = {
             "links": [
               {
                 "url": "https://www.tourlive.co.kr/tour/1429#%ED%88%AC%EC%96%B4%EC%BD%94%EC%8A%A4",
-                "text": "🗺️ 베르사유 내부관람 루트보기 (투어라이브)"
+                "text": "🔗 투어라이브 코스 참고 (외부)"
               },
               {
                 "url": "https://www.youtube.com/watch?v=jsgv3RyGH4I",
@@ -2339,7 +2339,9 @@ window.TRAVEL_DATA = {
                 "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20151226_176%2Fgnnleesh2_14510969413757XGsY_JPEG%2FIMG_1784.JPG&type=sc960_832",
                 "imgCaption": "베르사유 대리석 안뜰 (Cour de Marbre)"
               }
-            ]
+            ],
+            "routeGuide": "versailles",
+            "routeMap": "ground"
           },
           {
             "time": "09:15",
@@ -2349,7 +2351,7 @@ window.TRAVEL_DATA = {
             "links": [
               {
                 "url": "https://www.tourlive.co.kr/tour/1429#%ED%88%AC%EC%96%B4%EC%BD%94%EC%8A%A4",
-                "text": "🗺️ 베르사유 내부관람 루트보기 (투어라이브)"
+                "text": "🔗 투어라이브 코스 참고 (외부)"
               },
               {
                 "url": "https://www.youtube.com/watch?v=jsgv3RyGH4I&t=1121s",
@@ -2459,7 +2461,9 @@ window.TRAVEL_DATA = {
                 "img": "images/docent/day-4-stop-3-s7.jpg",
                 "imgCaption": "베르사유 전쟁의 갤러리 (Galerie des Batailles)"
               }
-            ]
+            ],
+            "routeGuide": "versailles",
+            "routeMap": "first"
           },
           {
             "time": "11:15",
@@ -2545,7 +2549,9 @@ window.TRAVEL_DATA = {
                 "text": "음악 분수쇼는 보통 봄부터 가을까지만 열립니다. 겨울에는 분수가 멈추고 일부 조각상은 보호 덮개로 싸여 있을 수 있으니, 대운하 조망과 산책 위주로 즐기세요.",
                 "audio": "audio/day-4-stop-5-s3.m4a"
               }
-            ]
+            ],
+            "routeGuide": "versailles",
+            "routeMap": "estate"
           },
           {
             "time": "13:00",
@@ -2687,7 +2693,9 @@ window.TRAVEL_DATA = {
                 "img": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20130807_65%2Flinda_jinny_13758358572032sLqH_JPEG%2FIMG_0043.JPG&type=sc960_832",
                 "imgCaption": "마리 앙투아네트 왕비의 촌락 (Hameau de la Reine, 1783–1786)"
               }
-            ]
+            ],
+            "routeGuide": "versailles",
+            "routeMap": "estate"
           },
           {
             "time": "16:30",
@@ -9308,6 +9316,283 @@ window.TRAVEL_DATA = {
         "아이폰은 Safari 공유 버튼 → <b>홈 화면에 추가</b>로 설치해야 저장이 오래 유지됩니다.",
         "안드로이드는 Chrome 메뉴(⋮) → <b>앱 설치</b> 또는 <b>홈 화면에 추가</b>를 누르세요.",
         "출발 전날 Wi-Fi에서 한 번 더 눌러 최신 내용으로 갱신하세요."
+      ]
+    }
+  },
+  "routeGuides": {
+    "versailles": {
+      "title": "베르사유 관람 루트보기",
+      "intro": "번호 순서대로 따라가며 핀을 누르면 해당 장소의 도슨트 해설로 연결됩니다. 평면도는 18~19세기 역사 도면이라 현재 관람 동선·출입문·운영 구역과 다를 수 있으니 현장 안내를 우선하세요.",
+      "maps": [
+        {
+          "id": "ground",
+          "label": "궁전 1층",
+          "sub": "도팽의 아파트",
+          "type": "image",
+          "image": "images/route/versailles_ground_floor.jpg",
+          "w": 780,
+          "h": 1060,
+          "orient": "위쪽 = 정원(서쪽) · 왼쪽 = 남쪽",
+          "credit": "Palais de Versailles, rez-de-chaussée (19세기, Gavard 발행) · 퍼블릭 도메인 · Wikimedia Commons",
+          "creditUrl": "https://commons.wikimedia.org/wiki/File:Plans_du_rez-de-chauss%C3%A9e_et_du_premier_%C3%A9tage_du_palais_de_Versailles_-_btv1b8444229k_(3_of_3).jpg",
+          "points": [
+            {
+              "n": "1",
+              "title": "황금 정문 · 왕의 안뜰",
+              "sec": "day-4-stop-2-s1",
+              "x": 370,
+              "y": 1000,
+              "note": "출입구 A(개인 시간지정 예약)로 입장"
+            },
+            {
+              "n": "2",
+              "title": "도팽의 대기실 · 도서관",
+              "sec": "day-4-stop-2-s2",
+              "x": 145,
+              "y": 420,
+              "via": [
+                [
+                  300,
+                  720
+                ],
+                [
+                  170,
+                  640
+                ],
+                [
+                  150,
+                  540
+                ]
+              ]
+            },
+            {
+              "n": "3",
+              "title": "도팽의 대내각 (이중 지구본)",
+              "sec": "day-4-stop-2-s3",
+              "x": 145,
+              "y": 228
+            },
+            {
+              "n": "4",
+              "title": "도팽의 침실",
+              "sec": "day-4-stop-2-s4",
+              "x": 208,
+              "y": 228
+            },
+            {
+              "n": "5",
+              "title": "하부 갤러리",
+              "sec": "day-4-stop-2-s5",
+              "x": 375,
+              "y": 228,
+              "note": "거울의 방 바로 아래층"
+            },
+            {
+              "n": "6",
+              "title": "대리석 현관",
+              "sec": "day-4-stop-2-s5",
+              "x": 375,
+              "y": 288
+            },
+            {
+              "n": "7",
+              "title": "대리석 안뜰",
+              "sec": "day-4-stop-2-s5",
+              "x": 372,
+              "y": 385,
+              "note": "관람 후 2층 예배당 방향으로 이동"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "label": "궁전 2층",
+          "sub": "왕·왕비의 아파트 · 거울의 방",
+          "type": "image",
+          "image": "images/route/versailles_first_floor.jpg",
+          "w": 1280,
+          "h": 1250,
+          "orient": "위쪽 = 정원(서쪽) · 오른쪽 = 북쪽(왕의 아파트)",
+          "credit": "Jacques-François Blondel, 『Architecture françoise』 4권 7책 도판 8 (1756) · 퍼블릭 도메인 · Wikimedia Commons",
+          "creditUrl": "https://commons.wikimedia.org/wiki/File:Versailles_-_Plan_du_premier_%C3%A9tage_de_l%27avant_corps_-_Architecture_Fran%C3%A7oise_Tome4_Livre7_Pl8.jpg",
+          "points": [
+            {
+              "n": "1",
+              "title": "왕실 예배당",
+              "sec": "day-4-stop-3-s1",
+              "x": 1260,
+              "y": 1173,
+              "note": "도면 오른쪽 밖 북쪽 날개 — 2층 트리뷴에서 내려다보기"
+            },
+            {
+              "n": "2",
+              "title": "헤라클레스의 방",
+              "sec": "day-4-stop-3-s2",
+              "x": 1180,
+              "y": 1067
+            },
+            {
+              "n": "3",
+              "title": "풍요의 방",
+              "sec": "day-4-stop-3-s2",
+              "x": 1113,
+              "y": 940
+            },
+            {
+              "n": "4",
+              "title": "행성의 방들 (비너스·디아나·마르스)",
+              "sec": "day-4-stop-3-s3",
+              "x": 1105,
+              "y": 520,
+              "via": [
+                [
+                  1110,
+                  820
+                ],
+                [
+                  1105,
+                  690
+                ]
+              ]
+            },
+            {
+              "n": "5",
+              "title": "메르쿠리우스·아폴론 → 전쟁의 방",
+              "sec": "day-4-stop-3-s4",
+              "x": 1120,
+              "y": 130,
+              "via": [
+                [
+                  1105,
+                  370
+                ],
+                [
+                  1105,
+                  260
+                ]
+              ]
+            },
+            {
+              "n": "6",
+              "title": "거울의 방",
+              "sec": "day-4-stop-3-s4",
+              "x": 640,
+              "y": 133
+            },
+            {
+              "n": "7",
+              "title": "왕의 침실",
+              "sec": "day-4-stop-3-s5",
+              "x": 640,
+              "y": 260
+            },
+            {
+              "n": "8",
+              "title": "평화의 방 → 왕비의 침실",
+              "sec": "day-4-stop-3-s5",
+              "x": 187,
+              "y": 267,
+              "via": [
+                [
+                  640,
+                  173
+                ],
+                [
+                  180,
+                  133
+                ]
+              ]
+            },
+            {
+              "n": "9",
+              "title": "귀족의 방",
+              "sec": "day-4-stop-3-s6",
+              "x": 187,
+              "y": 400
+            },
+            {
+              "n": "10",
+              "title": "왕비의 공식만찬실",
+              "sec": "day-4-stop-3-s7",
+              "x": 187,
+              "y": 547
+            },
+            {
+              "n": "11",
+              "title": "대관식의 방 → 전쟁의 갤러리",
+              "sec": "day-4-stop-3-s8",
+              "x": 220,
+              "y": 827,
+              "via": [
+                [
+                  193,
+                  700
+                ]
+              ],
+              "note": "전쟁의 갤러리는 도면 아래쪽(남쪽 날개)으로 이어짐"
+            }
+          ]
+        },
+        {
+          "id": "estate",
+          "label": "정원 · 트리아농",
+          "sub": "실제 지도",
+          "type": "geo",
+          "credit": "지도 © OpenStreetMap 기여자 · 위치는 위키백과 좌표 기준 대표 지점",
+          "points": [
+            {
+              "n": "1",
+              "title": "궁전 테라스 (정원 시작)",
+              "sec": "day-4-stop-5-s0",
+              "lat": 48.8049,
+              "lng": 2.1197
+            },
+            {
+              "n": "2",
+              "title": "라토나 분수",
+              "sec": "day-4-stop-5-s1",
+              "lat": 48.8055,
+              "lng": 2.1177
+            },
+            {
+              "n": "3",
+              "title": "아폴론 분수 · 대운하",
+              "sec": "day-4-stop-5-s2",
+              "lat": 48.80735,
+              "lng": 2.1107,
+              "note": "2월 겨울 운영 팁은 ④-3 참고"
+            },
+            {
+              "n": "4",
+              "title": "그랑 트리아농",
+              "sec": "day-4-stop-7-s1",
+              "lat": 48.81472,
+              "lng": 2.10472,
+              "note": "궁전에서 걷기 약 30분 · 꼬마기차 이용 가능"
+            },
+            {
+              "n": "5",
+              "title": "프티 트리아농",
+              "sec": "day-4-stop-7-s2",
+              "lat": 48.81564,
+              "lng": 2.10968
+            },
+            {
+              "n": "6",
+              "title": "사랑의 신전",
+              "sec": "day-4-stop-7-s3",
+              "lat": 48.81612,
+              "lng": 2.11208
+            },
+            {
+              "n": "7",
+              "title": "왕비의 촌락 (Hameau)",
+              "sec": "day-4-stop-7-s4",
+              "lat": 48.81875,
+              "lng": 2.11292
+            }
+          ]
+        }
       ]
     }
   }
