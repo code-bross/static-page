@@ -1977,25 +1977,44 @@ function updateDDay(targetDateStr) {
 
 function initTabs() {
   const tabs = document.querySelectorAll("nav.tabs button");
-  const initialTab = document.querySelector(`nav.tabs button[data-tab="${location.hash.slice(1)}"]`);
-  if (initialTab) {
+  function activateTab(tabId, opts) {
+    const { updateUrl = false, scroll = false } = opts || {};
+    const targetBtn = document.querySelector(`nav.tabs button[data-tab="${tabId}"]`);
+    if (!targetBtn) return false;
+    stopAutoTour();
     tabs.forEach(x => x.setAttribute("aria-selected", "false"));
-    initialTab.setAttribute("aria-selected", "true");
+    targetBtn.setAttribute("aria-selected", "true");
+    targetBtn.scrollIntoView({ behavior: scroll ? "smooth" : "auto", inline: "center", block: "nearest" });
     document.querySelectorAll("section.panel").forEach(p => p.classList.remove("on"));
-    document.getElementById("panel-" + initialTab.dataset.tab).classList.add("on");
+    const targetPanel = document.getElementById("panel-" + tabId);
+    if (targetPanel) targetPanel.classList.add("on");
+    if (tabId === "itinerary") requestAnimationFrame(fitMap);
+    if (updateUrl) {
+      try {
+        const url = new URL(location.href);
+        url.searchParams.set("tab", tabId);
+        url.hash = "";
+        history.replaceState({ tab: tabId }, "", url.toString());
+      } catch {}
+    }
+    if (scroll) window.scrollTo({ top: 0, behavior: "smooth" });
+    return true;
   }
+
+  const params = new URLSearchParams(location.search);
+  const initialId = (params.get("tab") || location.hash.slice(1) || "").trim();
+  if (initialId) activateTab(initialId, { updateUrl: false, scroll: false });
+
   tabs.forEach(function(b) {
     b.addEventListener("click", function() {
-      stopAutoTour();
-      tabs.forEach(function(x) { x.setAttribute("aria-selected", "false"); });
-      b.setAttribute("aria-selected", "true");
-      b.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
-      document.querySelectorAll("section.panel").forEach(function(p) { p.classList.remove("on"); });
-      const targetPanel = document.getElementById("panel-" + b.getAttribute("data-tab"));
-      if (targetPanel) targetPanel.classList.add("on");
-      if (b.dataset.tab === "itinerary") requestAnimationFrame(fitMap);
-      window.scrollTo({top: 0, behavior: "smooth"});
+      activateTab(b.getAttribute("data-tab"), { updateUrl: true, scroll: true });
     });
+  });
+
+  window.addEventListener("popstate", function() {
+    const p = new URLSearchParams(location.search);
+    const id = (p.get("tab") || location.hash.slice(1) || "itinerary").trim();
+    activateTab(id, { updateUrl: false, scroll: false });
   });
 }
 
