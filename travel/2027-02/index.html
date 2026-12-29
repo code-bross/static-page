@@ -378,6 +378,15 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
 .modal-docent-topic{font-weight:800;color:var(--navy);margin:4px 0 10px;font-size:14.5px}
 .modal-docent-text{font-size:14.5px;line-height:1.72;color:var(--ink)}
 .modal-docent-text h4.docent-h3{font-family:"Noto Serif KR",serif;font-size:15.5px;color:var(--accent);margin:14px 0 5px;font-weight:700}
+.docent-sec-list{display:flex;flex-direction:column;gap:12px;margin-top:10px}
+.docent-sec-card{padding:12px 13px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-radius:10px}
+.docent-sec-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.docent-sec-head h4.docent-h3{margin:0;font-family:"Noto Serif KR",serif;font-size:15px;color:var(--accent);font-weight:700}
+.docent-sec-tts{margin-top:0!important;padding:4px 10px!important;font-size:12px!important}
+.docent-sec-fig{margin:8px 0;border-radius:9px;overflow:hidden;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.08)}
+.docent-sec-fig img{display:block;width:100%;max-height:240px;object-fit:cover;cursor:zoom-in}
+.docent-sec-cap{padding:5px 9px;font-size:11.5px;color:var(--muted)}
+.docent-sec-audio{width:100%;height:34px;margin:6px 0 8px}
 .modal-docent-text .docent-bullet{font-size:14px;color:var(--ink);margin:4px 0;padding-left:4px}
 .masterpiece-wrap{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}
 .masterpiece-grid{display:flex;flex-direction:column;gap:10px;margin-top:10px}
@@ -1265,12 +1274,9 @@ function renderItinerary(itinerary) {
           ${item.entrance_fee ? `<div class="modal-badge-fee">🎟️ 입장·관람: ${item.entrance_fee}</div>` : ""}
           <div class="docent-head-row">
             <div class="modal-section-title">🏛️ 전문 도슨트 상세 해설</div>
-            <button type="button" class="mapbtn tts-btn" data-tts-item="${item.id}" onclick="event.stopPropagation(); toggleItemDocentTTS('${item.id}', this)">
-              <span class="tts-icon">🔊</span> <span class="tts-label">도슨트 음성으로 듣기</span>
-            </button>
           </div>
           ${item.docent_topic ? `<div class="modal-docent-topic">• 주제: ${item.docent_topic}</div>` : ""}
-          <div class="modal-docent-text">${formatDocentText(item.docent_guide)}</div>
+          ${renderDocentSections(item)}
           ${masterpiecesInlineHtml}
         </div>
       ` : "";
@@ -2083,7 +2089,49 @@ function formatDocentText(text) {
     .replace(/\n/g, "<br>");
 }
 
+function renderDocentSections(item) {
+  if (!item.docent_sections || !item.docent_sections.length) {
+    return `<div class="modal-docent-text">${formatDocentText(item.docent_guide)}</div>`;
+  }
+  const esc = s => String(s || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  return `<div class="docent-sec-list">${item.docent_sections.map(sec => {
+    const heading = sec.title || "📌 개요";
+    const cap = sec.imgCaption || sec.title || item.title;
+    return `
+      <div class="docent-sec-card">
+        <div class="docent-sec-head">
+          <h4 class="docent-h3">${heading}</h4>
+          ${sec.audio ? `
+            <button type="button" class="mapbtn tts-btn docent-sec-tts" data-tts-item="${sec.id}" onclick="event.stopPropagation(); toggleSectionAudio('${sec.id}', this)">
+              <span class="tts-icon">🔊</span> <span class="tts-label">듣기</span>
+            </button>
+          ` : ""}
+        </div>
+        ${sec.img ? `
+          <figure class="docent-sec-fig">
+            <img src="${sec.img}" alt="${esc(cap)}" referrerpolicy="no-referrer" loading="lazy" onclick="event.stopPropagation(); openImageLightbox('${esc(sec.img)}', '${esc(cap)}')" />
+            ${sec.imgCaption ? `<figcaption class="docent-sec-cap">🖼️ ${sec.imgCaption}</figcaption>` : ""}
+          </figure>
+        ` : ""}
+        ${sec.audio ? `<audio class="docent-audio docent-sec-audio" data-audio-item="${sec.id}" controls preload="none" src="${sec.audio}" onclick="event.stopPropagation()" onplay="onDocentAudioPlay('${sec.id}', this)" onpause="onDocentAudioPause('${sec.id}', this)" onended="onDocentAudioPause('${sec.id}', this)"></audio>` : ""}
+        <div class="modal-docent-text">${formatDocentText(sec.text)}</div>
+      </div>
+    `;
+  }).join("")}</div>`;
+}
+
 let activeTtsItemId = null;
+let activeDocentAudio = null;
+
+function setTtsButtonPlaying(itemId, isPlaying) {
+  document.querySelectorAll(`.tts-btn[data-tts-item="${itemId}"]`).forEach(btn => {
+    btn.classList.toggle("playing", isPlaying);
+    const icon = btn.querySelector(".tts-icon");
+    const label = btn.querySelector(".tts-label");
+    if (icon) icon.textContent = isPlaying ? "⏸️" : "🔊";
+    if (label) label.textContent = isPlaying ? "재생 중 (정지)" : "듣기";
+  });
+}
 
 function resetAllTtsButtons() {
   document.querySelectorAll(".tts-btn").forEach(btn => {
@@ -2091,14 +2139,68 @@ function resetAllTtsButtons() {
     const icon = btn.querySelector(".tts-icon");
     const label = btn.querySelector(".tts-label");
     if (icon) icon.textContent = "🔊";
-    if (label) label.textContent = "도슨트 음성으로 듣기";
+    if (label) label.textContent = "듣기";
   });
+}
+
+function toggleSectionAudio(secId, btnEl) {
+  if (activeTtsItemId === secId && activeDocentAudio && !activeDocentAudio.paused) {
+    activeDocentAudio.pause();
+    return;
+  }
+  const card = btnEl ? btnEl.closest(".docent-sec-card") : null;
+  const audioEl = card ? card.querySelector("audio.docent-audio") : document.querySelector(`audio.docent-audio[data-audio-item="${secId}"]`);
+  if (!audioEl) return;
+  const p = audioEl.play();
+  if (p && typeof p.catch === "function") {
+    p.catch(() => stopDocentTTS());
+  }
+}
+
+function onDocentAudioPlay(itemId, audioEl) {
+  if ("speechSynthesis" in window) {
+    window.speechSynthesis.cancel();
+  }
+  if (activeDocentAudio && activeDocentAudio !== audioEl) {
+    activeDocentAudio.pause();
+    activeDocentAudio.currentTime = 0;
+  }
+  document.querySelectorAll("audio.docent-audio").forEach(el => {
+    if (el !== audioEl && !el.paused) {
+      el.pause();
+    }
+  });
+  activeDocentAudio = audioEl;
+  activeTtsItemId = itemId;
+  resetAllTtsButtons();
+  setTtsButtonPlaying(itemId, true);
+}
+
+function onDocentAudioPause(itemId, audioEl) {
+  if (activeDocentAudio === audioEl) {
+    setTtsButtonPlaying(itemId, false);
+    if (audioEl.ended) {
+      activeTtsItemId = null;
+      activeDocentAudio = null;
+    }
+  }
 }
 
 function stopDocentTTS() {
   if ("speechSynthesis" in window) {
     window.speechSynthesis.cancel();
   }
+  if (activeDocentAudio) {
+    activeDocentAudio.pause();
+    activeDocentAudio.currentTime = 0;
+    activeDocentAudio = null;
+  }
+  document.querySelectorAll("audio.docent-audio").forEach(el => {
+    if (!el.paused) {
+      el.pause();
+      el.currentTime = 0;
+    }
+  });
   activeTtsItemId = null;
   resetAllTtsButtons();
 }
@@ -2106,6 +2208,35 @@ function stopDocentTTS() {
 function toggleItemDocentTTS(itemId, btnEl) {
   const item = itemById[itemId];
   if (!item || !item.docent_guide) return;
+
+  if (item.audio) {
+    const panel = btnEl ? btnEl.closest(".docent-inline-panel") : null;
+    const audioEl = panel ? panel.querySelector("audio.docent-audio") : null;
+    if (activeTtsItemId === itemId && activeDocentAudio && !activeDocentAudio.paused) {
+      activeDocentAudio.pause();
+      return;
+    }
+    if (audioEl) {
+      const p = audioEl.play();
+      if (p && typeof p.catch === "function") {
+        p.catch(() => stopDocentTTS());
+      }
+      return;
+    }
+    stopDocentTTS();
+    const audio = new Audio(item.audio);
+    audio.onplay = () => onDocentAudioPlay(itemId, audio);
+    audio.onpause = () => onDocentAudioPause(itemId, audio);
+    audio.onended = () => onDocentAudioPause(itemId, audio);
+    audio.onerror = () => stopDocentTTS();
+    activeDocentAudio = audio;
+    const p = audio.play();
+    if (p && typeof p.catch === "function") {
+      p.catch(() => stopDocentTTS());
+    }
+    return;
+  }
+
   if (!("speechSynthesis" in window)) {
     alert("이 브라우저는 음성 읽기(TTS) 기능을 지원하지 않습니다.");
     return;
@@ -2127,13 +2258,7 @@ function toggleItemDocentTTS(itemId, btnEl) {
 
   utterance.onstart = () => {
     activeTtsItemId = itemId;
-    if (btnEl) {
-      btnEl.classList.add("playing");
-      const icon = btnEl.querySelector(".tts-icon");
-      const label = btnEl.querySelector(".tts-label");
-      if (icon) icon.textContent = "⏸️";
-      if (label) label.textContent = "음성 재생 중 (클릭 시 정지)";
-    }
+    setTtsButtonPlaying(itemId, true);
   };
   utterance.onend = () => stopDocentTTS();
   utterance.onerror = () => stopDocentTTS();
@@ -2148,7 +2273,7 @@ function toggleDocentPanel(itemId) {
   if (btn) {
     btn.textContent = isOpen ? "🏛️ 도슨트 해설 접기 ▲" : "🏛️ 도슨트 해설 여기서 펼치기";
   }
-  if (!isOpen && activeTtsItemId === itemId) {
+  if (!isOpen && activeTtsItemId && (activeTtsItemId === itemId || activeTtsItemId.startsWith(itemId + "-"))) {
     stopDocentTTS();
   }
 }
@@ -2185,12 +2310,9 @@ function openGuideModal(itemId) {
       <div class="docent-inline-panel" style="display:block;margin-top:4px">
         <div class="docent-head-row">
           <div class="modal-section-title">🏛️ 전문 도슨트 상세 해설</div>
-          <button type="button" class="mapbtn tts-btn" onclick="toggleItemDocentTTS('${item.id}', this)">
-            <span class="tts-icon">🔊</span> <span class="tts-label">도슨트 음성으로 듣기</span>
-          </button>
         </div>
         ${item.docent_topic ? `<div class="modal-docent-topic">• 주제: ${item.docent_topic}</div>` : ""}
-        <div class="modal-docent-text">${formatDocentText(item.docent_guide)}</div>
+        ${renderDocentSections(item)}
       </div>
     ` : ""}
     ${masterpiecesHtml}
