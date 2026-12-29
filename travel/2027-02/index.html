@@ -387,6 +387,22 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
 .docent-sec-fig img{display:block;width:100%;max-height:240px;object-fit:cover;cursor:zoom-in}
 .docent-sec-cap{padding:5px 9px;font-size:11.5px;color:var(--muted)}
 .docent-sec-audio{width:100%;height:34px;margin:6px 0 8px}
+.vid-country{margin-top:20px}
+.vid-country-head{display:flex;align-items:center;gap:10px;font-family:"Noto Serif KR",serif;font-size:21px;font-weight:700;padding-bottom:8px;border-bottom:2px solid var(--accent);margin:0 0 16px}
+.vid-cat{margin:0 0 24px}
+.vid-cat-title{font-family:"Noto Serif KR",serif;font-size:17px;font-weight:700;color:var(--accent);margin:0 0 12px;display:flex;align-items:center;gap:6px}
+.vid-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.vid-card{display:flex;flex-direction:column;background:var(--surface2);border:1px solid rgba(255,255,255,.09);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.vid-card:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 10px 24px rgba(0,0,0,.22)}
+.vid-thumb-wrap{position:relative;aspect-ratio:16/9;background:#111;overflow:hidden}
+.vid-thumb-wrap img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s ease}
+.vid-card:hover .vid-thumb-wrap img{transform:scale(1.04)}
+.vid-play-badge{position:absolute;right:10px;bottom:10px;background:rgba(220,38,38,.92);color:#fff;font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+.vid-body{padding:13px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.vid-channel{font-size:11.5px;font-weight:600;color:var(--accent)}
+.vid-title{font-size:14.5px;font-weight:700;line-height:1.4;margin:0;color:var(--ink)}
+.vid-summary{font-size:12.8px;line-height:1.55;color:var(--muted);margin:2px 0 0;flex:1}
+.vid-cta{margin-top:8px;font-size:12px;font-weight:700;color:var(--accent);display:inline-flex;align-items:center;gap:4px}
 .modal-docent-text .docent-bullet{font-size:14px;color:var(--ink);margin:4px 0;padding-left:4px}
 .masterpiece-wrap{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}
 .masterpiece-grid{display:flex;flex-direction:column;gap:10px;margin-top:10px}
@@ -471,6 +487,7 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
   <button role="tab" aria-selected="false" data-tab="food">🍽️ 식당·카페·예산</button>
   <button role="tab" aria-selected="false" data-tab="shopping">🛍️ 쇼핑거리</button>
   <button role="tab" aria-selected="false" data-tab="language">🗣️ 여행 언어</button>
+  <button role="tab" aria-selected="false" data-tab="videos">🎬 사전 영상 참고</button>
   <button role="tab" aria-selected="false" data-tab="timetable">📋 타임테이블 표</button>
 </nav>
 
@@ -522,6 +539,11 @@ ul.tl li.docent-open .docent-inline-panel{display:block}
 
 <!-- 여행 언어 -->
 <section class="panel" id="panel-language" role="tabpanel">
+  <!-- Rendered dynamically -->
+</section>
+
+<!-- 사전 영상 참고 -->
+<section class="panel" id="panel-videos" role="tabpanel">
   <!-- Rendered dynamically -->
 </section>
 
@@ -2611,6 +2633,43 @@ function renderLanguageTab(tp) {
   });
 }
 
+function renderVideosTab(rv) {
+  const panel = document.getElementById("panel-videos");
+  if (!panel || !rv) return;
+  const esc = s => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  let html = `
+    <div class="sec-head">
+      <h2>${esc(rv.title || "🎬 사전 영상 참고")}</h2>
+      <p>${esc(rv.desc || "")}</p>
+    </div>
+  `;
+  (rv.countries || []).forEach(c => {
+    html += `<div class="vid-country"><h3 class="vid-country-head">${esc(c.country)}</h3>`;
+    (c.categories || []).forEach(cat => {
+      html += `<div class="vid-cat"><h4 class="vid-cat-title">${esc(cat.name)} <span style="font-size:12px;color:var(--muted);font-weight:500">(${(cat.videos || []).length}편)</span></h4><div class="vid-grid">`;
+      (cat.videos || []).forEach(v => {
+        html += `
+          <a class="vid-card" href="${esc(v.url)}" target="_blank" rel="noopener noreferrer">
+            <div class="vid-thumb-wrap">
+              <img src="${esc(v.thumb)}" alt="${esc(v.title)}" loading="lazy" referrerpolicy="no-referrer" />
+              <span class="vid-play-badge">▶ YouTube</span>
+            </div>
+            <div class="vid-body">
+              <div class="vid-channel">📺 ${esc(v.channel)}</div>
+              <h5 class="vid-title">${esc(v.title)}</h5>
+              <p class="vid-summary">${esc(v.summary)}</p>
+              <span class="vid-cta">유튜브에서 보기 →</span>
+            </div>
+          </a>
+        `;
+      });
+      html += `</div></div>`;
+    });
+    html += `</div>`;
+  });
+  panel.innerHTML = html;
+}
+
 // Master Initialization on window load (wedding/honeymoon pattern)
 window.onload = function() {
   loadVouchers();
@@ -2623,6 +2682,7 @@ window.onload = function() {
       renderFoodAndBudget(travelData.foodAndBudget);
       renderShopping(travelData.shopping);
       renderLanguageTab(travelData.travelPhrases);
+      renderVideosTab(travelData.referenceVideos);
       renderTimetable(travelData.itinerary);
       renderFooter(travelData.meta.footer);
       updateDDay(travelData.meta.dday.targetDate);

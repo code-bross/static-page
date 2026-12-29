@@ -8112,5 +8112,372 @@ window.TRAVEL_DATA = {
         "sceneLabel": "바르셀로나 호텔 프런트 예약 부탁 시"
       }
     ]
+  },
+  "referenceVideos": {
+    "title": "🎬 사전 영상 참고",
+    "desc": "출발 전 미리 보면 현지 건축·역사·문화가 훨씬 입체적으로 보이는 유튜브 영상 모음입니다. 카드를 누르면 유튜브로 바로 연결됩니다.",
+    "countries": [
+      {
+        "country": "🇫🇷 프랑스",
+        "categories": [
+          {
+            "name": "🥖 프랑스 문화",
+            "videos": [
+              {
+                "title": "[프랑스 문화차이] 프랑스 가기 전에 반드시 알아야 할 10가지 팁 “이건 절대 하지 마세요”",
+                "channel": "프렌치호떡 French Hotteok",
+                "url": "https://www.youtube.com/watch?v=PmrJs9LPpeA",
+                "thumb": "https://i.ytimg.com/vi/PmrJs9LPpeA/hqdefault.jpg",
+                "summary": "봉주르 인사 예절, 식당·카페 매너, 쇼핑·대화 시 주의점 등 현지에서 실수하기 쉬운 프랑스 생활 문화를 10가지 핵심 팁으로 정리한 영상입니다."
+              },
+              {
+                "title": "세계가 찾는 프랑스 파리, 어떤 도시인가?",
+                "channel": "셜록현준",
+                "url": "https://www.youtube.com/watch?v=la2achIV-pw",
+                "thumb": "https://i.ytimg.com/vi/la2achIV-pw/hqdefault.jpg",
+                "summary": "유현준 건축가의 시선으로 파리의 도시 구조와 오스만 개조, 세느강과 광장·건축물이 만들어내는 매력을 쉽고 깊이 있게 풀어냅니다."
+              },
+              {
+                "title": "에펠탑부터 베르사유 궁전까지 모두 해설해 드립니다 | 프랑스 문명 기행",
+                "channel": "EBSDocumentary (EBS 다큐)",
+                "url": "https://www.youtube.com/watch?v=-BiN2wFoA6I",
+                "thumb": "https://i.ytimg.com/vi/-BiN2wFoA6I/hqdefault.jpg",
+                "summary": "에펠탑, 베르사유 궁전, 나폴레옹의 발자취까지 프랑스 핵심 명소와 역사 흐름을 한 번에 훑어보는 EBS 다큐멘터리 해설 영상입니다."
+              },
+              {
+                "title": "파리 여행 다녀와서 후회하는 이유 (파리에서 꼭 해봐야 할 10가지)",
+                "channel": "똑똑한 여행 프로젝트, 똑프",
+                "url": "https://www.youtube.com/watch?v=p5pvNeMPQ20&t=200s",
+                "thumb": "https://i.ytimg.com/vi/p5pvNeMPQ20/hqdefault.jpg",
+                "summary": "파리 여행자들이 돌아와서 아쉬워하는 포인트와 현장에서 놓치지 말아야 할 필수 경험 10가지를 실전 위주로 소개합니다."
+              }
+            ]
+          },
+          {
+            "name": "🏰 베르사유 궁전",
+            "videos": [
+              {
+                "title": "[#선넘은패밀리] 프랑스의 가장 화려한 궁전 베르사유 궁전 랜선으로 여행하기",
+                "channel": "play 채널A",
+                "url": "https://www.youtube.com/watch?v=EC8FR1SkOJg",
+                "thumb": "https://i.ytimg.com/vi/EC8FR1SkOJg/hqdefault.jpg",
+                "summary": "베르사유 궁전의 화려한 내부와 정원 분위기를 가볍고 흥미롭게 미리 체험해 볼 수 있는 예능형 랜선 투어 영상입니다."
+              },
+              {
+                "title": "신이 되려한 인간 루이 14세! 450개의 방을 둔 베르사유 궁전 건축 비화",
+                "channel": "사피엔스 스튜디오 (벌거벗은 세계사)",
+                "url": "https://www.youtube.com/watch?v=HGYEKHYWJlQ",
+                "thumb": "https://i.ytimg.com/vi/HGYEKHYWJlQ/hqdefault.jpg",
+                "summary": "태양왕 루이 14세가 절대왕정을 과시하기 위해 베르사유 궁전을 어떻게 설계하고 권력의 무대로 활용했는지 역사적 배경을 흥미롭게 해설합니다."
+              }
+            ]
+          },
+          {
+            "name": "🗼 에펠탑",
+            "videos": [
+              {
+                "title": "프랑스 파리 에펠탑 완공 4년 만에 법정에 선 남자. 귀스타프 에펠",
+                "channel": "지혜의 조각",
+                "url": "https://www.youtube.com/watch?v=phl20IP1UXo",
+                "thumb": "https://i.ytimg.com/vi/phl20IP1UXo/hqdefault.jpg",
+                "summary": "에펠탑을 세운 천재 기술자 귀스타프 에펠의 인생과 완공 이후 겪었던 파나마 운하 스캔들 등 숨겨진 인물 이야기를 다룹니다."
+              },
+              {
+                "title": "건축가가 숨겨놓은 꼭대기 은밀한 방?? 에펠탑의 숨겨진 비밀들!",
+                "channel": "tvN Joy (벌거벗은 세계사 EP.96)",
+                "url": "https://www.youtube.com/watch?v=hEKHnaAWRSs",
+                "thumb": "https://i.ytimg.com/vi/hEKHnaAWRSs/hqdefault.jpg",
+                "summary": "에펠탑 꼭대기에 마련된 귀스타프 에펠의 비밀 연구실부터 철거 위기를 넘기고 파리의 상징이 된 뒷이야기까지 재미있게 소개합니다."
+              },
+              {
+                "title": "에펠탑은 사실 귀스타브 에펠이 디자인한 것이 아니다?? 파리 에펠탑 탄생기",
+                "channel": "tvN Joy (벌거벗은 세계사 EP.96)",
+                "url": "https://www.youtube.com/watch?v=g2LI-_k1_XI",
+                "thumb": "https://i.ytimg.com/vi/g2LI-_k1_XI/hqdefault.jpg",
+                "summary": "1889년 만국박람회 공모전부터 실제 설계를 맡았던 엔지니어들, 파리 예술가들의 격렬한 반대까지 에펠탑 탄생 과정을 생생히 들려줍니다."
+              },
+              {
+                "title": "파리 먹여살리는 고철 덩어리?? 에펠탑의 가치를 돈으로 환산하면??",
+                "channel": "tvN Joy (벌거벗은 세계사 EP.96)",
+                "url": "https://www.youtube.com/watch?v=uv01ZNEmXqU",
+                "thumb": "https://i.ytimg.com/vi/uv01ZNEmXqU/hqdefault.jpg",
+                "summary": "한때 흉물로 불리던 철탑이 오늘날 파리 관광과 경제에 미치는 막대한 가치와 상징성을 흥미로운 수치와 일화로 풀어냅니다."
+              }
+            ]
+          },
+          {
+            "name": "🎨 몽마르뜨 언덕",
+            "videos": [
+              {
+                "title": "[물랑루즈]로 보는 프랑스 몽마르트의 역사",
+                "channel": "조승연의 탐구생활",
+                "url": "https://www.youtube.com/watch?v=wU6v1aMDtXI",
+                "thumb": "https://i.ytimg.com/vi/wU6v1aMDtXI/hqdefault.jpg",
+                "summary": "벨 에포크 시대 물랑루즈와 가난한 예술가들이 모여들던 몽마르뜨 언덕의 문화·역사적 배경을 깊이 있게 들려줍니다."
+              },
+              {
+                "title": "파리 핵심 지리 한방 정리 + 몽마르뜨 언덕에 가는 3가지 방법",
+                "channel": "조승연의 탐구생활",
+                "url": "https://www.youtube.com/watch?v=7vuyX6ldKgE",
+                "thumb": "https://i.ytimg.com/vi/7vuyX6ldKgE/hqdefault.jpg",
+                "summary": "파리 전체 지리 감각을 한눈에 익히고, 몽마르뜨 언덕으로 올라가는 3가지 실전 루트와 동선 팁을 알기 쉽게 정리한 영상입니다."
+              }
+            ]
+          },
+          {
+            "name": "🛍️ 파리 쇼핑",
+            "videos": [
+              {
+                "title": "미친 환율에도 사오면 이득인 대만족 파리 쇼핑 리스트",
+                "channel": "시칠리안 SICILIAN",
+                "url": "https://youtu.be/-R47Y9a2w2k?si=kKy2EoEBHqS2GOUQ",
+                "thumb": "https://i.ytimg.com/vi/-R47Y9a2w2k/hqdefault.jpg",
+                "summary": "높은 환율에도 한국보다 확실히 메리트 있는 파리 현지 쇼핑 아이템과 실사용 만족도가 높은 추천템을 정리합니다."
+              },
+              {
+                "title": "20년 동안 파리 가서 쇼핑만 한 소비요정의 파리 쇼핑 찐템 리스트 (파리 럭셔리 백화점 털기)",
+                "channel": "소비요정의 도시탐구",
+                "url": "https://youtu.be/_Mwd6OHd9hA?si=rBc06GHj1GNA0l4U",
+                "thumb": "https://i.ytimg.com/vi/_Mwd6OHd9hA/hqdefault.jpg",
+                "summary": "오랜 파리 여행 경험을 바탕으로 갤러리 라파예트·봉막셰 등 파리 백화점에서 꼭 챙겨야 할 알짜 쇼핑 리스트를 소개합니다."
+              },
+              {
+                "title": "파리 쇼핑리스트 명품부터 버터까지 싹 다 훑고 가세요!",
+                "channel": "발새 Valse",
+                "url": "https://youtu.be/M3rR3StIWSM?si=Rirue6YkvgSgSTmk",
+                "thumb": "https://i.ytimg.com/vi/M3rR3StIWSM/hqdefault.jpg",
+                "summary": "명품·잡화부터 프랑스 로컬 버터, 식품관 기념품까지 파리 여행자들이 가장 많이 찾는 쇼핑 품목을 폭넓게 다룹니다."
+              },
+              {
+                "title": "파리 쇼핑, 여긴 꼭 가보세요 (마레지구, 폴렌느, 스투시, 메르시, Ofr, APC)",
+                "channel": "스나 LEE",
+                "url": "https://youtu.be/PJWvlT1iLjw?si=0eSTggi4jZkrzGva",
+                "thumb": "https://i.ytimg.com/vi/PJWvlT1iLjw/hqdefault.jpg",
+                "summary": "마레지구 편집숍(메르시, Ofr)과 폴렌느·APC·스투시 등 트렌디한 파리 인기 매장 동선을 실전 위주로 안내합니다."
+              },
+              {
+                "title": "파리 명품 쇼핑 성지 라발레 빌리지 쇼핑 + 꿀팁 공개!",
+                "channel": "테이스터 션 Taster Shawn",
+                "url": "https://youtu.be/4ojusq2fxGk?si=kOV2A_idcJolTJ6b",
+                "thumb": "https://i.ytimg.com/vi/4ojusq2fxGk/hqdefault.jpg",
+                "summary": "파리 근교 아울렛 라발레 빌리지의 브랜드별 가격대, 할인 쿠폰 활용법, 이동·택스리펀 꿀팁을 생생히 보여줍니다."
+              },
+              {
+                "title": "Paris Shopping Vlog | 봉막셰 · 롱샴 · 메르시 · 스투시 · 마레지구 & 식품관 리스트",
+                "channel": "늉니_yniverse",
+                "url": "https://youtu.be/_oNuKXcp9I0?si=USkarm8bVzmDkCQG",
+                "thumb": "https://i.ytimg.com/vi/_oNuKXcp9I0/hqdefault.jpg",
+                "summary": "봉막셰 백화점과 라 그랑드 에피스리 식품관, 롱샴, 마레지구 쇼핑 현장을 브이로그 형식으로 미리 둘러볼 수 있습니다."
+              },
+              {
+                "title": "한국인은 잘 모르는 파리 현지인 추천 쇼핑리스트",
+                "channel": "요조 yozo_haus",
+                "url": "https://youtu.be/_fOr6UvPA5Q?si=lXu394pQn89pHDoZ",
+                "thumb": "https://i.ytimg.com/vi/_fOr6UvPA5Q/hqdefault.jpg",
+                "summary": "관광객에게 흔한 기념품 대신 파리 현지인들이 즐겨 찾는 숨은 숍과 감각적인 로컬 아이템을 추천합니다."
+              }
+            ]
+          },
+          {
+            "name": "📺 파리 공영방송",
+            "videos": [
+              {
+                "title": "[걸어서 세계속으로 Full] 맛의 유혹에 빠지다 '프랑스' (KBS)",
+                "channel": "KBS 트래블-걸어서 세계속으로",
+                "url": "https://youtu.be/u37pEqaofqE?si=cHL8o75RZtRiUDUU",
+                "thumb": "https://i.ytimg.com/vi/u37pEqaofqE/hqdefault.jpg",
+                "summary": "프랑스의 미식 문화와 빵·디저트·전통 요리를 공영방송 다큐멘터리 특유의 차분한 시선으로 담아낸 풀버전 영상입니다."
+              },
+              {
+                "title": "이것만 보면 파리 완전 정복! '프랑스' 여행 | KBS 방송",
+                "channel": "KBS 트래블-걸어서 세계속으로",
+                "url": "https://youtu.be/EuqPhwqGi_E?si=dP6hLy1obUxqBZ42",
+                "thumb": "https://i.ytimg.com/vi/EuqPhwqGi_E/hqdefault.jpg",
+                "summary": "파리 핵심 랜드마크와 골목 풍경, 여행 필수 포인트를 한 편으로 알차게 둘러보는 KBS 걸어서 세계속으로 요약편입니다."
+              },
+              {
+                "title": "루브르 · 베르사유 · 앵발리드, 프랑스의 자존심을 만나다 | KBS 방송",
+                "channel": "KBS 트래블-걸어서 세계속으로",
+                "url": "https://youtu.be/W-Glnlpa-Nw?si=w0Mbe_sVKCuNmsGt",
+                "thumb": "https://i.ytimg.com/vi/W-Glnlpa-Nw/hqdefault.jpg",
+                "summary": "루브르 박물관, 베르사유 궁전, 앵발리드 등 프랑스 왕실과 제국의 역사를 상징하는 핵심 건축 유산을 집중 조명합니다."
+              },
+              {
+                "title": "언제 가도 좋은 프랑스 관광명소 모음 [걸어서 세계속으로 버킷리스트]",
+                "channel": "KBS 트래블-걸어서 세계속으로",
+                "url": "https://youtu.be/OozxRqEVuVE?si=1rv-oE7DMGYJysMu",
+                "thumb": "https://i.ytimg.com/vi/OozxRqEVuVE/hqdefault.jpg",
+                "summary": "프랑스 여행에서 손꼽히는 대표 명소들의 아름다운 영상미와 배경 해설을 모아 출발 전 설렘을 높여 주는 특집편입니다."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "country": "🇪🇸 스페인",
+        "categories": [
+          {
+            "name": "💃 스페인 문화",
+            "videos": [
+              {
+                "title": "유럽 여행의 첫 관문! 여행 초보 취향 저격 ‘바르셀로나&몬세라트’ | 다시갈지도 120회",
+                "channel": "채널S",
+                "url": "https://www.youtube.com/watch?v=Zc9o_EsSmeM",
+                "thumb": "https://i.ytimg.com/vi/Zc9o_EsSmeM/hqdefault.jpg",
+                "summary": "바르셀로나 핵심 명소와 근교 몬세라트까지, 여행 전 분위기를 미리 느껴보기 좋은 랜선 여행 가이드 영상입니다."
+              },
+              {
+                "title": "스페인을 아시나요? 스페인 여행 · 문화 · 수도 · 특징",
+                "channel": "호기심 세상 -궁금한건 못참아?",
+                "url": "https://www.youtube.com/watch?v=17wwYxEKbxM",
+                "thumb": "https://i.ytimg.com/vi/17wwYxEKbxM/hqdefault.jpg",
+                "summary": "스페인의 지리·역사·생활 문화와 여행 전 알아두면 좋은 기본 특징들을 핵심만 추려 알기 쉽게 소개합니다."
+              },
+              {
+                "title": "스페인 지역별 문화 차이 | 춤, 노래, 축제 편",
+                "channel": "조승연의 탐구생활",
+                "url": "https://youtu.be/MZ3N1DWOusk?si=lGRP9GE2TqpOaaAq",
+                "thumb": "https://i.ytimg.com/vi/MZ3N1DWOusk/hqdefault.jpg",
+                "summary": "카탈루냐(바르셀로나)를 비롯해 안달루시아 등 스페인 각 지방의 고유한 정체성과 춤·노래·축제 문화를 흥미롭게 비교합니다."
+              }
+            ]
+          },
+          {
+            "name": "⛪ 가우디",
+            "videos": [
+              {
+                "title": "천재로 유명한 건축가 가우디, 진짜 천재일까?",
+                "channel": "셜록현준",
+                "url": "https://www.youtube.com/watch?v=O4JxGpe1e-c",
+                "thumb": "https://i.ytimg.com/vi/O4JxGpe1e-c/hqdefault.jpg",
+                "summary": "유현준 건축가가 건축학적 관점에서 안토니 가우디의 구조 실험과 곡선·빛의 설계가 왜 천재적인지 명쾌하게 분석합니다."
+              },
+              {
+                "title": "[#벌거벗은세계사] 그가 천재일 수밖에 없는 이유?! 돌로 만들어진 성경, 사그라다 파밀리아",
+                "channel": "디글 :Diggle",
+                "url": "https://www.youtube.com/watch?v=ASjsu433mZA",
+                "thumb": "https://i.ytimg.com/vi/ASjsu433mZA/hqdefault.jpg",
+                "summary": "사그라다 파밀리아의 독창적인 구조 계산과 성경 서사를 돌에 새겨 넣은 가우디의 집념을 알기 쉽게 풀어냅니다."
+              },
+              {
+                "title": "스페인 최고 갑부와 천재 건축가가 만나면? 가우디의 화려한 건축물 모음.ZIP | 벌거벗은 세계사 EP.100",
+                "channel": "tvN Joy",
+                "url": "https://www.youtube.com/watch?v=PXHO-_24FSo",
+                "thumb": "https://i.ytimg.com/vi/PXHO-_24FSo/hqdefault.jpg",
+                "summary": "든든한 후원자 에우세비 구엘과의 만남을 계기로 탄생한 구엘 저택·카사 바트요·카사 밀라 등 대표작을 한눈에 모아봅니다."
+              },
+              {
+                "title": "[#벌거벗은세계사] 가우디가 건축 포기를 선언한 이유는? 바르셀로나 랜드마크가 된 역대급 건축물들",
+                "channel": "디글 :Diggle",
+                "url": "https://www.youtube.com/watch?v=7MQ0B2vLfMU",
+                "thumb": "https://i.ytimg.com/vi/7MQ0B2vLfMU/hqdefault.jpg",
+                "summary": "카사 밀라 건축 과정의 갈등과 일화 등 바르셀로나의 상징이 된 가우디 건축물들의 비하인드 스토리를 들려줍니다."
+              },
+              {
+                "title": "천재 건축가 안토니 가우디의 도시, 스페인 바르셀로나 가우디 투어 | 톡파원 25시",
+                "channel": "JTBC Life",
+                "url": "https://www.youtube.com/watch?v=dTOe4b6oA6E",
+                "thumb": "https://i.ytimg.com/vi/dTOe4b6oA6E/hqdefault.jpg",
+                "summary": "바르셀로나 도심에 흩어진 가우디의 대표 건축물들을 실제 투어 동선처럼 둘러보며 핵심 포인트를 짚어줍니다."
+              },
+              {
+                "title": "안토니 가우디의 걸작, 사그라다 파밀리아 | 알쓸별잡 지중해 EP.4",
+                "channel": "tvN Joy",
+                "url": "https://www.youtube.com/watch?v=E2bc1QdF1pA",
+                "thumb": "https://i.ytimg.com/vi/E2bc1QdF1pA/hqdefault.jpg",
+                "summary": "건축과 과학, 인문학 시선을 넘나들며 사그라다 파밀리아 내부의 빛과 기둥 숲이 주는 경이로움을 이야기합니다."
+              },
+              {
+                "title": "[#벌거벗은세계사] 스페인 내전의 치열한 이념 대립과 현대사의 배경",
+                "channel": "디글 :Diggle",
+                "url": "https://www.youtube.com/watch?v=mr5KKLRpkPE",
+                "thumb": "https://i.ytimg.com/vi/mr5KKLRpkPE/hqdefault.jpg",
+                "summary": "사그라다 파밀리아의 도면과 모형이 불타며 공사가 중단되었던 시대적 배경인 스페인 내전의 흐름을 깊이 있게 이해할 수 있습니다."
+              },
+              {
+                "title": "[#벌거벗은세계사] 사그라다 파밀리아를 건축한 가우디, 그를 둘러싼 가슴 아픈 비극들",
+                "channel": "디글 :Diggle",
+                "url": "https://www.youtube.com/watch?v=qEiDLMeNUdI",
+                "thumb": "https://i.ytimg.com/vi/qEiDLMeNUdI/hqdefault.jpg",
+                "summary": "평생을 성당 건축에 바친 가우디의 고독한 말년과 전차 사고로 생을 마감하기까지의 애틋한 생애를 다룹니다."
+              },
+              {
+                "title": "144년 만에 드러난 천재의 머릿속, 가우디의 바르셀로나 | 세계테마기행",
+                "channel": "EBSDocumentary (EBS 다큐)",
+                "url": "https://www.youtube.com/watch?v=DuFvVXgz03s",
+                "thumb": "https://i.ytimg.com/vi/DuFvVXgz03s/hqdefault.jpg",
+                "summary": "건축가의 해설과 함께 사그라다 파밀리아와 바르셀로나 곳곳에 숨겨진 가우디의 설계 철학을 차분하게 살펴보는 다큐멘터리입니다."
+              },
+              {
+                "title": "신이 만든 자연 속에는 오직 '곡선'만이 존재한다! 가우디의 구엘공원 | 벌거벗은 세계사 EP.100",
+                "channel": "tvN Joy",
+                "url": "https://www.youtube.com/watch?v=v2v6IzWexGI",
+                "thumb": "https://i.ytimg.com/vi/v2v6IzWexGI/hqdefault.jpg",
+                "summary": "자연의 곡선과 깨진 타일 모자이크(트렌카디스)로 완성한 구엘 공원의 탄생 배경과 관람 포인트를 재미있게 해설합니다."
+              }
+            ]
+          },
+          {
+            "name": "🛍️ 바르셀로나 쇼핑",
+            "videos": [
+              {
+                "title": "스페인 바르셀로나 와서 안 사면 손해인 기념품 TOP5",
+                "channel": "언제갈까 whenisgoing",
+                "url": "https://youtu.be/PypXKEBDcC4?si=AdVxnPhhY2MzIV8_",
+                "thumb": "https://i.ytimg.com/vi/PypXKEBDcC4/hqdefault.jpg",
+                "summary": "가족·지인 선물용으로 실패 없는 바르셀로나 대표 기념품 5가지와 구매 포인트를 깔끔하게 정리해 줍니다."
+              },
+              {
+                "title": "스페인에서 무조건 사면 이득인 의류 브랜드 TOP5",
+                "channel": "언제갈까 whenisgoing",
+                "url": "https://youtu.be/5DuYVjvpm_M?si=ulR60IvoAndFP8C5",
+                "thumb": "https://i.ytimg.com/vi/5DuYVjvpm_M/hqdefault.jpg",
+                "summary": "자라·마시모두띠·망고 등 스페인 본토 브랜드의 현지 가격 메리트와 쇼핑하기 좋은 매장 팁을 알려줍니다."
+              },
+              {
+                "title": "바르셀로나 쇼핑 가이드 — 올리브오일 · 자라 · 아르켓 · 마시모두띠",
+                "channel": "스나 LEE",
+                "url": "https://youtu.be/IFDaEAdIfZE?si=lxxL2T39iASbnKQ5",
+                "thumb": "https://i.ytimg.com/vi/IFDaEAdIfZE/hqdefault.jpg",
+                "summary": "스페인산 올리브오일 추천 구매처부터 그라시아 거리·카탈루냐 광장 일대 SPA 브랜드 쇼핑 팁까지 한 번에 정리합니다."
+              },
+              {
+                "title": "[신혼여행 브이로그] 바르셀로나 쇼핑의 모든 것 (feat. 고딕지구 야경투어)",
+                "channel": "지현행",
+                "url": "https://youtu.be/cNPmpHockEg?si=XcOOUOpWj1_hYOP6",
+                "thumb": "https://i.ytimg.com/vi/cNPmpHockEg/hqdefault.jpg",
+                "summary": "바르셀로나 도심 주요 쇼핑 스폿 방문기와 실제 구매 하울, 고딕지구 산책 분위기까지 생생하게 담았습니다."
+              },
+              {
+                "title": "바르셀로나 쇼핑 리스트 리뉴얼했어요",
+                "channel": "바르셀로나 사는 콤마",
+                "url": "https://youtu.be/Wbbhti_E7B8?si=h_Sao6cXyBiGkCTD",
+                "thumb": "https://i.ytimg.com/vi/Wbbhti_E7B8/hqdefault.jpg",
+                "summary": "바르셀로나 현지 거주자가 최신 트렌드에 맞춰 업데이트한 먹거리·화장품·로컬 브랜드 쇼핑 추천 리스트입니다."
+              }
+            ]
+          },
+          {
+            "name": "📺 바르셀로나 공영방송",
+            "videos": [
+              {
+                "title": "세계문화유산탐험 33편 — 도시의 운명을 바꾼 무명 건축가, 가우디가 창조한 도시 바르셀로나",
+                "channel": "KBS 트래블-걸어서 세계속으로",
+                "url": "https://youtu.be/lS6X-Hnxj3Y?si=c-6dKbnB_w8dTStx",
+                "thumb": "https://i.ytimg.com/vi/lS6X-Hnxj3Y/hqdefault.jpg",
+                "summary": "유네스코 세계문화유산으로 등재된 가우디 건축물들이 바르셀로나라는 도시를 어떻게 바꾸어 놓았는지 깊이 있게 탐구합니다."
+              },
+              {
+                "title": "스페인 여행 전 가우디 건축물 알아보기 [문화기행] | KBS 방송",
+                "channel": "KBS 트래블-걸어서 세계속으로",
+                "url": "https://youtu.be/Cd3s9k2N4vI?si=fEK50M6MeoMtMXxq",
+                "thumb": "https://i.ytimg.com/vi/Cd3s9k2N4vI/hqdefault.jpg",
+                "summary": "바르셀로나 여행 전 꼭 보고 가야 할 사그라다 파밀리아·구엘 공원 등 주요 가우디 건축물을 교양 다큐 형식으로 정리해 줍니다."
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 };
