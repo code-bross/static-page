@@ -216,15 +216,11 @@ button.mapbtn{font-family:inherit;line-height:inherit;text-align:left;cursor:poi
 .lang-search-count{font-size:12.5px;font-weight:700;color:var(--muted);white-space:nowrap}
 .phrase-empty{grid-column:1/-1;text-align:center;padding:32px 16px;background:var(--surface);border:1px dashed var(--line);border-radius:14px;color:var(--muted);font-size:14px}
 .phrase-empty button{margin-top:10px;appearance:none;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;cursor:pointer}
-.phrase-scene{position:relative;width:100%;aspect-ratio:16/9;border-radius:11px;overflow:hidden;border:1px solid var(--line);background:#0f172a;display:block}
+.phrase-scene{position:relative;width:100%;aspect-ratio:16/9;border-radius:11px;overflow:hidden;border:1px solid var(--line);background:var(--surface2);display:block}
 .phrase-scene img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
 .phrase-card:hover .phrase-scene img{transform:scale(1.04)}
-.phrase-scene::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(15,23,42,.82) 0%,rgba(15,23,42,.22) 48%,rgba(15,23,42,.08) 100%);pointer-events:none}
 .phrase-scene-top{position:absolute;top:9px;left:9px;right:9px;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:6px;pointer-events:none}
-.phrase-scene-pill{font-size:11px;font-weight:800;color:#fff;background:rgba(15,23,42,.58);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.22);padding:3px 9px;border-radius:999px;letter-spacing:.01em}
-.phrase-scene-caption{position:absolute;left:11px;right:11px;bottom:9px;z-index:2;pointer-events:none;display:flex;flex-direction:column;gap:2px}
-.phrase-scene-loc{font-size:12px;font-weight:700;color:rgba(255,255,255,.95);text-shadow:0 1px 4px rgba(0,0,0,.6);line-height:1.35}
-.phrase-scene-quote{font-size:11.5px;font-weight:600;color:rgba(255,255,255,.82);text-shadow:0 1px 4px rgba(0,0,0,.6);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.phrase-scene-pill{font-size:11px;font-weight:800;color:#fff;background:rgba(15,23,42,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.22);padding:3px 9px;border-radius:999px;letter-spacing:.01em}
 .phrase-head-info{min-width:0;flex:1;display:flex;flex-direction:column;gap:4px}
 .phrase-ko{font-size:15px;font-weight:800;color:var(--ink);line-height:1.35}
 .phrase-when{font-size:12px;font-weight:700;color:var(--accent);line-height:1.35}
@@ -2658,16 +2654,11 @@ function renderLanguageTab(tp) {
                   <span class="phrase-scene-pill">${cityTag}</span>
                   <span class="phrase-scene-pill">${catTag}</span>
                 </div>
-                ${item.sceneLabel ? `
-                  <div class="phrase-scene-caption">
-                    <div class="phrase-scene-loc">📍 ${item.sceneLabel}</div>
-                    <div class="phrase-scene-quote">“${escAttr(item.original)}”</div>
-                  </div>
-                ` : ""}
               </div>
             ` : ""}
             <div class="phrase-head-info">
               <div class="phrase-ko">${item.ko}</div>
+              ${item.sceneLabel ? `<div class="phrase-when">📍 ${item.sceneLabel}</div>` : ""}
             </div>
           </div>
           <div class="phrase-box">
