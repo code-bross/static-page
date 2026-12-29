@@ -112,6 +112,37 @@ ul.tl .what small{display:block;color:var(--muted);font-size:13.5px;line-height:
   .transfer-bar.included .transfer-cost{background:rgba(167,139,250,.2);color:#c4b5fd}
 }
 .transfer-note{width:100%;font-size:12px;color:var(--muted);margin-top:-2px}
+.transfer-taxi-line{width:100%;display:flex;align-items:center;gap:6px;margin-top:2px;padding:4px 9px;border-radius:8px;background:rgba(245,158,11,.13);border:1px solid rgba(245,158,11,.35);color:#b45309;font-size:12.2px;font-weight:800}
+@media (prefers-color-scheme:dark){
+  .transfer-taxi-line{background:rgba(251,191,36,.14);border-color:rgba(251,191,36,.38);color:#fcd34d}
+}
+.day-budget-box{margin-top:12px;padding:13px 15px;border-radius:14px;border:1.5px solid rgba(16,185,129,.35);background:linear-gradient(135deg,rgba(16,185,129,.08),rgba(59,130,246,.05));font-size:13px;line-height:1.6}
+.day-budget-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.day-budget-title{font-weight:800;color:var(--ink);font-size:13.5px}
+.day-budget-total{font-weight:900;color:#059669;font-size:14.5px}
+.day-budget-detail{color:var(--muted);font-size:12.3px}
+.day-budget-paid{margin-top:4px;font-size:12px;color:#2563eb;font-weight:700}
+.day-budget-taxi{margin-top:6px;padding:6px 10px;border-radius:9px;background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.35);color:#b45309;font-size:12.4px;font-weight:800}
+@media (prefers-color-scheme:dark){
+  .day-budget-box{border-color:rgba(52,211,153,.35);background:linear-gradient(135deg,rgba(16,185,129,.12),rgba(59,130,246,.08))}
+  .day-budget-total{color:#34d399}
+  .day-budget-paid{color:#93c5fd}
+  .day-budget-taxi{background:rgba(251,191,36,.14);border-color:rgba(251,191,36,.35);color:#fcd34d}
+}
+.stop-check-wrap{display:inline-flex;align-items:center;gap:6px;cursor:pointer;user-select:none}
+.stop-done-chk{width:17px;height:17px;accent-color:#10b981;cursor:pointer;flex:0 0 auto;margin:0}
+.tl li.is-done{opacity:.58}
+.tl li.is-done .what > b,.tl li.is-done .map-spot-title{text-decoration:line-through;color:var(--muted)}
+.tt-table tr.is-done{opacity:.56}
+.tt-table tr.is-done .tt-title-col span,.tt-table tr.is-done .map-spot-title{text-decoration:line-through;color:var(--muted)}
+.done-group-divider{list-style:none;margin:10px 0 6px;padding:6px 10px;border-radius:8px;background:var(--surface2);border:1px dashed var(--line);font-size:12px;font-weight:800;color:var(--muted);display:flex;align-items:center;gap:6px}
+.day-progress-pill{font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:999px;background:rgba(16,185,129,.13);color:#059669;white-space:nowrap}
+.day-progress-pill.all-done{background:#10b981;color:#fff}
+.day.is-day-done{opacity:.78;border-style:dashed}
+@media (prefers-color-scheme:dark){
+  .day-progress-pill{background:rgba(52,211,153,.18);color:#34d399}
+  .day-progress-pill.all-done{background:#059669;color:#fff}
+}
 .tt-transfer-line{margin-top:4px;font-size:12px;color:var(--muted);padding:3px 7px;border-radius:6px;background:var(--surface2);display:inline-block}
 .tt-transfer-line b{color:var(--ink)}
 .app-card{display:flex;flex-direction:column;gap:8px}
@@ -520,7 +551,45 @@ let itemById = {};
 let imageBase64Map = {};
 let selectedDate = "all";
 let itineraryTextOnly = false;
+let showOnlyDone = false;
 let dayTextOnlySet = new Set();
+const DONE_STOPS_STORAGE_KEY = "travel_2027_02_done_stops_v1";
+let doneStopIds = (() => {
+  try {
+    const raw = localStorage.getItem(DONE_STOPS_STORAGE_KEY);
+    const arr = raw ? JSON.parse(raw) : [];
+    return new Set(Array.isArray(arr) ? arr : []);
+  } catch (e) {
+    return new Set();
+  }
+})();
+function saveDoneStops() {
+  try {
+    localStorage.setItem(DONE_STOPS_STORAGE_KEY, JSON.stringify([...doneStopIds]));
+  } catch (e) {}
+}
+function toggleStopDone(stopId) {
+  if (!stopId) return;
+  if (doneStopIds.has(stopId)) doneStopIds.delete(stopId);
+  else doneStopIds.add(stopId);
+  if (doneStopIds.size === 0) showOnlyDone = false;
+  saveDoneStops();
+  if (travelData && travelData.itinerary) {
+    renderItinerary(travelData.itinerary);
+    if (typeof renderTimetable === "function") renderTimetable(travelData.itinerary);
+  }
+}
+function resetDoneStops() {
+  if (!doneStopIds.size) return;
+  if (!confirm(`완료 체크된 일정 ${doneStopIds.size}개를 모두 초기화할까요?`)) return;
+  doneStopIds.clear();
+  showOnlyDone = false;
+  saveDoneStops();
+  if (travelData && travelData.itinerary) {
+    renderItinerary(travelData.itinerary);
+    if (typeof renderTimetable === "function") renderTimetable(travelData.itinerary);
+  }
+}
 let timetableDate = "all";
 let tripMap = null;
 let mapLayer = null;
@@ -925,9 +994,10 @@ function buildTextTableRowsHtml(items, forItineraryMap = false) {
         ? `<strong style="display:block;font-size:13px;color:var(--navy);margin-bottom:2px">🏨 ${item.hotelName}</strong>`
         : "";
 
+    const isDone = doneStopIds.has(item.id);
     return `
-      <tr id="${forItineraryMap ? item.id : "tt-" + item.id}"${forItineraryMap && hasLocation ? " data-map-spot" : ""}>
-        <td class="tt-time">${item.time}</td>
+      <tr id="${forItineraryMap ? item.id : "tt-" + item.id}" class="${isDone ? "is-done" : ""}"${forItineraryMap && hasLocation ? " data-map-spot" : ""}>
+        <td class="tt-time"><label class="stop-check-wrap" onclick="event.stopPropagation()"><input type="checkbox" class="stop-done-chk" data-stop-done="${item.id}" ${isDone ? "checked" : ""} aria-label="${safeEsc(item.title)} 완료 체크"><span>${item.time}</span></label></td>
         <td class="tt-cat"><span class="tt-pill ${cat.cls}">${cat.label}</span></td>
         <td class="tt-title-col">
           ${forItineraryMap && hasLocation ? `<button class="map-spot-title" type="button">${item.title}</button>` : `<span>${item.title}</span>`}
@@ -965,19 +1035,43 @@ function renderItinerary(itinerary) {
           ${itineraryTextOnly ? "🖼️ 사진+상세 카드 보기" : "📝 글만 표로 보기"}
         </button>
         <button type="button" class="mode-toggle-btn" data-jump-timetable="1">📋 전체 타임테이블 탭 →</button>
+        ${doneStopIds.size ? `<button type="button" class="mode-toggle-btn" id="itin-done-filter-btn" aria-pressed="${showOnlyDone}">${showOnlyDone ? "📋 전체 일정 보기" : `✅ 완료된 목록 (${doneStopIds.size})`}</button>` : ""}
+        ${doneStopIds.size ? `<button type="button" class="mode-toggle-btn" id="itin-reset-done-btn">↺ 완료 초기화 (${doneStopIds.size})</button>` : ""}
       </div>
     </div>
     <div class="date-filters" role="group" aria-label="일정 날짜 선택">${filters}</div>
   `;
   let html = "";
-  itinerary.days.filter(day => selectedDate === "all" || day.dates.includes(selectedDate)).forEach(day => {
+  const visibleDays = itinerary.days
+    .filter(day => selectedDate === "all" || day.dates.includes(selectedDate))
+    .map((day, origIdx) => {
+      const flight = day.flight ? travelData.flights.find(f => f.number === day.flight) : null;
+      const dayItems = day.timeline.filter(item =>
+        (selectedDate === "all" || (item.date || day.dates[0]) === selectedDate) &&
+        !(flight && item.title.includes(flight.number))
+      );
+      const doneCount = dayItems.filter(it => doneStopIds.has(it.id)).length;
+      const allDone = dayItems.length > 0 && doneCount === dayItems.length;
+      return { day, origIdx, doneCount, totalCount: dayItems.length, allDone };
+    })
+    .filter(entry => !showOnlyDone || entry.doneCount > 0)
+    .sort((a, b) => (showOnlyDone ? a.origIdx - b.origIdx : a.allDone === b.allDone ? a.origIdx - b.origIdx : a.allDone ? 1 : -1));
+
+  if (showOnlyDone) {
+    html += `<div class="daytip" style="margin-bottom:14px">✅ <b>완료된 일정만 모아 보는 중 (${doneStopIds.size}개)</b> — 체크박스를 해제(언체크)하면 다시 미완료 일정으로 되돌아갑니다.</div>`;
+  }
+
+  visibleDays.forEach(({ day, doneCount, totalCount, allDone }) => {
     let timelineHtml = "";
     const flight = day.flight ? travelData.flights.find(f => f.number === day.flight) : null;
     const isCardTable = itineraryTextOnly || dayTextOnlySet.has(day.dayNum);
-    const filteredItems = day.timeline.filter(item =>
+    const rawFilteredItems = day.timeline.filter(item =>
       (selectedDate === "all" || (item.date || day.dates[0]) === selectedDate) &&
       !(flight && item.title.includes(flight.number))
     );
+    const pendingItems = showOnlyDone ? [] : rawFilteredItems.filter(it => !doneStopIds.has(it.id));
+    const completedItems = rawFilteredItems.filter(it => doneStopIds.has(it.id));
+    const filteredItems = showOnlyDone ? completedItems : [...pendingItems, ...completedItems];
 
     // Ensure itemById is always populated even when text-only table mode is active
     filteredItems.forEach(item => {
@@ -985,9 +1079,15 @@ function renderItinerary(itinerary) {
     });
 
     if (isCardTable) {
-      const tableItems = day.timeline.filter(item =>
+      const rawTableItems = day.timeline.filter(item =>
         (selectedDate === "all" || (item.date || day.dates[0]) === selectedDate)
       );
+      const tableItems = showOnlyDone
+        ? rawTableItems.filter(it => doneStopIds.has(it.id))
+        : [
+            ...rawTableItems.filter(it => !doneStopIds.has(it.id)),
+            ...rawTableItems.filter(it => doneStopIds.has(it.id))
+          ];
       timelineHtml = `
         <div class="tt-wrap">
           <table class="tt-table" aria-label="${day.title} 텍스트 일정표">
@@ -997,7 +1097,10 @@ function renderItinerary(itinerary) {
         </div>
       `;
     } else {
-      filteredItems.forEach(item => {
+      filteredItems.forEach((item, idx) => {
+      if (completedItems.length > 0 && pendingItems.length > 0 && idx === pendingItems.length) {
+        timelineHtml += `<li class="done-group-divider">✅ 완료된 일정 (${completedItems.length}개) — 체크 해제하면 다시 위로 올라옵니다</li>`;
+      }
       const tagsHtml = (item.tags || []).map(t => `<span class="tag ${t.type}">${t.text}</span>`).join(" ");
       const hasLocation = Number.isFinite(item.lat) && Number.isFinite(item.lng);
       const photoQuery = encodeURIComponent(item.photoQuery || item.title + " " + day.city);
@@ -1173,18 +1276,24 @@ function renderItinerary(itinerary) {
       ` : "";
 
       const tr = item.nextTransfer || null;
+      const isTaxiRec = tr && (/택시.*추천|우버.*추천|택시.*강력|콜밴/.test(tr.mode || "") || (tr.emoji === "🚕" && /택시|우버/.test(tr.cost || "")));
+      const taxiPart = isTaxiRec && tr.cost
+        ? (tr.cost.split("·").map(s => s.trim()).find(s => /택시|우버|콜밴/.test(s)) || tr.cost)
+        : "";
       const transferHtml = tr ? `
         <div class="transfer-bar ${tr.type || (tr.cost ? "ride" : "walk")}">
           <span class="transfer-main">⬇️ ${tr.emoji} ${tr.mode}</span>
           <span class="transfer-meta">📏 ${tr.distance} · ⏱️ ${tr.duration}</span>
           ${tr.cost ? `<span class="transfer-cost">💶 ${tr.cost}</span>` : ""}
+          ${taxiPart ? `<span class="transfer-taxi-line">🚕 택시 추천 예상 비용: ${taxiPart}</span>` : ""}
           ${tr.note ? `<span class="transfer-note">💡 ${tr.note}</span>` : ""}
         </div>
       ` : "";
 
+      const isItemDone = doneStopIds.has(item.id);
       timelineHtml += `
-        <li id="${item.id}"${hasLocation ? " data-map-spot" : ""}${hasDocent ? ` data-docent="${item.id}"` : ""}>
-          <span class="t">${item.time}</span>
+        <li id="${item.id}" class="${isItemDone ? "is-done" : ""}"${hasLocation ? " data-map-spot" : ""}${hasDocent ? ` data-docent="${item.id}"` : ""}>
+          <span class="t"><label class="stop-check-wrap" onclick="event.stopPropagation()"><input type="checkbox" class="stop-done-chk" data-stop-done="${item.id}" ${isItemDone ? "checked" : ""} aria-label="${safeEsc(item.title)} 완료 체크"><span>${item.time}</span></label></span>
           <span class="what">
             ${hasLocation ? `<button class="map-spot-title" type="button" aria-label="${safeEsc(item.title)} 도슨트 및 지도 보기">${item.title}</button>` : `<b>${item.title}</b>`}${resvTitleBadgeHtml}${tagsHtml ? " " + tagsHtml : ""}${docentBadgeHtml}
             ${item.desc ? `<small>${item.desc}</small>` : ""}
@@ -1205,9 +1314,25 @@ function renderItinerary(itinerary) {
     }
 
     const tipHtml = day.tip && (selectedDate === "all" || selectedDate === day.dates[0]) ? `<div class="daytip">${day.tip}</div>` : "";
+    const db = day.dailyBudget || null;
+    const dailyBudgetHtml = db ? `
+      <div class="day-budget-box">
+        <div class="day-budget-head">
+          <span class="day-budget-title">💰 ${day.dayNum} 총 예상 예산 (4인 기준)</span>
+          <span class="day-budget-total">${db.total}</span>
+        </div>
+        <div class="day-budget-detail">${db.breakdown}</div>
+        ${db.paidNote ? `<div class="day-budget-paid">✅ ${db.paidNote}</div>` : ""}
+        ${db.taxiExtra ? `<div class="day-budget-taxi">🚕 ${db.taxiExtra}</div>` : ""}
+      </div>
+    ` : "";
+
+    const progressPillHtml = totalCount > 0
+      ? `<span class="day-progress-pill${allDone ? " all-done" : ""}">${allDone ? "✅ 전체 완료" : `${doneCount}/${totalCount} 완료`}</span>`
+      : "";
 
     html += `
-      <article class="day${isCardTable ? " text-only-card" : ""}">
+      <article class="day${isCardTable ? " text-only-card" : ""}${allDone ? " is-day-done" : ""}">
         <figure class="day-photo">
           <img src="${day.image}" alt="${day.imageAlt}" loading="lazy" onerror="handleImageError(this, '${day.image}')"/>
         </figure>
@@ -1215,6 +1340,7 @@ function renderItinerary(itinerary) {
           <span class="dnum">${day.dayNum}</span>
           <h3>${day.title}</h3>
           <span class="city">${day.city}</span>
+          ${progressPillHtml}
           <button type="button" class="day-table-toggle no-print" data-day-table-toggle="${day.dayNum}">
             ${isCardTable ? "🖼️ 사진 보기" : "📝 표(글만)"}
           </button>
@@ -1223,6 +1349,7 @@ function renderItinerary(itinerary) {
         ${day.route ? `<div class="route-note"><b>추천 동선</b><br>${day.route}</div>` : ""}
         ${isCardTable ? timelineHtml : `<ul class="tl">${timelineHtml}</ul>`}
         ${tipHtml}
+        ${dailyBudgetHtml}
       </article>
     `;
   });
@@ -1837,6 +1964,19 @@ document.getElementById("panel-itinerary").addEventListener("click", event => {
   const view = event.target.closest("[data-view]");
   if (view) { setMobileView(view.dataset.view); return; }
 
+  const doneFilterBtn = event.target.closest("#itin-done-filter-btn");
+  if (doneFilterBtn) {
+    showOnlyDone = !showOnlyDone;
+    renderItinerary(travelData.itinerary);
+    return;
+  }
+
+  const resetDoneBtn = event.target.closest("#itin-reset-done-btn");
+  if (resetDoneBtn) {
+    resetDoneStops();
+    return;
+  }
+
   const textModeBtn = event.target.closest("#itin-text-mode-btn");
   if (textModeBtn) {
     stopDocentTTS();
@@ -1878,7 +2018,7 @@ document.getElementById("panel-itinerary").addEventListener("click", event => {
   }
 
   const docentLi = event.target.closest("li[data-docent]");
-  if (docentLi && !event.target.closest("a, summary, details, .docent-inline-panel, [onclick], button:not(.map-spot-title)")) {
+  if (docentLi && !event.target.closest("a, summary, details, .docent-inline-panel, .stop-check-wrap, .stop-done-chk, [onclick], button:not(.map-spot-title)")) {
     toggleDocentPanel(docentLi.dataset.docent, true);
     const spotIdx = mapSpots.findIndex(({item}) => item.id === docentLi.id);
     if (spotIdx !== -1) focusSpot(spotIdx);
@@ -1899,6 +2039,13 @@ document.getElementById("panel-itinerary").addEventListener("click", event => {
   stopDocentTTS();
   selectedDate = button.dataset.date;
   renderItinerary(travelData.itinerary);
+});
+
+document.addEventListener("change", event => {
+  const chk = event.target.closest("input.stop-done-chk[data-stop-done]");
+  if (chk) {
+    toggleStopDone(chk.dataset.stopDone);
+  }
 });
 
 document.getElementById("panel-timetable").addEventListener("click", event => {
