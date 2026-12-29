@@ -660,6 +660,15 @@ body {
   word-break: keep-all;
 }
 
+.ans-easy {
+  padding: 8px 10px;
+  border-left: 3px solid #38bdf8;
+  background: rgba(56, 189, 248, 0.08);
+  border-radius: 6px;
+}
+
+.ans-easy strong { color: #7dd3fc; }
+
 .img-preview-btn {
   margin-top: 12px;
   display: inline-flex;

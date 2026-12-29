@@ -57,6 +57,7 @@ details { margin-top: 16px; border-top: 1px solid var(--border-color); padding-t
 summary { cursor: pointer; color: var(--primary); font-weight: 700; }
 .answer { color: #047857; font-weight: 700; }
 .note { border-left: 3px solid var(--warning); padding: 12px 16px; background: var(--warning-bg); white-space: pre-line; }
+.easy { border-left: 3px solid #0ea5e9; padding: 12px 16px; margin: 0 0 12px; background: rgba(14, 165, 233, .08); }
 .source { font-size: .8rem; }
 .source summary { color: var(--text-secondary); }
 .table-scroll { overflow-x: auto; margin: 16px 0; }
@@ -100,6 +101,7 @@ ${tables(q.tables)}
 <ol class="options">${q.options.map(option => `<li><span>${escape(option)}</span></li>`).join('')}</ol>
 <details class="solution" open><summary>정답·해설</summary>
 <p class="answer">정답 ${q.correctAnswer}번</p>
+${q.easyExplanation ? `<aside class="easy"><strong>쉽게 이해하기</strong><br>${escape(q.easyExplanation)}</aside>` : ''}
 <div class="prose">${escape(q.explanation)}</div>${tables(q.explanationTables)}
 ${q.answerNote ? `<aside class="note"><strong>원문·정답 확인 메모</strong><br>${escape(q.answerNote)}</aside>` : ''}
 </details>

@@ -501,6 +501,9 @@ body {
 .concept-answer-tag { color: #047857; font-weight: 700; font-size: 0.75rem; }
 .option-concept p { white-space: pre-line; }
 .source-caution { border-left: 3px solid var(--warning); }
+.easy-explanation { border-left: 3px solid #0ea5e9; background: color-mix(in srgb, #0ea5e9 6%, var(--bg-card)); }
+.easy-explanation > summary { color: #0369a1; }
+[data-theme="dark"] .easy-explanation > summary { color: #7dd3fc; }
 .source-caution > summary { color: #92400e; }
 [data-theme="dark"] .explanation-header,
 [data-theme="dark"] .explanation-answer,

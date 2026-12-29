@@ -26,9 +26,6 @@ function renderPage(html) {
   scripts.slice(0, 2).forEach(script => vm.runInContext(script, context));
   const course = context.window.BASIC_COURSE;
   const updates = context.window.BASIC_UPDATES;
-  const pdfs = fs.readdirSync(root).filter(file => file.endsWith('.pdf'));
-  if (pdfs.length !== 1) throw new Error('Expected exactly one reference PDF');
-  const pdf = escape(`./${pdfs[0]}`);
   let group = '';
   const navigation = course.map(day => {
     const heading = group === day.group ? '' : `<p class="group-label">${escape(day.group)}</p>`;
@@ -59,7 +56,7 @@ function renderPage(html) {
       <div class="keyword-row">${day.keywords.map(word => `<span class="tag">${escape(word)}</span>`).join('')}</div>
       ${lessons}
       ${related ? `<div class="notice"><strong>현재 제도와 함께 읽기</strong>${related}</div>` : ''}
-      <p class="source-line">${escape(day.source)}${day.pdfPages.map(page => ` <a href="${pdf}#page=${page}" target="_blank" rel="noopener">참고 PDF ${page}쪽 ↗</a>`).join('')}<br>인쇄쪽과 PDF 쪽은 다를 수 있습니다. 원본 PDF는 약 733 MiB입니다.</p>
+      <p class="source-line">${escape(day.source)}${day.pdfPages.length ? ` · 참고 교재 PDF ${day.pdfPages.join(', ')}쪽` : ''}<br>인쇄쪽과 PDF 쪽은 다를 수 있습니다. 원본 PDF(약 733 MiB)는 저작권·용량 문제로 사이트에 올리지 않았습니다.</p>
       <h3>배운 내용을 직접 풀어 보기 · ${day.questions.length}문항</h3>
       <p>먼저 답을 생각한 뒤 각 문제의 정답과 해설을 펼쳐 보세요.</p>
       ${questions}
@@ -79,7 +76,6 @@ function renderPage(html) {
       <div class="notice warning"><strong>2022판의 모든 정보를 최신으로 검증한 것은 아닙니다.</strong><p>스캔 PDF의 목차와 주요 개념·변경 관련 쪽을 로컬 OCR 및 이미지로 참고했으며 모든 768쪽을 전수 검증하지 않았습니다. 최신 ISA 한도와 시장별 세율은 확정하지 못해 별도로 표시했고, 미확인 수치는 암기 정답에 사용하지 않습니다.</p></div>
       <p>교재의 14개 장을 30일 입문 과정으로 연결했습니다. 설명·예시·문제는 새로 작성했으며 30일차는 원문 모의고사가 아닌 창작 종합 퀴즈입니다. 계산 숫자는 가상 예시이며 실시간 주가·환율·기준금리가 아닙니다.</p>
       ${sourceCards}
-      <p><a href="${pdf}" target="_blank" rel="noopener">참고 원본 PDF 열기 (약 733 MiB) ↗</a></p>
     </section>
   </div>`;
   html = replaceRegion(html, 'styles', `<style>\n${read('style.css')}\n</style>`);

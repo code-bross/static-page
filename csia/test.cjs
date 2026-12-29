@@ -26,6 +26,7 @@ for (let round = 1; round <= 4; round++) {
     assert.ok(!/[\uE000-\uF8FF\uFFFD]/u.test(JSON.stringify(question)), `${label}: damaged glyph`);
     assert.ok(!question.questionImages, `${label}: retain searchable text`);
     assert.equal(question.optionConcepts?.length, 4, `${label}: concepts for all four choices`);
+    assert.ok(question.easyExplanation?.trim().length >= 40 && !/[<>\n]/.test(question.easyExplanation), `${label}: easy explanation`);
     question.optionConcepts.forEach((concept, option) => {
       assert.ok(typeof concept.title === 'string' && concept.title.trim(), `${label} option ${option + 1}: concept title`);
       assert.ok(typeof concept.explanation === 'string' && concept.explanation.trim().length >= 20, `${label} option ${option + 1}: substantive explanation`);
@@ -41,6 +42,7 @@ assert.equal(round3[61].correctAnswer, 3, 'User-confirmed round 3 Q62');
 assert.equal(round3[10].answerSource, 'user');
 assert.equal(round3[61].answerSource, 'user');
 assert.equal(round3[5].correctAnswer, 1, 'Round 3 Q6 was not the user override');
+assert.equal(round3[58].correctAnswer, 1, 'Round 3 Q59: committee meets semiannually, so no statement is correct');
 console.log('PASS: 400 questions, 1,600 choice concepts, 108 source pages, categories and user-confirmed answers.');
 
 for (const file of ['notes.js', 'pages.js']) {
@@ -66,7 +68,8 @@ lectures.forEach((lecture, index) => {
       assert.ok(Number(match[0]) >= 1 && Number(match[0]) <= source.totalPages);
     }
   }
-  assert.ok(fs.existsSync(path.join(__dirname, 'special', source.pdf)));
+  // Source PDFs are kept out of the repository; only their extracted page images ship.
+  assert.ok(source.pdf.endsWith('.pdf'));
   const numbers = source.pages.map(page => page.number).concat(source.omittedPages);
   assert.equal(numbers.length, source.totalPages);
   assert.equal(new Set(numbers).size, source.totalPages);

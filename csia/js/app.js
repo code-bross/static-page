@@ -378,6 +378,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function detailedExplanation(q) {
     return `
+      ${q.easyExplanation ? `
+        <details class="explanation-section easy-explanation" open>
+          <summary>쉽게 이해하기 <span class="explanation-count">중학생 눈높이</span></summary>
+          <div class="explanation-section-body">${escapeHtml(q.easyExplanation)}</div>
+        </details>` : ''}
       <details class="explanation-section answer-reason" open>
         <summary>정답 해설 <span class="explanation-answer">정답 ${q.correctAnswer}번</span></summary>
         <div class="explanation-section-body">${escapeHtml(q.explanation || '해설이 제공됩니다.')}${questionTables(q.explanationTables)}</div>

@@ -489,6 +489,7 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
           <div class="ans-body">${q.answer}</div>
           ${q.explanation ? `<div class="ans-explanation">${q.explanation}</div>` : ''}
+          ${q.easyExplanation ? `<div class="ans-explanation ans-easy"><strong>쉽게 이해하기</strong> ${q.easyExplanation}</div>` : ''}
           <button class="img-preview-btn" id="imgBtn">
             📷 원본 교재 스캔 이미지 보기 (p.${q.page})
           </button>
@@ -640,6 +641,7 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
             <div class="ans-body" style="font-size: 14px;">${q.answer}</div>
             ${q.explanation ? `<div class="ans-explanation">${q.explanation}</div>` : ''}
+          ${q.easyExplanation ? `<div class="ans-explanation ans-easy"><strong>쉽게 이해하기</strong> ${q.easyExplanation}</div>` : ''}
           </div>
         </div>
       `;

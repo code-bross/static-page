@@ -10,7 +10,8 @@ window.OX_QUIZ_DATA = [
     "answer": "활황, 후퇴",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 1.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "경기는 바다의 파도처럼 오르내려요. 바닥에서 살아나는 회복, 가장 활발한 활황, 힘이 빠지는 후퇴, 가장 가라앉은 침체 순서로 돌기 때문에 빈칸은 활황과 후퇴예요."
   },
   {
     "id": 2,
@@ -23,7 +24,8 @@ window.OX_QUIZ_DATA = [
     "answer": "추세변동, 순환변동",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 1.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "날씨 때문에 생기는 계절변동과 우연히 생기는 불규칙변동은 경기와 관계가 적어서 빼요. 그래서 남는 큰 흐름인 추세변동과 오르내림인 순환변동을 보고 경기를 판단해요."
   },
   {
     "id": 3,
@@ -36,7 +38,8 @@ window.OX_QUIZ_DATA = [
     "answer": "확장, 수축",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 1.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "경기를 두 덩어리로 나누면 쉬워요. 바닥에서 꼭대기로 올라가는 시기는 경제가 커지니 확장국면, 꼭대기에서 바닥으로 내려가는 시기는 줄어드니 수축국면이라고 불러요."
   },
   {
     "id": 4,
@@ -49,7 +52,8 @@ window.OX_QUIZ_DATA = [
     "answer": "순환주기, 순환진폭",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 1.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "그네를 떠올려 보세요. 한 번 갔다가 돌아오는 데 걸리는 시간이 순환주기이고, 얼마나 높이 올라갔다 내려갔는지의 차이가 순환진폭이에요. 진폭이 클수록 경기 변동이 세다는 뜻이에요."
   },
   {
     "id": 5,
@@ -62,7 +66,8 @@ window.OX_QUIZ_DATA = [
     "answer": "GDP디플레이터",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 1.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "물가를 재는 자는 세 가지가 있어요. 가게 물건값을 보는 소비자물가지수, 공장 출고값을 보는 생산자물가지수, 나라 전체 생산물 값을 보는 GDP디플레이터예요. 그래서 빈칸은 GDP디플레이터예요."
   },
   {
     "id": 6,
@@ -71,11 +76,12 @@ window.OX_QUIZ_DATA = [
     "part": "1과목: 증권분석 및 증권시장",
     "chapter": "제 1장 경기분석(6문항 대비)",
     "type": "OX",
-    "question": "장기(2년 이상) 만기의 예금 및 적금은 금융기관유동성(Lp)에 속한다.",
+    "question": "장기(2년 이상) 만기의 예금 및 적금은 금융기관유동성(Lf)에 속한다.",
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 1.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "돈의 범위는 좁은 것부터 M1, M2, Lf 순으로 넓어져요. 만기가 2년 이상인 예금과 적금은 바로 쓰기 어려워 M2에는 빠지지만 더 넓은 금융기관유동성 Lf에는 들어가서 맞는 말이에요."
   },
   {
     "id": 7,
@@ -88,7 +94,8 @@ window.OX_QUIZ_DATA = [
     "answer": "8~11%",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 2.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "돈의 양 증가율은 물가 상승률과 생산 증가율을 더하고 돈이 도는 속도 변화를 빼서 구해요. 3~4에 4~5를 더하면 7~9이고, 속도가 줄어든 1~2를 빼면 오히려 더해져 8~11%가 돼요."
   },
   {
     "id": 9,
@@ -101,7 +108,8 @@ window.OX_QUIZ_DATA = [
     "answer": "동물적 (감각) (Animal Spirit)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 2.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "케인즈는 기업가가 투자를 할 때 꼼꼼한 계산보다 왠지 잘될 것 같다는 기분에 많이 따른다고 봤어요. 이것을 동물적 감각이라고 불렀고, 기분은 쉽게 바뀌니 투자도 불안정하다고 했어요."
   },
   {
     "id": 10,
@@ -114,7 +122,8 @@ window.OX_QUIZ_DATA = [
     "answer": "프리드먼, 재량",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 2.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "프리드먼은 중앙은행이 그때그때 마음대로 돈의 양을 늘렸다 줄였다 하는 재량 정책이 오히려 경제를 흔든다고 봤어요. 운전할 때 핸들을 자꾸 꺾으면 차가 더 흔들리는 것과 비슷해요."
   },
   {
     "id": 11,
@@ -127,7 +136,8 @@ window.OX_QUIZ_DATA = [
     "answer": "승수이론, 가속도원리",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 2.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "투자가 늘면 소득이 몇 배로 커지는 것이 승수이론이고, 소득과 생산이 늘면 다시 투자가 늘어나는 것이 가속도원리예요. 두 가지가 서로 밀고 당기면서 경기가 오르내린다고 설명해요."
   },
   {
     "id": 12,
@@ -140,7 +150,8 @@ window.OX_QUIZ_DATA = [
     "answer": "새고전학파, 신축성, 합리적 기대",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 2.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "루카스는 사람들이 정부 정책을 보고 똑똑하게 미래를 예상해서 행동을 바꾼다고 봤어요. 그래서 소비나 투자 공식의 숫자도 정책에 따라 변하니 과거 공식만으로 정책 효과를 재면 틀린다고 했어요."
   },
   {
     "id": 13,
@@ -153,7 +164,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 2.jpg",
-    "explanation": "새케인즈학파는 가격 경직성의 아이디어를 계승하였다."
+    "explanation": "새케인즈학파는 가격 경직성의 아이디어를 계승하였다.",
+    "easyExplanation": "새케인즈학파는 가게 가격표를 바로바로 바꾸기 어려운 것처럼 가격이 잘 안 움직인다고 봐요. 그래서 가격이 유연하게 움직여 시장이 늘 딱 맞춰진다는 말은 이 학파의 생각과 반대라서 틀려요."
   },
   {
     "id": 14,
@@ -166,7 +178,8 @@ window.OX_QUIZ_DATA = [
     "answer": "짧다, 길다",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 2.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "금리는 한국은행이 회의 한 번으로 바로 정할 수 있어 결정까지 걸리는 시간이 짧아요. 하지만 세금이나 정부 지출은 국회 통과가 필요해서 결정하기까지 시간이 오래 걸려요."
   },
   {
     "id": 15,
@@ -179,7 +192,8 @@ window.OX_QUIZ_DATA = [
     "answer": "준칙(Rule)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 2.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "통화주의자들은 중앙은행이 기분대로 움직이지 말고 매년 돈을 일정 비율로만 늘리는 식의 정해진 규칙, 즉 준칙을 지켜야 경제가 안정된다고 봐요. 신호등처럼 규칙이 있어야 덜 혼란스러워요."
   },
   {
     "id": 16,
@@ -192,7 +206,8 @@ window.OX_QUIZ_DATA = [
     "answer": "재량, 합리적",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 2.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "정부가 몰래 돈을 풀면 처음엔 사람들이 속아서 경기가 잠깐 좋아질 수 있어요. 하지만 사람들은 똑똑하게 예측하는 합리적 기대를 하므로 계속 속지는 않아서 효과가 오래가지 않아요."
   },
   {
     "id": 17,
@@ -205,7 +220,8 @@ window.OX_QUIZ_DATA = [
     "answer": "신용할당(credit rationing)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 2.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "은행은 빌리는 사람이 돈을 잘 갚을지 정확히 알기 어려워요. 그래서 금리를 올리기보다 대출 자체를 아껴서 적게 내주는데, 이를 신용할당이라고 하고 금리정책 효과를 막는 장애가 돼요."
   },
   {
     "id": 18,
@@ -218,7 +234,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 3.jpg",
-    "explanation": "경기종합지수(CI: Composite Index of Business Indicators)에 대한 설명이다."
+    "explanation": "경기종합지수(CI: Composite Index of Business Indicators)에 대한 설명이다.",
+    "easyExplanation": "여러 경제지표를 합쳐서 경기의 방향뿐 아니라 속도와 크기까지 보여주는 것은 경기종합지수 CI예요. 경기확산지수 DI는 좋아진 지표가 몇 개인지만 세서 방향만 알려주므로 틀린 설명이에요."
   },
   {
     "id": 19,
@@ -231,7 +248,8 @@ window.OX_QUIZ_DATA = [
     "answer": "장단기금리차",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 3.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "선행지수는 앞으로의 경기를 미리 보여주는 지표 묶음이에요. 장기금리와 단기금리의 차이가 벌어지면 사람들이 앞으로 경기가 좋아질 거라 본다는 뜻이라서 장단기금리차가 선행지표에 들어가요."
   },
   {
     "id": 20,
@@ -244,7 +262,8 @@ window.OX_QUIZ_DATA = [
     "answer": "취업자수",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 3.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "후행지수는 경기가 바뀐 뒤에 따라 움직이는 지표예요. 회사는 경기가 좋아진 걸 확인한 뒤에야 사람을 뽑기 때문에 취업자수는 늦게 반응하는 후행지표에 들어가요."
   },
   {
     "id": 21,
@@ -257,7 +276,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 3.jpg",
-    "explanation": "BSI 지수값은 (긍정응답업체수 - 부정응답업체수) / 전체응답업체수 × 100 + 100으로 표시되므로, +100이 누락된 지문은 틀리다."
+    "explanation": "BSI 지수값은 (긍정응답업체수 - 부정응답업체수) / 전체응답업체수 × 100 + 100으로 표시되므로, +100이 누락된 지문은 틀리다.",
+    "easyExplanation": "BSI는 좋다는 회사와 나쁘다는 회사의 차이를 구한 뒤 100을 더해서 만들어요. 그래서 둘이 같으면 100이 되는 거예요. 문제의 공식은 100을 더하는 부분이 빠져 있어서 틀린 말이에요."
   },
   {
     "id": 22,
@@ -270,7 +290,8 @@ window.OX_QUIZ_DATA = [
     "answer": "CSI",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 3.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "경제심리지수 ESI는 기업의 마음을 보는 BSI와 소비자의 마음을 보는 CSI를 섞어서 만든 지수예요. 기업과 가계의 기분을 한꺼번에 보는 종합 날씨예보 같은 것이라 빈칸은 CSI예요."
   },
   {
     "id": 23,
@@ -283,7 +304,8 @@ window.OX_QUIZ_DATA = [
     "answer": "100, 100, 100",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 3.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "ESI는 오랜 기간 평균을 100으로 맞춰 놓은 점수예요. 그래서 100보다 높으면 사람들이 평소보다 경제를 좋게 느끼고, 100보다 낮으면 나쁘게 느낀다고 해석하니 세 빈칸 모두 100이에요."
   },
   {
     "id": 722,
@@ -296,7 +318,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 4.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회사의 재산과 빚은 1년을 기준으로 나눠요. 1년 안에 현금이 되거나 갚아야 하면 유동, 그보다 오래 걸리면 비유동이에요. 금방 쓸 돈과 오래 묶인 돈을 나누는 것이라 맞는 말이에요."
   },
   {
     "id": 723,
@@ -309,7 +332,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 4.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "자기앞수표는 은행이 지급을 약속한 종이라서 언제든 현금처럼 바꿀 수 있어요. 그래서 회계에서는 지폐와 똑같이 현금으로 기록해요. 사실상 큰 금액짜리 지폐처럼 보는 거예요."
   },
   {
     "id": 724,
@@ -322,7 +346,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 4.jpg",
-    "explanation": "상품과 원재료 구입자금으로 선지급한 금액은 선급금 계정이다. 선급비용은 다음 회계기간의 비용을 미리 지급한 경우이다."
+    "explanation": "상품과 원재료 구입자금으로 선지급한 금액은 선급금 계정이다. 선급비용은 다음 회계기간의 비용을 미리 지급한 경우이다.",
+    "easyExplanation": "물건을 사려고 미리 낸 계약금은 선급금이에요. 선급비용은 다음 달 보험료처럼 앞으로의 비용을 미리 낸 거예요. 물건값을 미리 낸 것을 선급비용이라고 했으니 틀린 말이에요."
   },
   {
     "id": 725,
@@ -335,7 +360,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 4.jpg",
-    "explanation": "판매를 목적으로 보유한 토지는 유형자산이 아니라 재고자산이다."
+    "explanation": "판매를 목적으로 보유한 토지는 유형자산이 아니라 재고자산이다.",
+    "easyExplanation": "부동산 회사에게 팔려고 가진 땅은 빵집의 빵처럼 팔 물건이에요. 그래서 오래 쓰는 유형자산이 아니라 재고자산으로 분류해요. 같은 땅이라도 쓰임새에 따라 계정이 달라져요."
   },
   {
     "id": 726,
@@ -348,7 +374,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 4.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "부동산을 사고파는 회사에게 부동산을 판 돈은 빵집이 빵을 판 돈과 같아요. 본업으로 번 돈이니 손익계산서의 매출로 적는 것이 맞아요. 땅을 오래 쓰려고 산 회사라면 처분이익이 되지만 여기서는 본업이에요."
   },
   {
     "id": 727,
@@ -361,7 +388,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 4.jpg",
-    "explanation": "수익과 비용은 서로 차감하지 않고 총액으로 기재하며, 미실현수익은 당기 이익에 산입하지 않는다."
+    "explanation": "수익과 비용은 서로 차감하지 않고 총액으로 기재하며, 미실현수익은 당기 이익에 산입하지 않는다.",
+    "easyExplanation": "회계에서는 번 돈과 쓴 돈을 서로 빼서 작게 보여주지 않고 각각 전부 적어요. 또 아직 확정되지 않은 이익은 이익으로 치지 않아요. 문제는 두 가지 모두 반대로 말해서 틀려요."
   },
   {
     "id": 728,
@@ -374,7 +402,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 4.jpg",
-    "explanation": "영업활동 중 금융기관에 지급할 이자비용은 영업외비용에 속한다."
+    "explanation": "영업활동 중 금융기관에 지급할 이자비용은 영업외비용에 속한다.",
+    "easyExplanation": "제조회사의 본업은 물건을 만들어 파는 거예요. 은행에 내는 이자는 본업이 아니라 돈을 빌린 대가라서 판매비와 관리비가 아니라 영업외비용으로 분류해요."
   },
   {
     "id": 25,
@@ -387,7 +416,8 @@ window.OX_QUIZ_DATA = [
     "answer": "현금흐름표",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 4.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "장부상 손해를 봐도 실제 통장에 현금이 있으면 배당을 줄 수 있어요. 돈이 실제로 얼마나 들어오고 나갔는지는 현금흐름표에 나오므로 현금흐름표를 봐야 해요."
   },
   {
     "id": 26,
@@ -400,7 +430,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 4.jpg",
-    "explanation": "잉여금처분계산서는 상법상 요구되지만 기업회계기준상 재무제표는 아니다."
+    "explanation": "잉여금처분계산서는 상법상 요구되지만 기업회계기준상 재무제표는 아니다.",
+    "easyExplanation": "현재 기업회계기준의 재무제표는 재무상태표, 손익계산서, 현금흐름표, 자본변동표와 주석이에요. 잉여금처분계산서는 상법에서 요구하는 서류일 뿐 주요 재무제표 목록에는 없어서 틀린 말이에요."
   },
   {
     "id": 27,
@@ -413,7 +444,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 4.jpg",
-    "explanation": "배당건설이자는 비용이 아니라 자본조정항목으로 표기한다."
+    "explanation": "배당건설이자는 비용이 아니라 자본조정항목으로 표기한다.",
+    "easyExplanation": "배당건설이자는 공장을 짓는 동안 주주에게 미리 준 배당 같은 돈이에요. 회사 영업에 쓴 비용이 아니라 자본에서 조정하는 항목이라 손익계산서 비용이라는 말은 틀려요."
   },
   {
     "id": 28,
@@ -426,7 +458,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 5.jpg",
-    "explanation": "유동비율 공식은 유동자산 / 유동부채 × 100이므로 분자에는 유동자산이 표기된다."
+    "explanation": "유동비율 공식은 유동자산 / 유동부채 × 100이므로 분자에는 유동자산이 표기된다.",
+    "easyExplanation": "유동비율은 1년 안에 갚을 빚에 비해 1년 안에 쓸 수 있는 재산이 얼마나 있는지 보는 거예요. 그래서 위에 유동자산, 아래에 유동부채가 와요. 분자가 유동부채라는 말은 거꾸로라서 틀려요."
   },
   {
     "id": 29,
@@ -439,7 +472,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3(배)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 5.jpg",
-    "explanation": "이자보상비율은 영업이익/이자비용이므로 60/20 = 3배)"
+    "explanation": "이자보상비율은 영업이익/이자비용이므로 60/20 = 3배)",
+    "easyExplanation": "이자보상비율은 본업으로 번 돈으로 이자를 몇 번 낼 수 있는지 보는 숫자예요. 영업이익 60을 이자 20으로 나누면 3이니 이자를 세 번 낼 수 있다는 뜻으로 3배예요."
   },
   {
     "id": 734,
@@ -452,7 +486,8 @@ window.OX_QUIZ_DATA = [
     "answer": "매출액",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 5.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회전율은 가진 재산을 얼마나 바쁘게 굴려서 물건을 팔았는지 보는 숫자예요. 그래서 재고, 자산, 채권 등 무엇의 회전율이든 위에는 항상 판 금액인 매출액이 들어가요."
   },
   {
     "id": 1708,
@@ -465,7 +500,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 5.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "PER은 주가가 한 주당 버는 이익의 몇 배인지 보는 숫자예요. 그래서 주가를 주당순이익 EPS로 나눠서 구하는 것이 맞아요. 숫자가 크면 이익에 비해 비싸게 사고판다는 뜻이에요."
   },
   {
     "id": 1709,
@@ -478,7 +514,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 5.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "PBR은 주가가 한 주당 순자산의 몇 배인지 보는 숫자예요. 여기서 순자산은 장부에 적힌 재산에서 빚을 뺀 값이라서 맞는 말이에요. 회사를 지금 정리하면 받을 몫과 주가를 비교하는 셈이에요."
   },
   {
     "id": 31,
@@ -491,7 +528,8 @@ window.OX_QUIZ_DATA = [
     "answer": "105원",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 5.jpg",
-    "explanation": "당기순이익(100원) + 감가상각비(10원) - 유가증권평가차익(5원) = 105원. 현금흐름상 지출이 없는 감가상각비는 더하고, 현금유입이 없는 평가차익은 차감하여 발생주의 회계를 현금주의로 조정한다."
+    "explanation": "당기순이익(100원) + 감가상각비(10원) - 유가증권평가차익(5원) = 105원. 현금흐름상 지출이 없는 감가상각비는 더하고, 현금유입이 없는 평가차익은 차감하여 발생주의 회계를 현금주의로 조정한다.",
+    "easyExplanation": "감가상각비는 실제로 돈이 나가지 않았으니 다시 더하고, 평가차익은 실제로 돈이 들어오지 않았으니 빼요. 100에 10을 더하고 5를 빼면 105원이 돼요."
   },
   {
     "id": 32,
@@ -504,7 +542,8 @@ window.OX_QUIZ_DATA = [
     "answer": "낮은, 낮다고",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 5.jpg",
-    "explanation": "PER = 주가/주당순이익, PCR = 주가/주당현금흐름이다."
+    "explanation": "PER = 주가/주당순이익, PCR = 주가/주당현금흐름이다.",
+    "easyExplanation": "이익보다 실제로 들어오는 현금이 더 중요할 때가 있어요. 이익 기준으로 비싸 보여도 현금 기준 PCR이 낮으면 사실 싼 편이고, 이익 기준으로 싸 보여도 PCR이 높으면 싸다고 할 수 없어요."
   },
   {
     "id": 33,
@@ -514,10 +553,11 @@ window.OX_QUIZ_DATA = [
     "chapter": "제2장 기본적 분석",
     "type": "BLANK",
     "question": "배당수익률과 배당률의 용어 쓰임이 다르다. 현재 주가 5만원(액면가 5천원)의 배당률이 10%라면 주당 배당금은 (5,000 원 / 500원)이다.",
-    "answer": "500원 + 그러나 배당수익률에 의한 주당 배당금은 5천원(현 주가 5만원 x 10%)이 된다.",
+    "answer": "500원",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 5.jpg",
-    "explanation": null
+    "explanation": "배당률은 액면가 기준이므로 주당 배당금은 5,000원 × 10% = 500원이다. 그러나 배당수익률에 의한 주당 배당금은 5천원(현 주가 5만원 × 10%)이 된다.",
+    "easyExplanation": "배당률은 주식의 액면가를 기준으로 계산해요. 액면가 5천원의 10%이니 한 주에 500원을 받아요. 현재 주가 5만원을 기준으로 하는 배당수익률과 헷갈리면 안 돼요."
   },
   {
     "id": 738,
@@ -530,7 +570,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 5.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "재무비율은 지난 장부로 계산해서 미래를 다 보여주지 못해요. 또 기간을 보는 손익계산서와 한 시점을 보는 재무상태표가 섞이고, 회사마다 회계방식이 달라 비교가 어려워서 맞는 말이에요."
   },
   {
     "id": 37,
@@ -543,7 +584,8 @@ window.OX_QUIZ_DATA = [
     "answer": "내재가치, 회계처리기준",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 6.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회사의 진짜 가치인 내재가치는 사람마다 다르게 볼 수 있어요. 또 회사마다 회계처리기준이 달라 같은 잣대로 비교하기 어려워요. 그래서 빈칸은 내재가치와 회계처리기준이에요."
   },
   {
     "id": 38,
@@ -556,7 +598,8 @@ window.OX_QUIZ_DATA = [
     "answer": "5,000(원)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 6.jpg",
-    "explanation": "주식의 가치 = 1,000원 / 0.2 = 5,000원"
+    "explanation": "주식의 가치 = 1,000원 / 0.2 = 5,000원",
+    "easyExplanation": "매년 똑같이 1,000원을 영원히 받는 주식의 가치는 배당금을 요구수익률로 나눠서 구해요. 1,000원을 0.2로 나누면 5,000원이에요. 은행 이자처럼 매년 같은 돈을 주는 셈이에요."
   },
   {
     "id": 39,
@@ -569,7 +612,8 @@ window.OX_QUIZ_DATA = [
     "answer": "11,000(원)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 6.jpg",
-    "explanation": "주식의 가치= 현재 배당금(1+ 성장률)/ (요구수익률- 성장률)= 1,000(1+ 0.1)/ (0.2 - 0.1) = 11,000원"
+    "explanation": "주식의 가치= 현재 배당금(1+ 성장률)/ (요구수익률- 성장률)= 1,000(1+ 0.1)/ (0.2 - 0.1) = 11,000원",
+    "easyExplanation": "배당이 매년 10%씩 자라면 내년 배당은 1,100원이에요. 이것을 요구수익률 20%에서 성장률 10%를 뺀 0.1로 나누면 11,000원이 돼요."
   },
   {
     "id": 40,
@@ -582,7 +626,8 @@ window.OX_QUIZ_DATA = [
     "answer": "66,000(원)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 6.jpg",
-    "explanation": "P = 현재 배당금(1 + 성장률) / (요구수익률 - 성장률) = 3,000 × 1.1 / (0.15 - 0.1) = 66,000원"
+    "explanation": "P = 현재 배당금(1 + 성장률) / (요구수익률 - 성장률) = 3,000 × 1.1 / (0.15 - 0.1) = 66,000원",
+    "easyExplanation": "올해 배당 3,000원이 10% 자라면 내년 배당은 3,300원이에요. 이것을 요구수익률 15%에서 성장률 10%를 뺀 0.05로 나누면 66,000원이 돼요."
   },
   {
     "id": 41,
@@ -595,7 +640,8 @@ window.OX_QUIZ_DATA = [
     "answer": "8(배)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 6.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "이익 중 40%를 배당으로 준다면 적정 PER은 배당성향을 요구수익률에서 성장률을 뺀 값으로 나눠 구해요. 0.4를 0.05로 나누면 8이니 8배예요."
   },
   {
     "id": 42,
@@ -608,7 +654,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 6.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "PER은 주가가 한 주당 이익의 몇 배인지 보여줘서 이익에 곱하는 숫자라는 뜻으로 이익승수라고도 불러요. 이익 대비 주가가 비싼지 싼지 보는 잣대라서 맞는 말이에요."
   },
   {
     "id": 43,
@@ -621,7 +668,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 6.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "이익은 1년 동안 흘러 들어온 물처럼 기간 개념이라 유량이고, 순자산은 지금 통에 담긴 물처럼 한 시점의 양이라 저량이에요. 그래서 PER과 PBR의 차이를 바르게 설명했어요."
   },
   {
     "id": 630,
@@ -634,7 +682,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 6.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "막 시작한 기술회사는 아직 이익이 없고 공장 같은 자산도 적어서 PER이나 PBR로 평가하기 어려워요. 하지만 매출은 있으니 주가를 매출과 비교하는 PSR이 쓸모 있어서 맞는 말이에요."
   },
   {
     "id": 631,
@@ -647,7 +696,8 @@ window.OX_QUIZ_DATA = [
     "answer": "8",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 6.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "배당성향 40%를 요구수익률 12%에서 성장률 7%를 뺀 5%로 나누면 돼요. 0.4를 0.05로 나누면 8이니 이 주식의 적정 PER은 8배예요."
   },
   {
     "id": 44,
@@ -660,7 +710,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 7.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "PBR은 자기자본으로 얼마나 버는지인 ROE에 PER을 곱한 것과 같아요. ROE는 다시 이익률, 자산을 굴리는 속도, 빚을 쓰는 정도로 쪼갤 수 있어서 맞는 식이에요."
   },
   {
     "id": 632,
@@ -673,7 +724,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 7.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "PBR을 쪼개면 많이 남기는 능력인 마진, 자산을 바쁘게 굴리는 활동성, 빚을 활용하는 레버리지, 그리고 시장이 이익을 얼마나 믿는지인 PER의 곱이 돼요. 그래서 맞는 말이에요."
   },
   {
     "id": 45,
@@ -686,7 +738,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 7.jpg",
-    "explanation": "PBR = ROE × PER이다."
+    "explanation": "PBR = ROE × PER이다.",
+    "easyExplanation": "PBR은 주가를 주당순자산으로 나눈 값인데, 이것은 자기자본이익률 ROE에 PER을 곱한 것과 같아요. 총자산 기준의 ROI가 아니라 자기자본 기준의 ROE라서 틀린 말이에요."
   },
   {
     "id": 46,
@@ -699,7 +752,8 @@ window.OX_QUIZ_DATA = [
     "answer": "시간성, 집합성",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 7.jpg",
-    "explanation": "(시간성의 차이) 분자의 주가는 미래 현금흐름을 나타내지만 분모의 순자산은 역사적 취득원가를 나타내기 때문이다. (집합성의"
+    "explanation": "(시간성의 차이) 분자의 주가는 미래 현금흐름을 나타내지만 분모의 순자산은 역사적 취득원가를 나타내기 때문이다. (집합성의 차이) 분자의 주가는 기업의 총체적 가치이지만 분모의 BPS는 단순히 개별자산의 합에 불과하기 때문이다. (자산·부채의 인식기준의 차이) 회계관습에 의하여 자산·부채의 장부가액의 평가가 제약을 받기 때문이다.",
+    "easyExplanation": "주가는 미래를 보고 정해지지만 장부 순자산은 과거 값이라 시간성 차이가 있어요. 또 회사 전체 가치는 낱개 자산의 단순 합보다 클 수 있는 집합성 차이도 있어서 PBR이 1이 아니에요."
   },
   {
     "id": 47,
@@ -708,11 +762,12 @@ window.OX_QUIZ_DATA = [
     "part": "1과목: 증권분석 및 증권시장",
     "chapter": "제3장 기술적 분석",
     "type": "OX",
-    "question": "PER이 높아도 PCR이 낮다면 저평가, PBR이 낮아도 PCR이 높다면 고평가된 것으로 본다.",
+    "question": "PER이 높아도 PCR이 낮다면 저평가, PER이 낮아도 PCR이 높다면 고평가된 것으로 본다.",
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 7.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "이익 기준 PER이 높아도 실제 현금 기준 PCR이 낮으면 사실은 싼 주식이에요. 반대로 PER이 낮아 싸 보여도 PCR이 높으면 현금 기준으로는 비싼 셈이라 고평가로 봐요."
   },
   {
     "id": 48,
@@ -725,7 +780,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 7.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "PSR은 주가를 한 주당 매출액으로 나눈 값이에요. 그래서 주가가 한 주당 매출의 몇 배인지를 보여줘요. 이익이 없는 회사도 매출은 있으니 비교할 때 쓸 수 있어요."
   },
   {
     "id": 49,
@@ -738,7 +794,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 7.jpg",
-    "explanation": "EBITDA는 감가상각비가 큰 장치산업의 현금흐름을 잘 반영할 수 있다."
+    "explanation": "EBITDA는 감가상각비가 큰 장치산업의 현금흐름을 잘 반영할 수 있다.",
+    "easyExplanation": "EBITDA는 이익에 감가상각비를 다시 더해 현금 버는 힘을 봐요. 큰 공장과 기계가 많아 감가상각비가 큰 장치산업일수록 이 차이가 커서 더 잘 보여줘요. 벤처산업이라고 했으니 틀려요."
   },
   {
     "id": 50,
@@ -751,7 +808,8 @@ window.OX_QUIZ_DATA = [
     "answer": "10배",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 7.jpg",
-    "explanation": "EV= 시가총액(4만원/ 100만주 = 400억원) + 순차입금(200억원) = 600억원"
+    "explanation": "EV = 시가총액(4만원 × 100만주 = 400억원) + 순차입금(200억원) = 600억원, EBITDA = 세전영업이익(30억원) + 감가상각비(30억원) = 60억원이므로 EV/EBITDA = 600/60 = 10배이다.",
+    "easyExplanation": "회사 전체 몸값 EV는 시가총액 400억원에 순차입금 200억원을 더한 600억원이에요. 현금 버는 힘 EBITDA는 영업이익 30억원과 감가상각비 30억원을 더한 60억원이라 600을 60으로 나누면 10배예요."
   },
   {
     "id": 51,
@@ -764,7 +822,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 8.jpg",
-    "explanation": "미국식 차트는 고가·저가·종가를 표시하고, 일본식 차트는 여기에 시가까지 표시한다."
+    "explanation": "미국식 차트는 고가·저가·종가를 표시하고, 일본식 차트는 여기에 시가까지 표시한다.",
+    "easyExplanation": "미국식 차트는 막대 하나에 가장 높은 값, 가장 낮은 값, 마지막 값만 표시해요. 일본식 캔들차트는 여기에 시작 가격인 시가까지 보여줘서 몸통을 그려요. 그래서 맞는 말이에요."
   },
   {
     "id": 52,
@@ -777,7 +836,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 8.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "다우이론은 시장이 이미 사람들이 아는 소식을 다 가격에 담고 있다고 봐요. 갑자기 예상 못 한 일이 생기면 그것도 바로 가격에 반영된다고 하니 맞는 설명이에요."
   },
   {
     "id": 759,
@@ -786,11 +846,12 @@ window.OX_QUIZ_DATA = [
     "part": "1과목: 증권분석 및 증권시장",
     "chapter": "제3장 기술적 분석",
     "type": "BLANK",
-    "question": "다우이론의 장기추세 진행 과정에는 ① 매집국면(장래전망 여전히 어두움, 초보자는 매도하고 전문가는 매수함)- 상승국면(경제여건 호조, 상승추세 강화로 (기본석 / 기술적) 분석을 통해 가장 많은 수익을 올릴 수 있는 국면임)-' ③ 과열국면(장래전망 최고조, 초보자들이 적극 매수하여 과열양상을 보임) -④ ( )국면(주가가 조금만 하락해 도 거래량이 급증함, 전문투자자는 매도하고 일반투자자는 조정 후 상승기대로 매수함)-⑤ 공포국면(경제여건 악화, 주가의 수직 하락, 거래량도 급감함) -⑥ 침체국면(투매양상이 특징이지만 시간이 지날수록 주가낙폭은 완화됨)",
+    "question": "다우이론의 장기추세 진행 과정에는 ① 매집국면(장래전망 여전히 어두움, 초보자는 매도하고 전문가는 매수함)- 상승국면(경제여건 호조, 상승추세 강화로 (기본적 / 기술적) 분석을 통해 가장 많은 수익을 올릴 수 있는 국면임)-' ③ 과열국면(장래전망 최고조, 초보자들이 적극 매수하여 과열양상을 보임) -④ ( )국면(주가가 조금만 하락해 도 거래량이 급증함, 전문투자자는 매도하고 일반투자자는 조정 후 상승기대로 매수함)-⑤ 공포국면(경제여건 악화, 주가의 수직 하락, 거래량도 급감함) -⑥ 침체국면(투매양상이 특징이지만 시간이 지날수록 주가낙폭은 완화됨)",
     "answer": "기술적, 분산",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 8.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "다우이론에서 오르는 흐름이 뚜렷한 상승국면은 차트를 보는 기술적 분석으로 가장 큰 수익을 내기 좋아요. 과열 뒤 전문가들이 조용히 팔기 시작하는 시기는 주식을 나눠 넘긴다는 뜻에서 분산국면이에요."
   },
   {
     "id": 53,
@@ -803,7 +864,8 @@ window.OX_QUIZ_DATA = [
     "answer": "상승국면",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 8.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "상승국면에서는 경제도 좋아지고 주가가 오르는 방향이 뚜렷해요. 차트로 흐름을 따라가는 기술적 분석가에게는 방향이 분명할 때가 가장 돈 벌기 좋아서 상승국면이 정답이에요."
   },
   {
     "id": 54,
@@ -816,7 +878,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 8.jpg",
-    "explanation": "다우이론의 한계로는 주추세와 중기추세를 명확하게 구분하기 어렵다는 것과 추세전환을 확인할 수 있다 하여도 너무 늦게 확인되어 실제 투자에 도움이 되지 못하며, 추세를 정확히 예측한다고 해도 개별증권의 위험에 대해서는 아무런 정보를 제공할 수 없다는 것이다."
+    "explanation": "다우이론의 한계로는 주추세와 중기추세를 명확하게 구분하기 어렵다는 것과 추세전환을 확인할 수 있다 하여도 너무 늦게 확인되어 실제 투자에 도움이 되지 못하며, 추세를 정확히 예측한다고 해도 개별증권의 위험에 대해서는 아무런 정보를 제공할 수 없다는 것이다.",
+    "easyExplanation": "다우이론은 큰 흐름이 바뀌었는지를 여러 신호로 확인한 뒤에야 알려줘요. 그래서 확인될 때쯤엔 이미 많이 오르거나 내린 뒤라 실제 투자에 늦을 수 있다는 한계가 있어 맞는 말이에요."
   },
   {
     "id": 55,
@@ -829,7 +892,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 8.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "엘리어트 파동이론에서는 주가가 계단처럼 다섯 번 움직이며 오르고, 세 번 움직이며 내려와요. 그래서 한 바퀴는 모두 8개의 파동으로 이루어져 맞는 말이에요."
   },
   {
     "id": 56,
@@ -842,7 +906,8 @@ window.OX_QUIZ_DATA = [
     "answer": "계속갭",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 8.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "3번 파동은 가장 힘차게 오르는 구간이에요. 그래서 가격이 껑충 뛰며 생기는 빈 공간인 갭 중에서 출발을 알리는 돌파갭이나 달리는 중에 생기는 계속갭이 나타나요."
   },
   {
     "id": 57,
@@ -855,7 +920,8 @@ window.OX_QUIZ_DATA = [
     "answer": "b",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 8.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "하락 3파 중 b파동은 잠깐 다시 오르는 반등이에요. 많은 사람이 다시 오르나 착각하지만 곧 큰 하락 c파가 오니, 갖고 있던 주식을 팔 마지막 기회로 삼아야 해요."
   },
   {
     "id": 58,
@@ -868,7 +934,8 @@ window.OX_QUIZ_DATA = [
     "answer": "5번",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 8.jpg",
-    "explanation": "충격파동의 내부파동은 5개로 구성되므로 5번 파동이다."
+    "explanation": "충격파동의 내부파동은 5개로 구성되므로 5번 파동이다.",
+    "easyExplanation": "엘리어트 이론에서 추세 방향으로 움직이는 충격파동은 안쪽도 다섯 개의 작은 파동으로 이뤄져요. 2번, 4번, b파동은 쉬어가는 조정파동이라 세 개로 되어 있어서 5번이 정답이에요."
   },
   {
     "id": 59,
@@ -881,7 +948,8 @@ window.OX_QUIZ_DATA = [
     "answer": "저점, 3번, 3번",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 9.jpg",
-    "explanation": "4번 파동의 저점은 1번 파동의 고점과 겹칠 수 없고(절대불가침 법칙), 3번 파동이 가장 길며 거래량도 가장 많다."
+    "explanation": "4번 파동의 저점은 1번 파동의 고점과 겹칠 수 없고(절대불가침 법칙), 3번 파동이 가장 길며 거래량도 가장 많다.",
+    "easyExplanation": "4번 파동의 바닥은 1번 파동 꼭대기 아래로 내려가면 안 된다는 규칙이 있어요. 또 3번 파동이 가장 길고 힘차서 사고파는 사람도 가장 많아 거래량이 제일 많아요."
   },
   {
     "id": 60,
@@ -894,7 +962,8 @@ window.OX_QUIZ_DATA = [
     "answer": "삼법",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 9.jpg",
-    "explanation": "사케다 전법에서 삼법은 매매시점 포착을 위한 적극적인 휴식기간을 의미한다."
+    "explanation": "사케다 전법에서 삼법은 매매시점 포착을 위한 적극적인 휴식기간을 의미한다.",
+    "easyExplanation": "사케다 전법에서 삼법은 쉬는 것도 투자라는 뜻이에요. 무작정 사고팔지 않고 잠시 쉬면서 좋은 때를 기다리는 기간을 말해서 정답은 삼법이에요. 쉴 때 쉬어야 큰 실수를 피할 수 있어요."
   },
   {
     "id": 61,
@@ -907,7 +976,8 @@ window.OX_QUIZ_DATA = [
     "answer": "적삼병",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 9.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "적삼병은 빨간 양봉 세 개가 연달아 오르는 모양이에요. 주가가 많이 내려간 바닥에서 나타나야 이제 올라간다는 신호로 믿을 만해요. 흑삼병은 반대로 하락 신호예요."
   },
   {
     "id": 62,
@@ -920,7 +990,8 @@ window.OX_QUIZ_DATA = [
     "answer": "패턴분석",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 9.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "사케다 전법은 캔들이 만드는 모양을 보고 사고팔 때를 정하는 방법이에요. 모양을 보고 판단하니 기술적 분석 중에서 패턴분석에 속해요. 추세나 지표 숫자가 아니라 모양을 본다는 점이 핵심이에요."
   },
   {
     "id": 770,
@@ -929,11 +1000,12 @@ window.OX_QUIZ_DATA = [
     "part": "1과목: 증권분석 및 증권시장",
     "chapter": "제3장 기술적 분석",
     "type": "BLANK",
-    "question": "해머형, 역전된 해머형, 교수형, 상승산바형, 하락살바형, 유성형, 십자형은 (1개 / 2개 / 3개)의 캔들차트에 속한다.",
+    "question": "해머형, 역전된 해머형, 교수형, 상승샅바형, 하락샅바형, 유성형, 십자형은 (1개 / 2개 / 3개)의 캔들차트에 속한다.",
     "answer": "1개",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 9.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "망치처럼 생긴 해머형, 교수형, 샅바형, 별똥별 같은 유성형, 십자형은 모두 캔들 하나의 모양만 보고 판단해요. 그래서 1개짜리 캔들 패턴이에요."
   },
   {
     "id": 771,
@@ -946,7 +1018,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3개",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 9.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "샛별형과 석별형은 큰 캔들, 작은 별 모양 캔들, 반대 방향 캔들까지 세 개가 모여 만들어져요. 까마귀형도 세 개의 캔들로 판단하니 정답은 3개예요."
   },
   {
     "id": 772,
@@ -959,7 +1032,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 9.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "이동평균선은 며칠 동안의 평균 주가를 이어 그린 선이에요. 이 선이 가는 방향과 지금 주가의 관계를 보고 앞으로 주가가 어디로 갈지 예측하는 방법이라 맞는 말이에요."
   },
   {
     "id": 64,
@@ -972,7 +1046,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 9.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "평균을 내는 날짜가 길수록 하루하루의 큰 변동이 묻혀서 선이 부드러워져요. 5일 평균보다 120일 평균선이 훨씬 완만한 것과 같아서 맞는 말이에요."
   },
   {
     "id": 65,
@@ -985,7 +1060,8 @@ window.OX_QUIZ_DATA = [
     "answer": "정배열",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 9.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주가가 가장 위에 있고 그 아래로 짧은 평균선, 중간 평균선, 긴 평균선이 차례로 놓이면 정배열이라고 해요. 최근 가격일수록 높다는 뜻이라 오르는 힘이 가장 강한 상태예요."
   },
   {
     "id": 66,
@@ -998,7 +1074,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 9.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "짧은 평균선이 긴 평균선을 아래에서 위로 뚫으면 최근 가격이 힘차게 오른다는 뜻의 골든크로스예요. 반대로 위에서 아래로 뚫으면 데드크로스라서 맞는 말이에요."
   },
   {
     "id": 67,
@@ -1011,7 +1088,8 @@ window.OX_QUIZ_DATA = [
     "answer": "반전형",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 9.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "V자 모양은 주가가 쭉 떨어지다가 갑자기 방향을 바꿔 쭉 오르는 모양이에요. 흐름의 방향이 뒤집히니 반전형 패턴이에요. 반대로 원래 방향을 이어가는 모양은 지속형이라고 불러요."
   },
   {
     "id": 68,
@@ -1024,7 +1102,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 10.jpg",
-    "explanation": "V자 패턴에서는 저점 이후로 거래량이 증가하지만 역V자 패턴에서는 정점 이후 거래량이 감소한다."
+    "explanation": "V자 패턴에서는 저점 이후로 거래량이 증가하지만 역V자 패턴에서는 정점 이후 거래량이 감소한다.",
+    "easyExplanation": "V자 바닥에서 주가가 다시 오를 때는 사려는 사람이 몰려 거래량이 늘어요. 역V자 꼭대기 뒤에 떨어질 때는 거래가 줄어들어요. 문제는 거꾸로 말해서 틀려요."
   },
   {
     "id": 69,
@@ -1034,10 +1113,11 @@ window.OX_QUIZ_DATA = [
     "chapter": "제3장 기술적 분석",
     "type": "OX",
     "question": "쐐기형, 다이아몬드형은 지속형 패턴이다.",
-    "answer": "X",
-    "oxAnswer": "X",
+    "answer": "O",
+    "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 10.jpg",
-    "explanation": "쐐기형은 지속형 패턴이지만, 다이아몬드형은 반전형 패턴으로 분류된다."
+    "explanation": "쐐기형과 다이아몬드형은 삼각형, 깃발형, 직사각형 등과 함께 지속형 패턴으로 분류된다.",
+    "easyExplanation": "지속형 패턴은 주가가 잠깐 쉬었다가 원래 가던 방향으로 계속 가는 모양이에요. 기본서는 쐐기형과 다이아몬드형을 삼각형, 깃발형과 함께 지속형으로 분류하므로 맞는 말이에요."
   },
   {
     "id": 70,
@@ -1050,7 +1130,8 @@ window.OX_QUIZ_DATA = [
     "answer": "섬꼴반전(또는 아일랜드갭)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 10.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "갭은 차트에 생긴 빈 공간이에요. 평범한 보통갭, 출발하는 돌파갭, 달리는 계속갭, 지쳐서 끝나는 소멸갭이 나오고, 마지막엔 섬처럼 떨어져 방향이 바뀌는 섬꼴반전이 나타나요."
   },
   {
     "id": 71,
@@ -1063,7 +1144,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3번",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 10.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "3번 파동은 다섯 파동 중 가장 강하고 길게 오르는 구간이에요. 그래서 힘차게 출발하는 돌파갭과 달리는 중에 생기는 계속갭이 모두 나올 수 있어요."
   },
   {
     "id": 781,
@@ -1076,7 +1158,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 10.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주가는 오르면 조금 되돌아오고 다시 오르는 것을 반복해요. 이 되돌아오는 움직임을 이용해 사고팔 지점을 정하는 방법이 트라이던트 시스템이라 맞는 말이에요."
   },
   {
     "id": 782,
@@ -1089,7 +1172,8 @@ window.OX_QUIZ_DATA = [
     "answer": "OBV(On Balance Volume)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 10.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "OBV는 주가가 오른 날의 거래량은 더하고 내린 날의 거래량은 빼서 쌓아가는 지표예요. 거래량이 주가보다 먼저 움직인다고 보고 흐름의 변화를 찾는 데 써요."
   },
   {
     "id": 73,
@@ -1102,7 +1186,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 10.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "MACD선이 시그널선을 아래에서 위로 뚫으면 짧은 평균이 긴 평균을 넘어서는 것과 같은 원리예요. 그래서 이동평균선 골든크로스처럼 사는 신호로 봐서 맞는 말이에요."
   },
   {
     "id": 75,
@@ -1115,7 +1200,8 @@ window.OX_QUIZ_DATA = [
     "answer": "스토캐스틱, 90, %K, %D, 매도",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 10.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "스토캐스틱은 최근 가격 범위에서 지금 가격이 어디쯤인지 보는 지표예요. 범위 5,000원 중 4,500원 위치라 90%이고, 이렇게 높은 곳에서 %K가 %D를 아래로 뚫으면 강한 매도 신호예요."
   },
   {
     "id": 76,
@@ -1128,7 +1214,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 10.jpg",
-    "explanation": "RSI는 일정기간(보통 14일) 동안 개별 종목 주가의 상승폭과 하락폭의 상대강도를 나타낸다. RSI가 70 이상이면 과매수, 30 이하이면 과매도 구간이며, 이 구간에서 직전 고점/저점을 돌파하지 못하고 반전하는 Failure Swing은 추세반전 신호이다."
+    "explanation": "RSI는 일정기간(보통 14일) 동안 개별 종목 주가의 상승폭과 하락폭의 상대강도를 나타낸다. RSI가 70 이상이면 과매수, 30 이하이면 과매도 구간이며, 이 구간에서 직전 고점/저점을 돌파하지 못하고 반전하는 Failure Swing은 추세반전 신호이다.",
+    "easyExplanation": "RSI가 70 이상이면 너무 많이 산 상태, 30 이하면 너무 많이 판 상태예요. 이때 직전 고점이나 저점을 넘지 못하고 꺾이는 실패한 흔들림이 나오면 곧 방향이 바뀐다는 신호라 맞아요."
   },
   {
     "id": 786,
@@ -1141,7 +1228,8 @@ window.OX_QUIZ_DATA = [
     "answer": "ADL(Advance Decline Line)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 10.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "ADL은 매일 오른 종목 수에서 내린 종목 수를 빼서 계속 더해 가는 선이에요. 이 선이 오르면 시장 전체에 힘이 들어온다는 뜻이고, 지수와 함께 떨어지면 시장이 무너질 수 있다는 신호예요."
   },
   {
     "id": 77,
@@ -1154,7 +1242,8 @@ window.OX_QUIZ_DATA = [
     "answer": "완만한",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 10.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "상승쐐기형은 두 선이 모두 위로 향하지만 점점 좁아지는 모양이에요. 바닥선이 더 가파르게 따라 올라오고 천장선은 완만하게 올라가서 뾰족한 쐐기 모양이 돼요."
   },
   {
     "id": 78,
@@ -1167,7 +1256,8 @@ window.OX_QUIZ_DATA = [
     "answer": "직접",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 11.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회사가 증권회사 같은 중간 도우미 없이 직접 위험을 지고 발행 업무까지 다 하는 방식을 직접발행이라고 해요. 스스로 다 하니까 직접이에요. 반대로 증권회사에 맡기면 간접발행이에요."
   },
   {
     "id": 79,
@@ -1180,7 +1270,8 @@ window.OX_QUIZ_DATA = [
     "answer": "혼합주",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 11.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "혼합주는 배당은 보통주보다 먼저 받지만 회사가 문을 닫을 때 남은 재산은 나중에 받는 주식이에요. 좋은 점과 나쁜 점이 섞여 있어서 혼합주라고 불러요."
   },
   {
     "id": 80,
@@ -1193,7 +1284,8 @@ window.OX_QUIZ_DATA = [
     "answer": "상환청구권부주식(의무상환주식), 상환사유부주식(강제상환주식)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 11.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주주가 돈을 돌려달라고 하면 회사가 꼭 갚아야 하는 주식은 상환청구권부주식이에요. 반대로 회사가 원할 때 주주에게 돈을 주고 주식을 없애는 것은 상환사유부주식이에요."
   },
   {
     "id": 81,
@@ -1206,7 +1298,8 @@ window.OX_QUIZ_DATA = [
     "answer": "2,500(원)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 11.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "상장주식의 액면가는 정해진 몇 가지 금액만 쓸 수 있어요. 100원부터 1천원, 2천5백원, 5천원, 1만원으로 이어지니 빈칸은 2,500원이에요."
   },
   {
     "id": 82,
@@ -1219,7 +1312,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 11.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "무액면주는 주식에 정해진 가격이 적혀 있지 않아요. 그래서 실제로 받은 발행가액 중 절반 이상을 회사가 골라 자본금으로 정해요. 법에 정해진 내용이라 맞는 말이에요."
   },
   {
     "id": 83,
@@ -1232,7 +1326,8 @@ window.OX_QUIZ_DATA = [
     "answer": "주주배정방식",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 12.jpg",
-    "explanation": "기존 주주에게 신주를 우선 배정하고 실권주는 이사회 결의로 처리한다."
+    "explanation": "기존 주주에게 신주를 우선 배정하고 실권주는 이사회 결의로 처리한다.",
+    "easyExplanation": "신주배정기준일과 배정비율이 있다는 것은 기존 주주에게 가진 주식 수만큼 새 주식을 나눠준다는 뜻이에요. 주주가 안 산 실권주는 이사회가 처리하니 주주배정방식이에요."
   },
   {
     "id": 84,
@@ -1245,7 +1340,8 @@ window.OX_QUIZ_DATA = [
     "answer": "70(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 12.jpg",
-    "explanation": "일반공모방식은 구주주의 신주인수권을 배제하고 일반투자자에게 배정하는 형식이므로 구주주의 피해를 최대한 줄이기 위해 발행가격을"
+    "explanation": "일반공모방식은 구주주의 신주인수권을 배제하고 일반투자자에게 배정하는 형식이므로 구주주의 피해를 최대한 줄이기 위해 발행가격을 기준주가의 70% 이상으로 정하도록 하고 있다.",
+    "easyExplanation": "일반공모는 기존 주주가 아닌 일반 투자자에게 새 주식을 파는 방식이에요. 너무 싸게 팔면 기존 주주가 손해를 보니 기준주가의 70% 이상 가격으로 팔도록 정해 놓았어요."
   },
   {
     "id": 85,
@@ -1258,7 +1354,8 @@ window.OX_QUIZ_DATA = [
     "answer": "90(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 12.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "제3자배정은 특정한 사람에게만 새 주식을 주는 방식이라 특혜 논란이 생기기 쉬워요. 그래서 일반공모 70%보다 엄격하게 기준주가의 90% 이상 가격으로 발행해야 해요."
   },
   {
     "id": 86,
@@ -1271,7 +1368,8 @@ window.OX_QUIZ_DATA = [
     "answer": "부채, 자산",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 12.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "전환사채를 주식으로 바꾸면 갚아야 할 빚이 주주의 몫인 자본으로 바뀌어요. 회사로 새 돈이 들어오지 않으니 자산은 그대로이고 부채만 줄어들어요."
   },
   {
     "id": 87,
@@ -1284,7 +1382,8 @@ window.OX_QUIZ_DATA = [
     "answer": "교환사채의 교환권행사",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 12.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "교환사채는 회사가 이미 가지고 있던 다른 주식으로 바꿔주는 채권이에요. 새 주식을 만들지 않으니 신주발행이 아니에요. 전환사채와 신주인수권부사채는 새 주식이 생겨요."
   },
   {
     "id": 88,
@@ -1297,7 +1396,8 @@ window.OX_QUIZ_DATA = [
     "answer": "코스닥시장, 코넥스시장",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 12.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "코스닥은 기술력 있는 중소·벤처기업을 위한 시장이고, 코넥스는 그보다 더 어린 초기 중소기업을 위한 시장이에요. 학교로 치면 코넥스가 초등학교, 코스닥이 중학교 같은 느낌이에요."
   },
   {
     "id": 89,
@@ -1310,7 +1410,8 @@ window.OX_QUIZ_DATA = [
     "answer": "1(%), 50억(원)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 12.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "상장주식을 팔아 번 돈은 보통 세금이 없지만 큰손인 대주주는 세금을 내요. 유가증권시장에서는 지분 1% 이상이나 한 종목에 50억원 이상을 가진 사람이 대주주예요."
   },
   {
     "id": 90,
@@ -1323,7 +1424,8 @@ window.OX_QUIZ_DATA = [
     "answer": "직상장",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 12.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "보통은 주식을 많은 사람에게 팔아 주주를 늘린 뒤 상장해요. 그런데 이미 주주가 충분히 퍼져 있으면 따로 팔지 않고 바로 상장할 수 있어서 이를 직상장이라고 해요."
   },
   {
     "id": 91,
@@ -1336,7 +1438,8 @@ window.OX_QUIZ_DATA = [
     "answer": "20(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 12.jpg",
-    "explanation": "유가증권상장법인은 법적 의무이지만 코스닥상장법인은 법적 의무가 아니다."
+    "explanation": "유가증권상장법인은 법적 의무이지만 코스닥상장법인은 법적 의무가 아니다.",
+    "easyExplanation": "회사 직원들이 모인 우리사주조합은 회사가 새 주식을 공모할 때 전체의 20%를 먼저 받을 수 있어요. 직원이 회사 주인이 되도록 도와주는 제도예요."
   },
   {
     "id": 92,
@@ -1349,7 +1452,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 12.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "의결권 없는 주식은 너무 많으면 소수가 회사를 좌지우지할 수 있어 한도가 있어요. 일반 회사는 전체의 4분의 1까지지만 상장회사는 특례로 2분의 1까지 발행할 수 있어서 맞아요."
   },
   {
     "id": 93,
@@ -1362,7 +1466,8 @@ window.OX_QUIZ_DATA = [
     "answer": "주주총회",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 13.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주식을 액면가보다 싸게 발행하려면 보통 주주총회 특별결의와 법원 허락이 모두 필요해요. 상장회사는 특례로 법원 허락 없이 주주총회 특별결의만으로 할 수 있어요."
   },
   {
     "id": 94,
@@ -1375,7 +1480,8 @@ window.OX_QUIZ_DATA = [
     "answer": "100(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 13.jpg",
-    "explanation": "주권상장법인은 이익배당총액에 상당하는 금액까지 주식배당을 할 수 있다."
+    "explanation": "주권상장법인은 이익배당총액에 상당하는 금액까지 주식배당을 할 수 있다.",
+    "easyExplanation": "일반 회사는 배당 금액의 절반까지만 주식으로 줄 수 있어요. 상장회사는 주가가 액면가 이상이면 배당 전부를 주식으로 줄 수 있어서 100%까지 가능해요."
   },
   {
     "id": 95,
@@ -1388,7 +1494,8 @@ window.OX_QUIZ_DATA = [
     "answer": "추가상장",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 13.jpg",
-    "explanation": "추가상장을 신주상장이라고도 한다."
+    "explanation": "추가상장을 신주상장이라고도 한다.",
+    "easyExplanation": "이미 상장된 회사가 무상증자나 주식배당 등으로 새 주식이 생기면 그 주식을 더 올리는 거라서 추가상장이라고 해요. 처음 상장하는 신규상장과는 달라요."
   },
   {
     "id": 96,
@@ -1401,7 +1508,8 @@ window.OX_QUIZ_DATA = [
     "answer": "금융감독원",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 13.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "상장회사는 주주가 너무 많아 모두에게 편지를 보내기 어려워요. 그래서 1% 이하 소액주주에게는 신문 공고나 금융감독원, 거래소의 전자공시시스템에 올리는 것으로 통지를 대신할 수 있어요."
   },
   {
     "id": 97,
@@ -1414,7 +1522,8 @@ window.OX_QUIZ_DATA = [
     "answer": "5(영업일)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 13.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "상장하려는 회사는 증권회사와 대표주관계약을 맺어요. 계약을 맺은 증권회사는 5영업일 안에 금융투자협회에 알려야 해요. 누가 상장을 돕는지 미리 신고하는 거예요."
   },
   {
     "id": 98,
@@ -1427,7 +1536,8 @@ window.OX_QUIZ_DATA = [
     "answer": "안정성",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 13.jpg",
-    "explanation": "주권 상장의 질적 심사기준에는 기업의 계속성, 경영의 투명성, 경영의 안정성이 포함된다."
+    "explanation": "주권 상장의 질적 심사기준에는 기업의 계속성, 경영의 투명성, 경영의 안정성이 포함된다.",
+    "easyExplanation": "거래소는 회사가 오래 살아남을지, 경영이 깨끗한지, 경영권이 흔들리지 않고 안정적인지를 살펴봐요. 그래서 빈칸은 경영의 안정성이에요. 경영권이 자주 바뀌면 투자자가 불안하기 때문이에요."
   },
   {
     "id": 99,
@@ -1440,7 +1550,8 @@ window.OX_QUIZ_DATA = [
     "answer": "분산",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 13.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "신규상장심사에서는 주식이 여러 사람에게 충분히 나뉘어 있는지 봐요. 주주가 너무 적으면 사고팔기 어렵기 때문이에요. 그래서 빈칸은 분산이에요. 거래가 활발해야 주식을 쉽게 사고팔 수 있어요."
   },
   {
     "id": 100,
@@ -1453,7 +1564,8 @@ window.OX_QUIZ_DATA = [
     "answer": "45(일)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 13.jpg",
-    "explanation": "단, 신속이전기업은 30일 외국기업 1차 상장은 65일이다."
+    "explanation": "단, 신속이전기업은 30일 외국기업 1차 상장은 65일이다.",
+    "easyExplanation": "거래소는 상장예비심사를 신청받으면 45영업일 안에 결과를 알려줘야 해요. 기다리는 회사가 너무 오래 불안하지 않도록 기한을 정해 놓은 거예요. 영업일은 주말과 공휴일을 뺀 날짜예요."
   },
   {
     "id": 101,
@@ -1466,7 +1578,8 @@ window.OX_QUIZ_DATA = [
     "answer": "100만(주), 300억(원), 500(명)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 13.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "유가증권시장은 큰 회사들이 모인 시장이라 기준이 높아요. 주식이 100만주 이상, 자기자본이 300억원 이상, 일반 주주가 500명 이상이어야 상장할 수 있어요."
   },
   {
     "id": 102,
@@ -1475,11 +1588,12 @@ window.OX_QUIZ_DATA = [
     "part": "1과목: 증권분석 및 증권시장",
     "chapter": "제1장 유가증권시장",
     "type": "BLANK",
-    "question": "유가중권시장 신규상장심사요건으로서 감사인의 감사의견은, 최근 ( )사업연도의 재무제표에 대한 감사의견이 각각 (적정 / 한정 / 부적정 / 의견거절)의견이어야 한다. 다만, 최근 사업연도의 직전 2사업연도의 경우 (한정 / 부적정 / 의견거절)의견도 가능하다. 그러나 이 경우 감사의견 범위제한으로 인한 (적정 / 한정 / 부적정 / 의견거절)의견은 제외된다.",
+    "question": "유가증권시장 신규상장심사요건으로서 감사인의 감사의견은, 최근 ( )사업연도의 재무제표에 대한 감사의견이 각각 (적정 / 한정 / 부적정 / 의견거절)의견이어야 한다. 다만, 최근 사업연도의 직전 2사업연도의 경우 (한정 / 부적정 / 의견거절)의견도 가능하다. 그러나 이 경우 감사의견 범위제한으로 인한 (적정 / 한정 / 부적정 / 의견거절)의견은 제외된다.",
     "answer": "3, 적정, 한정, 한정",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 14.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회계감사 의견은 최근 3년 치를 봐요. 가장 최근 해는 적정이어야 하고, 그 전 두 해는 한정도 괜찮아요. 다만 감사 범위를 제한해서 생긴 한정은 안 돼요."
   },
   {
     "id": 103,
@@ -1492,7 +1606,8 @@ window.OX_QUIZ_DATA = [
     "answer": "부실한",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 14.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "우회상장은 정식 심사를 통과하기 어려운 회사가 이미 상장된 회사와 합쳐서 뒷문으로 들어오는 방식이에요. 그래서 주로 부실한 비상장기업이 이용한다고 봐요."
   },
   {
     "id": 104,
@@ -1505,7 +1620,8 @@ window.OX_QUIZ_DATA = [
     "answer": "우량한",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 14.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "스팩은 돈을 모아 좋은 비상장회사를 찾아 합치려고 만든 빈 회사예요. 투자자가 돈을 맡겼으니 성장성 있는 우량 기업을 골라 합병해요. 그래서 정답은 우량한이에요."
   },
   {
     "id": 105,
@@ -1518,7 +1634,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 14.jpg",
-    "explanation": "상장폐지기업은 5년 이내 재상장을 신청할 수 있지만, 기업 차원에서 새로 상장하는 경우에는 상장예비심사를 받아야 한다."
+    "explanation": "상장폐지기업은 5년 이내 재상장을 신청할 수 있지만, 기업 차원에서 새로 상장하는 경우에는 상장예비심사를 받아야 한다.",
+    "easyExplanation": "상장폐지된 회사도 5년 안에 다시 상장을 신청할 수 있어요. 하지만 다시 들어올 때도 자격이 있는지 상장예비심사를 받아야 해요. 심사를 생략한다고 했으니 틀린 말이에요."
   },
   {
     "id": 106,
@@ -1531,7 +1648,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 14.jpg",
-    "explanation": "상장법인은 상장증권의 종목별로 거래소에 상장폐지를 신청할 수 있다. 물론 거래소는 상장법인 또는 상장증권이 상장폐지 사유에 해당하는"
+    "explanation": "상장법인은 상장증권의 종목별로 거래소에 상장폐지를 신청할 수 있다. 물론 거래소는 상장법인 또는 상장증권이 상장폐지 사유에 해당하는 경우 해당 증권의 상장을 폐지할 수 있다.",
+    "easyExplanation": "상장된 회사는 스스로 원하면 증권 종목별로 거래소에 상장폐지를 신청할 수 있어요. 물론 거래소도 기준에 어긋나는 회사는 강제로 폐지할 수 있지만 문제의 말은 맞아요."
   },
   {
     "id": 107,
@@ -1544,7 +1662,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 14.jpg",
-    "explanation": "그러나 자율공시한 내용을 변경 또는 번복하는 경우에도 불성실공시법인으로 지정된다."
+    "explanation": "그러나 자율공시한 내용을 변경 또는 번복하는 경우에도 불성실공시법인으로 지정된다.",
+    "easyExplanation": "꼭 알려야 하는 일이 아니어도 투자자에게 중요한 소식이라면 회사가 스스로 알릴 수 있어요. 이를 자율공시라고 하고 일이 생긴 다음 날까지 하면 돼서 맞는 말이에요."
   },
   {
     "id": 108,
@@ -1557,7 +1676,8 @@ window.OX_QUIZ_DATA = [
     "answer": "조회공시, 다음날 오전까지",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 14.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "소문이 돌거나 주가가 이상하게 움직이면 거래소가 회사에 사실인지 물어보는 것이 조회공시예요. 오전에 물으면 그날 오후까지, 오후에 물으면 다음 날 오전까지 답해야 해요."
   },
   {
     "id": 1707,
@@ -1570,7 +1690,8 @@ window.OX_QUIZ_DATA = [
     "answer": "당일",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 14.jpg",
-    "explanation": "유가증권시장 공시규정상 부도·해산 등 매매거래정지가 수반되는 조회공시는 당일 공시하여야 한다."
+    "explanation": "유가증권시장 공시규정상 부도·해산 등 매매거래정지가 수반되는 조회공시는 당일 공시하여야 한다.",
+    "easyExplanation": "부도나 해산처럼 상장폐지가 걸린 큰 소문은 투자자 피해가 커서 거래를 멈추고 조회해요. 그래서 하루라도 빨리 알려야 하니 그날 바로 공시해야 해요."
   },
   {
     "id": 109,
@@ -1583,7 +1704,8 @@ window.OX_QUIZ_DATA = [
     "answer": "공시변경",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 14.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "공시를 안 하는 공시불이행, 했던 말을 뒤집는 공시번복, 내용을 크게 바꾸는 공시변경이 불성실공시예요. 약속을 안 지키거나 말을 바꾸는 것과 같아서 빈칸은 공시변경이에요."
   },
   {
     "id": 110,
@@ -1596,7 +1718,8 @@ window.OX_QUIZ_DATA = [
     "answer": "공정",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 15.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회사가 중요한 정보를 일부 사람에게만 먼저 알려주면 불공평해요. 그래서 모든 투자자에게 동시에 알리도록 하는 제도를 공정공시라고 해요. 반 친구 일부에게만 시험 문제를 알려주면 불공평한 것과 같아요."
   },
   {
     "id": 111,
@@ -1609,7 +1732,8 @@ window.OX_QUIZ_DATA = [
     "answer": "7(일), 10(일), 3(일)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 15.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "불성실공시법인으로 지정된다고 통보받으면 7일 안에 억울하다고 이의신청할 수 있어요. 거래소는 10일 안에 심의를 받고, 심의한 날부터 3일 안에 결과를 정해요."
   },
   {
     "id": 1710,
@@ -1622,7 +1746,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 15.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "공시를 제대로 안 하면 벌점이 쌓여요. 최근 1년 동안 벌점이 15점 이상 쌓이면 유가증권시장이든 코스닥이든 주의가 필요한 관리종목이 돼서 맞는 말이에요."
   },
   {
     "id": 112,
@@ -1635,7 +1760,8 @@ window.OX_QUIZ_DATA = [
     "answer": "15(점)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 15.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "공시를 어겨서 받은 벌점이 1년 동안 15점 이상 쌓이면 관리종목으로 지정돼요. 학교에서 벌점이 쌓이면 특별 관리를 받는 것과 비슷해요. 공시 약속을 자꾸 어기면 투자자가 믿기 어려워지기 때문이에요."
   },
   {
     "id": 113,
@@ -1648,7 +1774,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 15.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "이미 관리종목인데 1년 안에 또 벌점이 15점 이상 쌓이거나 고의로 중요한 공시를 어기면 상장을 계속해도 되는지 깊이 심사받아요. 그래서 맞는 말이에요."
   },
   {
     "id": 114,
@@ -1661,7 +1788,8 @@ window.OX_QUIZ_DATA = [
     "answer": "위탁증거금",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 15.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "고객이 주식 주문을 낼 때 나중에 돈을 꼭 내겠다는 보증으로 증권회사에 맡기는 돈이나 증권을 위탁증거금이라고 해요. 거래증거금은 증권회사가 거래소에 내는 것이라 달라요."
   },
   {
     "id": 115,
@@ -1674,7 +1802,8 @@ window.OX_QUIZ_DATA = [
     "answer": "5(영업일)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 15.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "증권회사는 증거금과 수수료를 스스로 정할 수 있어요. 대신 바꾸면 5영업일 안에 거래소에 알려야 해요. 자유롭게 정하되 보고는 꼭 하도록 한 거예요."
   },
   {
     "id": 116,
@@ -1687,7 +1816,8 @@ window.OX_QUIZ_DATA = [
     "answer": "5만(주), 매도",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 15.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주식 수가 5만주 미만으로 아주 적은 종목은 가격이 쉽게 흔들려요. 그래서 이런 종목을 팔 때는 실제로 주식을 갖고 있는지 확인하려고 증거금을 100% 받아요."
   },
   {
     "id": 117,
@@ -1700,7 +1830,8 @@ window.OX_QUIZ_DATA = [
     "answer": "차감결제",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 16.jpg",
-    "explanation": "차금결제는 파생상품시장에서 최종거래일의 정산가격과 최종결제가격의 차에 따라 결제하는 방식이다."
+    "explanation": "차금결제는 파생상품시장에서 최종거래일의 정산가격과 최종결제가격의 차에 따라 결제하는 방식이다.",
+    "easyExplanation": "주식시장에서는 사고판 것을 서로 빼서 남은 것만 주고받는 차감결제를 써요. 차금결제는 파생상품시장에서 가격 차이만큼만 정산하는 방식이라 주식시장과는 달라요."
   },
   {
     "id": 118,
@@ -1713,7 +1844,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 16.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "5월 1일 근로자의 날에는 한국거래소가 문을 닫고 주식 매매를 하지 않아요. 증권회사 직원들도 쉬는 날이라 휴장일이 맞아요. 그래서 이날은 주문을 내도 거래가 이뤄지지 않아요."
   },
   {
     "id": 126,
@@ -1722,11 +1854,12 @@ window.OX_QUIZ_DATA = [
     "part": "1과목: 증권분석 및 증권시장",
     "chapter": "제1장 유가증권시장",
     "type": "OX",
-    "question": "신규로 진입하는 투자자A는 최유리지정가로 300주 매수주문 입력 시 체결되는 수량은 10,020원에 200주 체결되고 10,020원에 매수대기 100주이다.",
+    "question": "※ 기존 호가표: 매도 100주@10,040원, 매도 200주@10,020원 / 매수 500주@10,000원, 매수 1,100주@9,980원, 매수 1,200주@9,970원. 신규로 진입하는 투자자A는 최유리지정가로 300주 매수주문 입력 시 체결되는 수량은 10,020원에 200주 체결되고 10,020원에 매수대기 100주이다.",
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 16.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "최유리지정가로 사면 지금 가장 싸게 팔겠다는 가격 10,020원으로 주문이 정해져요. 거기엔 200주만 있으니 200주를 사고, 남은 100주는 10,020원에 사겠다고 기다려요."
   },
   {
     "id": 127,
@@ -1735,11 +1868,12 @@ window.OX_QUIZ_DATA = [
     "part": "1과목: 증권분석 및 증권시장",
     "chapter": "제1장 유가증권시장",
     "type": "OX",
-    "question": "신규로 진입하는 투자자A는 최유리지정가로 300주 매도주문 입력 시 체결되는 수량은 300주로 전량 체결되고 매도대기는 없다.",
+    "question": "※ 기존 호가표: 매도 100주@10,040원, 매도 200주@10,020원 / 매수 500주@10,000원, 매수 1,100주@9,980원, 매수 1,200주@9,970원. 신규로 진입하는 투자자A는 최유리지정가로 300주 매도주문 입력 시 체결되는 수량은 300주로 전량 체결되고 매도대기는 없다.",
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 16.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "최유리지정가로 팔면 지금 가장 비싸게 사겠다는 가격 10,000원으로 주문이 정해져요. 거기에 500주를 사려는 사람이 있으니 300주는 모두 팔려서 남는 게 없어요."
   },
   {
     "id": 136,
@@ -1748,11 +1882,12 @@ window.OX_QUIZ_DATA = [
     "part": "1과목: 증권분석 및 증권시장",
     "chapter": "제1장 유가증권시장",
     "type": "OX",
-    "question": "신규로 진입하는 투자자A는 최우선지정가로 300주 매수주문 입력 시 10,020원에 200주 체결되고 동일호가에 매수대기 100주이다.",
+    "question": "※ 기존 호가표: 매도 400주@10,040원, 매도 ①200주@10,020원 / 매수 500주@10,000원, 매수 1,100주@9,980원, 매수 1,200주@9,970원. 신규로 진입하는 투자자A는 최우선지정가로 300주 매수주문 입력 시 10,020원에 200주 체결되고 동일호가에 매수대기 100주이다.",
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 17.jpg",
-    "explanation": "최우선지정가는 체결보다 주문순서에서 앞서기를 원하는 주문으로, 10,000원에 기존 매수주문 500주가 있으므로 매수주문 300주는 체결되지 않고 대기한다."
+    "explanation": "최우선지정가는 체결보다 주문순서에서 앞서기를 원하는 주문으로, 10,000원에 기존 매수주문 500주가 있으므로 매수주문 300주는 체결되지 않고 대기한다.",
+    "easyExplanation": "최우선지정가로 사면 같은 편인 사려는 사람 중 가장 좋은 가격 10,000원으로 주문이 들어가요. 그래서 바로 사지지 않고 먼저 온 500주 뒤에 줄을 서서 기다려요."
   },
   {
     "id": 137,
@@ -1761,11 +1896,12 @@ window.OX_QUIZ_DATA = [
     "part": "1과목: 증권분석 및 증권시장",
     "chapter": "제1장 유가증권시장",
     "type": "OX",
-    "question": "신규로 진입하는 투자자A는 최우선지정가로 300주 매도주문 입력 시 체결 없이 10,020원에 매도대기하며 ①번의 200주보다 선순위 대기다.",
+    "question": "※ 기존 호가표: 매도 400주@10,040원, 매도 ①200주@10,020원 / 매수 500주@10,000원, 매수 1,100주@9,980원, 매수 1,200주@9,970원. 신규로 진입하는 투자자A는 최우선지정가로 300주 매도주문 입력 시 체결 없이 10,020원에 매도대기하며 ①번의 200주보다 선순위 대기다.",
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 17.jpg",
-    "explanation": "10.020원에 기존 1번 200주의 후순위로 매도대기한다."
+    "explanation": "10,020원에 기존 ①번 200주의 후순위로 매도대기한다.",
+    "easyExplanation": "최우선지정가로 팔면 파는 쪽 가장 좋은 가격인 10,020원에 주문이 들어가요. 같은 가격이면 먼저 온 사람이 우선이니 이미 있던 200주 뒤에 줄을 서요. 앞선다고 했으니 틀려요."
   },
   {
     "id": 138,
@@ -1774,11 +1910,12 @@ window.OX_QUIZ_DATA = [
     "part": "1과목: 증권분석 및 증권시장",
     "chapter": "제1장 유가증권시장",
     "type": "OX",
-    "question": "신규로 진입하는 투자자A는 시장가주문 300주 매수주문 입력 시 300주 전량 체결이 되며 매수평균단가는 10,020 원보다 높다.",
+    "question": "※ 기존 호가표: 매도 400주@10,040원, 매도 ①200주@10,020원 / 매수 500주@10,000원, 매수 1,100주@9,980원, 매수 1,200주@9,970원. 신규로 진입하는 투자자A는 시장가주문 300주 매수주문 입력 시 300주 전량 체결이 되며 매수평균단가는 10,020 원보다 높다.",
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 17.jpg",
-    "explanation": "10.020 200주 + 10.040 x 100주 = 2.004,000+ 1,004,000 = 3,008,000"
+    "explanation": "10,020원 × 200주 + 10,040원 × 100주 = 2,004,000 + 1,004,000 = 3,008,000원이고, 3,008,000/300 = 약 10,026.7원이므로 매수평균단가가 10,020원보다 높다.",
+    "easyExplanation": "시장가로 사면 싼 매도 주문부터 차례로 사요. 10,020원에 200주, 10,040원에 100주를 사서 모두 300주가 체결돼요. 평균을 내면 약 10,027원이라 10,020원보다 높아요."
   },
   {
     "id": 139,
@@ -1791,7 +1928,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 17.jpg",
-    "explanation": "거래소의 호가단위상 가격 5,000원~20,000원은 호가단위가 10원이다. 따라서 10,020~10,000원 사이에는 10,010원 1개의 호가단위가 비"
+    "explanation": "거래소의 호가단위상 가격 5,000원~20,000원은 호가단위가 10원이다. 따라서 10,000원~10,020원 사이에는 10,010원 1개의 호가단위만 비어 있다.",
+    "easyExplanation": "5천원에서 2만원 사이 주식은 가격이 10원 단위로 움직여요. 10,000원과 10,020원 사이에는 10,010원 하나만 비어 있으니 두 단계가 비었다는 말은 틀려요."
   },
   {
     "id": 140,
@@ -1804,7 +1942,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 17.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "한국거래소는 종목마다 사려는 사람과 팔려는 사람이 가격과 시간 순서로 경쟁해서 거래가 이뤄져요. 이것을 개별경쟁매매라고 해서 맞는 말이에요. 여러 종목을 한꺼번에 묶어 거래하는 방식이 아니에요."
   },
   {
     "id": 141,
@@ -1817,7 +1956,8 @@ window.OX_QUIZ_DATA = [
     "answer": "매도",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 17.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "경매매는 한 명이 팔고 여러 명이 사겠다고 경쟁하는 방식이에요. 경매에서 물건 주인은 한 명이고 사려는 사람이 여럿인 것처럼 매도 쪽이 하나일 때 써요."
   },
   {
     "id": 142,
@@ -1830,7 +1970,8 @@ window.OX_QUIZ_DATA = [
     "answer": "단일가격에 의한 개별경쟁매매",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 17.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "장이 시작하거나 끝날 때, 멈췄다 다시 열릴 때는 일정 시간 주문을 모아 하나의 가격으로 한꺼번에 체결해요. 이것을 단일가격에 의한 개별경쟁매매라고 해요."
   },
   {
     "id": 143,
@@ -1839,11 +1980,12 @@ window.OX_QUIZ_DATA = [
     "part": "1과목: 증권분석 및 증권시장",
     "chapter": "제1장 유가증권시장",
     "type": "BLANK",
-    "question": "아래 조건의 단일가매매체결의 합치가격과 전체 체결수량은? 매도 주문수량(주) 500 500 800 500 가격(원)",
-    "answer": "합치가격 : 9,990원. 체결수량 : 2,100개",
+    "question": "아래 조건의 단일가매매체결의 합치가격과 전체 체결수량은? (매수 주문: 10,020원 300주, 10,010원 400주, 10,000원 600주, 9,990원 800주 / 매도 주문: 9,990원 500주, 9,980원 500주, 9,960원 800주, 9,940원 500주)",
+    "answer": "합치가격: 9,990원, 체결수량: 2,100주",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 18.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "가격별로 사려는 양과 팔려는 양을 위아래로 쌓아 보면 9,990원에서 사려는 양 2,100주, 팔려는 양 2,300주예요. 둘 중 작은 2,100주가 거래되고 이 가격에서 가장 많이 거래돼요."
   },
   {
     "id": 151,
@@ -1856,7 +1998,8 @@ window.OX_QUIZ_DATA = [
     "answer": "위탁매매",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 18.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "동시호가 때는 시간 순서를 따지지 않고 많이 주문한 사람, 그리고 증권회사 자기 돈보다 고객 주문을 먼저 챙겨요. 그래서 빈칸은 위탁매매예요. 개인 고객을 보호하려는 원칙이에요."
   },
   {
     "id": 152,
@@ -1869,7 +2012,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 18.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "동시호가에서는 주문을 공평하게 나누려고 세 단계로 나눠서 배분해요. 많이 주문한 쪽과 고객 주문을 먼저 챙기고 같으면 접수순으로 하니 맞는 말이에요."
   },
   {
     "id": 153,
@@ -1882,7 +2026,8 @@ window.OX_QUIZ_DATA = [
     "answer": "종가",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 18.jpg",
-    "explanation": "동시호가매매제도는 단일가매매를 하는 경우로서 '① 시가를 결정하는 경우 ② 시장임시정지 및 매매거래중단 • 정지 후 최초가격결정 시"
+    "explanation": "동시호가제도는 단일가매매를 하는 경우로서 ① 시가를 결정하는 경우 ② 시장임시정지 및 매매거래중단·정지 후 최초가격결정 시 ③ 신규상장종목 등의 최초가격결정 시에 그 가격이 상·하한가로 결정되는 때에 적용한다. 종가결정 시에는 적용하지 않는다.",
+    "easyExplanation": "동시호가는 장 시작이나 거래 재개처럼 출발 가격이 상한가나 하한가일 때만 써요. 장 마감 가격인 종가를 정할 때는 쓰지 않아서 빈칸은 종가예요."
   },
   {
     "id": 154,
@@ -1895,7 +2040,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 18.jpg",
-    "explanation": "경쟁매매가 적용되는 것은 '경쟁대량매매제도 (해외시장에서는 Dark Pool 제도라고 함)로서 체결가격은 시장에서의 거래량평균가격(WAP"
+    "explanation": "경쟁매매가 적용되는 것은 경쟁대량매매제도(해외시장에서는 Dark Pool 제도라고 함)로서 체결가격은 거래량가중평균가격(VWAP)을 적용한다. 대량매매와 바스켓매매는 매매당사자가 미리 가격과 수량을 정해 거래하는 상대매매가 적용된다.",
+    "easyExplanation": "대량매매와 바스켓매매는 사는 사람과 파는 사람이 미리 가격을 약속하고 거래하는 상대매매예요. 경쟁매매는 경쟁대량매매에만 적용되니 모두라고 한 말은 틀려요."
   },
   {
     "id": 155,
@@ -1908,7 +2054,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 18.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "경쟁대량매매는 하루 동안 거래된 평균 가격인 VWAP으로 체결하고 장이 끝난 뒤 계산해서 알려줘요. 최소 주문 금액은 유가증권시장 5억원, 코스닥 2억원 이상이라 맞아요."
   },
   {
     "id": 156,
@@ -1921,7 +2068,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 18.jpg",
-    "explanation": "대량매매제도의 정규시장 시간은 09:00~15:30이나 경쟁대량매매제도는 09:00~15:00이다."
+    "explanation": "대량매매제도의 정규시장 시간은 09:00~15:30이나 경쟁대량매매제도는 09:00~15:00이다.",
+    "easyExplanation": "대량매매는 정규시장 시간인 오후 3시 30분까지 할 수 있어요. 경쟁대량매매는 평균 가격을 계산해야 해서 30분 일찍인 오후 3시까지만 주문을 받아서 같다는 말은 틀려요."
   },
   {
     "id": 157,
@@ -1930,11 +2078,12 @@ window.OX_QUIZ_DATA = [
     "part": "1과목: 증권분석 및 증권시장",
     "chapter": "제1장 유가증권시장",
     "type": "BLANK",
-    "question": "경쟁대랑매매의 경우 정리매매종목과 ( )은 제외된다.",
+    "question": "경쟁대량매매의 경우 정리매매종목과 ( )은 제외된다.",
     "answer": "관리종목",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 19.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "경쟁대량매매는 큰 금액을 평균 가격으로 거래하는 제도라 문제가 있는 종목은 빼요. 곧 상장폐지되는 정리매매종목과 주의가 필요한 관리종목이 제외돼요."
   },
   {
     "id": 158,
@@ -1947,7 +2096,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 19.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "경쟁대량매매는 미리 상대를 정하지 않고 주문을 내면 먼저 낸 순서대로 짝이 지어져요. 가격은 평균 가격으로 정해지니 시간 순서가 중요해서 맞는 말이에요."
   },
   {
     "id": 159,
@@ -1960,7 +2110,8 @@ window.OX_QUIZ_DATA = [
     "answer": "1(분), 20(분)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 19.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주가지수가 크게 떨어진 상태가 1분 동안 이어지면 서킷브레이커가 작동해 모든 거래를 멈춰요. 20분 동안 쉬면서 마음을 가라앉힌 뒤 다시 거래를 시작해요."
   },
   {
     "id": 160,
@@ -1973,7 +2124,8 @@ window.OX_QUIZ_DATA = [
     "answer": "KOSPI200 선물",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 19.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "사이드카는 코스피200 선물 가격이 5% 넘게 움직인 상태가 1분 이어지면 컴퓨터로 하는 프로그램 매매를 5분 동안 멈춰요. 선물 가격이 기준이라 정답은 KOSPI200선물이에요."
   },
   {
     "id": 161,
@@ -1986,7 +2138,8 @@ window.OX_QUIZ_DATA = [
     "answer": "변동성완화장치(VI)제도",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 19.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "변동성완화장치 VI는 한 종목 가격이 갑자기 크게 움직이면 잠깐 단일가매매로 바꿔 숨 고를 시간을 줘요. 흥분한 사람에게 잠깐 쉬자고 하는 것과 같아요."
   },
   {
     "id": 162,
@@ -1999,7 +2152,8 @@ window.OX_QUIZ_DATA = [
     "answer": "30(초). 랜덤엔드제도",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 19.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "랜덤엔드는 단일가매매 마감 시간을 30초 안에서 무작위로 늘리는 제도예요. 끝나는 시간을 모르게 해서 마지막 순간에 가짜 주문으로 가격을 조작하지 못하게 해요."
   },
   {
     "id": 163,
@@ -2012,7 +2166,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 19.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "동적VI가 작동하면 거래가 잠깐 2분 동안 단일가매매로 바뀌어요. 이미 단일가매매 중이었다면 주문 받는 시간이 2분 더 늘어나서 맞는 말이에요."
   },
   {
     "id": 164,
@@ -2025,7 +2180,8 @@ window.OX_QUIZ_DATA = [
     "answer": "10(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 19.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "정적VI는 직전 단일가 가격과 비교해서 10% 이상 오르거나 내리면 작동해요. 그러면 2분 동안 단일가매매로 바뀌어 투자자가 상황을 살펴볼 시간을 가져요."
   },
   {
     "id": 165,
@@ -2038,7 +2194,8 @@ window.OX_QUIZ_DATA = [
     "answer": "코스피200지수, 프로그램매매제도",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 19.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "현물 주식 바구니와 선물 가격이 어긋나면 싼 쪽을 사고 비싼 쪽을 팔아 차익을 얻어요. 코스피200지수 종목들을 한꺼번에 컴퓨터로 사고파니 프로그램매매라고 해요."
   },
   {
     "id": 166,
@@ -2051,7 +2208,8 @@ window.OX_QUIZ_DATA = [
     "answer": "경고, 위험",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 20.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주가가 이상하게 계속 오르면 투자주의, 투자경고, 투자위험 순서로 경고가 세져요. 현금 100%로만 사게 하는 단계는 투자경고이고, 더 오르면 투자위험으로 올라가요."
   },
   {
     "id": 855,
@@ -2064,7 +2222,8 @@ window.OX_QUIZ_DATA = [
     "answer": "대차거래, 대주거래",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 20.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주식을 빌려서 파는 공매도에서 기관투자가가 빌리는 것은 대차거래, 개인이 증권회사에서 빌리는 것은 대주거래라고 해요. 누가 빌리느냐에 따라 이름이 달라요."
   },
   {
     "id": 856,
@@ -2077,7 +2236,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 20.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주문을 실수로 잘못 내면 큰 손해가 날 수 있어요. 그래서 주문을 한꺼번에 취소하는 킬스위치와 큰 실수 거래를 구제해 주는 제도가 있어서 맞는 말이에요."
   },
   {
     "id": 857,
@@ -2090,7 +2250,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 20.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회사가 자기 주식을 사고팔 때 가격을 마음대로 움직이면 안 돼요. 그래서 장 시작 전에는 사는 가격은 전날 종가에서 5% 높은 범위, 파는 가격은 두 호가 낮은 범위 안에서만 내도록 했어요."
   },
   {
     "id": 858,
@@ -2103,7 +2264,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 20.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회사가 장 마감 직전에 자기 주식을 사고팔면 종가를 쉽게 움직일 수 있어요. 그래서 장 끝나기 30분 전부터는 새 주문이나 주문 변경을 못 하게 해서 맞는 말이에요."
   },
   {
     "id": 168,
@@ -2116,7 +2278,8 @@ window.OX_QUIZ_DATA = [
     "answer": "공개매수",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 20.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회사가 자기 주식을 살 때는 거래소에서 사거나, 기간과 가격을 미리 알리고 주주들에게서 사는 공개매수 방법을 쓸 수 있어요. 모두에게 공평하게 기회를 주는 방식이에요."
   },
   {
     "id": 169,
@@ -2129,7 +2292,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 20.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회사가 자기 주식으로 투표하면 경영진이 마음대로 결정할 수 있어요. 그래서 회사가 가진 자기 주식에는 투표권인 의결권이 없어서 맞는 말이에요. 회사 주인인 주주들만 투표할 수 있게 한 거예요."
   },
   {
     "id": 170,
@@ -2142,7 +2306,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3개월, 3개월",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 20.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회사가 자기 주식을 사기로 결정하면 공시 후 3개월 안에 사야 하고, 팔기로 하면 이사회 결의 다음 날부터 3개월 안에 팔아야 해요. 너무 오래 끌지 않게 기한을 정해둔 거예요."
   },
   {
     "id": 171,
@@ -2155,7 +2320,8 @@ window.OX_QUIZ_DATA = [
     "answer": "0.01(%), 보고, 0.5(%), 공시",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 21.jpg",
-    "explanation": "0.01% 이상이면 잔고 보고, 0.5% 이상이면 잔고 공시 의무가 있다."
+    "explanation": "0.01% 이상이면 잔고 보고, 0.5% 이상이면 잔고 공시 의무가 있다.",
+    "easyExplanation": "공매도를 많이 한 사람은 감독기관에 알려야 해요. 발행주식의 0.01% 이상이면 금융위와 거래소에 보고하고, 0.5% 이상이면 모두가 볼 수 있게 공시해야 해요."
   },
   {
     "id": 1701,
@@ -2168,7 +2334,8 @@ window.OX_QUIZ_DATA = [
     "answer": "시장조성, 시장조성",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 21.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "공매도 과열종목은 하루 동안 공매도를 막지만 시장이 원활히 돌아가도록 돕는 주문은 예외예요. 시장조성자가 거래를 받쳐주는 호가와 그 위험을 막는 호가는 허용돼서 빈칸은 시장조성이에요."
   },
   {
     "id": 172,
@@ -2181,7 +2348,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 21.jpg",
-    "explanation": "매수계약 체결 후 결제일 전에 해당 증권을 다시 매도하는 경우, 주식 관련 채권의 권리행사 등으로 취득할 주식이 결제일까지 상장되어"
+    "explanation": "매수계약 체결 후 결제일 전에 해당 증권을 다시 매도하는 경우, 주식 관련 채권의 권리행사나 ETP 환매청구 등으로 취득할 주식이 결제일까지 상장되어 결제가 가능한 경우의 매도는 공매도로 보지 않는다.",
+    "easyExplanation": "공매도는 갖고 있지 않은 주식을 파는 거예요. ETP를 돌려주고 받기로 확정된 주식은 결제일까지 손에 들어오니 사실상 가진 주식으로 봐서 공매도가 아니에요."
   },
   {
     "id": 173,
@@ -2190,11 +2358,12 @@ window.OX_QUIZ_DATA = [
     "part": "1과목: 증권분석 및 증권시장",
     "chapter": "제1장 유가증권시장",
     "type": "OX",
-    "question": "공매도는 원칙적으로 직전가격 이하의 가격으로 호가할 수 없다(Uptick Bule). 단, 가격이 상승하는 경우에는 예외가 허용된다.",
+    "question": "공매도는 원칙적으로 직전가격 이하의 가격으로 호가할 수 없다(Uptick Rule). 단, 가격이 상승하는 경우에는 예외가 허용된다.",
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 21.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "공매도로 주가를 계속 끌어내리지 못하도록 직전 가격보다 낮게 팔겠다고 할 수 없게 했어요. 이를 업틱룰이라 하고, 가격이 오르는 중이면 예외로 허용해서 맞는 말이에요."
   },
   {
     "id": 174,
@@ -2207,7 +2376,8 @@ window.OX_QUIZ_DATA = [
     "answer": "Kill Switch (제도)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 21.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "컴퓨터 프로그램이 고장 나 이상한 주문을 마구 내면 큰일이에요. 그래서 버튼 하나로 남은 주문을 모두 취소하고 새 주문도 막는 킬스위치 제도가 있어요."
   },
   {
     "id": 175,
@@ -2220,7 +2390,8 @@ window.OX_QUIZ_DATA = [
     "answer": "17(시)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 21.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주식을 제때 넘기지 못한 증권회사는 대신 늦어진 대가인 이연결제대금을 오후 5시까지 거래소에 내야 해요. 거래소는 그 돈을 주식을 못 받은 쪽에 전해줘요."
   },
   {
     "id": 176,
@@ -2233,7 +2404,8 @@ window.OX_QUIZ_DATA = [
     "answer": "16시(또는 오후 4시)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 21.jpg",
-    "explanation": "이연결제제도(Conlinuous Net Setllemenl)의 설명이며. 마감이 16시 30분이 아닌 16시임에 유의한다."
+    "explanation": "이연결제제도(Continuous Net Settlement)의 설명이며. 마감이 16시 30분이 아닌 16시임에 유의한다.",
+    "easyExplanation": "결제는 오전 9시부터 오후 4시까지 해요. 그때까지 못 넘긴 주식은 다음 날로 미뤄 다음 날 거래와 합쳐서 처리하는데, 이것이 이연결제제도예요. 그래서 마감은 16시예요."
   },
   {
     "id": 177,
@@ -2242,11 +2414,12 @@ window.OX_QUIZ_DATA = [
     "part": "1과목: 증권분석 및 증권시장",
     "chapter": "제2장 코스닥시장(3문항 대비)",
     "type": "OX",
-    "question": "코스닥시당은 IT(Information Technology), BT(Bio Technology), CT(Culture Technologs) 기업과 벤처기업의 자금조달을 목적으로 개설된 첨단 벤처기업 중심 시장이다.",
+    "question": "코스닥시장은 IT(Information Technology), BT(Bio Technology), CT(Culture Technology) 기업과 벤처기업의 자금조달을 목적으로 개설된 첨단 벤처기업 중심 시장이다.",
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 22.jpg",
-    "explanation": "코스닥시장은 IT, BT 관련 기술주와 엔터테인먼트, 소프트웨어, 게임 등 시대를 선도하는 기업들이 참여하는 젊은 시장이다."
+    "explanation": "코스닥시장은 IT, BT 관련 기술주와 엔터테인먼트, 소프트웨어, 게임 등 시대를 선도하는 기업들이 참여하는 젊은 시장이다.",
+    "easyExplanation": "코스닥시장은 정보기술, 바이오, 문화콘텐츠처럼 새로운 기술을 가진 회사와 벤처기업이 돈을 모을 수 있게 만든 시장이에요. 젊고 성장하는 회사들의 무대라 맞는 말이에요."
   },
   {
     "id": 869,
@@ -2259,7 +2432,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 22.jpg",
-    "explanation": "유가증권시장과는 독립된 시장이다"
+    "explanation": "유가증권시장과는 독립된 시장이다",
+    "easyExplanation": "코스닥은 유가증권시장을 도와주는 보조 시장이 아니라 따로 운영되는 독립 시장이에요. 각각 다른 성격의 회사가 모인 별개의 무대라서 보완적이라는 말은 틀려요."
   },
   {
     "id": 870,
@@ -2272,7 +2446,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 22.jpg",
-    "explanation": "벤처기업의 코스닥시장 상장요건에는 일반기업보다 완화된 기준을 적용한다."
+    "explanation": "벤처기업의 코스닥시장 상장요건에는 일반기업보다 완화된 기준을 적용한다.",
+    "easyExplanation": "벤처기업은 아직 규모가 작지만 성장 가능성이 큰 회사예요. 그래서 코스닥에서는 일반기업보다 쉬운 기준으로 상장할 수 있게 해줘요. 더 엄격하다는 말은 틀려요."
   },
   {
     "id": 179,
@@ -2285,7 +2460,8 @@ window.OX_QUIZ_DATA = [
     "answer": "SPAC",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 22.jpg",
-    "explanation": "SPAC(Special Purpose Acquisition Company)은 다른 기업과 합병할 목적으로 설립된 명목회사이다."
+    "explanation": "SPAC(Special Purpose Acquisition Company)은 다른 기업과 합병할 목적으로 설립된 명목회사이다.",
+    "easyExplanation": "스팩은 공모로 돈을 모은 뒤 좋은 회사를 찾아 합병하는 것만을 목적으로 만든 서류상 회사예요. 실제 사업은 하지 않고 합병이라는 한 가지 목표만 있어요."
   },
   {
     "id": 180,
@@ -2298,7 +2474,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 22.jpg",
-    "explanation": "2026년 1월 1일 시행 개정 세율 기준 유가증권시장 증권거래세율은 0.05%(농어촌특별세 0.15% 별도, 합계 0.20%)이고, 코스닥시장 및 K-OTC는 0.20%, 코넥스시장은 0.10%이다."
+    "explanation": "2026년 1월 1일 시행 개정 세율 기준 유가증권시장 증권거래세율은 0.05%(농어촌특별세 0.15% 별도, 합계 0.20%)이고, 코스닥시장 및 K-OTC는 0.20%, 코넥스시장은 0.10%이다.",
+    "easyExplanation": "2026년 기준 코스피 주식을 팔 때 증권거래세는 0.05%이고 코스닥은 0.20%라서 세율 자체는 달라요. 다만 코스피는 농어촌특별세 0.15%가 따로 붙어 내는 총액은 0.20%로 같아요."
   },
   {
     "id": 873,
@@ -2311,7 +2488,8 @@ window.OX_QUIZ_DATA = [
     "answer": "4분의 1(25%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 22.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "의결권 없는 주식은 회의에서 투표할 수 없는 주식이에요. 이런 주식을 너무 많이 만들면 회사 주인이 누군지 흐려지니까 법은 전체 주식의 4분의 1(25%)까지만 허락해요."
   },
   {
     "id": 874,
@@ -2324,7 +2502,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 22.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "원래 상법은 배당의 절반까지만 주식으로 줄 수 있게 하지만, 상장회사는 특례가 있어 배당 전부를 주식으로 줄 수 있어요. 그래서 맞는 말이에요."
   },
   {
     "id": 182,
@@ -2337,7 +2516,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 22.jpg",
-    "explanation": "코스닥은 최근연도가 무조건 적정이어야 하고. 유가증권시장은 3사업연도로 평가한다."
+    "explanation": "코스닥은 최근연도가 무조건 적정이어야 하고. 유가증권시장은 3사업연도로 평가한다.",
+    "easyExplanation": "두 시장 모두 회계감사 의견을 보지만 보는 기간과 기준이 달라요. 코스닥은 최근 1년 감사의견이 적정이면 되고, 유가증권시장은 직전 연도 의견까지 따지니 같지 않아요."
   },
   {
     "id": 183,
@@ -2350,7 +2530,8 @@ window.OX_QUIZ_DATA = [
     "answer": "법원의 파산선고결정",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 22.jpg",
-    "explanation": "파산신청 시는 관리종목으로 지정된다."
+    "explanation": "파산신청 시는 관리종목으로 지정된다.",
+    "easyExplanation": "파산을 신청한 것만으로는 아직 망한 게 확정되지 않아 경고(관리종목)만 붙어요. 법원이 파산을 선고하면 회사가 끝난 것이니 시장에서 퇴출, 즉 상장폐지돼요."
   },
   {
     "id": 184,
@@ -2363,7 +2544,8 @@ window.OX_QUIZ_DATA = [
     "answer": "퇴출",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 23.jpg",
-    "explanation": "퇴출이란 상장폐지를 의미한다."
+    "explanation": "퇴출이란 상장폐지를 의미한다.",
+    "easyExplanation": "완전자본잠식은 회사가 가진 돈보다 빚이 많아 주주 몫이 0 이하가 된 상태예요. 빈 깡통 같은 회사라서 코스닥에서는 바로 퇴출(상장폐지) 대상이 돼요."
   },
   {
     "id": 185,
@@ -2376,7 +2558,8 @@ window.OX_QUIZ_DATA = [
     "answer": "관리종목지정",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 23.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "거래가 너무 적다는 건 사고파는 사람이 거의 없다는 뜻이에요. 처음에는 경고 카드처럼 관리종목으로 지정하고, 계속 나아지지 않으면 그때 퇴출해요."
   },
   {
     "id": 186,
@@ -2389,7 +2572,8 @@ window.OX_QUIZ_DATA = [
     "answer": "80(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 23.jpg",
-    "explanation": "대용증권 사정비율은 코스피200지수 구성종목과 동일하다."
+    "explanation": "대용증권 사정비율은 코스피200지수 구성종목과 동일하다.",
+    "easyExplanation": "대용증권은 현금 대신 증거금으로 맡기는 주식이에요. 거래가 활발한 우량 종목은 쉽게 팔 수 있어서 시가의 80%까지 돈처럼 인정해 줘요. 나머지 일반 주식은 보통 70%만 인정해요."
   },
   {
     "id": 187,
@@ -2402,7 +2586,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 23.jpg",
-    "explanation": "그러나 주식워런트증권(ELW)의 경우 매우 낮은 수준으로 가격이 형성되는 당해 증권의 성격을 감안하여 10주 단위로 매매거래하고 있다."
+    "explanation": "그러나 주식워런트증권(ELW)의 경우 매우 낮은 수준으로 가격이 형성되는 당해 증권의 성격을 감안하여 10주 단위로 매매거래하고 있다.",
+    "easyExplanation": "예전에는 10주씩 사야 했던 때도 있었지만 지금은 유가증권, 코스닥, 코넥스 모두 1주씩 살 수 있어요. 과자를 한 봉지씩 살 수 있는 것과 같아요."
   },
   {
     "id": 188,
@@ -2415,7 +2600,8 @@ window.OX_QUIZ_DATA = [
     "answer": "5(종목), 2억(원)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 23.jpg",
-    "explanation": "유가증권시장의 경우 5종목 이상, 10억원 이상이다."
+    "explanation": "유가증권시장의 경우 5종목 이상, 10억원 이상이다.",
+    "easyExplanation": "바스켓매매는 여러 종목을 한 바구니에 담아 한 번에 사고파는 거예요. 코스닥은 최소 5종목, 2억원 이상이면 되고, 유가증권시장은 10억원 이상이 필요해요."
   },
   {
     "id": 189,
@@ -2428,7 +2614,8 @@ window.OX_QUIZ_DATA = [
     "answer": "(중소기업기본법상의) 중소기업",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 24.jpg",
-    "explanation": "코넥스(KONEX : Korea New Exchange)는 자본시장을 통한 초기 중소 • 처기업의 성장지원 및 모험자본"
+    "explanation": "코넥스(KONEX : Korea New Exchange)는 자본시장을 통한 초기 중소 • 처기업의 성장지원 및 모험자본",
+    "easyExplanation": "코넥스는 막 자라기 시작한 작은 회사들을 돕기 위해 만든 시장이에요. 그래서 대기업이 아닌 중소기업만 들어올 수 있어요. 그래서 코넥스는 상장 문턱이 낮고, 작은 회사가 첫걸음을 떼는 연습 무대 역할을 해요."
   },
   {
     "id": 190,
@@ -2441,7 +2628,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 24.jpg",
-    "explanation": "초기 중소기업에 최적화된 증권시장의 필요성이 제기되었으며, 초기 중소기업 특성을 반영한 시장제도를 마련하기 위해서는 기존 증권시작을"
+    "explanation": "초기 중소기업에 최적화된 증권시장의 필요성이 제기되었으며, 초기 중소기업 특성을 반영한 시장제도를 마련하기 위해서는 기존 증권시작을",
+    "easyExplanation": "초기 회사에 투자하는 벤처캐피탈이나 엔젤투자자가 코넥스에서 주식을 팔아 돈을 회수하고, 그 돈으로 다시 새 회사에 투자할 수 있어요. 그래서 맞는 말이에요."
   },
   {
     "id": 191,
@@ -2454,7 +2642,8 @@ window.OX_QUIZ_DATA = [
     "answer": "지정자문인, 1(년), 30(영업일)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 24.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "지정자문인은 코넥스 회사를 옆에서 챙겨 주는 후견인 같은 증권사예요. 특례로 들어온 회사도 1년 안에 구해야 하고, 계약이 끊기면 30영업일 안에 새로 구해야 해요."
   },
   {
     "id": 192,
@@ -2467,7 +2656,8 @@ window.OX_QUIZ_DATA = [
     "answer": "6개월, 10(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 24.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "믿을 만한 전문 투자자가 6개월 넘게 10% 이상 지분이나 30억원 이상을 넣었다면 이미 검증받은 셈이에요. 그래서 그 투자자의 동의로 코넥스에 특례상장할 수 있어요."
   },
   {
     "id": 193,
@@ -2480,7 +2670,8 @@ window.OX_QUIZ_DATA = [
     "answer": "직상장",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 24.jpg",
-    "explanation": "직상장(Direct Listing)이란 IPO, SPAC 등과 더불어 기업이 공개기업이 되는 경로의 하나로서. 신주의 발행 없이 기존 주주가 보유한"
+    "explanation": "직상장(Direct Listing)이란 IPO, SPAC 등과 더불어 기업이 공개기업이 되는 경로의 하나로서. 신주의 발행 없이 기존 주주가 보유한",
+    "easyExplanation": "직상장은 새 주식을 팔지 않고 기존 주주들의 주식을 그대로 시장에 올리는 방법이에요. 작은 회사는 돈이 급하지 않을 수도 있어서 이런 간단한 방법을 고를 수 있어요."
   },
   {
     "id": 194,
@@ -2493,7 +2684,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 24.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "막 시작한 회사는 아직 돈을 많이 못 벌 수 있어요. 그래서 코넥스는 매출이나 이익 기준을 없애고 꼭 필요한 최소 요건만 두어 문턱을 낮췄어요."
   },
   {
     "id": 195,
@@ -2506,7 +2698,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 24.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "조회공시는 주가가 이상하게 움직일 때 거래소가 회사에 이유를 묻는 거예요. 코넥스는 거래가 적어 작은 주문에도 가격이 크게 움직이므로 이런 조회공시는 하지 않아요."
   },
   {
     "id": 196,
@@ -2519,7 +2712,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 25.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "호가는 주문 방식이에요. 코넥스에서는 원하는 가격을 정해 내는 지정가와 지금 가격에 바로 사는 시장가 두 가지만 쓸 수 있어 단순해요. 코스닥처럼 조건부지정가나 최유리지정가 같은 복잡한 주문은 없어요."
   },
   {
     "id": 197,
@@ -2532,7 +2726,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 25.jpg",
-    "explanation": "코넥스시장은 유동성 부족으로 가격제한폭이 15%이다."
+    "explanation": "코넥스시장은 유동성 부족으로 가격제한폭이 15%이다.",
+    "easyExplanation": "유가증권시장과 코스닥은 하루에 30%까지 오르내릴 수 있지만, 코넥스는 거래가 적어 가격이 너무 출렁이지 않도록 15%로 더 좁게 막아 두었어요."
   },
   {
     "id": 198,
@@ -2545,7 +2740,8 @@ window.OX_QUIZ_DATA = [
     "answer": "공시변경",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 25.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "작은 회사의 공시 부담을 덜어 주려고, 이미 알린 내용을 크게 바꾸는 공시변경은 코넥스에서 벌점 대상으로 보지 않아요. 공시불이행과 공시번복은 그대로 적용돼요."
   },
   {
     "id": 199,
@@ -2558,7 +2754,8 @@ window.OX_QUIZ_DATA = [
     "answer": "장외시장",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 25.jpg",
-    "explanation": "K-OTC시장은 거래소시장이 아닌 금융투자협회가 운영하는 장외시장이다."
+    "explanation": "K-OTC시장은 거래소시장이 아닌 금융투자협회가 운영하는 장외시장이다.",
+    "easyExplanation": "장내시장은 한국거래소가 운영하는 시장이에요. K-OTC는 거래소가 아닌 금융투자협회가 비상장주식을 거래하도록 만든 곳이라 장외시장에 속해요. 그래서 상장되지 않은 회사 주식도 이곳에서 사고팔 수 있어요."
   },
   {
     "id": 200,
@@ -2571,7 +2768,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 25.jpg",
-    "explanation": "금융투자상품시장은 거래소시장, 다자간매매체결회사(ATS), K-OTC(장외)시장을 말한다."
+    "explanation": "금융투자상품시장은 거래소시장, 다자간매매체결회사(ATS), K-OTC(장외)시장을 말한다.",
+    "easyExplanation": "K-OTC는 장외시장이지만 법에서 증권을 사고파는 시장으로 인정받아 금융투자상품시장의 하나로 분류돼요. 거래소, 다자간매매체결회사와 함께 묶어 기억하면 좋아요."
   },
   {
     "id": 201,
@@ -2584,7 +2782,8 @@ window.OX_QUIZ_DATA = [
     "answer": "등록, 지정",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 25.jpg",
-    "explanation": "협회는 등록신청회사로부터 신규등록신청이 있는 경우 등록신청일 다음 날로부터 10영업일 이내에 등록 여부를 결정하고, 그 결과를"
+    "explanation": "협회는 등록신청회사로부터 신규등록신청이 있는 경우 등록신청일 다음 날로부터 10영업일 이내에 등록 여부를 결정하고, 그 결과를",
+    "easyExplanation": "등록은 내가 직접 동아리에 가입 신청서를 내는 것이고, 지정은 선생님이 조건이 맞는 학생을 알아서 뽑는 것과 비슷해요. 즉 신청하면 등록, 신청 없이 협회가 정하면 지정이에요."
   },
   {
     "id": 202,
@@ -2597,7 +2796,8 @@ window.OX_QUIZ_DATA = [
     "answer": "지정가호가, 7(단계)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 25.jpg",
-    "explanation": "참고로 코넥스시장은 지정가• 시장가호가 2종류만 있으며 호가가격단위는 유가증권시장, 코스닥시, 코넥스시장과 동일"
+    "explanation": "참고로 코넥스시장은 지정가• 시장가호가 2종류만 있으며 호가가격단위는 유가증권시장, 코스닥시, 코넥스시장과 동일",
+    "easyExplanation": "K-OTC에서는 내가 원하는 가격을 정해서만 주문할 수 있어요. 가격 구간에 따라 한 칸씩 올라가는 단위는 7단계로 나뉘어 있어요. 시장가로 바로 사는 주문은 없다는 점을 꼭 기억하세요."
   },
   {
     "id": 203,
@@ -2610,7 +2810,8 @@ window.OX_QUIZ_DATA = [
     "answer": "가: 매출, 나: 증권신고서, 다: 소액공모공시서류",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 25.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회사가 가진 주식을 여러 사람에게 파는 것을 매출이라고 해요. 금액이 크면 꼼꼼한 증권신고서를, 10억원보다 작으면 간단한 소액공모 서류를 내면 돼요."
   },
   {
     "id": 204,
@@ -2623,7 +2824,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 25.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "K-OTC는 외상 거래를 허용하지 않아요. 살 때는 돈을 100% 미리 맡기고, 팔 때는 주식을 전부 미리 맡겨야 주문할 수 있어요. 그래서 돈이나 주식이 없으면 주문 자체를 낼 수 없어요."
   },
   {
     "id": 207,
@@ -2636,7 +2838,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 26.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "K-OTC는 정규시간에만 문을 여는 가게 같아요. 아침 9시부터 오후 3시 30분까지만 거래하고, 개장 전후 동시호가나 시간외 거래는 없어요. 그래서 다른 시장보다 거래 방식이 단순해요."
   },
   {
     "id": 208,
@@ -2649,7 +2852,8 @@ window.OX_QUIZ_DATA = [
     "answer": "상대매매",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 26.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "상대매매는 파는 사람과 사는 사람이 원하는 가격이 딱 맞을 때만 거래가 이뤄지는 방식이에요. 중고거래에서 서로 가격이 맞아야 거래하는 것과 같아요."
   },
   {
     "id": 209,
@@ -2662,7 +2866,8 @@ window.OX_QUIZ_DATA = [
     "answer": "허위공시",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 26.jpg",
-    "explanation": "허위공시는 사실과 다른 내용을 공시한 경우이다."
+    "explanation": "허위공시는 사실과 다른 내용을 공시한 경우이다.",
+    "easyExplanation": "알려야 할 걸 안 알리거나(불이행), 말을 뒤집거나(번복), 사실과 다르게 알리면(허위) 불성실공시예요. 그중 거짓말로 알리는 것이 허위공시예요."
   },
   {
     "id": 904,
@@ -2675,7 +2880,8 @@ window.OX_QUIZ_DATA = [
     "answer": "하락",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 27.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "시장 이자율이 오르면 새로 나오는 채권이 이자를 더 주니까, 내가 가진 옛날 채권의 인기가 떨어져요. 그래서 수익률이 오르면 채권가격은 하락해요."
   },
   {
     "id": 905,
@@ -2688,7 +2894,8 @@ window.OX_QUIZ_DATA = [
     "answer": "만기수익률(YTM)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 27.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "채권에서 받을 이자와 원금을 지금 가치로 바꾸어 더한 값이 현재 가격과 같아지게 하는 이자율이에요. 채권의 대표 수익률이라 만기수익률(YTM)이라고 불러요."
   },
   {
     "id": 212,
@@ -2701,7 +2908,8 @@ window.OX_QUIZ_DATA = [
     "answer": "발행주체, 국채",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 27.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "누가 빌렸는지(나라, 지자체, 공기업, 회사)로 나누는 것이 발행주체 분류예요. 국민주택채권은 나라가 발행하므로 국채에 속해요. 그래서 이름에 국민이 들어가도 회사채가 아닌 국채로 분류해요."
   },
   {
     "id": 907,
@@ -2714,7 +2922,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 27.jpg",
-    "explanation": "통화안정증권(또는 봉화안정채권)은 국가와 동인한 신용도이므로 신용물(크레딧물)이 아니다."
+    "explanation": "통화안정증권(또는 봉화안정채권)은 국가와 동인한 신용도이므로 신용물(크레딧물)이 아니다.",
+    "easyExplanation": "신용물은 발행한 곳의 신용 위험이 따로 있는 채권이에요. 한국은행은 나라만큼 믿을 수 있어서 통안증권은 국채처럼 취급되어 신용물이 아니에요. 그래서 시험에서는 국채와 비슷한 비신용물로 기억하면 돼요."
   },
   {
     "id": 908,
@@ -2727,7 +2936,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 27.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "특별한 법으로 세운 회사가 낸 채권을 특수채라고 해요. 그중 은행 같은 금융회사가 아닌 전기, 가스 회사가 낸 것이라 비금융특수채예요. 은행 같은 금융기관이 낸 금융채와 구분해서 기억하세요."
   },
   {
     "id": 214,
@@ -2740,7 +2950,8 @@ window.OX_QUIZ_DATA = [
     "answer": "Conventional, Dutch",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 27.jpg",
-    "explanation": "Conventional 방식은 입찰금리대로, Dutch 방식은 낙찰금리로 단일하게 낙찰된다."
+    "explanation": "Conventional 방식은 입찰금리대로, Dutch 방식은 낙찰금리로 단일하게 낙찰된다.",
+    "easyExplanation": "Conventional은 각자 적어 낸 금리대로 받는 방식이고, Dutch는 마지막으로 뽑힌 금리 하나로 모두 똑같이 받는 방식이에요. 그래서 Dutch 방식에서는 모두 같은 금리를 적용받아요."
   },
   {
     "id": 215,
@@ -2753,7 +2964,8 @@ window.OX_QUIZ_DATA = [
     "answer": "10억원",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 27.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "많은 사람에게 큰돈을 모을 때는 투자자를 보호하려고 정부에 자세한 설명서를 내야 해요. 그 기준 금액이 10억원이에요. 10억원보다 적으면 간단한 소액공모 절차를 따르면 돼요."
   },
   {
     "id": 216,
@@ -2766,7 +2978,8 @@ window.OX_QUIZ_DATA = [
     "answer": "매출발행, 위탁발행, 잔액인수",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 27.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회사가 스스로 채권을 팔면 직접모집, 증권사 같은 전문가에게 맡기면 간접모집이에요. 맡기는 정도에 따라 위탁발행, 잔액인수, 총액인수로 나뉘어요."
   },
   {
     "id": 217,
@@ -2779,7 +2992,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 27.jpg",
-    "explanation": "통화안정증권(MSB)은 한국은행이 행하는 특수채에 속하며 증권신고서 제출의무가 없다."
+    "explanation": "통화안정증권(MSB)은 한국은행이 행하는 특수채에 속하며 증권신고서 제출의무가 없다.",
+    "easyExplanation": "통안증권은 나라가 아니라 한국은행이 발행하므로 국채가 아닌 특수채예요. 또 한국은행이 발행해 믿을 만하므로 증권신고서를 내지 않아도 돼요. 그래서 국채이고 신고서도 내야 한다는 두 내용 모두 틀렸어요."
   },
   {
     "id": 218,
@@ -2792,7 +3006,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 28.jpg",
-    "explanation": "IDM은 Inter Dealer Market의 약자이다."
+    "explanation": "IDM은 Inter Dealer Market의 약자이다.",
+    "easyExplanation": "국채는 거래소의 국채전문유통시장, 협회 시스템을 통한 딜러 간 중개, 증권사를 통한 장외거래 등 여러 길로 사고팔 수 있어요. 그래서 맞는 말이에요."
   },
   {
     "id": 219,
@@ -2805,7 +3020,8 @@ window.OX_QUIZ_DATA = [
     "answer": "STRIPS",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 28.jpg",
-    "explanation": "Separate Trading of Registered Interest and Principal of Securities의 약어이다."
+    "explanation": "Separate Trading of Registered Interest and Principal of Securities의 약어이다.",
+    "easyExplanation": "STRIPS는 채권의 원금과 이자를 떼어 내 각각 따로 파는 제도예요. 피자를 조각내 따로 파는 것처럼, 각 조각은 이자 없는 할인채로 거래돼요."
   },
   {
     "id": 220,
@@ -2818,7 +3034,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 28.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "신용스프레드는 회사채 금리와 국채 금리의 차이예요. 경기가 나빠지면 회사가 돈을 못 갚을 걱정이 커져서, 투자자들이 더 높은 이자를 요구해 차이가 벌어져요."
   },
   {
     "id": 221,
@@ -2831,7 +3048,8 @@ window.OX_QUIZ_DATA = [
     "answer": "수의상환(또는 call)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 28.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "금리가 떨어지면 회사가 비싼 이자를 그만 내려고 채권을 미리 갚아 버려요. 투자자는 좋은 이자를 더 받을 기회를 잃는데, 이를 수의상환 위험이라고 해요."
   },
   {
     "id": 222,
@@ -2844,7 +3062,8 @@ window.OX_QUIZ_DATA = [
     "answer": "50억(원), 당일",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 28.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "큰 기관끼리의 채권 거래는 보통 다음 날 결제하지만, 개인이나 일반 회사가 증권사를 통해 50억원 미만으로 거래하면 그날 바로 결제할 수 있어요."
   },
   {
     "id": 223,
@@ -2857,7 +3076,8 @@ window.OX_QUIZ_DATA = [
     "answer": "9,905(원)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 28.jpg",
-    "explanation": "10,000 × (1 + 0.05) / (1 + 0.06) ≈ 9,905원"
+    "explanation": "10,000 × (1 + 0.05) / (1 + 0.06) ≈ 9,905원",
+    "easyExplanation": "1년 뒤 받을 돈은 원금과 이자를 합친 10,500원이에요. 이를 원하는 수익률 6%로 할인하면 10,500÷1.06=약 9,905원이라서 지금 그 가격에 사면 돼요."
   },
   {
     "id": 224,
@@ -2870,7 +3090,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 28.jpg",
-    "explanation": "가격변동폭 = -수정듀레이션 × Δy = -3 × (-1%) = +3% (가격 상승)"
+    "explanation": "가격변동폭 = -수정듀레이션 × Δy = -3 × (-1%) = +3% (가격 상승)",
+    "easyExplanation": "수정듀레이션은 금리가 1% 변할 때 가격이 몇 % 변하는지 알려 줘요. 듀레이션이 3이고 금리가 1% 내렸으니 가격은 약 3% 올라요. 금리와 채권가격은 반대로 움직이므로 금리가 내리면 가격은 올라요."
   },
   {
     "id": 225,
@@ -2883,7 +3104,8 @@ window.OX_QUIZ_DATA = [
     "answer": "1.35",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 28.jpg",
-    "explanation": "볼록도가 20이므로 가격변동근사식(-0.0125 = -D_mod × 0.01 + ½ × 20 × 0.01²)에 대입하면 수정듀레이션은 1.35이다."
+    "explanation": "볼록도가 20이므로 가격변동근사식(-0.0125 = -D_mod × 0.01 + ½ × 20 × 0.01²)에 대입하면 수정듀레이션은 1.35이다.",
+    "easyExplanation": "가격 변화는 듀레이션 효과와 볼록성 효과를 더해 구해요. 볼록성이 0.1%만큼 손실을 줄여 주었으니, 듀레이션만의 효과는 1.35%이고 그래서 수정듀레이션은 1.35예요."
   },
   {
     "id": 226,
@@ -2896,7 +3118,8 @@ window.OX_QUIZ_DATA = [
     "answer": "상승",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 28.jpg",
-    "explanation": "듀레이션과 볼록성은 같은 방향으로 움직인다."
+    "explanation": "듀레이션과 볼록성은 같은 방향으로 움직인다.",
+    "easyExplanation": "볼록성은 가격 곡선이 휘어진 정도예요. 듀레이션이 커지는 조건(낮은 이자, 긴 만기, 낮은 수익률)에서 볼록성도 함께 커져서 상승한다고 해요. 그래서 그런 채권일수록 금리 변화에 더 민감하게 반응해요."
   },
   {
     "id": 227,
@@ -2909,7 +3132,8 @@ window.OX_QUIZ_DATA = [
     "answer": "0.045(%), 4(원)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 28.jpg",
-    "explanation": "가격변동률 = 1/2 × 8.94 × (0.01)² = 0.045%, 즉 변동하는 가격은 9,502 × 0.045% = 4원"
+    "explanation": "가격변동률 = 1/2 × 8.94 × (0.01)² = 0.045%, 즉 변동하는 가격은 9,502 × 0.045% = 4원",
+    "easyExplanation": "볼록성 효과는 반 곱하기 볼록성 곱하기 금리변화의 제곱이에요. 계산하면 약 0.045%이고, 9,502원에 곱하면 약 4원만큼 가격이 더 올라요."
   },
   {
     "id": 228,
@@ -2922,7 +3146,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 29.jpg",
-    "explanation": "볼록성의 값은 항상 양(+)의 값을 가진다."
+    "explanation": "볼록성의 값은 항상 양(+)의 값을 가진다.",
+    "easyExplanation": "볼록성 효과 계산에는 금리 변화를 제곱한 값이 들어가요. 제곱하면 음수도 양수가 되므로, 일반 채권의 볼록성 효과는 금리가 오르든 내리든 늘 플러스예요."
   },
   {
     "id": 229,
@@ -2935,7 +3160,8 @@ window.OX_QUIZ_DATA = [
     "answer": "20",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 29.jpg",
-    "explanation": "-0.0125 = -1.35 × (+0.01) + ½ × convexity × (0.01)² 에서 convexity = 20이다."
+    "explanation": "-0.0125 = -1.35 × (+0.01) + ½ × convexity × (0.01)² 에서 convexity = 20이다.",
+    "easyExplanation": "듀레이션만으로는 가격이 1.35% 떨어져야 하는데 실제로는 1.25%만 떨어졌어요. 그 차이 0.1%가 볼록성 덕분이라 거꾸로 계산하면 볼록도는 20이에요."
   },
   {
     "id": 230,
@@ -2948,7 +3174,8 @@ window.OX_QUIZ_DATA = [
     "answer": "역, 커진다, 커지나, 체감, 크다, 크다",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 29.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "채권가격과 금리는 시소처럼 반대로 움직여요. 만기가 길수록 더 크게 흔들리지만 늘어나는 속도는 줄고, 금리가 내릴 때 오르는 폭이 더 크며, 이자가 낮은 채권이 더 크게 흔들려요."
   },
   {
     "id": 231,
@@ -2961,7 +3188,8 @@ window.OX_QUIZ_DATA = [
     "answer": "6(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 29.jpg",
-    "explanation": "(13,000 / 10,000 - 1) / 5 = 6%"
+    "explanation": "(13,000 / 10,000 - 1) / 5 = 6%",
+    "easyExplanation": "5년 동안 10,000원이 13,000원이 되어 3,000원(30%)을 벌었어요. 연평균 수익률은 이를 5년으로 나눈 단순 평균이라서 1년에 6%예요."
   },
   {
     "id": 232,
@@ -2974,7 +3202,8 @@ window.OX_QUIZ_DATA = [
     "answer": "9(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 29.jpg",
-    "explanation": "(3x7-2/ 6)/(3년 - 2년)= 9/1=9 (%)"
+    "explanation": "(3x7-2/ 6)/(3년 - 2년)= 9/1=9 (%)",
+    "easyExplanation": "3년 동안 7%씩 받는 것은 2년간 6%씩 받고 남은 1년에 얼마를 받는 것과 같아야 해요. 21%-12%=9%이니 2년 후 1년 동안의 선도이자율은 약 9%예요."
   },
   {
     "id": 233,
@@ -2987,7 +3216,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 29.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "받은 이자를 더 높은 이자로 다시 굴리면 전체 수익률이 원래 만기수익률보다 올라가요. 하지만 일부만 재투자되므로 재투자수익률보다는 낮아 두 값 사이에 있어요."
   },
   {
     "id": 234,
@@ -3000,7 +3230,8 @@ window.OX_QUIZ_DATA = [
     "answer": "Developing(유동적), Developing(유동적)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 29.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "등급전망은 앞으로 신용등급이 오를지 내릴지 예상하는 거예요. 긍정적, 부정적, 안정적 외에 어느 쪽으로 갈지 모르는 경우를 유동적(Developing)이라고 해요."
   },
   {
     "id": 235,
@@ -3013,7 +3244,8 @@ window.OX_QUIZ_DATA = [
     "answer": "이중상환청구권부채권(또는 커버드본드)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 29.jpg",
-    "explanation": "기초자산을 담보로 금융기관(은행)이 발행하는 채권으로서 은행이 소유한 기초자산을 담보로 하므로"
+    "explanation": "기초자산을 담보로 금융기관(은행)이 발행하는 채권으로서 은행이 소유한 기초자산을 담보로 하므로",
+    "easyExplanation": "커버드본드는 은행에 갚으라고 할 수도 있고, 은행이 담보로 묶어 둔 자산에서 먼저 돈을 받을 수도 있어요. 갚아 달라고 할 곳이 두 군데라서 이중상환청구권부채권이에요."
   },
   {
     "id": 236,
@@ -3026,7 +3258,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 30.jpg",
-    "explanation": "주택담보대출은 적격기초자산이 가능하지만, 가계신용대출, 중소기업대출은 담보력이 약하므로 적격기초자산이 될 수 없다.)"
+    "explanation": "주택담보대출은 적격기초자산이 가능하지만, 가계신용대출, 중소기업대출은 담보력이 약하므로 적격기초자산이 될 수 없다.)",
+    "easyExplanation": "커버드본드의 담보는 튼튼해야 해요. 집을 담보로 한 대출은 믿을 만하지만, 담보 없는 신용대출이나 중소기업 대출은 회수가 불확실해서 적격기초자산이 될 수 없어요."
   },
   {
     "id": 237,
@@ -3039,7 +3272,8 @@ window.OX_QUIZ_DATA = [
     "answer": "90(%), 9,000(원)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 30.jpg",
-    "explanation": "패리티(%)= 주식의 시장가격/전환가격 x 100= 4,500/5,000 x 100= 90%,"
+    "explanation": "패리티(%)= 주식의 시장가격/전환가격 x 100= 4,500/5,000 x 100= 90%,",
+    "easyExplanation": "액면 10,000원으로 2주를 받으니 한 주를 5,000원에 사는 셈이에요. 지금 주가 4,500원은 그 90%이고, 2주로 바꾸면 9,000원어치가 돼요."
   },
   {
     "id": 238,
@@ -3052,7 +3286,8 @@ window.OX_QUIZ_DATA = [
     "answer": "110(%), 11,000(원), 1,000(원), 9.1(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 30.jpg",
-    "explanation": "패리티 = 5,500 / 5,000 × 100 = 110%, 전환가치 = 5,500 × 2 = 11,000원, 전환프리미엄 = 12,000 - 11,000 = 1,000원, 괴리율 ≈ 9.1%."
+    "explanation": "패리티 = 5,500 / 5,000 × 100 = 110%, 전환가치 = 5,500 × 2 = 11,000원, 전환프리미엄 = 12,000 - 11,000 = 1,000원, 괴리율 ≈ 9.1%.",
+    "easyExplanation": "주가 5,500원은 전환가격 5,000원의 110%이고, 2주로 바꾸면 11,000원이에요. 12,000원에 샀으니 1,000원을 더 낸 셈이고, 이는 전환가치의 약 9.1%예요."
   },
   {
     "id": 240,
@@ -3065,7 +3300,8 @@ window.OX_QUIZ_DATA = [
     "answer": "소멸, 감소, 감소",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 30.jpg",
-    "explanation": "전환사채나 교환사채는 권리를 행사하면 사채권이 소멸된다. 교환사채는 일정 기간 내에 사채의 소유자에게 회사가 교환을"
+    "explanation": "전환사채나 교환사채는 권리를 행사하면 사채권이 소멸된다. 교환사채는 일정 기간 내에 사채의 소유자에게 회사가 교환을",
+    "easyExplanation": "교환사채를 주식으로 바꿔 주면 빚 문서는 사라지니 부채가 줄어요. 대신 회사가 갖고 있던 다른 회사 주식을 내주니 자산도 함께 줄어들어요. 이때 새 주식을 발행하지 않으므로 자본금은 그대로예요."
   },
   {
     "id": 241,
@@ -3078,7 +3314,8 @@ window.OX_QUIZ_DATA = [
     "answer": "소요되지 않으며, 불변",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 30.jpg",
-    "explanation": "교환대상 주식을 이전할 뿐 새 주식을 발행하지 않아 자본금은 변하지 않는다."
+    "explanation": "교환대상 주식을 이전할 뿐 새 주식을 발행하지 않아 자본금은 변하지 않는다.",
+    "easyExplanation": "교환사채는 회사가 이미 가진 주식을 채권과 맞바꿔 주는 거예요. 돈을 더 낼 필요가 없고 새 주식을 찍지 않으니 회사 자본금도 그대로예요. 반대로 전환사채는 새 주식을 발행하므로 자본금이 늘어요."
   },
   {
     "id": 242,
@@ -3091,7 +3328,8 @@ window.OX_QUIZ_DATA = [
     "answer": "오페라본드(Opera Bond)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 30.jpg",
-    "explanation": "교환대상 주식이 2종류 이상인 교환사채이다."
+    "explanation": "교환대상 주식이 2종류 이상인 교환사채이다.",
+    "easyExplanation": "보통 교환사채는 한 회사 주식으로만 바꿀 수 있어요. 오페라본드는 여러 회사 주식 중에서 골라 바꿀 수 있어서, 메뉴판에서 고르는 것처럼 선택지가 많아요."
   },
   {
     "id": 243,
@@ -3104,7 +3342,8 @@ window.OX_QUIZ_DATA = [
     "answer": "소극적, 듀레이션",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 30.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "면역전략은 금리가 오르든 내리든 목표 수익을 지키려는 방어형 전략이에요. 투자기간과 듀레이션을 맞추면 가격 손실과 재투자 이익이 서로 상쇄되어 목표를 지킬 수 있어요."
   },
   {
     "id": 244,
@@ -3117,7 +3356,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 30.jpg",
-    "explanation": "외부 신용보강을 통해 목표등급을 받으면 ABS의 신용등급은 기초자산의 등급을 초과할 수 있다."
+    "explanation": "외부 신용보강을 통해 목표등급을 받으면 ABS의 신용등급은 기초자산의 등급을 초과할 수 있다.",
+    "easyExplanation": "튼튼한 보증기관이 보증을 서 주면 ABS는 원래 자산보다 더 믿을 만해져요. 친구가 든든한 보증인을 세우면 더 쉽게 돈을 빌리는 것과 같아서 등급을 넘을 수 있어요."
   },
   {
     "id": 245,
@@ -3130,7 +3370,8 @@ window.OX_QUIZ_DATA = [
     "answer": "CBO(Collateralized Bond Obligation)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 30.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "혼자서는 팔기 어려운 회사채들을 금융회사가 사서 한데 묶고, 신용을 보강해 다시 파는 구조예요. 채권(Bond)을 담보로 하니 CBO라고 불러요."
   },
   {
     "id": 246,
@@ -3143,7 +3384,8 @@ window.OX_QUIZ_DATA = [
     "answer": "CLO(Collateralized Loan Obligation)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 31.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "은행이 빌려준 대출을 모아 증권으로 만든 것이 CLO예요. 대출(Loan)을 담보로 하므로 이름에 L이 들어가고, 우리나라는 주로 못 받은 대출(NPL)을 기초로 해요."
   },
   {
     "id": 247,
@@ -3156,7 +3398,8 @@ window.OX_QUIZ_DATA = [
     "answer": "CDO(Collateralized Debt Obligation)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 31.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "CDO의 D는 빚(Debt)이에요. 채권이든 대출이든 모든 빚을 담보로 할 수 있으니, CBO와 CLO를 모두 품는 큰 개념이에요. 그래서 CDO가 가장 넓은 이름이라고 기억하면 쉬워요."
   },
   {
     "id": 248,
@@ -3169,7 +3412,8 @@ window.OX_QUIZ_DATA = [
     "answer": "합성CDO(Synthetic CDO)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 31.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "합성CDO는 자산을 팔지 않고 그대로 둔 채, 돈을 못 받을 위험만 신용파생상품으로 다른 사람에게 넘겨요. 물건은 내가 갖고 보험만 드는 것과 비슷해요."
   },
   {
     "id": 249,
@@ -3182,7 +3426,8 @@ window.OX_QUIZ_DATA = [
     "answer": "임의성",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 31.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "빚인데도 자본으로 인정받으려면 주식과 비슷해야 해요. 늦게 갚고, 만기가 사실상 없고, 이자도 회사가 사정에 따라 안 줄 수 있어야 하니 임의성이 필요해요."
   },
   {
     "id": 250,
@@ -3195,7 +3440,8 @@ window.OX_QUIZ_DATA = [
     "answer": "이중상환청구권부채권",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 31.jpg",
-    "explanation": "일명 커버드본드(Covered Bond)의 설명이다."
+    "explanation": "일명 커버드본드(Covered Bond)의 설명이다.",
+    "easyExplanation": "이 채권은 발행한 은행에 갚으라고 할 수도 있고, 담보 자산에서 남보다 먼저 받을 수도 있어요. 두 번 청구할 수 있어 커버드본드라고도 불러요."
   },
   {
     "id": 251,
@@ -3208,7 +3454,8 @@ window.OX_QUIZ_DATA = [
     "answer": "160(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 31.jpg",
-    "explanation": "패리티 비율= 주식의 시장가격/전환가격 x 100이므로, 16,000/10,000 x 100= 160%"
+    "explanation": "패리티 비율= 주식의 시장가격/전환가격 x 100이므로, 16,000/10,000 x 100= 160%",
+    "easyExplanation": "패리티는 주가가 전환가격의 몇 %인지를 보여 줘요. 10,000원에 바꿀 수 있는 주식이 지금 16,000원이니 160%로, 주식으로 바꾸면 이득인 상황이에요."
   },
   {
     "id": 252,
@@ -3221,7 +3468,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 31.jpg",
-    "explanation": "전환사채의 전환권행사 시 신규로 주금을 납입할 필요가 없다."
+    "explanation": "전환사채의 전환권행사 시 신규로 주금을 납입할 필요가 없다.",
+    "easyExplanation": "전환사채는 채권을 주식으로 바꾸는 거라 채권 금액이 곧 주식 대금이 돼요. 그래서 따로 돈을 더 낼 필요가 없어요. 돈을 더 내야 하는 것은 신주인수권부사채예요."
   },
   {
     "id": 253,
@@ -3234,7 +3482,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 31.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "아주 짧은 기간만 빌리는 전자단기사채는 위험 기간이 짧아요. 그래서 만기가 3개월 이내이면 번거로운 증권신고서를 내지 않아도 되게 해 줬어요. 지금은 이름이 단기사채로 바뀌었지만 같은 원리예요."
   },
   {
     "id": 254,
@@ -3247,7 +3496,8 @@ window.OX_QUIZ_DATA = [
     "answer": "중소기업은행, 속하지 않는다",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 32.jpg",
-    "explanation": "한국은행은 중앙은행이며, 특수은행(산업은행·수출입은행·중소기업은행·농협은행·수협은행)에 속하지 않는다."
+    "explanation": "한국은행은 중앙은행이며, 특수은행(산업은행·수출입은행·중소기업은행·농협은행·수협은행)에 속하지 않는다.",
+    "easyExplanation": "특수은행은 특별한 법으로 만든 은행으로 산업은행, 수출입은행, 기업은행 등이 있어요. 한국은행은 돈을 찍고 금리를 정하는 중앙은행이라 따로 분류해요."
   },
   {
     "id": 255,
@@ -3260,7 +3510,8 @@ window.OX_QUIZ_DATA = [
     "answer": "신탁업, 투자일임업, 온라인소액투자중개업",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 32.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "위험이 큰 업무는 엄격한 인가를, 상대적으로 덜한 자문·일임은 등록을 받아요. 크라우드펀딩 같은 온라인소액투자중개업은 등록만 해도 인가받은 것으로 봐요."
   },
   {
     "id": 256,
@@ -3273,7 +3524,8 @@ window.OX_QUIZ_DATA = [
     "answer": "계약형",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 32.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "투자신탁은 운용회사와 신탁회사가 계약을 맺어 만든 펀드예요. 회사를 세워 만드는 투자회사(회사형)와 달리 계약으로 만들어서 계약형이라고 해요. 계약형과 회사형을 구분해서 기억하면 시험에 도움이 돼요."
   },
   {
     "id": 257,
@@ -3286,7 +3538,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 32.jpg",
-    "explanation": "일반사무관리회사는 투자회사에만 존재한다."
+    "explanation": "일반사무관리회사는 투자회사에만 존재한다.",
+    "easyExplanation": "투자신탁은 운용사, 신탁회사, 판매회사로 이루어져요. 일반사무관리회사는 서류상 회사인 투자회사의 사무를 대신 처리해 주는 곳이라 투자신탁에는 없어요."
   },
   {
     "id": 258,
@@ -3299,7 +3552,8 @@ window.OX_QUIZ_DATA = [
     "answer": "일반, 기관전용, 100명",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 32.jpg",
-    "explanation": "2021년 4월 자본시장법 개정으로, 사모집합투자기구는 일반 사모집합투자기구와 기관전용 사모집합투자기구로 구분되"
+    "explanation": "2021년 4월 자본시장법 개정으로, 사모집합투자기구는 일반 사모집합투자기구와 기관전용 사모집합투자기구로 구분되",
+    "easyExplanation": "사모펀드는 몇몇 사람에게만 몰래 모은 펀드예요. 법 개정 이후 일반 사모와 기관전용 사모로 나뉘었고, 투자자 수는 100명 이하로 제한돼요. 그중 일반투자자는 49명 이하여야 한다는 점도 함께 알아 두세요."
   },
   {
     "id": 259,
@@ -3312,7 +3566,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3억(원)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 32.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "사모펀드는 위험할 수 있어서 아무나 들어오지 못하게 해요. 전문투자자이거나, 일반인이라면 3억원 이상 넣을 수 있는 사람만 가입할 수 있어요. 그만큼 큰돈을 감당할 수 있는 사람만 들어오게 하는 장치예요."
   },
   {
     "id": 260,
@@ -3325,7 +3580,8 @@ window.OX_QUIZ_DATA = [
     "answer": "부동산집합투자기구, 특별자산집합투자기구, 혼합자산집합투자기구, 단기금융집합투자기구(MMF), 혼합자산집합투자기구",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 32.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "펀드는 무엇에 투자하느냐에 따라 증권, 부동산, 특별자산, 혼합자산, 단기금융(MMF)으로 나뉘어요. 혼합자산 펀드는 비율 제한 없이 자유롭게 섞어 투자할 수 있어요."
   },
   {
     "id": 261,
@@ -3338,7 +3594,8 @@ window.OX_QUIZ_DATA = [
     "answer": "재산신탁, 담보",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 33.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "돈이 아닌 부동산을 맡기니 재산신탁이에요. 맡기는 목적에 따라 관리해 달라, 팔아 달라, 담보로 써 달라, 개발해 달라는 식으로 종류가 나뉘어요."
   },
   {
     "id": 262,
@@ -3351,7 +3608,8 @@ window.OX_QUIZ_DATA = [
     "answer": "생사혼합보험",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 33.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "죽었을 때 받는 사망보험, 살아 있을 때 받는 생존보험, 둘을 합친 생사혼합보험이 있어요. 어떤 경우에 돈을 주느냐에 따라 세 가지로 나뉘어요."
   },
   {
     "id": 263,
@@ -3364,7 +3622,8 @@ window.OX_QUIZ_DATA = [
     "answer": "생사혼합보험, 저축",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 33.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "양로보험은 오래 살면 모은 돈을 돌려받고, 일찍 사망하면 보험금을 받아요. 저축과 보장을 한 번에 챙기는 상품이라 생사혼합보험이라고 해요. 그래서 생존보험과 사망보험의 장점을 모두 가진 보험이에요."
   },
   {
     "id": 264,
@@ -3373,11 +3632,12 @@ window.OX_QUIZ_DATA = [
     "part": "2과목: 금융상품 및 직무윤리",
     "chapter": "제1장 금융상품분석 · 투자전략",
     "type": "BLANK",
-    "question": "손해보험은 담보위험에 따라 화재보험, ( )보험, ( )보험, 자동차보험, 보증보험, 특종보험, 연금보험, 장기저축성보험의 8가지로 구분된다.",
-    "answer": "해상, 책임",
+    "question": "손해보험은 담보위험에 따라 화재보험, ( )보험, 자동차보험, 보증보험, 특종보험, 연금보험, 장기저축성보험, ( )보험의 8가지로 구분된다.",
+    "answer": "해상, 해외원",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 33.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "손해보험은 어떤 사고를 대비하느냐로 나뉘어요. 불은 화재, 바다는 해상, 차는 자동차보험이고 보증, 특종, 연금, 장기저축성, 해외원보험까지 모두 8가지예요."
   },
   {
     "id": 265,
@@ -3390,7 +3650,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 33.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "특종보험은 화재, 해상, 자동차처럼 큰 분류에 들지 않는 여러 보험을 모아 둔 곳이에요. 다쳤을 때의 상해보험, 도둑맞았을 때의 도난보험이 여기에 들어가요."
   },
   {
     "id": 266,
@@ -3403,7 +3664,8 @@ window.OX_QUIZ_DATA = [
     "answer": "MMW, MMW",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 33.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "CMA는 맡긴 돈을 무엇으로 굴리느냐에 따라 나뉘어요. MMW형은 증권사가 알아서 상품을 골라 랩으로 운용하므로 투자일임형에 속해요. 반면 MMF형과 RP형은 정해진 상품에 자동으로 투자돼요."
   },
   {
     "id": 267,
@@ -3416,7 +3678,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 33.jpg",
-    "explanation": "참고로 할인식이 아닌 RP도 민기가 지났다고 해서 이자가 가산되지 않는다."
+    "explanation": "참고로 할인식이 아닌 RP도 민기가 지났다고 해서 이자가 가산되지 않는다.",
+    "easyExplanation": "CD나 표지어음은 처음부터 이자만큼 싸게 사고 만기에 정해진 액면금액을 받아요. 만기가 지나도 이자가 더 붙지 않으니 제때 찾는 게 좋아요. RP도 만기가 지나면 이자가 더 붙지 않아요."
   },
   {
     "id": 268,
@@ -3429,7 +3692,8 @@ window.OX_QUIZ_DATA = [
     "answer": "직불카드(Debit Card)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 33.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "직불카드는 내 통장에 있는 돈만큼만 바로 빠져나가요. 은행에 맡긴 돈을 쓰는 것이라 수신상품이에요. 그래서 통장 잔액이 없으면 결제가 되지 않아요. 미리 돈을 충전해 쓰는 선불카드와도 달라요."
   },
   {
     "id": 269,
@@ -3442,7 +3706,8 @@ window.OX_QUIZ_DATA = [
     "answer": "여신상품",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 33.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "신용카드는 카드사가 돈을 먼저 내주고 나중에 갚는 방식이에요. 돈을 빌려주는 것과 같으니 여신상품이에요. 그래서 갚지 못하면 빚이 되고 연체이자가 붙어요. 반대로 직불카드는 내 돈을 쓰는 수신상품이에요."
   },
   {
     "id": 270,
@@ -3455,7 +3720,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 33.jpg",
-    "explanation": "현행 대부업법(2025.7.22 시행 개정법 포함)상 대부업은 자기자본 진입요건(지자체 등록 개인 1억원·법인 3억원 이상, 금융위 등록 3억원 이상) 및 총자산한도 규제가 존재하며 3년마다 등록을 갱신하여야 한다."
+    "explanation": "현행 대부업법(2025.7.22 시행 개정법 포함)상 대부업은 자기자본 진입요건(지자체 등록 개인 1억원·법인 3억원 이상, 금융위 등록 3억원 이상) 및 총자산한도 규제가 존재하며 3년마다 등록을 갱신하여야 한다.",
+    "easyExplanation": "예전에는 대부업 문턱이 낮았지만 법이 바뀌어 지금은 일정 금액 이상의 자기자본이 있어야 등록할 수 있어요. 그래서 진입요건이 없다는 말은 틀려요."
   },
   {
     "id": 271,
@@ -3468,7 +3734,8 @@ window.OX_QUIZ_DATA = [
     "answer": "MMDA",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 33.jpg",
-    "explanation": "MMDA는 Money Markel Deposil Accounl몸 줄인 말로서 MMF와 CMA에 대항하는 은행의 단기 금융상품이며. 시장실세금리가 적용된"
+    "explanation": "MMDA는 Money Markel Deposil Accounl몸 줄인 말로서 MMF와 CMA에 대항하는 은행의 단기 금융상품이며. 시장실세금리가 적용된",
+    "easyExplanation": "MMDA는 은행이 시장금리를 주며 언제든 넣고 뺄 수 있게 만든 통장이에요. 증권사의 MMF나 CMA로 돈이 빠져나가는 것을 막으려고 만들었어요."
   },
   {
     "id": 272,
@@ -3481,7 +3748,8 @@ window.OX_QUIZ_DATA = [
     "answer": "이자추출(Cash Extraction)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 34.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "돈의 95%로 채권을 사면 만기에 이자가 붙어 원금 100%가 돼요. 남은 5%로만 옵션에 투자하니 원금은 지키고 이자만 꺼내 쓰는 셈이라 이자추출 전략이에요."
   },
   {
     "id": 273,
@@ -3494,7 +3762,8 @@ window.OX_QUIZ_DATA = [
     "answer": "외가격 풋옵션매도",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 34.jpg",
-    "explanation": "풋옵션 매도에 따른 수취 프리미엄이 ELS 수익을 높일 수 있다."
+    "explanation": "풋옵션 매도에 따른 수취 프리미엄이 ELS 수익을 높일 수 있다.",
+    "easyExplanation": "풋옵션을 팔면 프리미엄을 받아 수익을 높일 수 있어요. 대신 주가가 크게 떨어지면 손실을 떠안게 돼요. 그래서 기대수익률은 높지만 큰 손실 위험도 함께 지는 구조예요. 시험에서는 RC형은 풋옵션 매도로 외우세요."
   },
   {
     "id": 1706,
@@ -3507,7 +3776,8 @@ window.OX_QUIZ_DATA = [
     "answer": "Knock-out형, Reverse Convertible형",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 34.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주가가 정해진 선을 넘으면 약속한 수익을 주고 끝나는 것이 낙아웃형이에요. 풋옵션을 팔아 수익을 높이지만 급락 시 크게 잃는 것은 리버스컨버터블형이에요."
   },
   {
     "id": 274,
@@ -3520,7 +3790,8 @@ window.OX_QUIZ_DATA = [
     "answer": "리버스컨버티블형",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 34.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "다른 유형은 옵션을 사서 손실이 제한되지만, 리버스컨버터블형은 옵션을 팔아서 주가가 크게 떨어지면 손실이 계속 커질 수 있어요. 그래서 높은 수익을 노리는 만큼 위험도 가장 커요."
   },
   {
     "id": 275,
@@ -3530,10 +3801,11 @@ window.OX_QUIZ_DATA = [
     "chapter": "제1장 금융상품분석 · 투자전략",
     "type": "BLANK",
     "question": "ELF는 (원금보존형 / 원금보존추구형)이 가능하다.",
-    "answer": "원금보존추구형 펀드는 원금보존을 할 수 없다. 다만 운용자가 원금보존을 추구할 수는 있다.",
+    "answer": "원금보존추구형",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 34.jpg",
-    "explanation": null
+    "explanation": "펀드는 원금보존을 할 수 없다. 다만 운용자가 원금보존을 추구할 수는 있다.",
+    "easyExplanation": "펀드는 결과를 약속할 수 없어서 원금을 반드시 지켜 준다는 원금보존형은 안 돼요. 대신 원금을 지키려고 노력하는 원금보존추구형만 가능해요. 펀드에서는 보존추구형이라는 말이 정답이에요."
   },
   {
     "id": 276,
@@ -3546,7 +3818,8 @@ window.OX_QUIZ_DATA = [
     "answer": "증권거래세",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 34.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "ETF는 주식처럼 사고팔지만 펀드라서 팔 때 내는 증권거래세가 없어요. 다만 증권사에 내는 위탁수수료는 주식처럼 내야 해요. 그래서 주식보다 거래 비용이 조금 적게 들어요."
   },
   {
     "id": 277,
@@ -3559,7 +3832,8 @@ window.OX_QUIZ_DATA = [
     "answer": "판매보수",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 34.jpg",
-    "explanation": "종류형집합투자기구는 운용보수에는 차이를 둘 수 없다. 즉 판매보수, 판매수수료를 제외하고는 각 종류의 집합투자증권별로 같도록"
+    "explanation": "종류형집합투자기구는 운용보수에는 차이를 둘 수 없다. 즉 판매보수, 판매수수료를 제외하고는 각 종류의 집합투자증권별로 같도록",
+    "easyExplanation": "같은 펀드라도 판매 방식에 따라 수수료를 다르게 받을 수 있게 A형, C형처럼 나눠요. 운용보수는 모두 같아야 하고 판매보수만 달라요. 그래서 같은 펀드라도 종류마다 기준가격이 달라져요."
   },
   {
     "id": 278,
@@ -3572,7 +3846,8 @@ window.OX_QUIZ_DATA = [
     "answer": "환매",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 34.jpg",
-    "explanation": "전환형집합투자기구는 미리 정한 다른 집합투자기구로 전환할 때 환매수수료를 징구하지 않는다."
+    "explanation": "전환형집합투자기구는 미리 정한 다른 집합투자기구로 전환할 때 환매수수료를 징구하지 않는다.",
+    "easyExplanation": "보통 펀드를 일찍 찾으면 환매수수료를 내요. 전환형은 미리 정한 다른 펀드로 갈아탈 때 이 수수료를 받지 않는다는 점이 장점이에요. 그래서 상황에 맞게 펀드를 바꾸기 쉬워요."
   },
   {
     "id": 279,
@@ -3585,7 +3860,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 34.jpg",
-    "explanation": "모자형집합투자기구는 다른 집합투자기구(모집합투자기구)가 발행하는 집합투자증권을 취득하는 구조의 집합투자기구(자집합투자기구)를"
+    "explanation": "모자형집합투자기구는 다른 집합투자기구(모집합투자기구)가 발행하는 집합투자증권을 취득하는 구조의 집합투자기구(자집합투자기구)를",
+    "easyExplanation": "모자형 펀드는 여러 자펀드가 하나의 모펀드에 돈을 모아 함께 굴리는 구조예요. 자펀드는 모펀드에만, 모펀드는 자펀드 돈만 받고, 운용사도 같아야 해요."
   },
   {
     "id": 280,
@@ -3598,7 +3874,8 @@ window.OX_QUIZ_DATA = [
     "answer": "최대손실, 현금결제",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 35.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "ELW를 산 사람은 아무리 나빠도 산 가격만큼만 잃어요. 만기에는 주식을 주고받지 않고 차액을 돈으로 정산해요. 그래서 손실이 정해진 범위를 넘지 않아요. 주식을 직접 받지 않아 결제도 간단해요."
   },
   {
     "id": 281,
@@ -3611,7 +3888,8 @@ window.OX_QUIZ_DATA = [
     "answer": "증권매매",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 35.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "랩어카운트는 맡긴 자산의 몇 %를 정해진 수수료로 받아요. 그래서 주식을 사고팔 때마다 따로 내는 매매수수료는 없어요. 대신 거래를 많이 하지 않아도 정해진 수수료는 내야 해요."
   },
   {
     "id": 1702,
@@ -3624,7 +3902,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 35.jpg",
-    "explanation": "일임형이 가장 많은 수고와 서비스를 필요로 하므로 수수료가 가장 높다."
+    "explanation": "일임형이 가장 많은 수고와 서비스를 필요로 하므로 수수료가 가장 높다.",
+    "easyExplanation": "일임형은 증권사가 종목 선택부터 매매까지 다 해 주니 손이 가장 많이 가요. 그래서 펀드형보다 일임형의 수수료가 더 높아 틀린 말이에요. 펀드형은 정해진 펀드를 고르는 정도라 상대적으로 부담이 작아요."
   },
   {
     "id": 1703,
@@ -3637,7 +3916,8 @@ window.OX_QUIZ_DATA = [
     "answer": "약화, 커질 수",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 35.jpg",
-    "explanation": "직원이 계좌를 직접 관리할 때보다 고객에 대한 영향력이 약화되고, 장세하락 시 자산 대비 수수료 부담이 커질 수 있다."
+    "explanation": "직원이 계좌를 직접 관리할 때보다 고객에 대한 영향력이 약화되고, 장세하락 시 자산 대비 수수료 부담이 커질 수 있다.",
+    "easyExplanation": "랩은 정해진 방식으로 운용되어 직원이 직접 매매를 권할 일이 줄어요. 또 수익이 없어도 자산 비율로 수수료를 내니 시장이 나쁠 때 부담이 크게 느껴져요."
   },
   {
     "id": 282,
@@ -3650,7 +3930,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3(년), 근로",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 35.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "ISA는 3년 이상 유지해야 세금 혜택을 받아요. 19세 이상이면 누구나, 15세 이상이라도 전년에 일해서 번 소득이 있으면 가입할 수 있어요."
   },
   {
     "id": 283,
@@ -3663,7 +3944,8 @@ window.OX_QUIZ_DATA = [
     "answer": "1800만(원), 세액공제",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 35.jpg",
-    "explanation": "연금저축은 연 1,800만원(+ ISA 민기금액》까지 입금 가능하다(단, 퇴직연금 DC형 및 IRP 개인추가납입 합산)."
+    "explanation": "연금저축은 연 1,800만원(+ ISA 민기금액》까지 입금 가능하다(단, 퇴직연금 DC형 및 IRP 개인추가납입 합산).",
+    "easyExplanation": "연금저축에는 1년에 1,800만원까지 넣을 수 있어요. 그중 600만원까지 낸 세금에서 13.2%를 빼 주고, 소득이 적은 사람은 16.5%를 빼 줘요."
   },
   {
     "id": 284,
@@ -3676,7 +3958,8 @@ window.OX_QUIZ_DATA = [
     "answer": "5(년)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 35.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "연금저축은 노후를 위한 저금통이에요. 최소 5년 이상 넣고, 만 55세가 넘어야 연금으로 꺼내 쓸 수 있어요. 중간에 꺼내면 세금 혜택을 돌려줘야 할 수 있어요. 그래서 오래 묵혀 두는 돈으로 넣는 것이 좋아요."
   },
   {
     "id": 285,
@@ -3689,7 +3972,8 @@ window.OX_QUIZ_DATA = [
     "answer": "9(%), 펀더멘털 분석법",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 35.jpg",
-    "explanation": "무위험수익률 3% + 위험프리미엄 6% = 기대수익률 9%이다."
+    "explanation": "무위험수익률 3% + 위험프리미엄 6% = 기대수익률 9%이다.",
+    "easyExplanation": "안전한 이자 3%에 위험을 감수한 보상 6%를 더하면 9%예요. 과거 자료에 미래 기대를 더해 계산하니 펀더멘털 분석법이에요. 과거 추세만 보는 추세분석법과는 달라요."
   },
   {
     "id": 287,
@@ -3702,7 +3986,8 @@ window.OX_QUIZ_DATA = [
     "answer": "업그레이딩",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 35.jpg",
-    "explanation": "리밸런싱은 포트폴리오의 기존 특성을 유지하는 것이고, 업그레이딩은 위험 대비 수익성을 개선하는 것이다."
+    "explanation": "리밸런싱은 포트폴리오의 기존 특성을 유지하는 것이고, 업그레이딩은 위험 대비 수익성을 개선하는 것이다.",
+    "easyExplanation": "리밸런싱은 원래 비율로 되돌리는 것이고, 업그레이딩은 더 좋은 조합을 찾아 바꾸는 거예요. 같은 위험에서 더 벌 수 있다면 업그레이딩을 해요. 이렇게 하면 같은 위험으로 더 좋은 성과를 기대할 수 있어요."
   },
   {
     "id": 288,
@@ -3715,7 +4000,8 @@ window.OX_QUIZ_DATA = [
     "answer": "포뮬러모형",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 36.jpg",
-    "explanation": "포뮬러모형은 시장과 역으로 투자함으로써 고수익을 지향하는 전략으로서 정액법과 정률법이 있다. 시장가치접근방법은 전략적"
+    "explanation": "포뮬러모형은 시장과 역으로 투자함으로써 고수익을 지향하는 전략으로서 정액법과 정률법이 있다. 시장가치접근방법은 전략적",
+    "easyExplanation": "포뮬러모형은 시장이 오르면 팔고 내리면 사는 식으로 정해진 공식에 따라 움직여요. 시장 흐름을 거슬러 투자하는 전술적 배분의 도구예요. 시장가치접근방법은 전략적 자산배분에서 쓰는 방법이에요."
   },
   {
     "id": 289,
@@ -3728,7 +4014,8 @@ window.OX_QUIZ_DATA = [
     "answer": "낙관적인, 투자위험 인내과정",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 36.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "돈을 벌면 자신감이 생겨 위험을 더 감수하려고 해요. 이렇게 성과에 따라 위험을 견디는 정도가 변하는 것을 투자위험 인내과정이라고 해요. 시장이 오를수록 더 과감해지는 사람의 심리를 보여 줘요."
   },
   {
     "id": 290,
@@ -3741,7 +4028,8 @@ window.OX_QUIZ_DATA = [
     "answer": "독립성",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 36.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "자산집단끼리 서로 너무 비슷하면 나눠 담는 의미가 없어요. 그래서 각자 독립적이어야 하고, 충분히 많은 종목으로 위험을 나눌 수 있어야 해요. 이 두 성격을 갖춰야 진짜 위험 분산 효과가 나와요."
   },
   {
     "id": 985,
@@ -3754,7 +4042,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 36.jpg",
-    "explanation": "마코위츠의 평균-분산 모델의 추가적인 한계점으로는 모든 자산의 기대수익률과 위험에 대한 지표가 있어야 자산배분을 실행할 수 있다는"
+    "explanation": "마코위츠의 평균-분산 모델의 추가적인 한계점으로는 모든 자산의 기대수익률과 위험에 대한 지표가 있어야 자산배분을 실행할 수 있다는",
+    "easyExplanation": "마코위츠 모델은 예상 수익률을 조금만 바꿔도 결과 비중이 크게 흔들려요. 그래서 한 자산에 몰리거나 아예 빠지는 이상한 결과가 나올 수 있어요."
   },
   {
     "id": 986,
@@ -3767,7 +4056,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 36.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "위험 한 단위당 보상이 가장 큰 포트폴리오를 안전한 자산과 직선으로 이으면 자본시장선이 돼요. 그 선 위가 가장 효율적인 조합이에요. 그래서 투자자는 이 선 위에서 위험 성향에 맞게 고르면 돼요."
   },
   {
     "id": 987,
@@ -3780,7 +4070,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 36.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "안전자산과 위험한 포트폴리오 아무거나 이은 선은 자산배분선이에요. 그중 효율적 투자선에 딱 닿는 점과 이은 가장 좋은 선이 자본시장선이에요. 즉 CML은 여러 CAL 중 가장 기울기가 가파른 선이에요."
   },
   {
     "id": 292,
@@ -3793,7 +4084,8 @@ window.OX_QUIZ_DATA = [
     "answer": "블랙-리터만 모델",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 36.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "블랙-리터만 모델은 시장이 이미 정해 둔 평균적인 기대수익률에서 출발해 내 생각을 조금씩 더해요. 그래서 결과가 안정적이에요. 마코위츠 모델의 단점을 보완하려고 만든 모델이에요."
   },
   {
     "id": 293,
@@ -3806,7 +4098,8 @@ window.OX_QUIZ_DATA = [
     "answer": "균형기대수익률",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 36.jpg",
-    "explanation": "시장 수요와 공급이 균형을 이룬 상태에서 시장참여자들의 기대수익률을 말한다."
+    "explanation": "시장 수요와 공급이 균형을 이룬 상태에서 시장참여자들의 기대수익률을 말한다.",
+    "easyExplanation": "마코위츠 모델의 결과가 너무 흔들리는 문제를 막으려고, 시장 수요와 공급이 맞는 상태의 기대수익률을 기준으로 삼아요. 이를 균형기대수익률이라고 해요."
   },
   {
     "id": 294,
@@ -3819,7 +4112,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 37.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "시장에서 기대수익률을 거꾸로 뽑아내니 직접 맞힐 필요가 없어요. 그래서 마코위츠처럼 한쪽에 몰리는 이상한 배분이 줄어들어요. 그래서 실무에서 더 쓰기 편한 모델로 평가받아요."
   },
   {
     "id": 295,
@@ -3829,10 +4123,11 @@ window.OX_QUIZ_DATA = [
     "chapter": "제1장 금융상품분석 · 투자전략",
     "type": "BLANK",
     "question": "ESG란 Environmental, Social 그리고 ( )의 약어이다.",
-    "answer": "Governance(거버넌스) 거버년스란 모든 수준에서 세계와 국가의 문제를 관리하기 위한 경제적",
+    "answer": "Governance(거버넌스)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 37.jpg",
-    "explanation": "정치적 • 행정적 권한의 행사이다. 시민과"
+    "explanation": "거버넌스란 모든 수준에서 세계와 국가의 문제를 관리하기 위한 경제적·정치적·행정적 권한의 행사이다.",
+    "easyExplanation": "ESG는 환경(E), 사회(S), 지배구조(G)를 뜻해요. 회사를 누가 어떻게 이끌고 감시하는지가 거버넌스, 즉 지배구조예요. 기업이 투명하고 공정하게 운영되는지를 보는 기준이에요."
   },
   {
     "id": 296,
@@ -3845,7 +4140,8 @@ window.OX_QUIZ_DATA = [
     "answer": "지속가능성 (원칙)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 37.jpg",
-    "explanation": "6대 기금운용의 원칙은 수익성의 원칙. 안정성의 원칙. 공공성의 원칙. 유동성의 원칙. 지속가능성의 원칙. 운용독립성의"
+    "explanation": "6대 기금운용의 원칙은 수익성의 원칙. 안정성의 원칙. 공공성의 원칙. 유동성의 원칙. 지속가능성의 원칙. 운용독립성의",
+    "easyExplanation": "국민연금은 수익성, 안정성, 공공성, 유동성, 지속가능성, 운용독립성의 6원칙을 따라요. 환경과 사회를 생각하는 투자는 지속가능성 원칙에 해당해요."
   },
   {
     "id": 297,
@@ -3858,7 +4154,8 @@ window.OX_QUIZ_DATA = [
     "answer": "그린워싱(Green Washing)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 37.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "실제로는 환경을 아끼지 않으면서 초록색 포장만 해서 친환경인 척하는 것을 그린워싱이라고 해요. 겉만 깨끗하게 씻은 척한다는 뜻이에요. 투자자는 겉모습이 아니라 실제 행동을 꼼꼼히 살펴봐야 해요."
   },
   {
     "id": 298,
@@ -3871,7 +4168,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 37.jpg",
-    "explanation": "이 파리협악은 국제사회가 함께 공동으로 노력하는 최초의 기후 합의이다."
+    "explanation": "이 파리협악은 국제사회가 함께 공동으로 노력하는 최초의 기후 합의이다.",
+    "easyExplanation": "파리협약은 지구가 더 뜨거워지지 않도록 거의 모든 나라가 온실가스를 줄이기로 약속한 협약이에요. 그래서 맞는 말이에요. 선진국과 개발도상국이 모두 참여한다는 점이 특징이에요."
   },
   {
     "id": 299,
@@ -3884,7 +4182,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 38.jpg",
-    "explanation": "부모가 미성년 자녀의 법정대리인인 경우 친권 증빙서류로 법정대리권이 확인되면 자녀의 투자자정보 작성권한을 따로 확인할 필요가 없다."
+    "explanation": "부모가 미성년 자녀의 법정대리인인 경우 친권 증빙서류로 법정대리권이 확인되면 자녀의 투자자정보 작성권한을 따로 확인할 필요가 없다.",
+    "easyExplanation": "부모는 법으로 미성년 자녀를 대신하는 사람이에요. 가족관계 서류로 부모임이 확인되면 따로 위임장을 받지 않아도 자녀 정보를 작성할 수 있어요. 부모가 아닌 대리인이라면 위임 여부를 따로 확인해야 해요."
   },
   {
     "id": 300,
@@ -3897,7 +4196,8 @@ window.OX_QUIZ_DATA = [
     "answer": "RP",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 38.jpg",
-    "explanation": "RP·국채·MMF 등 위험이 높지 않은 상품은 투자자정보를 간략히 파악할 수 있다."
+    "explanation": "RP·국채·MMF 등 위험이 높지 않은 상품은 투자자정보를 간략히 파악할 수 있다.",
+    "easyExplanation": "RP처럼 안전한 상품은 손해 볼 가능성이 낮아요. 그래서 위험한 ELS와 달리 간단한 질문만으로 투자자 정보를 확인해도 돼요. 반대로 ELS처럼 위험한 상품은 꼼꼼하게 확인해야 해요."
   },
   {
     "id": 301,
@@ -3910,7 +4210,8 @@ window.OX_QUIZ_DATA = [
     "answer": "투자권유 여부와 상관없이",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 38.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "장외파생상품은 매우 위험해서 권유를 했든 안 했든 꼭 고객 정보를 확인해야 해요. 이때 전용 투자자정보확인서를 사용해요. 그만큼 장외파생상품은 특별히 조심해서 다루는 상품이에요."
   },
   {
     "id": 302,
@@ -3923,7 +4224,8 @@ window.OX_QUIZ_DATA = [
     "answer": "12~24(개월)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 38.jpg",
-    "explanation": "임직원등은 투자자로부터 벌도의 변경 요청이 없으면 투자자정보 파악한 날로부터 12~24개월(투자자정보 유효기간) 동안 투자"
+    "explanation": "임직원등은 투자자로부터 벌도의 변경 요청이 없으면 투자자정보 파악한 날로부터 12~24개월(투자자정보 유효기간) 동안 투자",
+    "easyExplanation": "한 번 파악한 고객 정보는 고객이 바꿔 달라고 하지 않는 한 12~24개월 동안 그대로 쓸 수 있어요. 그 뒤에는 다시 확인해야 해요. 고객의 상황이 바뀌면 언제든 새로 알려 달라고 할 수 있어요."
   },
   {
     "id": 303,
@@ -3936,7 +4238,8 @@ window.OX_QUIZ_DATA = [
     "answer": "취지, 유의사항",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 38.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "권유 없이 스스로 상품을 고르겠다는 확인서는 고객에게 불리할 수 있어요. 그래서 왜 받는지(취지)와 무엇을 조심해야 하는지(유의사항)를 알려 줘야 해요."
   },
   {
     "id": 304,
@@ -3949,7 +4252,8 @@ window.OX_QUIZ_DATA = [
     "answer": "확인서, 적합성",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 38.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "고객이 권유 없이 직접 상품을 고르면 판매자가 그 상품이 맞는지 따져 볼 의무가 없어져요. 이를 알려 주려고 확인서를 받아요. 고객이 이 사실을 알고 신중하게 결정하도록 돕기 위해서예요."
   },
   {
     "id": 305,
@@ -3962,7 +4266,8 @@ window.OX_QUIZ_DATA = [
     "answer": "적합성, 설명의무",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 38.jpg",
-    "explanation": "다만 소비자가 설명을 요청하는 경우에는 판매자에게 설명의무가 적용된다."
+    "explanation": "다만 소비자가 설명을 요청하는 경우에는 판매자에게 설명의무가 적용된다.",
+    "easyExplanation": "권유를 원하지 않는다고 하면 판매자는 맞는 상품인지 따지거나 자세히 설명할 의무가 없어져요. 다만 고객이 설명을 원하면 해 줘야 해요. 그래서 고객이 나중에 불리해지지 않도록 미리 알려 줘야 해요."
   },
   {
     "id": 306,
@@ -3975,7 +4280,8 @@ window.OX_QUIZ_DATA = [
     "answer": "불리",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 39.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "나중에 싸움이 생기면 고객이 스스로 골랐다는 증거가 되어 불리할 수 있어요. 그래서 서명 전에 신중히 생각하라고 설명해야 해요. 서명은 쉽게 하지 말고 내용을 이해한 뒤 해야 해요."
   },
   {
     "id": 307,
@@ -3988,7 +4294,8 @@ window.OX_QUIZ_DATA = [
     "answer": "적정성",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 39.jpg",
-    "explanation": "적정성 원칙이 적용되는 금융투자상품을 잘 암기하여야 한다."
+    "explanation": "적정성 원칙이 적용되는 금융투자상품을 잘 암기하여야 한다.",
+    "easyExplanation": "파생상품처럼 위험한 상품은 고객이 혼자 골라도 판매자가 맞는지 확인해야 해요. 권유 없이도 적용되는 이 원칙이 적정성 원칙이에요. 적합성은 권유할 때, 적정성은 권유 없이 팔 때 적용된다고 구분하세요."
   },
   {
     "id": 308,
@@ -4001,7 +4308,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 39.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "이미 알고 있는 고객이라도 그 성향이 무엇을 뜻하는지 다시 알려 주면 고객이 자신에게 맞는 상품을 더 잘 이해할 수 있어요. 그래야 고객이 권유받는 상품이 자기에게 맞는지 이해하기 쉬워요."
   },
   {
     "id": 309,
@@ -4014,7 +4322,8 @@ window.OX_QUIZ_DATA = [
     "answer": "65(세), 2(영업일), 숙려기간",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 39.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "나이가 많은 분은 복잡한 상품을 충분히 생각할 시간이 필요해요. 그래서 판매 과정을 녹음하고, 2영업일 이상 다시 생각할 시간(숙려기간)을 줘요."
   },
   {
     "id": 310,
@@ -4027,7 +4336,8 @@ window.OX_QUIZ_DATA = [
     "answer": "보유하고 있거나 보유할 예정인 경우",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 39.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "일반투자자는 장외파생상품을 위험을 막는 용도로만 써야 해요. 지금 가진 자산뿐 아니라 앞으로 가질 자산의 위험을 막는 것도 인정돼요. 돈을 벌려는 투기 목적으로는 거래할 수 없다는 뜻이에요."
   },
   {
     "id": 311,
@@ -4040,7 +4350,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 39.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "늦은 밤이나 이른 아침에 찾아가 상품을 팔면 고객이 불편해요. 그래서 금지하지만, 고객이 직접 그 시간을 원하면 괜찮아요. 고객의 생활을 보호하기 위한 규칙이에요. 시간 범위를 정확히 외워 두세요."
   },
   {
     "id": 312,
@@ -4053,7 +4364,8 @@ window.OX_QUIZ_DATA = [
     "answer": "1개월, 다른 종류",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 39.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "싫다고 한 고객에게 계속 권하면 안 돼요. 하지만 한 달이 지나거나 전혀 다른 종류의 상품이라면 다시 권유할 수 있어요. 고객의 거절 의사를 존중하기 위한 규칙이에요."
   },
   {
     "id": 313,
@@ -4066,7 +4378,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 40.jpg",
-    "explanation": "계열회사가 아닌 집합투자업자가 운용하는 유사한 펀드도 함께 투자권유하여야 한다."
+    "explanation": "계열회사가 아닌 집합투자업자가 운용하는 유사한 펀드도 함께 투자권유하여야 한다.",
+    "easyExplanation": "같은 그룹 회사 펀드만 권하면 고객보다 회사 이익을 챙길 수 있어요. 그래서 다른 회사의 비슷한 펀드도 함께 보여 줘야 해서 틀린 말이에요. 이렇게 해야 고객이 공정하게 비교하고 고를 수 있어요."
   },
   {
     "id": 314,
@@ -4079,7 +4392,8 @@ window.OX_QUIZ_DATA = [
     "answer": "같거나 낮아야 한다.",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 40.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "함께 소개하는 다른 회사 펀드가 더 위험하면 고객에게 도움이 안 돼요. 그래서 위험 수준이 같거나 더 낮은 펀드여야 해요. 고객을 더 큰 위험으로 이끌지 않으려는 규칙이에요. 같아야 한다는 표현은 틀린 거예요."
   },
   {
     "id": 315,
@@ -4092,7 +4406,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 40.jpg",
-    "explanation": "일반투자자에게 투자권유한 계열회사등의 펀드와 같은 종류(법 제229조에 따른 종류)의 펀드이어야 한다. 법 제229조의 종류란 증권펀드,"
+    "explanation": "일반투자자에게 투자권유한 계열회사등의 펀드와 같은 종류(법 제229조에 따른 종류)의 펀드이어야 한다. 법 제229조의 종류란 증권펀드,",
+    "easyExplanation": "비교하려면 같은 종류여야 공정해요. 다만 부동산 펀드처럼 회사가 같은 종류를 갖추지 못한 경우에는 다른 종류로 대신할 수 있어요. 그래서 이 문장은 맞는 말이에요."
   },
   {
     "id": 316,
@@ -4105,7 +4420,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 40.jpg",
-    "explanation": "다만. 해당 펀드의 향후 전망, 운용 안정성, 판매전 등을 감안하여 달리 투자권유할 수 있다."
+    "explanation": "다만. 해당 펀드의 향후 전망, 운용 안정성, 판매전 등을 감안하여 달리 투자권유할 수 있다.",
+    "easyExplanation": "조건에 맞는 펀드 중에서도 앞으로의 전망이나 운용이 안정적인지 등을 따져 다른 펀드를 권할 수 있어요. 그래서 할 수 없다는 말은 틀려요. 판매사의 합리적인 판단을 어느 정도 인정해 주는 거예요."
   },
   {
     "id": 317,
@@ -4118,7 +4434,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 40.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "온라인에서 고객이 스스로 고를 때도 그 펀드가 같은 그룹 회사 것인지 알아야 판단할 수 있어요. 그래서 표시해야 해요. 권유가 없어도 정보를 투명하게 알려야 하기 때문이에요. 그래서 이 문장은 맞아요."
   },
   {
     "id": 318,
@@ -4131,7 +4448,8 @@ window.OX_QUIZ_DATA = [
     "answer": "사후확인",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 40.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "온라인에서는 책임자가 바로 옆에서 확인하기 어려워요. 그래서 거래 뒤에 확인하는 사후확인 방식을 쓸 수 있어요. 영업점에서는 책임자가 직접 확인하는 것과 차이가 있어요. 사전확인이 아니라 사후확인이 정답이에요."
   },
   {
     "id": 319,
@@ -4141,10 +4459,11 @@ window.OX_QUIZ_DATA = [
     "chapter": "제2장 금융소비자보호법 및 영업실무",
     "type": "BLANK",
     "question": "임직원등은 투자자에게 투자권유를 하는 경우 투자자가 이해할 수 있도록 설명하여야 하며, 설명한 내용을 투자자가 이해하였음을 서명등으로 확인받아야 한다. 설명의무는 단순 확인방식으로 이행할 수 없으며, ( ) 또는 육성으로 진술하는 방식으로 이행하여야 한다.",
-    "answer": "자 필",
+    "answer": "자필",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 40.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "설명을 들었다고 체크만 하면 진짜 이해했는지 알 수 없어요. 그래서 직접 손으로 쓰거나(자필) 말로 진술하게 해서 이해했음을 확인해요. 단순히 네라고 대답하는 방식은 인정되지 않아요."
   },
   {
     "id": 320,
@@ -4157,7 +4476,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 41.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "고객은 자기가 이해한 상품 특징과 최대 위험을, 직원은 고객의 이해 수준과 설명한 내용을 남겨야 해요. 서로 기록을 남기는 셈이에요. 그래서 이 문장은 맞는 말이에요."
   },
   {
     "id": 321,
@@ -4170,7 +4490,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 41.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주식이나 ETF처럼 계속 반복해서 사고파는 단순한 상품은 매번 설명하기 어려워요. 그래서 처음 계좌를 만들 때 한 번 설명해도 돼요. 복잡한 상품은 매번 설명해야 한다는 점과 구분하세요."
   },
   {
     "id": 322,
@@ -4183,7 +4504,8 @@ window.OX_QUIZ_DATA = [
     "answer": "하기 전에",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 41.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "설명서를 먼저 받아야 고객이 내용을 보면서 설명을 따라갈 수 있어요. 시험 전에 교과서를 받아야 하는 것과 같아요. 그래서 정답은 하기 전에예요. 설명 뒤에 주면 고객이 미리 읽어 볼 기회가 없어요."
   },
   {
     "id": 323,
@@ -4193,10 +4515,11 @@ window.OX_QUIZ_DATA = [
     "chapter": "제2장 금융소비자보호법 및 영업실무",
     "type": "BLANK",
     "question": "투자자에게 설명서 제공을 제외할 수 있는 경우는 증권신고의 효력이 발생한 증권을 취득하고자 하는 투자자가 서면. 전화 • 전신 • 모사전송, 전자우편 및 이와 비슷한 전자통신 등의 방법으로 설명서의 수령을 거부하는 경우. ② 이미 취득 한 것과 같은 집합투자증권을 계속하여 추가로 취득하려는 때에 ( )의 내용이 직전에 교부한 것의 내용과 같은 경우, ③ 기본계약을 동일한 내용으로 갱신하는 경우 또는 기본계약을 체결하고 그 계약내용에 따라 계속적 • 반복적으로 거래를 하는 경우이다.",
-    "answer": "투자설명서 술제도가 높은 지문이므로 3가지 제외사함을 잘 암기하여야 한다.",
+    "answer": "투자설명서",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 41.jpg",
-    "explanation": null
+    "explanation": "출제빈도가 높은 지문이므로 3가지 제외사항을 잘 암기하여야 한다.",
+    "easyExplanation": "같은 펀드를 더 살 때 투자설명서 내용이 지난번과 똑같다면 또 줄 필요가 없어요. 이미 읽은 책을 다시 줄 필요가 없는 것과 같아요. 그래서 설명서 제공을 생략할 수 있어요."
   },
   {
     "id": 324,
@@ -4209,7 +4532,8 @@ window.OX_QUIZ_DATA = [
     "answer": "해외자산에 투자하는 신탁계약을",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 41.jpg",
-    "explanation": "최근 설명의무와 관련한 술제에서 응시자에게 매우 세밀한 지식을 요구하고 있다."
+    "explanation": "최근 설명의무와 관련한 술제에서 응시자에게 매우 세밀한 지식을 요구하고 있다.",
+    "easyExplanation": "해외자산 신탁계약을 권할 때는 예전 환율 흐름이 앞날을 다 맞히지 못하고 나라 간 통화 관계도 바뀔 수 있다고 덧붙여 설명해야 해요. 환율은 과거처럼 움직인다는 보장이 없기 때문이에요."
   },
   {
     "id": 325,
@@ -4222,7 +4546,8 @@ window.OX_QUIZ_DATA = [
     "answer": "보통주, 순위",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 41.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "조건부자본증권은 문제가 생기면 돈이 사라지거나 주식(보통주)으로 바뀌어요. 또 다른 빚보다 늦게 갚는지 등 갚는 순서도 꼭 알려 줘야 해요. 그래야 고객이 숨은 위험을 알 수 있어요."
   },
   {
     "id": 326,
@@ -4235,7 +4560,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 42.jpg",
-    "explanation": "금융투자상품의 위험도에 따라 금융투자상품 위험도 분류를 3가지 색상(적색, 황색, 녹색)으로 구분하여 금융투자상품의 위험도에 대한 투자자의 직관적인 이해도를 높이는 방식 등을 활용하여야 한다."
+    "explanation": "금융투자상품의 위험도에 따라 금융투자상품 위험도 분류를 3가지 색상(적색, 황색, 녹색)으로 구분하여 금융투자상품의 위험도에 대한 투자자의 직관적인 이해도를 높이는 방식 등을 활용하여야 한다.",
+    "easyExplanation": "신호등처럼 빨강은 위험, 노랑은 주의, 초록은 비교적 안전을 뜻해요. 색깔로 보여 주면 고객이 위험을 한눈에 알 수 있어요. 그래서 정답은 3가지예요."
   },
   {
     "id": 328,
@@ -4248,7 +4574,8 @@ window.OX_QUIZ_DATA = [
     "answer": "위험, 매도, 경고",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 42.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "장외파생상품은 위험 정도에 따라 세 단계로 나눠요. 옵션을 팔거나 통화스왑, 선도거래는 손실이 커질 수 있어 경고 단계에 속해요. 반대로 옵션을 사는 것은 손실이 제한되어 덜 위험해요."
   },
   {
     "id": 329,
@@ -4261,7 +4588,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 42.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "계약서류를 이메일로 받고 싶다고 하면 이메일로, 종이로 원하면 종이로 줘야 해요. 고객이 원하는 방법을 따라야 해요. 고객의 편의를 존중하는 규칙이라서 이 문장은 맞아요."
   },
   {
     "id": 330,
@@ -4274,7 +4602,8 @@ window.OX_QUIZ_DATA = [
     "answer": "7일",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 42.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "투자성 상품은 계약서류를 받은 날부터 7일 안에 마음을 바꿀 수 있어요. 일주일 동안 다시 생각해 볼 시간을 주는 거예요. 대출성 상품은 14일이니 헷갈리지 않게 비교해 두세요."
   },
   {
     "id": 331,
@@ -4287,7 +4616,8 @@ window.OX_QUIZ_DATA = [
     "answer": "발송한 때",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 42.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "철회 의사를 보낸 순간 효력이 생겨요. 우편이 늦게 도착해도 고객이 손해 보지 않도록 보낸 때를 기준으로 해요. 그래서 정답은 발송한 때예요. 보낸 뒤에는 그 사실을 회사에 바로 알려야 해요."
   },
   {
     "id": 332,
@@ -4300,7 +4630,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3영업일",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 42.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "철회를 받으면 회사는 3영업일 안에 돈을 돌려줘야 해요. 늦으면 늦은 날만큼 연체이자를 더 붙여 줘야 해요. 3일이 아니라 3영업일이라는 점을 꼭 기억하세요. 주말과 공휴일은 빼고 세요."
   },
   {
     "id": 333,
@@ -4313,7 +4644,8 @@ window.OX_QUIZ_DATA = [
     "answer": "14일",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 42.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "돈을 빌리는 대출성 상품은 투자성 상품보다 긴 14일 동안 마음을 바꿀 수 있어요. 다만 담보 주식이 이미 처분되었다면 철회할 수 없어요. 그래서 정답은 14일이에요."
   },
   {
     "id": 334,
@@ -4326,7 +4658,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 43.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "숙려기간은 원래 생각할 시간이라 그 기간을 철회 기간에서 빼 주지 않으면 고객이 손해를 봐요. 그래서 숙려기간을 빼고 계산해요. 그래서 이 문장은 맞아요."
   },
   {
     "id": 335,
@@ -4339,7 +4672,8 @@ window.OX_QUIZ_DATA = [
     "answer": "1(년), 5(년), 10(일)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 43.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "법을 어긴 계약을 알게 되면 1년 안에 해지를 요구할 수 있어요. 단 계약 후 5년 안이어야 하고, 회사는 10일 안에 답해야 해요. 숫자 1, 5, 10을 함께 묶어서 외우면 쉬워요."
   },
   {
     "id": 336,
@@ -4352,7 +4686,8 @@ window.OX_QUIZ_DATA = [
     "answer": "장래에 향하여, 없다",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 43.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "해지하면 그때부터 계약이 끝나요. 이미 지난 일을 되돌리지는 않지만, 회사 잘못이므로 고객에게 수수료를 받을 수 없어요. 과거로 거슬러 올라가 모두 없던 일로 하는 소급과는 달라요."
   },
   {
     "id": 337,
@@ -4362,10 +4697,11 @@ window.OX_QUIZ_DATA = [
     "chapter": "제2장 금융소비자보호법 및 영업실무",
     "type": "BLANK",
     "question": "[과당매매의 권유 금지] 임직원은 투자자의 투자목적, 재산상황 및 투자경험 등을 고려하지 아니하고 일반투자자에게 빈번한 금융투자상품의 매매거래 또는 과도한 규모의 금융투자상품의 매매거래를 권유하여서는 아니 된다. 이 경우 특정 거래가 빈번한 거래인지 또는 과도한 거래인지 여부는 투자자가 부담하는 ( )총액, 투자자의 재산상태 및 투자목 적에 적합한지 여부, 투자자의 투자지식이나 경험에 비추어 해당 거래에 수반되는 ( )을 잘 이해하고 있는지 여부, 개별 매매거래 시 권유내용의 타당성 여부로 판단한다.",
-    "answer": "수수료, 위험 손실금액의 크기는 판단기준이 아님에 유의해야 한다.",
+    "answer": "수수료, 위험",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 43.jpg",
-    "explanation": null
+    "explanation": "손실금액의 크기는 판단기준이 아님에 유의해야 한다.",
+    "easyExplanation": "과당매매인지는 고객이 낸 수수료 총액과 고객이 거래 위험을 잘 아는지 등으로 판단해요. 손실이 얼마인지는 판단 기준이 아니에요. 그래서 두 빈칸은 수수료와 위험이에요."
   },
   {
     "id": 338,
@@ -4378,7 +4714,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 43.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회사 직원이 자기 회사 주식을 권하면 회사 이익을 위해 고객을 이용할 수 있어요. 그래서 이해상충을 막으려고 금지해요. 그래서 이 문장은 맞는 말이에요."
   },
   {
     "id": 339,
@@ -4391,7 +4728,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 43.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회사가 돈을 더 받는 펀드를 밀어주면 고객에게 손해일 수 있어요. 다만 고객에게도 이익이 되는 합리적 이유가 있다면 허용돼요. 그래서 이 문장은 맞는 말이에요."
   },
   {
     "id": 340,
@@ -4404,7 +4742,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 43.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "계약 전에 서비스 범위, 회사 기준, 담당자 경력 등을 미리 적어 주고 확인받아야 해요. 로보어드바이저라면 그 사실도 알려야 해요. 그래서 이 문장은 맞는 말이에요."
   },
   {
     "id": 341,
@@ -4417,7 +4756,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 44.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "고객 성향이 다양하니 여러 운용 방식을 준비해야 해요. 큰 묶음을 하나 이상 두고, 그 안을 다시 두 가지 이상으로 나눠 고를 수 있게 해요. 그래서 이 문장은 맞는 말이에요."
   },
   {
     "id": 342,
@@ -4430,7 +4770,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 44.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "판매 관련 자료는 나중에 분쟁이 생길 때를 대비해 오래 보관해야 해요. 자료 종류에 따라 10년 또는 5년 동안 보관해요. 그래서 이 문장은 맞는 말이에요."
   },
   {
     "id": 343,
@@ -4443,7 +4784,8 @@ window.OX_QUIZ_DATA = [
     "answer": "6(영업일)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 44.jpg",
-    "explanation": "금융상품판매업자등은 자료 열람의 요구를 받은 경우에는 그 요구받은 날부터 6영업일 이내에 금융소비자가 해당 자료를 열람할"
+    "explanation": "금융상품판매업자등은 자료 열람의 요구를 받은 경우에는 그 요구받은 날부터 6영업일 이내에 금융소비자가 해당 자료를 열람할",
+    "easyExplanation": "고객이 분쟁 때문에 자료를 보여 달라고 하면 회사는 6영업일 안에 보여 줘야 해요. 정당한 이유가 있으면 미룰 수 있지만 이유를 알려야 해요. 그래서 정답은 6영업일이에요."
   },
   {
     "id": 344,
@@ -4456,7 +4798,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 44.jpg",
-    "explanation": "과거의 자동화(Automation)에서 정보화(Inlormatization)로 옮겨 가서 고객의 금융수요를 충족하여야 한다."
+    "explanation": "과거의 자동화(Automation)에서 정보화(Inlormatization)로 옮겨 가서 고객의 금융수요를 충족하여야 한다.",
+    "easyExplanation": "예전에는 일을 기계로 빨리 처리하는 자동화가 중요했어요. 지금은 고객 정보를 잘 분석해 맞춤 서비스를 하는 정보화가 중요해 순서가 반대예요. 그래서 이 문장은 틀렸어요."
   },
   {
     "id": 1040,
@@ -4469,7 +4812,8 @@ window.OX_QUIZ_DATA = [
     "answer": "구전(口傳)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 44.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "고객이 만족하면 친구나 가족에게 좋다고 말해 줘요. 입소문, 즉 구전은 돈을 들이지 않는 광고 효과가 있어요. 그래서 정답은 구전이에요. 만족한 고객이 새 고객을 데려오는 셈이에요."
   },
   {
     "id": 1041,
@@ -4482,7 +4826,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 44.jpg",
-    "explanation": "고객상담 Process 4단계는 관계형성- 니즈탐구- 설득 및 해법 제시- 동의확보 및 클로징(Closing)의 순이다."
+    "explanation": "고객상담 Process 4단계는 관계형성- 니즈탐구- 설득 및 해법 제시- 동의확보 및 클로징(Closing)의 순이다.",
+    "easyExplanation": "처음 만나면 먼저 친해져야(관계형성) 고객이 원하는 것을 들을 수 있어요. 그다음 해결책을 제시하고 마무리하니 순서가 틀렸어요. 올바른 순서를 꼭 기억해 두세요."
   },
   {
     "id": 347,
@@ -4495,7 +4840,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 44.jpg",
-    "explanation": "몸짓 > 목소리> 말의 순이다. 하버드 비즈니스 스쿨의 자료에 따르면 'Body Language 55%> Tone of Voice 38% > Word 7%'이다."
+    "explanation": "몸짓 > 목소리> 말의 순이다. 하버드 비즈니스 스쿨의 자료에 따르면 'Body Language 55%> Tone of Voice 38% > Word 7%'이다.",
+    "easyExplanation": "사람들은 말의 내용보다 표정이나 몸짓을 더 많이 보고 느껴요. 몸짓 55%, 목소리 38%, 말 7% 순이라 반대로 쓴 문장은 틀렸어요. 그래서 상담할 때는 표정과 자세가 아주 중요해요."
   },
   {
     "id": 348,
@@ -4508,7 +4854,8 @@ window.OX_QUIZ_DATA = [
     "answer": "매직(Magic)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 44.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "날씨나 칭찬 같은 가벼운 말로 시작하면 긴장이 풀려요. 마법처럼 분위기를 바꿔 준다고 해서 매직 워드라고 해요. 그래서 정답은 매직(Magic) 워드예요. 상담을 시작할 때 자주 쓰는 방법이에요."
   },
   {
     "id": 349,
@@ -4521,7 +4868,8 @@ window.OX_QUIZ_DATA = [
     "answer": "촉진(Encouraging), 확대형",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 44.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "먼저 묻고, 더 말하도록 맞장구치며(촉진), 마지막에 확인해요. 질문 방법은 예/아니오형, 자유롭게 답하는 개방형, 생각을 넓히는 확대형이 있어요."
   },
   {
     "id": 350,
@@ -4534,7 +4882,8 @@ window.OX_QUIZ_DATA = [
     "answer": "개방형",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 45.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "예나 아니오로 끝나지 않고 왜, 무엇을, 어떻게를 물어 고객이 길게 이야기하게 하는 질문이에요. 문을 활짝 연다는 뜻에서 개방형이에요. 다만 너무 많이 쓰면 캐묻는 느낌을 줄 수 있어요."
   },
   {
     "id": 351,
@@ -4547,7 +4896,8 @@ window.OX_QUIZ_DATA = [
     "answer": "70(%), 30(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 45.jpg",
-    "explanation": "70-30 Rule: 대화의 70%는 고객이, 나머지 30%는 판매자가 하는 것이 좋다."
+    "explanation": "70-30 Rule: 대화의 70%는 고객이, 나머지 30%는 판매자가 하는 것이 좋다.",
+    "easyExplanation": "고객이 원하는 것을 알려면 내가 말하기보다 많이 들어야 해요. 그래서 고객이 70%, 직원은 30%만 말하는 것이 좋아요. 이를 70대 30 규칙이라고 해요."
   },
   {
     "id": 352,
@@ -4560,7 +4910,8 @@ window.OX_QUIZ_DATA = [
     "answer": "공감",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 45.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "고객이 말할 때 고개를 끄덕이며 이해한다고 보여 주면 더 마음을 열어요. 이렇게 함께 느끼는 것을 공감이라고 해요. 그래서 정답은 공감이에요. 공감이 있어야 신뢰가 쌓여요."
   },
   {
     "id": 353,
@@ -4573,7 +4924,8 @@ window.OX_QUIZ_DATA = [
     "answer": "반감",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 45.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "고객이 겉으로 말하는 불만은 물 위로 보이는 빙산의 작은 부분이에요. 그 아래에는 말하지 않은 관심이나 걱정이 훨씬 많이 숨어 있어요. 그래서 숨은 이유를 찾아내는 것이 중요해요."
   },
   {
     "id": 354,
@@ -4586,7 +4938,8 @@ window.OX_QUIZ_DATA = [
     "answer": "경청",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 45.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "고객이 불만을 말하면 먼저 끝까지 잘 들어야(경청) 해요. 그다음 그 마음을 인정하고, 답을 주고, 해결됐는지 확인해요. 그래서 첫 단계는 경청이에요. 듣지 않고 바로 반박하면 고객이 마음을 닫아요."
   },
   {
     "id": 355,
@@ -4599,7 +4952,8 @@ window.OX_QUIZ_DATA = [
     "answer": "부메랑법",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 45.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "고객이 바빠서 못 한다고 하면, 바쁘니까 전문가에게 맡기라고 말을 되돌려요. 던진 것이 다시 돌아오는 부메랑처럼 반대 이유가 권유 이유가 돼요."
   },
   {
     "id": 356,
@@ -4612,7 +4966,8 @@ window.OX_QUIZ_DATA = [
     "answer": "미리 정하면 안 된다 고객이 가입의사(Buying Signal)를 나타냈을 때가 클로징 타임이다.",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 45.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "클로징 시점은 미리 정해 두는 게 아니라 고객이 '가입할게요' 같은 신호(Buying Signal)를 보낼 때 잡는 거예요. 낚시에서 입질이 올 때 낚싯대를 당기는 것과 비슷해요."
   },
   {
     "id": 357,
@@ -4625,7 +4980,8 @@ window.OX_QUIZ_DATA = [
     "answer": "실행촉진법",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 45.jpg",
-    "explanation": "긍정적인 반응을 기다리는 추정승낙법과 달리 계약서 준비나 서명 등 실행을 촉진한다."
+    "explanation": "긍정적인 반응을 기다리는 추정승낙법과 달리 계약서 준비나 서명 등 실행을 촉진한다.",
+    "easyExplanation": "고객이 '좋아요'라고 확실히 말하진 않지만 싫다는 기색도 없을 때, 서류를 꺼내고 서명을 권하며 실행을 재촉하는 방법이라서 실행촉진법이에요. 망설이는 친구에게 '그럼 지금 같이 가자'라고 등을 살짝 밀어주는 느낌이에요."
   },
   {
     "id": 358,
@@ -4638,7 +4994,8 @@ window.OX_QUIZ_DATA = [
     "answer": "프레젠테이션",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 45.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "고객 동의를 얻는 데 실패하는 이유로는 잘못된 태도, 서툰 습관과 함께 설명을 잘 전달하지 못하는 부족한 프레젠테이션이 꼽혀요. 아무리 좋은 물건도 소개를 못하면 팔리지 않는 것과 같아요."
   },
   {
     "id": 359,
@@ -4651,7 +5008,8 @@ window.OX_QUIZ_DATA = [
     "answer": "위험, 신용",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 46.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "윤리경영이 중요한 이유 중에는 윤리를 지키면 위험과 거래비용이 줄고, 남에게 믿음을 주는 신용자본이 쌓인다는 점이 있어요. 약속을 잘 지키는 친구가 신뢰를 얻는 것과 같은 원리예요."
   },
   {
     "id": 360,
@@ -4661,10 +5019,11 @@ window.OX_QUIZ_DATA = [
     "chapter": "제 3장 직무윤리 및 투자자분쟁예방(12문항 대비)",
     "type": "BLANK",
     "question": "금융투자업에서 직무윤리가 다른 분야에 비하여 더욱 강조되는 이유로는 금융산업의 고유속성, 상품의 특성, 금융소비자 의 질적 변화, 그리고 금융투자종사자에 대한 ( )가 필요하기 때문이다.",
-    "answer": "안전장치(Sateguard)",
+    "answer": "안전장치(Safeguard)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 46.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "금융투자업 종사자는 고객 돈을 다루며 유혹이 많기 때문에, 스스로를 지켜 줄 안전장치(Safeguard)로 직무윤리가 필요해요. 자전거 탈 때 헬멧을 쓰는 것처럼 사고를 막는 보호장치라고 생각하면 쉬워요."
   },
   {
     "id": 361,
@@ -4677,7 +5036,8 @@ window.OX_QUIZ_DATA = [
     "answer": "칼뱅",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 46.jpg",
-    "explanation": "직무윤리의 사상적 배경 변천은 루터의 소명적 직업관-• 칼뱅의 금욕적 생활윤리 -• 마르크스의 유물론 - 막스 베버의 프로테스탄티즘의"
+    "explanation": "직무윤리의 사상적 배경은 루터의 소명적 직업관, 칼뱅의 금욕적 생활윤리, 마르크스의 유물론, 막스 베버의 프로테스탄티즘의 윤리와 자본주의 정신 순으로 이어진다.",
+    "easyExplanation": "칼뱅은 열심히 일하고 검소하게 사는 금욕적 생활윤리를 강조했고, 이것이 초기 자본주의 발전의 바탕이 되었어요. 막스 베버는 나중에 이를 분석해 프로테스탄티즘 윤리와 자본주의 정신을 설명한 사람이에요."
   },
   {
     "id": 362,
@@ -4690,7 +5050,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 46.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "우리나라는 경제 규모에 비해 윤리 수준이 낮게 평가되어 나라의 국제적인 신뢰도에 나쁜 영향을 준다고 기본서에서 설명해요. 그래서 맞는 문장이에요. 공부는 잘하는데 예의가 없다는 평을 듣는 학생과 비슷해요."
   },
   {
     "id": 363,
@@ -4703,7 +5064,8 @@ window.OX_QUIZ_DATA = [
     "answer": "낮을수록, 순위",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 46.jpg",
-    "explanation": "점수가 낮을수록 부패함을 의미하고 높을수록 청렴함을 의미한다."
+    "explanation": "점수가 낮을수록 부패함을 의미하고 높을수록 청렴함을 의미한다.",
+    "easyExplanation": "부패인식지수는 점수가 낮을수록 부패가 심하고 높을수록 깨끗하다는 뜻이에요. 다만 해마다 조사 방식이 조금씩 달라질 수 있어서 점수보다 순위가 어떻게 변하는지 보는 게 더 의미 있어요."
   },
   {
     "id": 364,
@@ -4716,7 +5078,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 46.jpg",
-    "explanation": "어떠한 경우라도 관련 업무에 실질적으로 종사하는 자는 모두 직무윤리를 준수해야 한다."
+    "explanation": "어떠한 경우라도 관련 업무에 실질적으로 종사하는 자는 모두 직무윤리를 준수해야 한다.",
+    "easyExplanation": "자격증이 있든 없든 실제로 투자 관련 일을 하고 있다면 모두 직무윤리를 지켜야 해요. 그래서 자격증 없는 사람을 빼준다는 말은 틀렸어요. 면허가 없어도 운전하면 교통법규를 지켜야 하는 것과 같아요."
   },
   {
     "id": 365,
@@ -4729,7 +5092,8 @@ window.OX_QUIZ_DATA = [
     "answer": "신의성실의 원칙",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 47.jpg",
-    "explanation": "고객우선과 신의성실이 금융투자업 직무윤리의 기본원칙이다."
+    "explanation": "고객우선과 신의성실이 금융투자업 직무윤리의 기본원칙이다.",
+    "easyExplanation": "금융투자업 직무윤리의 두 기둥은 고객을 먼저 생각하는 고객우선의 원칙과, 정직하고 성실하게 일하는 신의성실의 원칙이에요. 친구와의 약속을 성실하게 지키는 마음이 바탕이라고 보면 돼요."
   },
   {
     "id": 366,
@@ -4742,7 +5106,8 @@ window.OX_QUIZ_DATA = [
     "answer": "이해상충 방지의무",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 47.jpg",
-    "explanation": "이해상충 방지의무는 이해상충이 자주 발생하는 금융투자업의 특성상 금융투자업 직무윤리'를 올바르게 수행하기 위해"
+    "explanation": "이해상충 방지의무는 이해상충이 자주 발생하는 금융투자업의 특성상 직무윤리를 올바르게 수행하기 위해 법적 의무로 규정된 것이다.",
+    "easyExplanation": "고객우선과 신의성실이라는 윤리 원칙은 법에서 이해상충 방지의무와 금융소비자보호의무라는 법적 의무로 구체화되었어요. 착하게 살자는 다짐이 학교 규칙으로 정해진 것과 비슷해요."
   },
   {
     "id": 367,
@@ -4755,7 +5120,8 @@ window.OX_QUIZ_DATA = [
     "answer": "사적업무, 공적업무, 겸영",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 47.jpg",
-    "explanation": "사적업무(미공개중요정보가 발생할 수 있는 기업의 인수 • 합병 등의 업무)를 통해 얻은 정보를 공적업무(자산관리."
+    "explanation": "사적업무(미공개중요정보가 발생할 수 있는 기업 인수·합병 등)를 통해 얻은 정보를 공적업무(자산관리·중개 등) 영역에 이용할 때 이해상충이 발생한다.",
+    "easyExplanation": "인수합병 같은 사적업무에서 알게 된 비밀 정보를 고객 상담 같은 공적업무에 쓰면 이해상충이 생겨요. 또 한 회사가 여러 업무를 함께 하는 겸영 범위가 넓어진 것도 원인이에요. 심판이 선수로도 뛰면 공정하기 어려운 것과 같아요."
   },
   {
     "id": 368,
@@ -4768,7 +5134,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 47.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "이해상충 가능성이 있으면 먼저 고객에게 알리고, 내부통제기준에 따라 그 위험을 충분히 낮춘 뒤에 거래해야 해요. 그래서 맞는 문장이에요. 위험한 놀이 전에 미리 알려주고 안전장치를 갖추는 것과 같아요."
   },
   {
     "id": 1064,
@@ -4781,7 +5148,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 47.jpg",
-    "explanation": "금융투자업자는 이해상충이 발생할 가능성을 낮추는 것이 곤란하다고 판단되는 경우에는 매매. 그 밖의 거래를 하여서는 아니 된다."
+    "explanation": "금융투자업자는 이해상충이 발생할 가능성을 낮추는 것이 곤란하다고 판단되는 경우에는 매매. 그 밖의 거래를 하여서는 아니 된다.",
+    "easyExplanation": "이해상충 가능성을 낮추기 어렵다면 준법감시인 승인을 받아도 안 되고, 그 거래 자체를 하지 말아야 해요. 그래서 틀린 문장이에요. 위험을 줄일 수 없는 다리는 허락을 받아도 건너면 안 되는 것과 같아요."
   },
   {
     "id": 1065,
@@ -4794,7 +5162,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 47.jpg",
-    "explanation": "과당매매는 손실액만으로 판단하지 않고 수수료부담 총액, 투자목적의 적합여부, 거래위험의 이해 여부, 투자권유의 타당성 등을 종합적으로 고려한다."
+    "explanation": "과당매매는 손실액만으로 판단하지 않고 수수료부담 총액, 투자목적의 적합여부, 거래위험의 이해 여부, 투자권유의 타당성 등을 종합적으로 고려한다.",
+    "easyExplanation": "과당매매는 손실 금액만 보고 판단하지 않고, 수수료 총액, 투자 목적에 맞는지, 고객이 위험을 이해했는지 등을 종합해서 판단해요. 그래서 손실 크기가 최우선이라는 말은 틀렸어요."
   },
   {
     "id": 1066,
@@ -4807,7 +5176,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 47.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "증권회사가 한 거래에서 자기가 직접 상대방이 되면서 동시에 고객의 중개인 역할까지 하면 안 돼요. 다만 거래소 시장을 통해 거래되면 공정한 가격이 정해지니 괜찮아요. 그래서 맞는 문장이에요."
   },
   {
     "id": 370,
@@ -4820,7 +5190,8 @@ window.OX_QUIZ_DATA = [
     "answer": "이사회",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 47.jpg",
-    "explanation": "이사회는 금융소비자보호 내부통제체계의 기본방침을 정한다."
+    "explanation": "이사회는 금융소비자보호 내부통제체계의 기본방침을 정한다.",
+    "easyExplanation": "내부통제체계를 어떻게 만들고 운영할지 큰 방향(기본방침)은 회사의 최고 의사결정기구인 이사회가 정해요. 학교로 치면 학교운영위원회가 큰 원칙을 정하는 것과 비슷해요."
   },
   {
     "id": 371,
@@ -4833,7 +5204,8 @@ window.OX_QUIZ_DATA = [
     "answer": "대표이사",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 48.jpg",
-    "explanation": "대표이사는 이사회가 정한 기본방침에 따라 내부통제체계의 구축·운영을 지원한다."
+    "explanation": "대표이사는 이사회가 정한 기본방침에 따라 내부통제체계의 구축·운영을 지원한다.",
+    "easyExplanation": "이사회가 큰 방향을 정하면, 대표이사가 그 방침에 맞춰 내부통제체계를 실제로 만들고 운영을 지원해요. 교장 선생님이 정해진 원칙에 맞춰 학교를 운영하는 것과 비슷해요."
   },
   {
     "id": 372,
@@ -4846,7 +5218,8 @@ window.OX_QUIZ_DATA = [
     "answer": "매 반기마다, 5(년)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 48.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "내부통제위원회는 대표이사가 의장으로 매 반기, 즉 6개월마다 1번 이상 회의를 열어요. 회의 결과는 이사회에 보고하고 내용은 최소 5년 동안 기록으로 보관해야 해요."
   },
   {
     "id": 1704,
@@ -4859,7 +5232,8 @@ window.OX_QUIZ_DATA = [
     "answer": "대표이사, 대표이사",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 48.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "금융소비자보호 총괄책임자는 대표이사 바로 아래에 독립적으로 있으면서, 소비자 피해가 생기거나 생길 것 같으면 바로 대표이사에게 보고해요. 반장이 문제가 생기면 곧바로 담임 선생님께 알리는 것과 비슷해요."
   },
   {
     "id": 1705,
@@ -4872,7 +5246,8 @@ window.OX_QUIZ_DATA = [
     "answer": "개발, 판매 및 사후관리",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 48.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회사는 상품을 만드는 개발 단계부터 판매, 판매 후 관리까지 전 과정에서 민원과 고객 의견을 반영해야 해요. 식당이 손님 의견을 메뉴 개발부터 서비스까지 반영하는 것과 같아요."
   },
   {
     "id": 373,
@@ -4885,7 +5260,8 @@ window.OX_QUIZ_DATA = [
     "answer": "녹취",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 48.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "고객 정보를 파악한 뒤에는 서명, 기명날인, 녹취 같은 방법으로 고객의 확인을 받아 보관해야 해요. 녹취는 대화를 녹음해 두는 것이라 나중에 확인 증거가 돼요."
   },
   {
     "id": 374,
@@ -4898,7 +5274,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 48.jpg",
-    "explanation": "2021년 10월 자본시장법 개편으로 구 전문투자형 사모집합투자기구는 일반사모집합투자기구로 변경되었다."
+    "explanation": "2021년 10월 자본시장법 개편으로 구 전문투자형 사모집합투자기구는 일반사모집합투자기구로 변경되었다.",
+    "easyExplanation": "일반사모펀드를 적격투자자에게 팔 때는 원래 적합성원칙을 적용하지 않아요. 하지만 적격투자자 중 일반금융소비자가 원하면 적용해 줘야 해요. 그래서 맞는 문장이에요."
   },
   {
     "id": 1072,
@@ -4911,7 +5288,8 @@ window.OX_QUIZ_DATA = [
     "answer": "적정성",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 48.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "고객에게 권유하지 않았는데 고객이 스스로 사겠다고 할 때 그 상품이 고객에게 적절한지 확인하는 것이 적정성원칙이에요. 권유할 때 따지는 적합성원칙과 구분해야 해요. 손님이 스스로 고른 매운 음식을 괜찮은지 물어보는 것과 비슷해요."
   },
   {
     "id": 1073,
@@ -4924,7 +5302,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 48.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "기존 계약과 똑같은 내용으로 계약을 연장하는 경우에는 이미 설명을 들었기 때문에 설명서를 다시 안 줘도 돼요. 그래서 맞는 문장이에요. 같은 학원을 같은 조건으로 재등록할 때 안내문을 또 안 받는 것과 비슷해요."
   },
   {
     "id": 376,
@@ -4933,11 +5312,12 @@ window.OX_QUIZ_DATA = [
     "part": "2과목: 금융상품 및 직무윤리",
     "chapter": "제3장 직무윤리 및 내부통제",
     "type": "OX",
-    "question": "0시 금소법에서는 투자자가 투자 설명사항을 이해할 수 있도록 설명하고 이해하였음을 확인받도록 규정하고 있으므로, 모든 투자자에 대하여 동일한 수준으로 기계적으로 설명할 필요는 없다. 즉, 설명의 정도는 금융투자상품의 성격 및 투자자의 지식 • 경험에 따라 달라질 수 있다.",
+    "question": "금소법에서는 투자자가 투자 설명사항을 이해할 수 있도록 설명하고 이해하였음을 확인받도록 규정하고 있으므로, 모든 투자자에 대하여 동일한 수준으로 기계적으로 설명할 필요는 없다. 즉, 설명의 정도는 금융투자상품의 성격 및 투자자의 지식 • 경험에 따라 달라질 수 있다.",
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 49.jpg",
-    "explanation": "예를 들어. 해당 회사에 동일한 유형의 상품에 투자한 기록이 남아있거나 투자자가 다른 회사에서 동일한 유형의 상품에 투자한 경험 등을"
+    "explanation": "예를 들어 해당 회사에 동일한 유형의 상품에 투자한 기록이 있거나 다른 회사에서 동일 유형 상품에 투자한 경험이 있는 투자자에게는 설명의 정도를 달리할 수 있다.",
+    "easyExplanation": "설명은 고객이 이해하도록 하는 게 목적이라서, 상품 성격과 고객의 지식·경험에 따라 설명 정도를 다르게 할 수 있어요. 그래서 맞는 문장이에요. 처음 배우는 친구와 잘 아는 친구에게 설명 길이가 다른 것과 같아요."
   },
   {
     "id": 377,
@@ -4950,7 +5330,8 @@ window.OX_QUIZ_DATA = [
     "answer": "종류형(클래스)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 49.jpg",
-    "explanation": "임직원동이 투자설명서(간이투지설명서 포함)를 사용하여 펀드에 대한 투자를 권유하는 경우 투자설명사항 중 집합투자기구의"
+    "explanation": "투자설명서를 사용해 펀드 투자를 권유할 때는 종류형(클래스) 펀드의 한글 명칭이 판매수수료 부과방식, 판매경로, 기타 펀드 특성의 3단계로 구분된다는 점을 설명해야 한다.",
+    "easyExplanation": "펀드 이름 뒤에 붙는 A, C 같은 클래스는 종류형 펀드와 관련 있어요. 판매수수료 방식, 판매경로, 기타 특성에 따라 나뉜다는 점을 설명해야 해요. 같은 영화라도 일반석, 프리미엄석으로 나뉘는 것과 비슷해요."
   },
   {
     "id": 378,
@@ -4963,7 +5344,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 49.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "충분히 설명했는데도 고객이 손익구조나 손실위험을 이해하지 못하면 투자권유를 계속하면 안 돼요. 그래서 맞는 문장이에요. 수영을 모르는 사람에게 깊은 물에 들어가라고 권하면 안 되는 것과 같아요."
   },
   {
     "id": 379,
@@ -4976,7 +5358,8 @@ window.OX_QUIZ_DATA = [
     "answer": "7(일)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 49.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "청약철회가 가능한 투자성 상품은 계약서류를 받은 날이나 계약한 날부터 7일 안에 철회할 수 있어요. 산 물건을 일정 기간 안에 무를 수 있는 것처럼 생각할 시간을 주는 제도예요."
   },
   {
     "id": 380,
@@ -4989,6 +5372,7 @@ window.OX_QUIZ_DATA = [
     "answer": "발송한 때",
     "oxAnswer": null,
     "explanation": null,
+    "easyExplanation": "청약철회는 고객이 철회 서면을 보낸 순간, 즉 발송한 때 효력이 생겨요. 우편이 늦게 도착해도 고객이 손해 보지 않게 하려는 거예요. 대신 고객은 보냈다는 사실을 회사에 바로 알려야 해요.",
     "image": "증투 OX 퀴즈 - 49.jpg"
   },
   {
@@ -5002,6 +5386,7 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "explanation": null,
+    "easyExplanation": "청약철회를 받으면 회사는 3영업일 안에 받은 돈을 돌려줘야 하고, 늦어지면 그 기간만큼 연체이자를 계산해서 줘야 해요. 그래서 맞는 문장이에요. 환불이 늦으면 늦은 만큼 보상하는 셈이에요.",
     "image": "증투 OX 퀴즈 - 49.jpg"
   },
   {
@@ -5015,7 +5400,8 @@ window.OX_QUIZ_DATA = [
     "answer": "비금전신탁",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 49.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "투자성 상품 중 청약철회가 가능한 것은 고난도금융투자상품, 고난도투자일임계약, 고난도금전신탁계약, 그리고 비금전신탁이에요. 복잡하거나 특수한 상품이라 다시 생각할 기회를 주는 거예요."
   },
   {
     "id": 382,
@@ -5028,7 +5414,8 @@ window.OX_QUIZ_DATA = [
     "answer": "개별약정",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 49.jpg",
-    "explanation": "약관·계약서·집합투자규약 등에 \"투자자가 지체 없이 운용하는 데 동의(확인)합니다\" 등의 문구를 미리 넣어 작성해 놓고 일괄 동의받는 방식은 허용되지 않는다."
+    "explanation": "약관·계약서·집합투자규약 등에 \"투자자가 지체 없이 운용하는 데 동의(확인)합니다\" 등의 문구를 미리 넣어 작성해 놓고 일괄 동의받는 방식은 허용되지 않는다.",
+    "easyExplanation": "고객이 7일을 기다리지 않고 바로 운용하는 데 동의하려면, 약관에 미리 써 둔 문구가 아니라 고객이 직접 서명하는 개별약정 방식이어야 해요. 고객이 정말 원해서 동의한 건지 확실히 하려는 거예요."
   },
   {
     "id": 383,
@@ -5041,6 +5428,7 @@ window.OX_QUIZ_DATA = [
     "answer": "금융지주회사",
     "oxAnswer": null,
     "explanation": null,
+    "easyExplanation": "금융상품을 팔 자격이 없는 자는 광고도 하면 안 돼요. 다만 업권별 협회와, 금융회사를 자회사로 둔 금융지주회사는 예외로 광고할 수 있어요. 가족 회사의 대표가 소속 회사를 홍보하는 것과 비슷해요.",
     "image": "증투 OX 퀴즈 - 50.jpg"
   },
   {
@@ -5054,6 +5442,7 @@ window.OX_QUIZ_DATA = [
     "answer": "금융상품직접판매업자 및 금융상품자문업자",
     "oxAnswer": null,
     "explanation": "계약서류의 제공의무에 대한 입증책임은 금융회사에 있다.",
+    "easyExplanation": "계약서류를 줬는지 다툼이 생기면 금융회사가 그 사실을 증명해야 해요. 정보와 자료를 더 많이 가진 쪽이 증명하는 게 공평하기 때문이에요. 가게가 영수증을 줬는지 가게가 증명하는 것과 비슷해요.",
     "image": "증투 OX 퀴즈 - 50.jpg"
   },
   {
@@ -5067,6 +5456,7 @@ window.OX_QUIZ_DATA = [
     "answer": "지체 없이, 매매가 체결된 날의 다음 달 20일까지",
     "oxAnswer": null,
     "explanation": null,
+    "easyExplanation": "매매 결과(종목, 수량, 가격 등)는 거래 직후 지체 없이 알려야 하고, 한 달 동안의 거래내역과 잔액 같은 요약은 다음 달 20일까지 알려야 해요. 영수증은 바로 주고 월간 명세서는 다음 달에 보내는 것과 같아요.",
     "image": "증투 OX 퀴즈 - 50.jpg"
   },
   {
@@ -5080,6 +5470,7 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "explanation": null,
+    "easyExplanation": "매매내역은 미리 합의한 서면, 전화, 이메일 등으로 알려야 해요. 고객이 원하지 않으면 지점에 비치하거나 홈페이지에서 조회하게 하는 것으로 대신할 수 있어요. 그래서 맞는 문장이에요.",
     "image": "증투 OX 퀴즈 - 50.jpg"
   },
   {
@@ -5093,6 +5484,7 @@ window.OX_QUIZ_DATA = [
     "answer": "6(영업일)",
     "oxAnswer": null,
     "explanation": null,
+    "easyExplanation": "고객이 분쟁이나 소송을 위해 자료 열람을 요구하면 회사는 6영업일 안에 볼 수 있게 해줘야 해요. 정당한 사유가 있으면 이유를 알리고 미룰 수 있지만 사유가 없어지면 바로 보여줘야 해요.",
     "image": "증투 OX 퀴즈 - 50.jpg"
   },
   {
@@ -5106,6 +5498,7 @@ window.OX_QUIZ_DATA = [
     "answer": "5년",
     "oxAnswer": null,
     "explanation": "단, 계약체결일로부터 5년 이내이면서 금융소비자가 위법사실을 안 날로부터 1년 이내에 해지요구가 가능하다.",
+    "easyExplanation": "위법한 계약은 계약일로부터 5년 안에, 그리고 위법 사실을 안 날부터 1년 안에 해지를 요구할 수 있어요. 회사는 10일 안에 수락 여부를 알려야 해요. 잘못 맺은 약속을 정해진 기간 안에 무를 수 있는 제도예요.",
     "image": "증투 OX 퀴즈 - 51.jpg"
   },
   {
@@ -5119,6 +5512,7 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "explanation": null,
+    "easyExplanation": "위법계약 해지는 회사 잘못 때문에 생긴 것이라, 회사는 해지 수수료나 위약금 같은 비용을 고객에게 받을 수 없어요. 그래서 맞는 문장이에요. 가게 잘못으로 환불하는데 환불 수수료를 받으면 안 되는 것과 같아요.",
     "image": "증투 OX 퀴즈 - 51.jpg"
   },
   {
@@ -5132,7 +5526,8 @@ window.OX_QUIZ_DATA = [
     "answer": "중지할 수 있다",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 51.jpg",
-    "explanation": "중지 여부는 법원의 판단에 따른다."
+    "explanation": "중지 여부는 법원의 판단에 따른다.",
+    "easyExplanation": "분쟁조정 중인 사건에 소송이 걸려 있으면 법원은 소송을 멈출 수도 있고 계속할 수도 있어요. 반드시 멈춰야 하는 게 아니라 법원이 판단해서 중지할 수 있다는 뜻이에요."
   },
   {
     "id": 387,
@@ -5145,7 +5540,8 @@ window.OX_QUIZ_DATA = [
     "answer": "일반, 2천만(원), 금융회사",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 51.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "일반금융소비자가 신청한 2천만원 이하의 작은 분쟁은, 조정안이 나오기 전에 금융회사가 소송을 걸 수 없어요. 힘센 회사가 소송으로 소비자를 압박하지 못하게 막아주는 제도예요."
   },
   {
     "id": 388,
@@ -5158,7 +5554,8 @@ window.OX_QUIZ_DATA = [
     "answer": "금융상품판매업자",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 51.jpg",
-    "explanation": "금융회사가 설명의무를 위반한 경우에는 금융회사가 고의나 과실이 없음을 입증하여야 한다."
+    "explanation": "금융회사가 설명의무를 위반한 경우에는 금융회사가 고의나 과실이 없음을 입증하여야 한다.",
+    "easyExplanation": "설명의무를 어겨 손해가 나면, 금융회사가 자신에게 고의나 실수가 없었다는 걸 증명해야 책임을 피할 수 있어요. 정보가 많은 회사 쪽에 증명 부담을 준 거예요."
   },
   {
     "id": 389,
@@ -5171,7 +5568,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 51.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "공연, 운동경기, 도서 구입처럼 문화활동에만 쓸 수 있는 상품권은 부당한 재산상 이익으로 보지 않아요. 그래서 맞는 문장이에요. 현금처럼 아무 데나 쓰는 게 아니라 쓰임이 제한되어 있기 때문이에요."
   },
   {
     "id": 390,
@@ -5184,7 +5582,8 @@ window.OX_QUIZ_DATA = [
     "answer": "10억(원)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 51.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "특정 거래상대방과 주고받은 재산상 이익이 10억원을 넘으면 즉시 홈페이지에 공시해야 해요. 큰 선물은 모두가 볼 수 있게 공개해서 부정한 거래를 막으려는 거예요."
   },
   {
     "id": 391,
@@ -5197,7 +5596,8 @@ window.OX_QUIZ_DATA = [
     "answer": "신고",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 51.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "임직원이 강연이나 기고 같은 대외활동으로 돈을 받으면 회사에 신고해야 해요. 반납하라는 게 아니라 알리라는 거예요. 아르바이트를 하면 학교에 알리는 것과 비슷해요."
   },
   {
     "id": 392,
@@ -5210,7 +5610,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 51.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "시장질서교란행위 규제는 부당한 목적이 있었는지 증명하지 않아도 처벌할 수 있게 만들었어요. 그래서 대부분의 시장 질서를 어지럽히는 행위를 제재할 수 있게 되었어요. 그래서 맞는 문장이에요."
   },
   {
     "id": 393,
@@ -5223,7 +5624,8 @@ window.OX_QUIZ_DATA = [
     "answer": "1.5(배), 5억(원), 과징금",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 51.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "시장질서교란행위로 얻은 이익이나 피한 손실의 1.5배가 5억원을 넘으면 그 금액까지 과징금을 매겨요. 과징금은 행정기관이 부당이득을 거둬들이는 돈이라고 생각하면 돼요."
   },
   {
     "id": 394,
@@ -5232,11 +5634,12 @@ window.OX_QUIZ_DATA = [
     "part": "2과목: 금융상품 및 직무윤리",
     "chapter": "제3장 직무윤리 및 내부통제",
     "type": "OX",
-    "question": "장질서교란행위 대상자는 내부자, 준내부자, 1차 수령자에 한한다.",
+    "question": "시장질서교란행위 대상자는 내부자, 준내부자, 1차 수령자에 한한다.",
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 52.jpg",
-    "explanation": "법령상의 제재대상은 내부자, 준내부자, 1차 수령자뿐만 아니라 미공개정보임을 알면서도 이를 수령하거나 전달한 모든 자를 대상으로 한다."
+    "explanation": "법령상의 제재대상은 내부자, 준내부자, 1차 수령자뿐만 아니라 미공개정보임을 알면서도 이를 수령하거나 전달한 모든 자를 대상으로 한다.",
+    "easyExplanation": "시장질서교란행위는 내부자, 준내부자, 1차 수령자뿐 아니라 미공개정보인 줄 알면서 받거나 전달한 모든 사람이 대상이에요. 그래서 틀린 문장이에요. 비밀을 여러 번 건너 들은 사람도 책임질 수 있어요."
   },
   {
     "id": 395,
@@ -5249,7 +5652,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3분의 2",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 52.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "준법감시인을 해임하려면 이사 총수의 3분의 2 이상이 찬성해야 해요. 쉽게 해임하지 못하게 해서 준법감시인이 눈치 보지 않고 일할 수 있게 하려는 거예요."
   },
   {
     "id": 1099,
@@ -5262,7 +5666,8 @@ window.OX_QUIZ_DATA = [
     "answer": "2년, 7(영업일)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 52.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "준법감시인은 사내이사나 업무집행책임자 중에서 뽑고 임기는 2년 이상이에요. 임명하거나 해임하면 7영업일 안에 금융위원회에 보고해야 해요. 회사 안에서 법규 준수를 챙기는 중요한 자리라서 정해진 절차가 있어요."
   },
   {
     "id": 1100,
@@ -5275,7 +5680,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 52.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "준법감시인은 업무 일부를 준법감시 담당 직원에게 맡길 수 있어요. 다만 어디까지 맡기고 누가 책임지는지 분명히 나눠야 해요. 그래서 맞는 문장이에요."
   },
   {
     "id": 397,
@@ -5288,7 +5694,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 52.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "준법감시인은 효율을 위해 부서나 지점별로 업무 일부를 맡을 관리자를 지명할 수 있어요. 그래서 맞는 문장이에요. 반장이 모둠마다 모둠장을 두는 것과 비슷해요."
   },
   {
     "id": 398,
@@ -5301,7 +5708,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 52.jpg",
-    "explanation": "준법감시인 또는 감사는 내부고발 우수자를 선정해 회사에 인사상·금전적 혜택을 요청할 수 있으나, 내부고발자가 원하지 않으면 그러하지 않다."
+    "explanation": "준법감시인 또는 감사는 내부고발 우수자를 선정해 회사에 인사상·금전적 혜택을 요청할 수 있으나, 내부고발자가 원하지 않으면 그러하지 않다.",
+    "easyExplanation": "준법감시인이나 감사는 내부고발을 잘한 사람에게 인사상 혜택뿐 아니라 금전적 혜택도 회사에 요청할 수 있어요. 그래서 금전적 혜택을 요청할 수 없다는 말은 틀렸어요."
   },
   {
     "id": 399,
@@ -5314,7 +5722,8 @@ window.OX_QUIZ_DATA = [
     "answer": "1년, 1년",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 52.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "영업관리자는 영업점에서 1년 이상 일했거나 준법감시·감사업무를 1년 이상 해본 사람이어야 해요. 현장 경험이 어느 정도 있어야 지점을 제대로 감시할 수 있기 때문이에요."
   },
   {
     "id": 400,
@@ -5327,7 +5736,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 52.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "감독할 직원 수나 지점 위치를 볼 때 문제가 없고, 그 관리자가 한 지점에 상근하며 업무량이 감당 가능하면 한 명이 여러 지점을 맡을 수 있어요. 그래서 맞는 문장이에요."
   },
   {
     "id": 401,
@@ -5340,7 +5750,8 @@ window.OX_QUIZ_DATA = [
     "answer": "해임요구",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 53.jpg",
-    "explanation": "금융위원회는 임원을 직접 해임하는 것이 아니라 금융회사에 해임을 요구한다."
+    "explanation": "금융위원회는 임원을 직접 해임하는 것이 아니라 금융회사에 해임을 요구한다.",
+    "easyExplanation": "금융위원회는 임원을 직접 해임하지 않고, 회사에 해임하라고 요구하는 해임요구를 할 수 있어요. 임원을 뽑고 내보내는 건 회사의 몫이기 때문이에요."
   },
   {
     "id": 402,
@@ -5349,11 +5760,12 @@ window.OX_QUIZ_DATA = [
     "part": "2과목: 금융상품 및 직무윤리",
     "chapter": "제3장 직무윤리 및 내부통제",
     "type": "OX",
-    "question": "이 이해상충의 문제가 발생하는 경우 윤리기준에 따라 주주〉 금융소비자〉 임직원의 순서대로 가치를 두어야 한다.",
+    "question": "이해상충의 문제가 발생하는 경우 윤리기준에 따라 주주〉 금융소비자〉 임직원의 순서대로 가치를 두어야 한다.",
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 53.jpg",
-    "explanation": "금융투자회사 표준윤리준칙(고객우선의 원칙)상 이해상충 시 가치 우선순위는 금융소비자(고객) > 주주(회사) > 임직원 순이다."
+    "explanation": "금융투자회사 표준윤리준칙(고객우선의 원칙)상 이해상충 시 가치 우선순위는 금융소비자(고객) > 주주(회사) > 임직원 순이다.",
+    "easyExplanation": "이해상충이 생기면 고객(금융소비자)을 가장 먼저, 그다음 회사(주주), 마지막으로 임직원 순서로 생각해야 해요. 그래서 주주가 먼저라는 말은 틀렸어요. 손님 먼저, 가게 다음, 직원은 마지막이라는 원칙이에요."
   },
   {
     "id": 403,
@@ -5366,7 +5778,8 @@ window.OX_QUIZ_DATA = [
     "answer": "30일, 60일, 30일",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 53.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "제재에 불복하면 고지받은 날부터 30일 안에 이의신청할 수 있어요. 금융위원회는 60일 안에 결과를 알려야 하고, 부득이하면 30일 범위에서 한 번 연장할 수 있어요."
   },
   {
     "id": 404,
@@ -5379,7 +5792,8 @@ window.OX_QUIZ_DATA = [
     "answer": "개인정보 보호법",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 53.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "개인정보 관련 법 중 기본이 되는 일반법은 개인정보 보호법이에요. 신용정보법이나 금융실명법 같은 특별법에 규정이 없으면 개인정보 보호법을 적용해요. 특별 규칙이 없으면 기본 규칙을 따르는 것과 같아요."
   },
   {
     "id": 405,
@@ -5392,7 +5806,8 @@ window.OX_QUIZ_DATA = [
     "answer": "살아 있는",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 53.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "법에서 말하는 개인정보는 살아 있는 사람에 관한 정보예요. 이름, 주민등록번호, 얼굴 영상처럼 그 사람을 알아볼 수 있는 정보가 해당돼요. 돌아가신 분의 정보는 이 법의 개인정보에 해당하지 않아요."
   },
   {
     "id": 406,
@@ -5405,7 +5820,8 @@ window.OX_QUIZ_DATA = [
     "answer": "민감",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 53.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "건강상태, 진료기록, 정당 가입처럼 알려지면 사생활을 크게 침해할 수 있는 정보를 민감정보라고 해요. 주민번호 같은 고유식별정보와 함께 더 엄격하게 보호돼요."
   },
   {
     "id": 407,
@@ -5418,7 +5834,8 @@ window.OX_QUIZ_DATA = [
     "answer": "개인정보처리자",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 53.jpg",
-    "explanation": "정보주체는 처리되는 정보로 알아볼 수 있는 사람이고, 개인정보처리자는 개인정보를 처리하는 기관·법인·개인 등이다."
+    "explanation": "정보주체는 처리되는 정보로 알아볼 수 있는 사람이고, 개인정보처리자는 개인정보를 처리하는 기관·법인·개인 등이다.",
+    "easyExplanation": "업무 때문에 개인정보를 모으고 다루는 회사나 기관, 개인을 개인정보처리자라고 해요. 정보의 주인인 사람은 정보주체예요. 도서관이 회원 정보를 관리하면 도서관이 처리자, 회원이 정보주체예요."
   },
   {
     "id": 408,
@@ -5431,7 +5848,8 @@ window.OX_QUIZ_DATA = [
     "answer": "완전성",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 53.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "개인정보는 처리 목적에 필요한 범위에서 정확하고, 빠진 것 없이 완전하며, 최신 상태로 유지되어야 해요. 주소록을 틀림없이, 빠짐없이, 최신으로 관리하는 것과 같아요."
   },
   {
     "id": 409,
@@ -5444,7 +5862,8 @@ window.OX_QUIZ_DATA = [
     "answer": "익명, 익명",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 53.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "사생활 침해를 줄이려고 누구인지 알 수 없게 익명으로 처리할 수 있으면 익명으로 처리해야 해요. 설문조사를 이름 없이 받는 것과 비슷해요. 누가 썼는지 몰라도 목적을 이룰 수 있다면 그렇게 해야 해요."
   },
   {
     "id": 410,
@@ -5457,7 +5876,8 @@ window.OX_QUIZ_DATA = [
     "answer": "30(일), 60(일)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 54.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "금융감독원장은 분쟁조정 신청 후 30일 안에 합의가 안 되면 조정위원회에 넘기고, 위원회는 60일 안에 조정안을 만들어야 해요. 정해진 기간 안에 빨리 해결하려는 거예요."
   },
   {
     "id": 411,
@@ -5470,7 +5890,8 @@ window.OX_QUIZ_DATA = [
     "answer": "30(일), 30(일), 15(일), 제척",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 54.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "협회는 합의가 안 되면 30일 안에 위원회에 넘기고, 위원회는 30일 안에 결정하되 15일 연장할 수 있어요. 위원이 당사자와 이해관계가 있으면 아예 빠지게 하는데 이를 제척이라고 해요."
   },
   {
     "id": 412,
@@ -5483,7 +5904,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 54.jpg",
-    "explanation": "분쟁 관련 금융투자상품의 내재적 특성 4가지는 원금손실 가능성, 투자결과에 대한 본인 책임, 투자상품에 대한 지속적 관리, 금융투자회사 직원에 대한 높은 의존성이다."
+    "explanation": "분쟁 관련 금융투자상품의 내재적 특성 4가지는 원금손실 가능성, 투자결과에 대한 본인 책임, 투자상품에 대한 지속적 관리, 금융투자회사 직원에 대한 높은 의존성이다.",
+    "easyExplanation": "금융투자상품은 원금손실 가능성, 결과에 대한 본인 책임, 지속적인 관리 필요, 직원에 대한 높은 의존성 때문에 분쟁이 생기기 쉬워요. 그래서 맞는 문장이에요."
   },
   {
     "id": 413,
@@ -5496,7 +5918,8 @@ window.OX_QUIZ_DATA = [
     "answer": "은폐(Layering)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 55.jpg",
-    "explanation": "자금세탁은 예치(Placement) → 은폐(Layering) → 합법화(Integration)의 단계를 거친다."
+    "explanation": "자금세탁은 예치(Placement) → 은폐(Layering) → 합법화(Integration)의 단계를 거친다.",
+    "easyExplanation": "자금세탁은 더러운 돈을 금융기관에 넣는 예치, 여러 번 옮겨 출처를 숨기는 은폐, 깨끗한 돈처럼 보이게 하는 합법화 순서로 진행돼요. 옷을 빨래통에 넣고, 헹구고, 말리는 과정에 비유할 수 있어요."
   },
   {
     "id": 414,
@@ -5505,11 +5928,12 @@ window.OX_QUIZ_DATA = [
     "part": "2과목: 금융상품 및 직무윤리",
     "chapter": "제3장 직무윤리 및 내부통제",
     "type": "BLANK",
-    "question": "지금의 출처 또는 소유자에 대한 허위서류 작성. 입 • 출금 반복. 유가증권 매입 • 매각의 반복. 전자자금이체 등의 방법을 이용하는 바. 금융비밀이 엄격히 보장되는 버뮤다. 케이만군도. 바하마제도 등 역외금융피난처를 이용하는 단계는 자금 세탁 3단계 모델 중 (예치 / 은폐 / 합법화)의 단계이다.",
+    "question": "자금의 출처 또는 소유자에 대한 허위서류 작성. 입 • 출금 반복. 유가증권 매입 • 매각의 반복. 전자자금이체 등의 방법을 이용하는 바. 금융비밀이 엄격히 보장되는 버뮤다. 케이만군도. 바하마제도 등 역외금융피난처를 이용하는 단계는 자금 세탁 3단계 모델 중 (예치 / 은폐 / 합법화)의 단계이다.",
     "answer": "은폐",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 55.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "허위서류, 반복 입출금, 해외 조세피난처 이용처럼 돈의 출처를 흐리게 만드는 단계는 은폐 단계예요. 발자국을 여러 번 지워 추적을 어렵게 하는 것과 같아요."
   },
   {
     "id": 415,
@@ -5522,7 +5946,8 @@ window.OX_QUIZ_DATA = [
     "answer": "STR, 금액과 무관",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 55.jpg",
-    "explanation": "의심거래보고제도(STR)는 금액과 관계없이 금융기관 종사자의 판단에 따른다."
+    "explanation": "의심거래보고제도(STR)는 금액과 관계없이 금융기관 종사자의 판단에 따른다.",
+    "easyExplanation": "STR은 금액과 상관없이 직원이 수상하다고 판단하면 금융정보분석원에 보고하는 의심거래보고제도예요. 금액이 작아도 수상하면 신고하는 거예요. 그래서 자금세탁 방지의 핵심 제도로 불려요."
   },
   {
     "id": 416,
@@ -5535,7 +5960,8 @@ window.OX_QUIZ_DATA = [
     "answer": "CTR, 1천만원",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 55.jpg",
-    "explanation": "고액현금거래보고제도(CTR)는 1천만원 이상의 현금거래를 보고한다."
+    "explanation": "고액현금거래보고제도(CTR)는 1천만원 이상의 현금거래를 보고한다.",
+    "easyExplanation": "CTR은 1천만원 이상의 현금거래를 의심 여부와 관계없이 자동으로 보고하는 고액현금거래보고제도예요. 직원 판단에 따르는 STR과 달리 금액 기준으로 보고해요."
   },
   {
     "id": 417,
@@ -5548,7 +5974,8 @@ window.OX_QUIZ_DATA = [
     "answer": "특정금융거래보고법",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 55.jpg",
-    "explanation": "「특정 금융거래정보의 보고 및 이용 등에 관한 법률」의 약칭이다."
+    "explanation": "「특정 금융거래정보의 보고 및 이용 등에 관한 법률」의 약칭이다.",
+    "easyExplanation": "STR, CTR, 금융정보분석원(FIU) 보고에 관한 법은 특정금융거래보고법이에요. 자금세탁 방지의 핵심 법률이라고 기억하면 돼요. 정식 이름은 특정 금융거래정보의 보고 및 이용 등에 관한 법률이에요."
   },
   {
     "id": 418,
@@ -5561,7 +5988,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 55.jpg",
-    "explanation": "동 권고사항은 구속력이 있는 다자협약은 아니나, 회원국에 대한 상호평가. 자금세탁방지 비협조국가 지정 등을 통하여 사실상의 구속력을"
+    "explanation": "동 권고사항은 구속력 있는 다자협약은 아니나, 회원국 상호평가와 자금세탁방지 비협조국가 지정 등을 통해 사실상의 구속력을 가진다.",
+    "easyExplanation": "FATF 40권고사항은 국제조약처럼 법적 구속력이 있는 건 아니에요. 다만 회원국 평가와 비협조국 지정 등으로 사실상 강하게 지키게 만들어요. 그래서 법적 구속력이 있다는 말은 틀렸어요."
   },
   {
     "id": 419,
@@ -5574,7 +6002,8 @@ window.OX_QUIZ_DATA = [
     "answer": "상품",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 55.jpg",
-    "explanation": "위험기반접근법(RBA: Risk-Based Approach)에서의 위험의 분류"
+    "explanation": "위험기반접근법(RBA: Risk-Based Approach)에서의 위험의 분류",
+    "easyExplanation": "위험기반접근법은 위험을 국가위험, 고객위험, 상품위험, 사업(서비스)위험의 4가지로 나눠요. 어떤 나라, 어떤 사람, 어떤 상품, 어떤 서비스가 위험한지 따져보는 거예요."
   },
   {
     "id": 420,
@@ -5587,7 +6016,8 @@ window.OX_QUIZ_DATA = [
     "answer": "실소유자",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 55.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "고객확인은 고객의 이름과 실명번호뿐 아니라 주소, 연락처, 거래목적, 그리고 실제 주인(실소유자)이 누구인지 확인하는 거예요. 명의만 빌려주고 진짜 주인이 숨는 걸 막으려는 거예요."
   },
   {
     "id": 421,
@@ -5600,7 +6030,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3년, 1년",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 56.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "고객확인 후 위험 재평가는 저위험·중위험 고객은 3년마다, 고위험 고객은 1년마다 해요. 위험한 고객일수록 더 자주 점검하는 거예요. 자주 넘어지는 친구를 더 자주 살피는 것과 같아요."
   },
   {
     "id": 422,
@@ -5613,7 +6044,8 @@ window.OX_QUIZ_DATA = [
     "answer": "자금원천",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 56.jpg",
-    "explanation": "강화된 고객확인제도(EDD)이다."
+    "explanation": "강화된 고객확인제도(EDD)이다.",
+    "easyExplanation": "고위험 고객이나 자금세탁이 의심되는 고객은 신원정보 외에 거래목적과 자금원천, 즉 돈이 어디서 났는지를 추가로 확인해요. 이를 강화된 고객확인(EDD)이라고 해요."
   },
   {
     "id": 423,
@@ -5626,7 +6058,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 56.jpg",
-    "explanation": "또한 타인을 위한 보험의 경우에 보험금. 만기환급금, 그 밖의 지급금액을 그에 관한 청구권자에게 지급하는 때 또는 보험금. 환급금. 그"
+    "explanation": "또한 타인을 위한 보험에서 보험금·만기환급금 등을 청구권자에게 지급하는 때 등에도 고객확인을 사후에 할 수 있다.",
+    "easyExplanation": "고객확인은 원래 거래 전에 해야 하지만, 회사 직원이나 학생 계좌를 한꺼번에 여는 경우에는 처음 거래할 때 나중에 확인할 수 있어요. 그래서 맞는 문장이에요."
   },
   {
     "id": 424,
@@ -5639,7 +6072,8 @@ window.OX_QUIZ_DATA = [
     "answer": "100만(원), 1천($)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 56.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "전신송금을 할 때 원화 100만원 또는 미화 1천달러를 넘으면 보내는 사람 정보를 확인하고 보관해야 해요. 돈이 누구에게서 나왔는지 추적할 수 있게 하려는 거예요."
   },
   {
     "id": 425,
@@ -5648,11 +6082,12 @@ window.OX_QUIZ_DATA = [
     "part": "2과목: 금융상품 및 직무윤리",
     "chapter": "제3장 직무윤리 및 내부통제",
     "type": "OX",
-    "question": "OBCD 뇌물방지협약(OECD Anti-Bribery Convention)은 반부패 관련 국제조약으로 협약의 핵심은 가입국에 대 하여 외국공무원에 대한 뇌물제공행위를 자국법상 범죄로 규정하도록 의무화하는 것으로서 민간인 간의 뇌물공여행위는 제외된다.",
+    "question": "OECD 뇌물방지협약(OECD Anti-Bribery Convention)은 반부패 관련 국제조약으로 협약의 핵심은 가입국에 대 하여 외국공무원에 대한 뇌물제공행위를 자국법상 범죄로 규정하도록 의무화하는 것으로서 민간인 간의 뇌물공여행위는 제외된다.",
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 56.jpg",
-    "explanation": "OECD 뇌물방지협약은 뇌물을 주는 행위(공여)에 대해서만 규율한다. 뇌물을 주는 행위만을 처벌하는 것이 OECD 뇌물방지협약의 한계로"
+    "explanation": "OECD 뇌물방지협약은 외국공무원에게 뇌물을 주는 행위(공여)만 규율하며, 뇌물을 받는 행위는 처벌 대상이 아니라는 점이 한계로 지적된다.",
+    "easyExplanation": "OECD 뇌물방지협약은 외국 공무원에게 뇌물을 주는 행위를 자국에서 범죄로 처벌하게 하는 협약이에요. 민간인끼리 주고받는 뇌물은 대상이 아니라서 맞는 문장이에요."
   },
   {
     "id": 426,
@@ -5665,7 +6100,8 @@ window.OX_QUIZ_DATA = [
     "answer": "1만불, FBAR",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 56.jpg",
-    "explanation": "FBAR(Foreign Bank Account Report)의 내용이다."
+    "explanation": "FBAR(Foreign Bank Account Report)의 내용이다.",
+    "easyExplanation": "미국 납세자가 해외 금융계좌 잔액이 1년 중 하루라도 1만달러를 넘으면 미국 재무부에 신고하는 제도가 FBAR예요. 하루만 넘어도 신고 대상이라는 점이 중요해요."
   },
   {
     "id": 427,
@@ -5678,7 +6114,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 56.jpg",
-    "explanation": "FBAR는 세금 신고와 별개의 의무이지만, FATCA 신고는 세금 신고에 연동되므로 세금 신고 의무가 없으면 FATCA 신고 의무도 없다."
+    "explanation": "FBAR는 세금 신고와 별개의 의무이지만, FATCA 신고는 세금 신고에 연동되므로 세금 신고 의무가 없으면 FATCA 신고 의무도 없다.",
+    "easyExplanation": "FBAR는 세금신고와 상관없이 해야 하지만, FATCA는 세금신고에 딸린 의무라 세금신고 의무가 없으면 FATCA 신고도 하지 않아요. 그래서 맞는 문장이에요."
   },
   {
     "id": 428,
@@ -5691,7 +6128,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 56.jpg",
-    "explanation": "미국이 아니라 OECD 및 G20국가를 중심으로 각 국가에 납세의무가 있는 고객의 금융정보를 상호교환하는 다자간 협정이다(이와 달리 미국"
+    "explanation": "미국이 아니라 OECD와 G20 국가를 중심으로 각국 납세의무자의 금융정보를 상호교환하는 다자간 협정이다. 미국은 별도로 FATCA를 운영한다.",
+    "easyExplanation": "CRS 다자간 협정은 미국이 아니라 OECD와 G20 국가들이 중심이 되어 만든 공통보고기준이에요. 미국은 따로 FATCA를 운영해요. 그래서 미국이 제정했다는 말은 틀렸어요."
   },
   {
     "id": 429,
@@ -5704,7 +6142,8 @@ window.OX_QUIZ_DATA = [
     "answer": "금융투자업",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 57.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "금융서비스는 투자자, 금융투자상품, 금융투자업의 조합으로 성격이 달라져요. 그래서 금융위원회는 조합에 따라 규제를 다르게 해요. 같은 요리라도 재료와 조리법이 다르면 다른 음식이 되는 것과 같아요."
   },
   {
     "id": 430,
@@ -5717,7 +6156,8 @@ window.OX_QUIZ_DATA = [
     "answer": "증권선물위원회",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 57.jpg",
-    "explanation": "자본시장조사와 회계 관련 업무는 증권선물위원회 소관이다."
+    "explanation": "자본시장조사와 회계 관련 업무는 증권선물위원회 소관이다.",
+    "easyExplanation": "금융위원회 안에서 자본시장 조사와 기업회계 업무를 맡는 기구는 증권선물위원회예요. 불공정거래 조사나 회계감리 같은 일을 담당해요. 금융위원회 안의 작은 전문 위원회라고 생각하면 돼요."
   },
   {
     "id": 1135,
@@ -5730,7 +6170,8 @@ window.OX_QUIZ_DATA = [
     "answer": "한국거래소, 한국금융투자협회",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 57.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "자본시장의 자율규제기관은 한국거래소와 한국금융투자협회예요. 정부가 아니라 업계 스스로 규칙을 만들고 지키게 하는 곳이에요. 학생회가 학생 규칙을 관리하는 것과 비슷해요."
   },
   {
     "id": 1136,
@@ -5743,7 +6184,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 57.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "금융감독원장이 어떤 행위가 법 위반이 아니라는 비조치의견서를 주면, 나중에 그 내용과 다르게 법적 조치를 하지 않아요. 미리 받은 허락을 믿고 행동할 수 있게 해주는 거예요. 그래서 맞는 문장이에요."
   },
   {
     "id": 432,
@@ -5756,7 +6198,8 @@ window.OX_QUIZ_DATA = [
     "answer": "공개",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 57.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "행정지도를 했다면 그 내용을 공개하는 것이 원칙이에요. 투명하게 공개해야 다른 회사들도 알고 공정하게 따를 수 있기 때문이에요. 숨겨진 지시는 공정성을 해칠 수 있어요."
   },
   {
     "id": 433,
@@ -5769,7 +6212,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 57.jpg",
-    "explanation": "설명할 의무가 있다."
+    "explanation": "설명할 의무가 있다.",
+    "easyExplanation": "모범규준을 지키지 않는 금융회사는 그 이유를 설명할 의무가 있어요. 그래서 설명 의무가 없다는 말은 틀렸어요. '지키거나, 아니면 이유를 설명하라'는 방식이에요."
   },
   {
     "id": 434,
@@ -5782,7 +6226,8 @@ window.OX_QUIZ_DATA = [
     "answer": "제외",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 57.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "투자성을 판단할 때 판매수수료, 보수, 보험 사업비, 위험보험료는 투자금액에서 빼고 계산해요. 이런 비용은 투자한 돈이 아니라 서비스 대가이기 때문이에요."
   },
   {
     "id": 435,
@@ -5795,7 +6240,8 @@ window.OX_QUIZ_DATA = [
     "answer": "관리형신탁의 수익권, 주식매수선택권(스톡옵션)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 57.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "원화표시 CD, 관리형신탁의 수익권, 주식매수선택권(스톡옵션)은 자본시장법상 금융투자상품에서 빠져요. 투자 위험이 거의 없거나 다른 목적의 권리라서 그래요."
   },
   {
     "id": 436,
@@ -5808,7 +6254,8 @@ window.OX_QUIZ_DATA = [
     "answer": "채무증권, 지분증권, 수익증권, 투자계약증권, 파생결합증권, 증권예탁증권(DR)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 58.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "증권은 채무증권, 지분증권, 수익증권, 투자계약증권, 파생결합증권, 증권예탁증권의 6가지예요. 채권, 주식, 펀드 같은 것들이 각각 어디에 속하는지 묶어서 외우면 쉬워요."
   },
   {
     "id": 437,
@@ -5821,7 +6268,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 58.jpg",
-    "explanation": "일반적인 금전채권은 유통성이 없으므로(손실 가능성이 없으므로) 증권에서 제외된다."
+    "explanation": "일반적인 금전채권은 유통성이 없으므로(손실 가능성이 없으므로) 증권에서 제외된다.",
+    "easyExplanation": "개인끼리 빌려준 돈 같은 일반적인 금전채권은 사고팔며 유통되는 증권이 아니라서 채무증권에 들어가지 않아요. 그래서 틀린 문장이에요. 친구에게 쓴 차용증을 주식처럼 거래하지 않는 것과 같아요."
   },
   {
     "id": 438,
@@ -5834,7 +6282,8 @@ window.OX_QUIZ_DATA = [
     "answer": "타인",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 58.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "투자계약증권은 여러 사람이 공동사업에 돈을 내고, 주로 다른 사람(타인)이 사업을 운영한 결과로 손익을 나누는 권리예요. 내가 직접 일하지 않고 남의 운영 결과를 나눠 받는 구조예요."
   },
   {
     "id": 439,
@@ -5847,7 +6296,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 58.jpg",
-    "explanation": "KRX뿐 아니라 해외의 정형화된 파생상품거래소에서 거래되는 파생상품을 포함한다."
+    "explanation": "KRX뿐 아니라 해외의 정형화된 파생상품거래소에서 거래되는 파생상품을 포함한다.",
+    "easyExplanation": "장내파생상품은 한국거래소뿐 아니라 해외의 정형화된 파생상품거래소에서 거래되는 것도 포함해요. 그래서 국내에서만 거래된다는 말은 틀렸어요. 외국의 정식 거래소도 '장내'로 인정해 줘요."
   },
   {
     "id": 440,
@@ -5860,7 +6310,8 @@ window.OX_QUIZ_DATA = [
     "answer": "선도 또는 선물, 옵션, 스왑",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 58.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "파생상품은 미래에 정한 가격으로 사고파는 선도·선물, 사고팔 권리인 옵션, 현금흐름을 맞바꾸는 스왑의 3가지로 나눠요. 약속, 권리, 교환이라고 기억하면 쉬워요."
   },
   {
     "id": 441,
@@ -5873,7 +6324,8 @@ window.OX_QUIZ_DATA = [
     "answer": "투자매매업, 투자중개업, 집합투자업, 투자자문업, 투자일임업, 신탁업",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 58.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "금융투자업은 투자매매업, 투자중개업, 집합투자업, 투자자문업, 투자일임업, 신탁업의 6가지가 기본이에요. 여기에 종합금융투자사업자와 온라인소액투자중개업 같은 특수한 형태도 있어요."
   },
   {
     "id": 442,
@@ -5886,7 +6338,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 58.jpg",
-    "explanation": "종합금융투자사업자는 일반기업에 대한 신용공여가 허용된다.)"
+    "explanation": "종합금융투자사업자는 일반기업에 대한 신용공여가 허용된다.)",
+    "easyExplanation": "종합금융투자사업자는 일반 기업에 대한 신용공여, 즉 돈을 빌려주는 업무도 할 수 있어요. 그래서 할 수 없다는 말은 틀렸어요. 대형 증권사에 기업금융 기능을 더 준 제도예요."
   },
   {
     "id": 443,
@@ -5899,7 +6352,8 @@ window.OX_QUIZ_DATA = [
     "answer": "종합금융투자사업자(프라임 브로커)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 58.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "헤지펀드에 증권을 빌려주고, 돈을 융자하고, 자산을 보관해 주는 일을 하는 곳을 프라임 브로커라고 해요. 이 역할은 종합금융투자사업자가 맡아요."
   },
   {
     "id": 444,
@@ -5912,7 +6366,8 @@ window.OX_QUIZ_DATA = [
     "answer": "채무증권, 지분증권, 투자계약증권, 5억(원)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 58.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "온라인소액투자중개업(크라우드펀딩)은 채무증권, 지분증권, 투자계약증권의 모집 중개만 할 수 있고, 자기자본 5억원 이상 등의 요건을 갖춰야 해요. 작은 기업이 온라인으로 투자를 받는 통로예요."
   },
   {
     "id": 445,
@@ -5925,7 +6380,8 @@ window.OX_QUIZ_DATA = [
     "answer": "가능, 일반투자자",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 59.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주권상장법인은 원하면 일반투자자로 바꿀 수 있어요. 또 장외파생상품을 거래할 때는 따로 말하지 않으면 일반투자자로 대우해서 더 보호해 줘요. 위험한 상품일수록 보호를 강화하는 거예요."
   },
   {
     "id": 446,
@@ -5938,7 +6394,8 @@ window.OX_QUIZ_DATA = [
     "answer": "자발적 전문투자자",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 59.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "금융투자상품을 100억원 이상(외부감사 대상 법인은 50억원) 가진 법인이 스스로 신청해서 된 전문투자자를 자발적 전문투자자라고 해요. 스스로 선택했다는 점이 핵심이에요."
   },
   {
     "id": 447,
@@ -5951,7 +6408,8 @@ window.OX_QUIZ_DATA = [
     "answer": "5천만(원), 전문성",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 59.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "개인이 자발적 전문투자자가 되려면 최근 5년 중 1년 이상 금융투자상품을 월말평균 5천만원 이상 보유한 경험이 있고, 소득·자산·전문성 기준 중 하나를 충족해야 해요."
   },
   {
     "id": 448,
@@ -5964,7 +6422,8 @@ window.OX_QUIZ_DATA = [
     "answer": "투자자문업, 투자일임업, 온라인소액투자중개업, 일반사모집합투자업",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 59.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "등록만 하면 되는 금융투자업은 투자자문업, 투자일임업, 온라인소액투자중개업, 일반사모집합투자업이에요. 고객 돈을 직접 맡지 않거나 위험이 상대적으로 낮아 문턱을 낮춘 거예요."
   },
   {
     "id": 449,
@@ -5977,7 +6436,8 @@ window.OX_QUIZ_DATA = [
     "answer": "5억(원)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 59.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "인가를 받으려면 자기자본이 업무단위별로 5억원과 대통령령에서 정한 금액 중 큰 금액 이상이어야 해요. 최소한의 체력을 갖춰야 영업을 할 수 있다는 뜻이에요."
   },
   {
     "id": 450,
@@ -5990,7 +6450,8 @@ window.OX_QUIZ_DATA = [
     "answer": "70(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 59.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "인가를 받은 후에도 매 회계연도 말 기준으로 최저 자기자본의 70% 이상을 유지해야 해요. 시험에 합격한 뒤에도 기본 실력을 계속 유지해야 하는 것과 같아요."
   },
   {
     "id": 451,
@@ -6003,7 +6464,8 @@ window.OX_QUIZ_DATA = [
     "answer": "증권, 투자매매업, 일반투자자와 전문투자자",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 59.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "취급 범위가 넓고(증권 전체), 위험이 큰 업무(투자매매업)를 일반투자자까지 대상으로 하면 필요한 최저자기자본이 가장 커요. 위험이 클수록 더 많은 안전자금이 필요하기 때문이에요."
   },
   {
     "id": 452,
@@ -6016,7 +6478,8 @@ window.OX_QUIZ_DATA = [
     "answer": "정상, 요주의, 고정, 회수의문, 추정손실",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 59.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "금융투자업자는 분기마다 자산을 정상, 요주의, 고정, 회수의문, 추정손실의 5단계로 나눠요. 건강검진에서 정상부터 위험까지 등급을 매기는 것과 비슷해요."
   },
   {
     "id": 453,
@@ -6029,7 +6492,8 @@ window.OX_QUIZ_DATA = [
     "answer": "회수의문, 추정손실, 고정, 회수의문, 추정손실",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 59.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "5단계 중 회수의문과 추정손실은 돈을 받기 어려우니 빨리 상각(손실처리)하고, 고정·회수의문·추정손실은 받을 수 있는 금액을 적정하게 계산해야 해요."
   },
   {
     "id": 454,
@@ -6042,7 +6506,8 @@ window.OX_QUIZ_DATA = [
     "answer": "경영개선권고, 경영개선요구, 경영개선명령",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 60.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "순자본비율이 50~100%면 경영개선권고, 0~50%면 경영개선요구, 0% 미만이면 경영개선명령이에요. 비율이 낮을수록 더 강한 조치가 내려져요. 성적이 낮을수록 경고가 세지는 것과 같아요."
   },
   {
     "id": 455,
@@ -6055,7 +6520,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 60.jpg",
-    "explanation": "시장위험과 신용위험 둘 다 내포하는 경우에는 둘 다 반영한다."
+    "explanation": "시장위험과 신용위험 둘 다 내포하는 경우에는 둘 다 반영한다.",
+    "easyExplanation": "순자본비율을 계산할 때 시장위험과 신용위험이 함께 있는 자산은 두 위험을 모두 반영해요. 그래서 큰 위험 하나만 반영한다는 말은 틀렸어요. 두 가지 위험을 다 세어야 안전하게 판단할 수 있어요."
   },
   {
     "id": 456,
@@ -6068,7 +6534,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 60.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "순자본비율은 영업용순자본에서 총위험액을 뺀 뒤 필요유지자기자본으로 나눠서 구해요. 그래서 맞는 문장이에요. 쓸 수 있는 돈에서 위험을 빼고 기준 금액과 비교하는 거예요."
   },
   {
     "id": 457,
@@ -6081,7 +6548,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3개월, 80(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 60.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "외화유동성비율은 잔존만기 3개월 이내 외화부채 대비 외화자산 비율을 80% 이상으로 유지해야 해요. 곧 갚아야 할 외화빚에 대비해 외화를 충분히 들고 있으라는 뜻이에요."
   },
   {
     "id": 458,
@@ -6094,7 +6562,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 60.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "대주주와 그 특수관계인에게는 원칙적으로 신용공여가 금지돼요. 예외적으로 할 때도 재적이사 전원이 찬성해야 해요. 그래서 맞는 문장이에요. 회사 돈을 대주주가 마음대로 쓰지 못하게 하려는 거예요."
   },
   {
     "id": 459,
@@ -6107,7 +6576,8 @@ window.OX_QUIZ_DATA = [
     "answer": "2주, 2주, 7일",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 60.jpg",
-    "explanation": "출제빈도가 높으므로 잘 암기하여야 한다. 단, 금융투자업자가 제3자에게 업무를 위탁하는 경우 그 업무가 본질적 업무가 아닌"
+    "explanation": "출제빈도가 높으므로 잘 암기하여야 한다. 겸영업무와 부수업무는 영위 시작일부터 2주 이내 사후보고, 업무위탁은 실제 업무수행일 7일 전까지 사전보고한다.",
+    "easyExplanation": "겸영업무와 부수업무는 시작한 날부터 2주 안에 사후보고하고, 업무위탁은 실제 업무 시작 7일 전까지 미리 보고해요. 다른 일을 하면 나중에, 남에게 맡기면 미리 알린다고 기억하면 돼요."
   },
   {
     "id": 460,
@@ -6120,7 +6590,8 @@ window.OX_QUIZ_DATA = [
     "answer": "본질적 업무",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 60.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "금융투자업의 핵심인 본질적 업무를 다른 곳에 맡기려면, 맡는 곳도 그 업무에 필요한 인가나 등록을 갖춰야 해요. 자격 없는 사람에게 핵심 업무를 맡기면 안 되기 때문이에요."
   },
   {
     "id": 461,
@@ -6133,7 +6604,8 @@ window.OX_QUIZ_DATA = [
     "answer": "내부통제",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 60.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "준법감시인과 위험관리책임자의 업무 같은 내부통제 업무는 외부에 맡길 수 없어요. 회사 스스로 지켜야 할 안전장치이기 때문이에요. 브레이크를 남에게 맡길 수 없는 것과 같아요."
   },
   {
     "id": 462,
@@ -6146,7 +6618,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 60.jpg",
-    "explanation": "낮추는 것이 어려울 경우에는 해당 거래를 하여서는 안 된다."
+    "explanation": "낮추는 것이 어려울 경우에는 해당 거래를 하여서는 안 된다.",
+    "easyExplanation": "이해상충 위험을 낮추기 어려우면 준법감시인 승인으로도 해결되지 않고 거래를 하면 안 돼요. 그래서 틀린 문장이에요. 위험을 충분히 줄일 수 없다면 거래 자체를 포기하는 것이 원칙이에요."
   },
   {
     "id": 463,
@@ -6159,7 +6632,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 60.jpg",
-    "explanation": "선관주의 의무는 집합투자업·신탁업·투자자문·일임업 등 자산관리업자에게 적용된다."
+    "explanation": "선관주의 의무는 집합투자업·신탁업·투자자문·일임업 등 자산관리업자에게 적용된다.",
+    "easyExplanation": "선관주의 의무는 남의 재산을 맡아 관리하는 집합투자업, 신탁업, 투자자문업, 투자일임업 같은 자산관리업자에게 적용돼요. 그래서 맞는 문장이에요. 맡은 물건을 내 것보다 더 조심히 다루라는 의무예요."
   },
   {
     "id": 464,
@@ -6172,7 +6646,8 @@ window.OX_QUIZ_DATA = [
     "answer": "직접 규제",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 61.jpg",
-    "explanation": "선관주의 의무는 일반 규제이고, 사내·외 정보교류 금지는 정보교류차단장치(Chinese Wall)에 해당한다."
+    "explanation": "선관주의 의무는 일반 규제이고, 사내·외 정보교류 금지는 정보교류차단장치(Chinese Wall)에 해당한다.",
+    "easyExplanation": "선행매매 금지와 과당매매 금지는 특정 행위를 직접 금지하는 직접 규제예요. 선관주의 의무는 일반 규제, 정보교류 차단은 정보교류차단장치에 해당해요."
   },
   {
     "id": 465,
@@ -6185,7 +6660,8 @@ window.OX_QUIZ_DATA = [
     "answer": "설명의무",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 61.jpg",
-    "explanation": "금소법 제44조 제2항에 따라 설명의무 위반 시 금융상품판매업자등이 고의·과실 없음을 입증해야 하며, 다른 의무 위반도 금소법 제44조 제1항 및 민법상 일반 손해배상책임을 질 수 있다."
+    "explanation": "금소법 제44조 제2항에 따라 설명의무 위반 시 금융상품판매업자등이 고의·과실 없음을 입증해야 하며, 다른 의무 위반도 금소법 제44조 제1항 및 민법상 일반 손해배상책임을 질 수 있다.",
+    "easyExplanation": "금소법상 의무 중 위반 시 금융회사가 고의·과실이 없음을 증명해야 하는 것은 설명의무뿐이에요. 다른 의무 위반은 원칙대로 소비자가 증명해야 해요."
   },
   {
     "id": 466,
@@ -6198,6 +6674,7 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "explanation": "대리하여 계약을 체결할 수 없다(권유만 가능함).",
+    "easyExplanation": "투자권유대행인은 투자를 권유만 할 수 있고, 회사를 대신해 계약을 맺을 수는 없어요. 그래서 틀린 문장이에요. 홍보 도우미가 계약서에 대신 도장을 찍을 수 없는 것과 같아요.",
     "image": "증투 OX 퀴즈 - 61.jpg"
   },
   {
@@ -6211,6 +6688,7 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "explanation": "1사 전속계약만 가능하다.",
+    "easyExplanation": "투자권유대행인은 한 회사와만 위탁계약을 맺을 수 있어요. 여러 회사와 계약하면 책임과 관리가 불분명해지기 때문이에요. 그래서 틀린 문장이에요. 한 팀에만 소속된 선수라고 생각하면 돼요.",
     "image": "증투 OX 퀴즈 - 61.jpg"
   },
   {
@@ -6224,7 +6702,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 61.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "손실보전 약속은 원칙적으로 금지지만, 법으로 손실보전이나 이익보장이 허용된 신탁상품이나 정당한 사유가 있으면 가능해요. 그래서 맞는 문장이에요."
   },
   {
     "id": 468,
@@ -6237,7 +6716,8 @@ window.OX_QUIZ_DATA = [
     "answer": "변경 후 7일",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 61.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "표준약관에 따라 약관을 만들거나 바꾸면 변경 후 7일 안에 협회에 보고하면 돼요. 이미 검증된 표준약관을 따른 것이라 사후보고로 충분한 거예요."
   },
   {
     "id": 469,
@@ -6250,7 +6730,8 @@ window.OX_QUIZ_DATA = [
     "answer": "1개, 분기별, 월별",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 61.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "금융투자업자 임직원이 자기 돈으로 투자할 때는 자기 이름으로 1개 회사 계좌만 써야 하고, 매매내역은 분기별로 회사에 알려야 해요. 조사분석 담당자처럼 중요한 직무를 하는 사람은 월별로 더 자주 알려야 해요."
   },
   {
     "id": 470,
@@ -6263,7 +6744,8 @@ window.OX_QUIZ_DATA = [
     "answer": "자본금, 자기자본",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 61.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "외국 금융투자업자의 국내 지점에서는 영업기금을 자본금으로, 자본금·적립금·이월이익잉여금 합계를 자기자본으로 봐요. 국내 회사와 같은 기준으로 비교하기 위해서예요."
   },
   {
     "id": 471,
@@ -6276,7 +6758,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 61.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "외국 금융투자업자의 국내 지점은 영업기금과 부채를 합한 만큼의 자산을 국내에 둬야 해요. 문제가 생겨도 국내 고객이 돈을 돌려받을 수 있게 하려는 거예요. 그래서 맞는 문장이에요."
   },
   {
     "id": 472,
@@ -6289,7 +6772,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 61.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주문을 받을 때 자신이 투자매매업자인지 투자중개업자인지 미리 밝혀야 하고, 알리는 방법에는 제한이 없어요. 그래서 맞는 문장이에요. 말로 해도, 문서로 해도 괜찮아요."
   },
   {
     "id": 473,
@@ -6302,7 +6786,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 62.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "증권회사가 한 거래에서 자기가 상대방이 되면서 고객 중개인도 되는 자기계약은 금지예요. 다만 거래소 시장을 통하면 공정한 가격이 정해지니 허용돼요. 그래서 맞는 문장이에요."
   },
   {
     "id": 474,
@@ -6315,7 +6800,8 @@ window.OX_QUIZ_DATA = [
     "answer": "상장주권, 3개월",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 62.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "최선집행기준은 고객 주문을 가장 좋은 조건으로 처리하기 위한 기준으로, 상장주권 등에 적용되고 3개월마다 점검해야 해요. 가장 싸고 빠른 길을 정기적으로 다시 확인하는 것과 같아요."
   },
   {
     "id": 475,
@@ -6328,7 +6814,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3개월",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 62.jpg",
-    "explanation": "자기주식의 예외적 취득의 내용이다."
+    "explanation": "자기주식의 예외적 취득의 내용이다.",
+    "easyExplanation": "투자자가 증권사 자기주식 중 거래 단위보다 적은 주식을 팔겠다고 하면 시장 밖에서 사줄 수 있어요. 다만 이렇게 산 자기주식은 3개월 안에 처분해야 해요."
   },
   {
     "id": 476,
@@ -6341,7 +6828,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 62.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "증권회사는 고객이나 대리인의 주문 없이 고객 돈으로 마음대로 매매하면 안 돼요. 이를 임의매매 금지라고 해요. 그래서 맞는 문장이에요. 고객 돈의 주인은 고객이니까요."
   },
   {
     "id": 477,
@@ -6354,7 +6842,8 @@ window.OX_QUIZ_DATA = [
     "answer": "Front-running",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 62.jpg",
-    "explanation": "선행매매금지의 내용이다."
+    "explanation": "선행매매금지의 내용이다.",
+    "easyExplanation": "고객의 큰 주문을 알고 먼저 자기 계산으로 사고파는 행위는 Front-running(선행매매)이에요. 줄 서 있는 사람 정보를 보고 새치기하는 것과 비슷해요."
   },
   {
     "id": 478,
@@ -6367,7 +6856,8 @@ window.OX_QUIZ_DATA = [
     "answer": "24시간, Scalping",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 62.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "조사분석자료 내용이 확정된 때부터 공표 후 24시간이 지나기 전까지 그 종목을 자기 계산으로 매매하면 안 돼요. 이런 행위를 Scalping이라고 해요. 내가 쓴 추천 글로 먼저 이익을 보는 걸 막는 거예요."
   },
   {
     "id": 479,
@@ -6380,7 +6870,8 @@ window.OX_QUIZ_DATA = [
     "answer": "기업금융",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 62.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "조사분석 담당자에게 기업금융(IB) 업무 성과와 연결된 보수를 주면 안 돼요. 그러면 분석 자료가 회사 거래에 유리하게 쓰일 수 있기 때문이에요."
   },
   {
     "id": 480,
@@ -6393,7 +6884,8 @@ window.OX_QUIZ_DATA = [
     "answer": "녹취",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 62.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "고객 정보를 파악하면 서명, 기명날인, 녹취 등의 방법으로 고객 확인을 받아 보관하고 그 내용을 고객에게 바로 줘야 해요. 녹취는 통화를 녹음해 증거로 남기는 방법이에요."
   },
   {
     "id": 481,
@@ -6406,7 +6898,8 @@ window.OX_QUIZ_DATA = [
     "answer": "140(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 63.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "신용공여를 할 때는 빌려준 금액의 140% 이상에 해당하는 담보를 받아야 해요. 100만원을 빌려주면 140만원어치 이상 담보를 받는 셈이에요."
   },
   {
     "id": 1188,
@@ -6419,7 +6912,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 63.jpg",
-    "explanation": "상장주권은 당일종가, 상장채권은 둘 이상의 채권평가회사가 제공하는 가격정보를 기초로 투자매매업자 또는 투자중개업자가 정한다."
+    "explanation": "상장주권은 당일종가, 상장채권은 둘 이상의 채권평가회사가 제공하는 가격정보를 기초로 투자매매업자 또는 투자중개업자가 정한다.",
+    "easyExplanation": "담보로 받은 상장주권은 당일 종가로 평가하지만, 상장채권은 두 곳 이상의 채권평가회사 가격을 바탕으로 회사가 정한 가격으로 평가해요. 그래서 틀린 문장이에요."
   },
   {
     "id": 1189,
@@ -6432,7 +6926,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 63.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "신용 빚을 갚지 않으면 다음 영업일에 먼저 계좌의 현금으로 갚고, 그래도 부족하면 담보증권, 그 밖의 증권 순서로 필요한 만큼 팔아요. 그래서 맞는 문장이에요."
   },
   {
     "id": 483,
@@ -6445,7 +6940,8 @@ window.OX_QUIZ_DATA = [
     "answer": "경고",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 63.jpg",
-    "explanation": "투자주의종목은 신규의 신용거래를 할 수 있으며 대용증권으로도 사용할 수 있다."
+    "explanation": "투자주의종목은 신규의 신용거래를 할 수 있으며 대용증권으로도 사용할 수 있다.",
+    "easyExplanation": "투자경고종목, 투자위험종목, 관리종목은 신규 신용거래가 안 돼요. 투자주의종목은 비교적 위험이 낮아 신용거래가 가능해요. 경고 단계부터 빚내서 사는 걸 막는다고 기억하면 돼요."
   },
   {
     "id": 1191,
@@ -6458,7 +6954,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3개월",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 63.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "투자매매업자는 증권을 인수한 날부터 3개월 동안은 그 증권을 사게 하려고 고객에게 돈을 빌려주면 안 돼요. 팔기 어려운 증권을 빚내서 사게 하는 걸 막으려는 거예요."
   },
   {
     "id": 1192,
@@ -6471,7 +6968,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 63.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "고객이 맡긴 투자자예탁금은 회사 돈과 섞이지 않게 증권금융회사에 예치하거나 신탁해야 해요. 회사가 망해도 고객 돈은 보호되도록 하는 거예요. 그래서 맞는 문장이에요."
   },
   {
     "id": 485,
@@ -6484,7 +6982,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 63.jpg",
-    "explanation": "투자매매업자 또는 투지중개업자가 신틱업을 영위히는 경우에는 '신탁법,에도 불구하고 자기계약을 할 수 있다."
+    "explanation": "투자매매업자 또는 투자중개업자가 신탁업을 영위하는 경우에는 「신탁법」에도 불구하고 자기계약을 할 수 있다.",
+    "easyExplanation": "증권회사가 신탁업도 하고 있다면 예외적으로 자기 자신에게 투자자예탁금을 신탁하는 자기계약이 허용돼요. 그래서 자기계약을 할 수 없다는 말은 틀렸어요."
   },
   {
     "id": 486,
@@ -6497,7 +6996,8 @@ window.OX_QUIZ_DATA = [
     "answer": "증권신고서, 투자설명서",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 63.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "발행공시는 금융위원회에 내는 증권신고서와, 이후 투자자에게 주는 투자설명서로 이뤄져요. 신고서는 감독기관용, 설명서는 투자자용이라고 생각하면 쉬워요."
   },
   {
     "id": 487,
@@ -6510,7 +7010,8 @@ window.OX_QUIZ_DATA = [
     "answer": "6개월",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 63.jpg",
-    "explanation": "청약권유대상자 = 청약권유를 받은 자 + 합산대상 - 제외대상"
+    "explanation": "청약권유대상자 = 청약권유를 받은 자 + 합산대상 - 제외대상",
+    "easyExplanation": "공모인지 판단하는 50인을 셀 때는 청약 권유일 이전 6개월 안에 권유받은 사람까지 합쳐요. 여러 번 나눠서 권유해 공모 규제를 피하는 걸 막으려는 거예요."
   },
   {
     "id": 488,
@@ -6523,7 +7024,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 63.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "전문투자자, 신용평가업자, 5% 이상 주주, 계열회사, 임원, 우리사주조합원처럼 정보를 잘 아는 사람은 50인 계산에서 빠져요. 그래서 맞는 문장이에요."
   },
   {
     "id": 489,
@@ -6536,7 +7038,8 @@ window.OX_QUIZ_DATA = [
     "answer": "10억(원)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 64.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "과거 1년간 모은 금액이 10억원 미만인 소액공모는 증권신고서 대신 소액공모공시서류만 내면 돼요. 작은 규모라 절차를 가볍게 해 준 거예요. 큰 공모일수록 자세한 서류가 필요해요."
   },
   {
     "id": 490,
@@ -6549,7 +7052,8 @@ window.OX_QUIZ_DATA = [
     "answer": "증권의 발행인",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 64.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "증권신고서는 증권을 발행하는 회사(발행인)가 제출해요. 증권회사는 판매를 돕는 역할일 뿐이에요. 물건을 만든 사람이 설명서를 책임지는 것과 비슷하게, 증권을 만든 회사가 신고 책임을 져요."
   },
   {
     "id": 491,
@@ -6562,7 +7066,8 @@ window.OX_QUIZ_DATA = [
     "answer": "전매가능성",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 64.jpg",
-    "explanation": "전매가능성이 있으면 간주모집에 해당된다."
+    "explanation": "전매가능성이 있으면 간주모집에 해당된다.",
+    "easyExplanation": "채권 등이 50매 이상 발행되거나 나중에 50매 이상으로 쪼개질 수 있으면, 여러 사람에게 다시 팔릴 수 있는 전매가능성이 있다고 봐요. 그래서 모집으로 보고 증권신고서를 내야 해요."
   },
   {
     "id": 492,
@@ -6575,7 +7080,8 @@ window.OX_QUIZ_DATA = [
     "answer": "1년",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 64.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "50매 미만으로 발행하면서 발행 후 1년 동안 쪼개지 못하게 하는 특약을 적으면 전매가능성이 없다고 봐요. 여러 사람에게 퍼지지 않게 막은 거예요."
   },
   {
     "id": 493,
@@ -6588,7 +7094,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 64.jpg",
-    "explanation": "일반사무관리회사와 감정평가사는 제외된다(기출에 빈번한 지문이다)."
+    "explanation": "일반사무관리회사와 감정평가사는 제외된다(기출에 빈번한 지문이다).",
+    "easyExplanation": "증권분석기관에는 인수업무 등을 한 자, 신용평가업자, 회계법인, 채권평가회사가 포함되지만 일반사무관리회사와 감정평가사는 빠져요. 그래서 틀린 문장이에요."
   },
   {
     "id": 494,
@@ -6601,7 +7108,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 64.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "증권분석기관과 분석 대상 회사가 서로 자본금의 3% 이상을 출자하고 있으면 증권분석을 할 수 없어요. 가까운 관계라 공정한 평가가 어렵기 때문이에요."
   },
   {
     "id": 495,
@@ -6614,7 +7122,8 @@ window.OX_QUIZ_DATA = [
     "answer": "증권신고서",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 64.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "투자설명서는 증권신고서와 다른 내용을 쓰거나 내용을 빠뜨리면 안 돼요. 다만 회사 비밀처럼 생략이 필요한 내용은 뺄 수 있어요. 같은 이야기를 두 문서에서 다르게 하면 안 된다는 뜻이에요."
   },
   {
     "id": 496,
@@ -6627,7 +7136,8 @@ window.OX_QUIZ_DATA = [
     "answer": "1(회)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 64.jpg",
-    "explanation": "자본시장법 시행령 제131조 제2항에 따라 1년마다 1회 이상 다시 고친 투자설명서 및 간이투자설명서를 제출하여야 한다."
+    "explanation": "자본시장법 시행령 제131조 제2항에 따라 1년마다 1회 이상 다시 고친 투자설명서 및 간이투자설명서를 제출하여야 한다.",
+    "easyExplanation": "개방형 펀드와 파생결합증권 발행인은 투자설명서를 1년마다 1회 이상 고쳐서 다시 내야 해요. 계속 판매되는 상품이라 정보를 최신으로 유지해야 하기 때문이에요."
   },
   {
     "id": 497,
@@ -6640,7 +7150,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 64.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "펀드는 핵심만 담은 간이투자설명서를 쓸 수 있어요. 하지만 투자자가 정식 투자설명서를 원하면 그걸 줘야 해요. 그래서 맞는 문장이에요. 요약본과 전체본 중 고객이 고를 수 있는 셈이에요."
   },
   {
     "id": 498,
@@ -6653,7 +7164,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 65.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "전문투자자처럼 투자를 잘 아는 사람에게는 투자설명서를 주지 않아도 될 수 있어요. 그래서 맞는 문장이에요. 이미 내용을 잘 아는 사람에게 설명서를 강요하지 않는 거예요."
   },
   {
     "id": 1207,
@@ -6666,7 +7178,8 @@ window.OX_QUIZ_DATA = [
     "answer": "90(일), 45(일)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 65.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "상장회사는 사업보고서를 사업연도가 끝난 후 90일 안에, 반기·분기보고서는 끝난 날부터 45일 안에 내야 해요. 1년 성적표는 석 달, 중간 성적표는 한 달 반 안에 낸다고 기억하면 돼요."
   },
   {
     "id": 1208,
@@ -6679,7 +7192,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 65.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주주 500인 기준으로 사업보고서를 내던 회사도 증권 소유자가 300인 미만으로 줄면 면제돼요. 다만 줄어든 해의 사업보고서는 내야 해요. 그래서 맞는 문장이에요."
   },
   {
     "id": 1209,
@@ -6692,7 +7206,8 @@ window.OX_QUIZ_DATA = [
     "answer": "주요사항보고서",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 65.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "어음 부도나 영업 정지처럼 중요한 일이 생기면 주요사항보고서를 금융위원회에 내야 해요. 투자자에게 큰 영향을 주는 일을 바로 알리기 위해서예요."
   },
   {
     "id": 1210,
@@ -6705,7 +7220,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 65.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "자기주식을 사거나 팔기로 결의하면 주가에 영향을 줄 수 있어서 주요사항보고서를 내야 해요. 그래서 맞는 문장이에요. 회사가 자기 주식을 사고판다는 건 투자자들이 꼭 알아야 할 중요한 소식이에요."
   },
   {
     "id": 501,
@@ -6718,7 +7234,8 @@ window.OX_QUIZ_DATA = [
     "answer": "조회(공시)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 65.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "수시공시에는 주요경영사항 신고·공시, 자율공시, 그리고 거래소가 물어보면 답하는 조회공시가 있어요. 거래소가 '이 소문 사실인가요?'라고 묻는 게 조회공시예요."
   },
   {
     "id": 502,
@@ -6731,7 +7248,8 @@ window.OX_QUIZ_DATA = [
     "answer": "다음날",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 65.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "자율공시는 회사가 스스로 판단해서 알리고 싶은 정보를 공시하는 제도로, 사유가 생긴 다음 날까지 신고하면 돼요. 의무가 아닌 자발적 공시라서 비교적 여유 있게 기한을 준 거예요."
   },
   {
     "id": 503,
@@ -6744,7 +7262,8 @@ window.OX_QUIZ_DATA = [
     "answer": "조회공시, 다음날 오전",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 65.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "소문이나 주가 급변이 있을 때 거래소가 회사에 사실 여부를 묻고 회사가 답하는 것이 조회공시예요. 오전에 요구받으면 당일 오후까지, 오후에 요구받으면 다음날 오전까지 답해야 해요."
   },
   {
     "id": 504,
@@ -6757,7 +7276,8 @@ window.OX_QUIZ_DATA = [
     "answer": "공정공시, 제공하기 전에",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 66.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "공정공시는 회사가 중요 정보를 특정인에게만 먼저 주려 할 때, 주기 전에 시장 전체에 공시하게 하는 제도예요. 반 친구 한 명에게만 시험 정보를 주지 말고 모두에게 먼저 알리라는 뜻이에요."
   },
   {
     "id": 505,
@@ -6770,7 +7290,8 @@ window.OX_QUIZ_DATA = [
     "answer": "6개월, 10(인), 5",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 66.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "6개월 동안 증권시장 밖에서 10인 이상에게서 주식을 사서 5% 이상을 갖게 되면 공개매수를 해야 해요. 몰래 많이 사 모으지 말고 공개적으로 사라는 거예요."
   },
   {
     "id": 506,
@@ -6783,7 +7304,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 66.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주식매수청구권 행사로 회사가 사는 경우나 소각 목적으로 사는 경우 등은 공개매수 요건에 해당해도 공개매수가 면제돼요. 그래서 맞는 문장이에요. 법에서 정한 특별한 사유라서 예외를 인정해요."
   },
   {
     "id": 1217,
@@ -6796,7 +7318,8 @@ window.OX_QUIZ_DATA = [
     "answer": "20(일), 60(일), 금지되며",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 66.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "공개매수는 20일 이상 60일 이내로 해야 하고, 그 기간에는 따로 주식을 사면 안 돼요. 모든 주주에게 같은 가격으로 공평하게 사야 하기 때문이에요."
   },
   {
     "id": 1218,
@@ -6809,7 +7332,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 66.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "공개매수자는 응모한 주식을 기간이 끝난 다음 날 이후 바로 사야 해요. 다만 응모가 목표보다 적을 때 사지 않는다는 조건을 미리 공고했다면 그 조건대로 할 수 있어요. 그래서 맞는 문장이에요."
   },
   {
     "id": 508,
@@ -6822,7 +7346,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 66.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "공개매수는 공고한 뒤 원칙적으로 철회할 수 없어요. 다만 대항공개매수가 생기거나 공개매수자가 사망·해산·파산하는 등의 경우에는 기간 말일까지 철회할 수 있어요. 그래서 맞는 문장이에요."
   },
   {
     "id": 509,
@@ -6835,6 +7360,7 @@ window.OX_QUIZ_DATA = [
     "answer": "5(일), 1, 5(일), 10(일)",
     "oxAnswer": null,
     "explanation": "자본시장법 시행령 제154조상 5%룰 보고기한은 경영권 영향 목적 5일, 일반투자목적 10일, 단순투자목적 및 특례적용 전문투자자는 다음 달 10일까지이다.",
+    "easyExplanation": "상장회사 주식을 5% 이상 갖게 되면 5일 안에 보고하고, 이후 1% 이상 변하면 5일 안에 다시 보고해요. 단순투자목적 등 특례 대상은 다음달 10일까지 보고하는 식으로 기한이 늘어나요.",
     "image": "증투 OX 퀴즈 - 66.jpg"
   },
   {
@@ -6848,6 +7374,7 @@ window.OX_QUIZ_DATA = [
     "answer": "5(일), 의결권, 6개월",
     "oxAnswer": null,
     "explanation": "5일은 냉각기간에 해당된다.",
+    "easyExplanation": "경영권에 영향을 주려는 목적으로 보고한 사람은 보고 후 5일까지 주식을 더 사거나 의결권을 쓸 수 없어요. 이를 어기면 6개월 안에 처분 명령을 받을 수 있어요. 잠시 숨 고르는 냉각기간이에요.",
     "image": "증투 OX 퀴즈 - 67.jpg"
   },
   {
@@ -6861,6 +7388,7 @@ window.OX_QUIZ_DATA = [
     "answer": "위임장용지, 참고서류, 10(인)",
     "oxAnswer": null,
     "explanation": null,
+    "easyExplanation": "의결권 대리행사를 권유할 때는 위임장 용지와 참고서류를 줘야 해요. 10인 미만에게만 권유하면 이 제도로 보지 않아요. 친구 몇 명에게 부탁하는 정도는 규제하지 않는 거예요.",
     "image": "증투 OX 퀴즈 - 67.jpg"
   },
   {
@@ -6874,6 +7402,7 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "explanation": null,
+    "easyExplanation": "국가기간산업처럼 중요한 공공적 법인은 그 회사 자신만 의결권 대리행사를 권유할 수 있어요. 외부 세력이 경영권을 흔드는 걸 막으려는 거예요. 그래서 맞는 문장이에요.",
     "image": "증투 OX 퀴즈 - 67.jpg"
   },
   {
@@ -6887,6 +7416,7 @@ window.OX_QUIZ_DATA = [
     "answer": "단일의",
     "oxAnswer": null,
     "explanation": "이 내용의 취지는 인가된 제도권이 아니면 다수를 대상으로 한 매매거래는 불법이므로 영업을 금지한다는 뜻이다.",
+    "easyExplanation": "거래소나 ATS 밖에서 장외거래를 할 때는 K-OTC 등 예외를 빼고는 한 명의 매도자와 한 명의 매수자가 1:1로 거래해야 해요. 허가받지 않은 곳에서 여러 사람을 모아 거래하면 안 되기 때문이에요.",
     "image": "증투 OX 퀴즈 - 67.jpg"
   },
   {
@@ -6900,6 +7430,7 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "explanation": null,
+    "easyExplanation": "증권 대차거래를 중개할 때는 빌리는 사람에게 담보를 받아야 해요. 다만 당사자끼리 조건을 따로 정하고 회사가 필요하다고 인정하면 담보 없이도 가능해요. 그래서 맞는 문장이에요.",
     "image": "증투 OX 퀴즈 - 67.jpg"
   },
   {
@@ -6913,6 +7444,7 @@ window.OX_QUIZ_DATA = [
     "answer": "둘(2), 지급보증",
     "oxAnswer": null,
     "explanation": null,
+    "easyExplanation": "기업어음(CP)은 회사가 짧게 돈을 빌릴 때 쓰는 증서예요. 믿을 만한지 두 곳 이상의 신용평가회사에게 점수를 받아야 하고, 증권회사가 대신 갚아주겠다는 지급보증을 해서는 안 돼요. 보증을 서면 위험이 증권회사로 넘어오기 때문이에요.",
     "image": "증투 OX 퀴즈 - 67.jpg"
   },
   {
@@ -6926,6 +7458,7 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "explanation": null,
+    "easyExplanation": "장외파생상품은 위험이 큰 상품이라서 일반투자자는 아무 때나 거래할 수 없어요. 갖고 있는 자산의 가격 변동 위험을 줄이려는 위험회피 목적일 때만 거래할 수 있어서 맞는 문장이에요. 보험처럼 쓰는 경우만 허락하는 셈이에요.",
     "image": "증투 OX 퀴즈 - 67.jpg"
   },
   {
@@ -6939,6 +7472,7 @@ window.OX_QUIZ_DATA = [
     "answer": "150",
     "oxAnswer": null,
     "explanation": null,
+    "easyExplanation": "회사의 여유 자본이 필요한 자기자본의 150%보다 적으면 체력이 약하다고 봐요. 그래서 그 상태가 나아질 때까지 새 장외파생상품 거래를 멈추고, 이미 한 거래를 정리하거나 위험을 줄이는 일만 해야 해요.",
     "image": "증투 OX 퀴즈 - 67.jpg"
   },
   {
@@ -6952,7 +7486,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 68.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "장외파생상품은 위험이 크기 때문에 거래할 때마다 파생상품업무책임자의 허락을 받아야 해요. 다만 미리 약속한 계약조건대로 거래하는 경우는 이미 검토가 끝난 셈이라 매번 승인받지 않아도 돼서 맞는 문장이에요."
   },
   {
     "id": 1712,
@@ -6965,7 +7500,8 @@ window.OX_QUIZ_DATA = [
     "answer": "40",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 68.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "한국전력 같은 공공적 법인은 나라에 중요한 회사라서 외국인이 너무 많이 가지면 곤란해요. 그래서 외국인과 외국법인이 전부 합쳐서 그 회사 주식의 40%까지만 살 수 있도록 한도를 정해 두었어요."
   },
   {
     "id": 1713,
@@ -6978,7 +7514,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 68.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회사의 숨은 중요한 정보를 이용해 몰래 돈을 버는 것은 금지예요. 주식으로 바꿀 수 있는 전환사채, 신주를 살 권리가 붙은 신주인수권부사채, 교환사채, 이익참가부사채도 주가와 연결되어 있어서 규제 대상에 들어가요."
   },
   {
     "id": 1714,
@@ -6991,7 +7528,8 @@ window.OX_QUIZ_DATA = [
     "answer": "내부자, 준내부자, 정보수령자",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 68.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "아직 공개되지 않은 회사 정보를 이용하면 안 되는 사람은 세 부류예요. 회사 안 사람인 내부자, 회사와 계약 등으로 정보를 알게 된 준내부자, 그리고 이들에게서 정보를 전해 들은 정보수령자예요."
   },
   {
     "id": 1715,
@@ -7004,7 +7542,8 @@ window.OX_QUIZ_DATA = [
     "answer": "단기매매차익반환",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 68.jpg",
-    "explanation": "미공개정보 이용 여부와 관계없이 적용된다."
+    "explanation": "미공개정보 이용 여부와 관계없이 적용된다.",
+    "easyExplanation": "회사 임원이나 큰 주주가 주식을 산 뒤 6개월 안에 팔거나, 판 뒤 6개월 안에 다시 사서 이익을 내면 그 이익을 회사에 돌려줘야 해요. 정보를 실제로 썼는지 묻지 않고 돌려받는 제도라서 단기매매차익반환이라고 불러요."
   },
   {
     "id": 1716,
@@ -7017,7 +7556,8 @@ window.OX_QUIZ_DATA = [
     "answer": "1,000(주), 1천만(원)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 68.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "상장회사 임원이나 큰 주주는 주식 보유가 바뀌면 5영업일 안에 알려야 해요. 다만 아주 작은 변화까지 매번 보고하면 번거로우니, 누적 1천주 이상 또는 1천만원 이상 바뀐 경우에 보고하도록 기준을 두었어요."
   },
   {
     "id": 1717,
@@ -7030,7 +7570,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 68.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "같은 종류의 장내파생상품을 정해진 수량 이상 가지게 되면 시장에 큰 영향을 줄 수 있어요. 그래서 5일 안에 보고하고, 그 뒤 보유량이 정해진 수량 이상 바뀌어도 다시 5일 안에 보고해야 해서 맞는 문장이에요."
   },
   {
     "id": 1718,
@@ -7043,7 +7584,8 @@ window.OX_QUIZ_DATA = [
     "answer": "위장거래에 의한 시세조종, 현실거래에 의한 시세조종, 허위표시 등에 의한 시세조종, 가격고정 또는 안정조작 행위, 현·선 연계 시세조종행위",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 68.jpg",
-    "explanation": "가격고정·안정조작 중 인수업무의 일환으로 허용되는 행위는 제외된다."
+    "explanation": "가격고정·안정조작 중 인수업무의 일환으로 허용되는 행위는 제외된다.",
+    "easyExplanation": "시세조종은 가격을 일부러 움직여 남을 속이는 행동이에요. 서로 짜고 하는 위장거래, 실제 매매로 가격을 끌어올리는 현실거래, 거짓 소문을 퍼뜨리는 허위표시, 가격을 묶어두는 가격고정·안정조작, 현물과 선물을 엮는 연계 시세조종이 있어요."
   },
   {
     "id": 1719,
@@ -7056,7 +7598,8 @@ window.OX_QUIZ_DATA = [
     "answer": "통정매매, 가장매매",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 68.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "위장거래는 진짜 거래가 아닌데 거래가 활발한 척 꾸미는 것이에요. 다른 사람과 미리 짜고 사고파는 통정매매와, 혼자서 주인이 바뀌지 않는 거짓 매매를 하는 가장매매 두 가지가 있어요."
   },
   {
     "id": 1720,
@@ -7069,7 +7612,8 @@ window.OX_QUIZ_DATA = [
     "answer": "20(일)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 69.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "새 주식을 팔 때 가격이 갑자기 떨어지면 투자자가 피해를 볼 수 있어요. 그래서 청약기간이 끝나기 20일 전부터 끝나는 날까지는 가격을 안정시키는 매매를 예외적으로 허용해요. 물건 출시 직전 가격을 지켜주는 것과 비슷해요."
   },
   {
     "id": 1721,
@@ -7082,7 +7626,8 @@ window.OX_QUIZ_DATA = [
     "answer": "가장매매",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 69.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "가장매매는 실제로 주인이 바뀌지 않는데 사고판 것처럼 꾸미는 거래예요. 다른 사람과 짜고 하는 통정매매와 달리, 권리 이전이 목적이 아닌 겉모습만 거래인 것이 특징이라 답은 가장매매예요."
   },
   {
     "id": 1722,
@@ -7095,7 +7640,8 @@ window.OX_QUIZ_DATA = [
     "answer": "정보이용형",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 69.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "예전 규제로는 정보를 직접 들은 사람만 처벌하기 쉬웠어요. 정보이용형 시장질서교란행위 규정은 두 번, 세 번 건너 정보를 들은 사람까지도 규제할 수 있게 넓혔어요. 소문이 여러 사람을 거쳐도 책임을 물을 수 있는 거예요."
   },
   {
     "id": 1723,
@@ -7108,7 +7654,8 @@ window.OX_QUIZ_DATA = [
     "answer": "시세관여형",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 69.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "시세관여형 교란행위는 돈을 벌려는 목적이나 남을 끌어들이려는 목적이 없어도 시장 가격을 어지럽히면 과징금을 물려요. 일부러 했는지 따지지 않고 결과로 판단하는 규제라서 답은 시세관여형이에요."
   },
   {
     "id": 1724,
@@ -7121,7 +7668,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 69.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "기존 시세조종 규제는 부당이득 같은 목적이 있어야 처벌할 수 있었어요. 시세관여형 교란행위는 그런 목적이 없어도 가격을 어지럽히면 규제할 수 있어서 맞는 문장이에요. 장난으로 했어도 결과가 나쁘면 책임을 지는 셈이에요."
   },
   {
     "id": 1725,
@@ -7134,7 +7682,8 @@ window.OX_QUIZ_DATA = [
     "answer": "1.5배, 5억(원), 과징금",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 69.jpg",
-    "explanation": "시세조종행위나 부정거래행위의 벌금과 구분한다."
+    "explanation": "시세조종행위나 부정거래행위의 벌금과 구분한다.",
+    "easyExplanation": "시장질서교란행위를 하면 원칙적으로 5억원 이하 과징금을 내요. 그런데 얻은 이익의 1.5배가 5억원보다 크면 그 금액까지 과징금을 물릴 수 있어요. 형사처벌인 벌금이 아니라 행정적인 돈 벌칙인 과징금이에요."
   },
   {
     "id": 1726,
@@ -7147,7 +7696,8 @@ window.OX_QUIZ_DATA = [
     "answer": "1(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 69.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "어떤 회사 주식을 5% 이상 가지게 되면 공시하고, 그 뒤에 보유비율이 1% 이상 바뀌면 다시 알려야 해요. 큰 주주의 움직임을 다른 투자자도 알 수 있게 하려는 규칙이에요."
   },
   {
     "id": 1727,
@@ -7160,7 +7710,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 69.jpg",
-    "explanation": "일반투자목적은 변동일부터 10일 이내에 보고한다. 단순투자목적인 경우에는 다음 달 10일 이내에 보고한다."
+    "explanation": "일반투자목적은 변동일부터 10일 이내에 보고한다. 단순투자목적인 경우에는 다음 달 10일 이내에 보고한다.",
+    "easyExplanation": "경영권과 상관없는 일반투자 목적이라도 일반투자자는 변동이 생긴 날부터 10일 안에 보고해야 해요. 다음 달 10일까지 늦게 보고할 수 있는 것은 단순투자 목적 등 일부 경우뿐이라서 틀린 문장이에요."
   },
   {
     "id": 1728,
@@ -7173,7 +7724,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 69.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "국민연금 같은 특례적용 전문투자자는 경영권을 노리지 않고 스튜어드십 코드에 따라 주주활동을 하는 경우가 많아요. 이런 경우는 부담을 덜어주려고 변동이 있던 달의 다음 달 10일까지 보고하면 돼서 맞는 문장이에요."
   },
   {
     "id": 1729,
@@ -7186,7 +7738,8 @@ window.OX_QUIZ_DATA = [
     "answer": "5(일)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 70.jpg",
-    "explanation": "냉각기간에 해당한다."
+    "explanation": "냉각기간에 해당한다.",
+    "easyExplanation": "경영권에 영향을 주겠다고 보고한 사람은 보고 후 5일 동안 주식을 더 사거나 의결권을 쓸 수 없어요. 이를 냉각기간이라고 해요. 다른 주주들이 상황을 파악하고 대비할 시간을 주려는 것이에요."
   },
   {
     "id": 1730,
@@ -7199,7 +7752,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 70.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "금융감독원이 회사에 현장검사를 나갈 때는 보통 검사 1주일 전까지 미리 알려줘요. 하지만 미리 알리면 자료를 숨기거나 없앨 우려가 있을 때는 예고 없이 갈 수 있어서 맞는 문장이에요."
   },
   {
     "id": 1731,
@@ -7212,7 +7766,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 70.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "제재를 받은 금융회사나 직원은 억울하면 이의신청을 할 수 있어요. 하지만 그 결과에 대해 또다시 이의신청하는 것은 안 돼요. 끝없이 반복되면 절차가 끝나지 않기 때문에 한 번만 허락하는 거예요."
   },
   {
     "id": 1732,
@@ -7225,7 +7780,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 70.jpg",
-    "explanation": "미공개정보 이용, 시세조종, 내부자의 단기매매차익 취득, 상장법인의 공시의무 위반 등이 주요 조사 대상이다."
+    "explanation": "미공개정보 이용, 시세조종, 내부자의 단기매매차익 취득, 상장법인의 공시의무 위반 등이 주요 조사 대상이다.",
+    "easyExplanation": "자본시장 조사는 주로 미공개정보 이용, 시세조종, 단기매매차익, 공시 위반처럼 주식시장의 공정성을 해치는 일을 다뤄요. 임직원의 횡령은 일반 범죄 수사 영역이라 주요 조사 대상이 아니어서 틀린 문장이에요."
   },
   {
     "id": 512,
@@ -7238,7 +7794,8 @@ window.OX_QUIZ_DATA = [
     "answer": "금융소비자보호법, 투자경험",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 71.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "투자자가 누구인지 확인하고 정보를 파악하는 의무는 금융소비자보호법에 있어요. 일반투자자에게 권유하기 전에 투자목적, 재산상황, 투자경험을 물어봐야 해요. 옷을 추천하기 전에 치수와 취향을 묻는 것과 같아요."
   },
   {
     "id": 513,
@@ -7251,7 +7808,8 @@ window.OX_QUIZ_DATA = [
     "answer": "적정성의 원칙",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 71.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "적정성의 원칙은 고객이 먼저 상품을 사겠다고 할 때, 판매자가 권유하지 않았더라도 그 상품이 고객에게 맞는지 정보를 파악하는 것이에요. 권유할 때 적용되는 적합성 원칙과 달라서 답은 적정성의 원칙이에요."
   },
   {
     "id": 514,
@@ -7264,7 +7822,8 @@ window.OX_QUIZ_DATA = [
     "answer": "협회의 인터넷 홈페이지",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 71.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "상품이 맞지 않는 고객이나 권유를 원하지 않는 고객에게 판 실적은 투명하게 공개해야 해요. 그래서 금융투자협회 인터넷 홈페이지에 공시하도록 했어요. 여러 회사 실적을 한곳에서 비교할 수 있게 하려는 거예요."
   },
   {
     "id": 515,
@@ -7277,7 +7836,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 71.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "투자설명서에서 중요한 내용은 그냥 작은 글씨로 묻어두면 안 돼요. 기호, 색깔, 굵고 큰 글자로 눈에 잘 띄게 써야 해서 맞는 문장이에요. 약 설명서에서 부작용을 빨간 글씨로 강조하는 것과 비슷해요."
   },
   {
     "id": 516,
@@ -7290,7 +7850,8 @@ window.OX_QUIZ_DATA = [
     "answer": "신용융자거래, 유사해외통화선물거래, 핵심",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 71.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "위험하고 복잡한 상품을 일반투자자가 거래할 때는 핵심만 쉽게 정리한 핵심설명서를 추가로 줘야 해요. 빚을 내서 주식을 사는 신용융자거래와 외국 돈 선물을 사고파는 유사해외통화선물거래도 그 대상이에요."
   },
   {
     "id": 517,
@@ -7303,6 +7864,7 @@ window.OX_QUIZ_DATA = [
     "answer": "최초로, 최초로",
     "oxAnswer": null,
     "explanation": null,
+    "easyExplanation": "ELW나 ETN은 구조가 복잡해서 일반투자자가 처음 거래할 때 서명 등으로 매매 의사를 따로 확인해요. 변동성지수와 연계된 ETN도 처음 거래할 때 가격이 크게 출렁일 수 있다고 알리고 다시 확인하니 둘 다 최초로예요.",
     "image": "증투 OX 퀴즈 - 71.jpg"
   },
   {
@@ -7316,7 +7878,8 @@ window.OX_QUIZ_DATA = [
     "answer": "1(시간), 3(시간)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 72.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "개인이 선물·옵션을 처음 하려면 먼저 공부와 연습을 해야 해요. 파생상품 교육을 1시간 이상 듣고, 실제 돈 없이 연습하는 모의거래를 3시간 이상 해야 해요. 운전면허 필기와 연습 주행을 먼저 하는 것과 비슷해요."
   },
   {
     "id": 1236,
@@ -7329,7 +7892,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 72.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "이미 파생상품 일을 1년 이상 했고 관련 자격시험에도 합격한 사람은 충분히 알고 있다고 봐요. 그래서 사전 교육과 모의거래를 면제해 줘서 맞는 문장이에요. 경력자에게 초보 교육을 다시 시키지 않는 것과 같아요."
   },
   {
     "id": 1237,
@@ -7342,7 +7906,8 @@ window.OX_QUIZ_DATA = [
     "answer": "7(영업일)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 72.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "금융상품을 판 뒤에는 판매 과정이 규칙대로 잘 이뤄졌는지 고객에게 직접 확인해야 해요. 이 확인은 7영업일 안에 해야 해요. 물건을 산 뒤 설명을 제대로 들었는지 묻는 확인 전화와 비슷해요."
   },
   {
     "id": 520,
@@ -7355,7 +7920,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 72.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "하루에 여러 번 사고파는 일중매매는 손실 위험이 커요. 그래서 주식, ELW, ETN, 장내파생상품 계좌를 만들 때 위험 설명서를 주고 서명을 받아야 하고, 홈페이지와 거래 화면에도 게시해야 해서 맞는 문장이에요."
   },
   {
     "id": 1239,
@@ -7368,7 +7934,8 @@ window.OX_QUIZ_DATA = [
     "answer": "시스템",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 72.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "시스템매매는 컴퓨터 프로그램이 정해진 규칙대로 자동으로 사고파는 방식이에요. 프로그램을 잘 모르고 쓰면 큰 손실이 날 수 있어서, 회사는 고객이 사전교육을 받았는지 확인해야 해요."
   },
   {
     "id": 1240,
@@ -7381,7 +7948,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 72.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "펀드를 파는 회사가 자기와 같은 그룹 회사의 펀드를 권하면 공정하지 않을 수 있어요. 그래서 그 운용사가 계열회사라는 사실을 고객에게 꼭 알려야 해서 맞는 문장이에요. 이해관계를 숨기지 말라는 뜻이에요."
   },
   {
     "id": 522,
@@ -7394,7 +7962,8 @@ window.OX_QUIZ_DATA = [
     "answer": "화상권유(판매)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 72.jpg",
-    "explanation": "(1) 방문판매: 금융투자회사의 영업소, 지점, 출장소 등 사업장 외의 장소로 고객을 방문하여 상품을 판매하는 방식. (2) 전화권"
+    "explanation": "(1) 방문판매: 금융투자회사의 영업소, 지점, 출장소 등 사업장 외의 장소로 고객을 방문하여 상품을 판매하는 방식. (2) 전화권유판매: 전화를 이용하여 고객에게 상품을 판매하는 방식. (3) 화상권유판매: 영상통화, 컴퓨터시스템 등의 매체를 활용하여 고객과 방문판매인력이 화상을 통해 상호 간에 얼굴을 보면서 실시간 대화를 통해 상품을 판매하는 방식.",
+    "easyExplanation": "방문판매등은 영업점 밖에서 고객을 만나 파는 방문판매, 전화로 권유하는 전화권유판매, 그리고 영상통화 등으로 얼굴을 보며 대화하는 화상권유판매로 나뉘어요. 그래서 빈칸은 화상권유예요."
   },
   {
     "id": 1242,
@@ -7407,7 +7976,8 @@ window.OX_QUIZ_DATA = [
     "answer": "녹취",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 73.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "일반투자자를 전문투자자로 바꾸면 보호 규정이 적용되지 않아요. 그래서 이 사실을 설명하고, 고객이 이해했다는 것을 녹취나 녹화로 남겨야 해요. 나중에 몰랐다는 분쟁을 막으려는 증거예요."
   },
   {
     "id": 1243,
@@ -7420,7 +7990,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 73.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "전문투자자 지정 기간이 끝나거나 고객이 다시 일반투자자로 대우받겠다고 서면으로 알리면, 회사는 특별한 이유가 없는 한 일반투자자로 바꾸고 바로 알려줘야 해요. 고객의 선택을 존중하는 규칙이라 맞는 문장이에요."
   },
   {
     "id": 524,
@@ -7433,7 +8004,8 @@ window.OX_QUIZ_DATA = [
     "answer": "2(년)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 73.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회사가 지정한 전문투자자 자격은 지정된 날부터 2년 동안 유효해요. 기간이 지나면 다시 확인해야 해요. 자격증에 유효기간이 있는 것과 비슷하다고 생각하면 쉬워요."
   },
   {
     "id": 1245,
@@ -7446,7 +8018,8 @@ window.OX_QUIZ_DATA = [
     "answer": "증권투자권유대행인",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 73.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "증권투자권유대행인은 증권과 MMF형 CMA 매매를 권유하고, 투자자문·투자일임·신탁계약 체결도 권유할 수 있어요. 펀드투자권유대행인은 펀드만 권유할 수 있어서 답은 증권투자권유대행인이에요."
   },
   {
     "id": 1246,
@@ -7459,7 +8032,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 73.jpg",
-    "explanation": "제3자가 작성한 조사분석자료에는 작성자의 성명 또는 법인명을 기재하여야 한다."
+    "explanation": "제3자가 작성한 조사분석자료에는 작성자의 성명 또는 법인명을 기재하여야 한다.",
+    "easyExplanation": "다른 사람이 쓴 조사분석자료를 공표할 때는 누가 썼는지 밝혀야 해요. 작성자의 이름이나 법인명을 적어야 투자자가 출처를 알 수 있으니, 적으면 안 된다는 문장은 틀렸어요."
   },
   {
     "id": 1247,
@@ -7472,7 +8046,8 @@ window.OX_QUIZ_DATA = [
     "answer": "기업금융(IB)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 73.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "조사분석 부서와 기업금융(IB) 부서가 직접 자료를 주고받으면 이해관계 때문에 분석이 왜곡될 수 있어요. 그래서 둘 사이 자료교환은 반드시 준법감시부서를 거쳐야 해요. 중간에 심판을 두는 셈이에요."
   },
   {
     "id": 1248,
@@ -7485,7 +8060,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 73.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "조사분석 부서 임원이 기업금융이나 회사 자기 돈 운용 업무까지 맡으면 분석이 회사 이익 쪽으로 기울 수 있어요. 그래서 겸직을 금지하되, 임원 수가 적어 어쩔 수 없는 경우만 예외로 해서 맞는 문장이에요."
   },
   {
     "id": 1249,
@@ -7498,7 +8074,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 73.jpg",
-    "explanation": "자신이 발행한 주식을 기초자산으로 하는 주식선물·주식옵션·주식워런트증권에 대한 조사분석자료도 공표하거나 제공할 수 없다."
+    "explanation": "자신이 발행한 주식을 기초자산으로 하는 주식선물·주식옵션·주식워런트증권에 대한 조사분석자료도 공표하거나 제공할 수 없다.",
+    "easyExplanation": "자기 회사가 발행한 상품을 스스로 분석해 공표하면 객관적이기 어려워요. 그래서 자기 주식을 기초로 한 주식선물, 주식옵션, 주식워런트증권에 대한 분석자료도 공표할 수 없어서 틀린 문장이에요."
   },
   {
     "id": 527,
@@ -7511,6 +8088,7 @@ window.OX_QUIZ_DATA = [
     "answer": "5, 1",
     "oxAnswer": null,
     "explanation": null,
+    "easyExplanation": "회사가 어떤 회사 주식을 5% 이상 가지고 있으면 그 회사 분석자료를 내면 안 돼요. 1% 이상 가지고 있다면 내더라도 이해관계를 밝혀야 해요. 자기 이익 때문에 분석이 치우치는 것을 막는 규칙이에요.",
     "image": "증투 OX 퀴즈 - 73.jpg"
   },
   {
@@ -7524,7 +8102,8 @@ window.OX_QUIZ_DATA = [
     "answer": "2(회)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 74.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회사를 처음 상장시킨 대표주관회사는 그 회사 주식이 거래되기 시작한 날부터 1년 동안 분석자료를 2회 이상 내야 해요. 상장만 시키고 모른 척하지 말고, 투자자에게 계속 정보를 주라는 책임이에요."
   },
   {
     "id": 529,
@@ -7537,7 +8116,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3(회)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 74.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "어떤 주식에 대해 1년 동안 3회 이상 분석자료를 냈다면 마지막 공표 후 6개월 안에 추가로 내야 해요. 더 내지 않으려면 그 사실과 이유를 알려야 해요. 갑자기 연락을 끊지 말라는 뜻이에요."
   },
   {
     "id": 1253,
@@ -7550,7 +8130,8 @@ window.OX_QUIZ_DATA = [
     "answer": "금융투자분석사, 24(시간), 7(일), 같은 (방향)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 74.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "분석자료를 쓴 금융투자분석사는 공표 후 24시간이 지나야 그 상품을 사고팔 수 있어요. 또 공표 후 7일 안에는 자기가 쓴 의견과 같은 방향으로만 거래해야 해요. 남보다 먼저 이익을 챙기는 것을 막는 규칙이에요."
   },
   {
     "id": 1254,
@@ -7563,7 +8144,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3백만원(원)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 74.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "금융투자분석사가 자신과 돈 문제가 얽힌 상품을 권하면 그 사실을 알려야 해요. 다만 보유한 금액이 합쳐서 3백만원 이하로 작으면 알리지 않아도 돼요. 단, 주식선물·옵션·ELW는 금액과 상관없이 알려야 해요."
   },
   {
     "id": 1255,
@@ -7576,7 +8158,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 74.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "투자광고란 금융투자회사가 자기 업무나 투자성 상품, 대출성 상품 등을 많은 사람에게 널리 알리는 행위를 말해요. 협회 규정의 정의와 같아서 맞는 문장이에요."
   },
   {
     "id": 531,
@@ -7589,7 +8172,8 @@ window.OX_QUIZ_DATA = [
     "answer": "9(포인트), 10(포인트), 3(초), 5(초)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 74.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "광고 속 위험 경고는 잘 보여야 해요. A4 기준 9포인트 이상, 신문 전면광고는 10포인트 이상 글자로 써야 해요. 인터넷 배너는 3초 이상, 파생상품처럼 위험이 큰 것은 5초 이상 보여야 해요."
   },
   {
     "id": 532,
@@ -7602,7 +8186,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 74.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "같은 펀드라도 종류(클래스)마다 보수와 수수료가 달라서 실제 수익률이 달라질 수 있어요. 그래서 운용실적을 보여줄 때 이 차이를 꼭 알려야 해서 맞는 문장이에요. 같은 음식도 배달비에 따라 총액이 다른 것과 비슷해요."
   },
   {
     "id": 533,
@@ -7615,7 +8200,8 @@ window.OX_QUIZ_DATA = [
     "answer": "준법감시인, 협회(금융투자협회), 협회(금융투자협회), 준법감시인",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 75.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "투자광고는 먼저 회사의 준법감시인 승인을 받고, 금융투자협회에 심사를 신청해야 해요. 다만 단순한 이미지 광고나 지점 광고처럼 위험이 적은 경우에는 협회 심사 없이 준법감시인 승인만 받으면 돼요."
   },
   {
     "id": 534,
@@ -7628,7 +8214,8 @@ window.OX_QUIZ_DATA = [
     "answer": "협회(금융투자협회)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 75.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "금융투자회사는 분기별 업무보고서를 낸 날부터 1년 동안 지점에 비치하고 홈페이지에 공시해야 해요. 홈페이지가 없는 회사는 금융투자협회 홈페이지를 빌려 공시해요."
   },
   {
     "id": 1260,
@@ -7641,7 +8228,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 75.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "금융투자회사는 영업보고서를 매 분기가 끝나고 45일 안에 협회에 내야 해요. 결산 재무제표로 다시 쓴 결산기 보고서는 결산기 종료 후 90일 안에 내면 돼서 맞는 문장이에요."
   },
   {
     "id": 1261,
@@ -7654,7 +8242,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 75.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "금융투자회사가 수수료를 어떻게 받을지 기준을 새로 정하거나 바꾸면, 늦지 않게 그 내용을 협회에 알려야 해요. 그래야 투자자들이 여러 회사의 수수료를 비교할 수 있어서 맞는 문장이에요."
   },
   {
     "id": 536,
@@ -7667,6 +8256,7 @@ window.OX_QUIZ_DATA = [
     "answer": "20만(원)",
     "oxAnswer": null,
     "explanation": null,
+    "easyExplanation": "금융투자회사와 신용평가회사가 주고받는 20만원 이하의 경조사비나 조화·화환은 사회적 예의로 봐서 재산상 이익으로 보지 않아요. 결혼식 축의금 정도는 뇌물로 보지 않는 것과 같아요.",
     "image": "증투 OX 퀴즈 - 75.jpg"
   },
   {
@@ -7680,7 +8270,8 @@ window.OX_QUIZ_DATA = [
     "answer": "300만(원), 주식워런트(증권)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 75.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "파생상품과 관련해 추첨 같은 방법으로 고른 일반투자자에게 주는 경품은 1회 300만원을 넘을 수 없어요. 특히 위험이 큰 유사해외통화선물과 주식워런트증권은 추첨으로 경품을 주는 것 자체가 금지예요."
   },
   {
     "id": 538,
@@ -7693,7 +8284,8 @@ window.OX_QUIZ_DATA = [
     "answer": "제공받을 수 있는",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 75.jpg",
-    "explanation": "수령한도임"
+    "explanation": "수령한도임",
+    "easyExplanation": "금융투자회사는 거래상대방에게서 받을 수 있는 재산상 이익의 한도를 정해야 해요. 주는 한도 규제는 폐지되었고, 받는 한도는 사회 상식을 넘지 않게 정해야 해요. 그래서 답은 제공받을 수 있는이에요."
   },
   {
     "id": 539,
@@ -7706,7 +8298,8 @@ window.OX_QUIZ_DATA = [
     "answer": "5(년)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 75.jpg",
-    "explanation": "재산상의 제공한도는 폐지되었다."
+    "explanation": "재산상의 제공한도는 폐지되었다.",
+    "easyExplanation": "재산상 이익을 주거나 받았다면 목적, 내용, 날짜, 상대방, 금액 같은 내용을 5년 이상 기록하고 보관해야 해요. 나중에 문제가 생겼을 때 확인할 수 있게 장부를 남기는 거예요."
   },
   {
     "id": 540,
@@ -7719,7 +8312,8 @@ window.OX_QUIZ_DATA = [
     "answer": "해당 직원의 동의서를 첨부하여",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 76.jpg",
-    "explanation": "직원이 열람에 동의하지 않는 경우에는 그러하지 아니하다."
+    "explanation": "직원이 열람에 동의하지 않는 경우에는 그러하지 아니하다.",
+    "easyExplanation": "투자자가 자기 계좌를 관리하는 직원의 징계내역을 보려고 신청하면, 회사는 그 직원의 동의서를 붙여 협회에 제출해요. 직원이 동의하지 않으면 그 사실을 투자자에게 알려줘요. 개인정보도 보호하려는 절차예요."
   },
   {
     "id": 541,
@@ -7732,7 +8326,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 76.jpg",
-    "explanation": "신상품 조건은 국내외에서 이미 공지되었거나 판매된 적이 없어야 한다."
+    "explanation": "신상품 조건은 국내외에서 이미 공지되었거나 판매된 적이 없어야 한다.",
+    "easyExplanation": "협회 규정의 신상품은 국내는 물론 외국에서도 이미 알려지거나 판매된 적이 없어야 해요. 외국에서 팔린 적이 있으면 새롭다고 보기 어렵기 때문에 무관하다는 문장은 틀렸어요."
   },
   {
     "id": 542,
@@ -7745,7 +8340,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 76.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "배타적 사용권은 새 상품을 만든 회사가 일정 기간 혼자서만 그 상품을 팔 수 있는 권리예요. 새 아이디어를 낸 노력을 보상해 주는 제도라서 맞는 문장이에요. 특허와 비슷한 개념이에요."
   },
   {
     "id": 543,
@@ -7758,7 +8354,8 @@ window.OX_QUIZ_DATA = [
     "answer": "10만(원), 통합(계좌)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 76.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "예탁자산이 10만원 이하이고 6개월 동안 거래나 입출금이 없는 계좌는 통합계좌로 따로 모아 관리할 수 있어요. 거의 쓰지 않는 계좌가 사고에 이용되는 것을 막으려는 거예요."
   },
   {
     "id": 544,
@@ -7771,7 +8368,8 @@ window.OX_QUIZ_DATA = [
     "answer": "금융투자회사",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 76.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "예탁자산 평가는 정해진 방법을 따르지만, 그 밖의 금융투자상품은 금융투자회사가 스스로 정한 방법으로 계산해요. 회사마다 상품 특성에 맞게 평가하라는 뜻이라 답은 금융투자회사예요."
   },
   {
     "id": 545,
@@ -7784,7 +8382,8 @@ window.OX_QUIZ_DATA = [
     "answer": "금융투자회사",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 76.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "상장채권과 공모 주가연계증권은 두 곳 이상의 채권평가회사가 준 가격정보를 바탕으로 금융투자회사가 최종 가격을 계산해요. 평가회사는 재료를 주고, 계산은 금융투자회사가 하는 구조예요."
   },
   {
     "id": 546,
@@ -7797,7 +8396,8 @@ window.OX_QUIZ_DATA = [
     "answer": "6개월",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 76.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "잔고가 0원이 된 지 6개월이 지난 계좌는 폐쇄할 수 있고, 폐쇄된 날부터 다시 6개월이 지나면 그 계좌번호를 새 투자자에게 줄 수 있어요. 오래 비어 있는 번호를 재활용하는 것과 같아요."
   },
   {
     "id": 547,
@@ -7810,7 +8410,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 76.jpg",
-    "explanation": "유사해외통화선물거래 대상은 원화를 제외한 이중통화로 하며, 거래단위는 기준통화의 100.000단위로 한다."
+    "explanation": "유사해외통화선물거래 대상은 원화를 제외한 이종통화로 하며, 거래단위는 기준통화의 100,000단위로 한다.",
+    "easyExplanation": "유사해외통화선물(FX마진거래)은 외국 돈끼리 사고파는 거래라서 원화는 대상에서 빠져요. 달러와 유로처럼 원화를 제외한 서로 다른 통화가 대상이라 틀린 문장이에요."
   },
   {
     "id": 1274,
@@ -7823,7 +8424,8 @@ window.OX_QUIZ_DATA = [
     "answer": "1만(불), 유지증거금, 50",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 76.jpg",
-    "explanation": "미국달러만 증거금으로 인정된다."
+    "explanation": "미국달러만 증거금으로 인정된다.",
+    "easyExplanation": "FX마진거래는 위험이 커서 거래단위마다 미화 1만달러 이상을 증거금으로 맡겨야 해요. 잔고가 유지증거금보다 줄면 회사가 강제로 포지션을 정리할 수 있고, 유지증거금은 위탁증거금의 50% 이상이어야 해요."
   },
   {
     "id": 1275,
@@ -7836,7 +8438,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 76.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "FX마진거래에서는 투자자가 좋은 가격으로 거래할 수 있도록 회사가 2곳 이상의 해외 회원사에게서 가격을 받아 보여줘야 해요. 여러 가게 가격을 비교해 보여주는 것과 같아서 맞는 문장이에요."
   },
   {
     "id": 549,
@@ -7849,6 +8452,7 @@ window.OX_QUIZ_DATA = [
     "answer": "45(일), 15(일)",
     "oxAnswer": null,
     "explanation": null,
+    "easyExplanation": "해외 거래를 맡은 회원사의 분기별 재무 상태는 분기가 끝나고 45일 안에 공시해야 해요. 또 FX마진거래의 손실계좌와 이익계좌 비율은 분기가 끝나고 15일 안에 협회에 내서 투자자가 볼 수 있게 해요.",
     "image": "증투 OX 퀴즈 - 77.jpg"
   },
   {
@@ -7862,6 +8466,7 @@ window.OX_QUIZ_DATA = [
     "answer": "3개월, 3개월, 3개월, 3개월",
     "oxAnswer": null,
     "explanation": null,
+    "easyExplanation": "파생결합증권은 만기를 3개월 이상으로 하고, 조기상환이 있으면 첫 조기상환 시점도 3개월 이상으로 해야 해요. 너무 짧은 상품이 투기처럼 쓰이는 것을 막으려는 규칙이라 빈칸은 모두 3개월이에요.",
     "image": "증투 OX 퀴즈 - 77.jpg"
   },
   {
@@ -7875,7 +8480,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 77.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "파생결합증권을 팔아 받은 돈은 약속한 수익을 줄 수 있도록 위험을 막는 헤지자산에 써야 해요. 또 이 자산은 회사 자기 돈과 섞지 말고 따로 관리해야 해서 맞는 문장이에요."
   },
   {
     "id": 551,
@@ -7888,6 +8494,7 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "explanation": "펀드명칭에 판매회사의 명칭을 사용할 수 없다. 이 외에도 집합투자기구의 명칭에 집합투자기구의 종류를 표시하는 문자(증권·부동산·특별자산·혼합자산 및 단기금융을 말한다)를 사용할 것, 사모집합투자기구의 경우 집합투자기구명칭에 \"사모\"를 포함할 것, 운용전문인력의 이름을 사용하지 아니할 것 등이 있다.",
+    "easyExplanation": "펀드 이름에 판매회사 이름을 넣으면 투자자가 판매회사가 운용하는 것처럼 착각할 수 있어요. 그래서 판매회사 명칭을 쓰는 것은 금지되어 있어 틀린 문장이에요.",
     "image": "증투 OX 퀴즈 - 77.jpg"
   },
   {
@@ -7901,6 +8508,7 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "explanation": "(변경수수료 금지) 판매회사는 판매회사 변경의 절차를 이행하는 대가로 투자자로부터 별도의 비용을 징구할 수 없다.",
+    "easyExplanation": "투자자가 펀드 판매회사를 바꿀 때 판매회사가 그 절차를 해준다고 따로 돈을 받으면 안 돼요. 그래야 투자자가 부담 없이 더 좋은 판매회사로 옮길 수 있어서 틀린 문장이에요.",
     "image": "증투 OX 퀴즈 - 77.jpg"
   },
   {
@@ -7914,6 +8522,7 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "explanation": "또한, 판매회사를 변경한 펀드의 경우 환매수수료 면제를 위한 기산일은 해당 펀드의 최초 가입일로부터 계산한다.",
+    "easyExplanation": "판매회사만 바꾼 것은 투자자가 펀드를 판 것이 아니므로 환매수수료를 받을 수 없어요. 환매수수료 면제 기간도 처음 가입한 날부터 계산해서 맞는 문장이에요. 통신사를 옮겨도 번호가 유지되는 것과 비슷해요.",
     "image": "증투 OX 퀴즈 - 77.jpg"
   },
   {
@@ -7927,6 +8536,7 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "explanation": null,
+    "easyExplanation": "투자자문이나 투자일임 계약서에는 수수료 체계, 계산 방법, 내는 시기와 방법을 구체적으로 적어야 해요. 중간에 해지할 때 수수료를 어떻게 계산하고 돌려주는지도 써야 해서 맞는 문장이에요.",
     "image": "증투 OX 퀴즈 - 77.jpg"
   },
   {
@@ -7940,6 +8550,7 @@ window.OX_QUIZ_DATA = [
     "answer": "CMA(Cash Management Account)",
     "oxAnswer": null,
     "explanation": null,
+    "easyExplanation": "CMA는 맡긴 돈이 자동으로 MMF 같은 상품에 투자되는 계좌예요. 증권투자권유자문인력은 증권뿐 아니라 이런 MMF를 자동으로 사는 CMA에 대해서도 투자권유를 할 수 있어서 답은 CMA예요.",
     "image": "증투 OX 퀴즈 - 77.jpg"
   },
   {
@@ -7953,6 +8564,7 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "explanation": null,
+    "easyExplanation": "주관회사는 여러 인수회사를 대표해 발행회사와 조건을 정하고 업무를 총괄해요. 대표주관회사는 발행회사에게 직접 의뢰를 받고 주관회사들을 대표하는 회사예요. 정의가 맞는 문장이에요.",
     "image": "증투 OX 퀴즈 - 77.jpg"
   },
   {
@@ -7966,7 +8578,8 @@ window.OX_QUIZ_DATA = [
     "answer": "수요예측",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 78.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "수요예측은 회사가 주식이나 채권을 공모할 때, 기관투자자들에게 얼마에 얼마나 살지 미리 물어보는 절차예요. 이 결과로 공모가격이나 금리를 정해요. 신제품 출시 전에 사전 예약을 받아보는 것과 비슷해요."
   },
   {
     "id": 553,
@@ -7979,7 +8592,8 @@ window.OX_QUIZ_DATA = [
     "answer": "초과배정옵션",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 78.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "초과배정옵션은 공모 때 인기가 많으면 원래 수량보다 더 배정하고, 그만큼의 신주를 발행회사에서 미리 정한 가격에 살 수 있는 권리예요. 상장 뒤 주가 안정에도 도움이 돼요."
   },
   {
     "id": 554,
@@ -7992,7 +8606,8 @@ window.OX_QUIZ_DATA = [
     "answer": "5(영업일), 한국금융투자협회",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 78.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "금융투자회사가 기업공개나 장외법인 공모를 맡으면 대표주관계약을 맺고, 관련 서류 사본을 계약일부터 5영업일 안에 한국금융투자협회에 신고해야 해요."
   },
   {
     "id": 555,
@@ -8005,7 +8620,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 78.jpg",
-    "explanation": "협회는 가격평가모형을 제시하지 않는다. 공모가격은 인수회사와 발행회사가 협의하여 단일가격으로 정하는 방법과 기관투자자를 대상으로 수요예측을 실시하고 그 결과를 감안하여 인수회사와 발행회사가 협의하여 정하는 방법으로 정한다."
+    "explanation": "협회는 가격평가모형을 제시하지 않는다. 공모가격은 인수회사와 발행회사가 협의하여 단일가격으로 정하는 방법과 기관투자자를 대상으로 수요예측을 실시하고 그 결과를 감안하여 인수회사와 발행회사가 협의하여 정하는 방법으로 정한다.",
+    "easyExplanation": "협회는 공모가격을 계산하는 구체적인 평가모형을 정해주지 않아요. 공모가격은 인수회사와 발행회사가 협의해 정하거나, 기관투자자 수요예측 결과를 반영해 협의해서 정해서 틀린 문장이에요."
   },
   {
     "id": 1291,
@@ -8018,7 +8634,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 78.jpg",
-    "explanation": "개인투자자는 수요예측에 (간접참여이므로) 직접적으로는 참여할 수 없다(• 기출지문)."
+    "explanation": "개인투자자는 수요예측에 (간접참여이므로) 직접적으로는 참여할 수 없다(• 기출지문).",
+    "easyExplanation": "대표주관회사는 발행회사의 우리사주조합원과 인수회사를 수요예측에 참여시킬 수 없어요. 회사와 이해관계가 있는 사람이 가격 결정에 끼면 공정하지 않기 때문이에요. 다만 인수회사가 일반청약자 물량을 모아 대신 참여하는 경우는 예외예요."
   },
   {
     "id": 1292,
@@ -8031,7 +8648,8 @@ window.OX_QUIZ_DATA = [
     "answer": "5억(원)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 78.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "투자일임회사가 수요예측에 참여하려면 고객이 기관투자자여야 하고, 계약한 지 3개월이 지나야 하며, 최근 3개월 평균 재산이 5억원 이상이어야 해요. 잠깐 돈을 모아 공모주만 노리는 것을 막으려는 조건이에요."
   },
   {
     "id": 557,
@@ -8044,7 +8662,8 @@ window.OX_QUIZ_DATA = [
     "answer": "20(%), 25(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 78.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "유가증권시장 상장 공모 때 우리사주조합원에게 20%를 배정하고, 일반청약자에게는 25% 이상을 배정해야 해요. 회사 직원과 개인투자자에게도 공모주를 받을 기회를 보장하려는 거예요."
   },
   {
     "id": 558,
@@ -8057,7 +8676,8 @@ window.OX_QUIZ_DATA = [
     "answer": "15(%), 30(일)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 78.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "초과배정은 공모주식 수량의 15% 이내에서 할 수 있고, 옵션 행사는 매매가 시작된 날부터 30일 이내에 해야 해요. 이때 새로 발행하는 주식 가격은 공모가격과 같아야 해요."
   },
   {
     "id": 559,
@@ -8070,7 +8690,8 @@ window.OX_QUIZ_DATA = [
     "answer": "변경 후 7일, 10(영업일)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 78.jpg",
-    "explanation": "금융투자업자는 금융투자업의 영위와 관련하여 약관을 제정 또는 변경하는 경우에는 약관의 제정 또는 변경 후 7일 이내에 금융위원회 및 협회에 보고하여야 한다. 다만, 투자자의 권리나 의무에 중대한 영향을 미칠 우려가 있는 경우로서 대통령령으로 정하는 경우에는 약관의 제정 또는 변경 전에 미리 금융위원회에 신고하여야 한다."
+    "explanation": "금융투자업자는 금융투자업의 영위와 관련하여 약관을 제정 또는 변경하는 경우에는 약관의 제정 또는 변경 후 7일 이내에 금융위원회 및 협회에 보고하여야 한다. 다만, 투자자의 권리나 의무에 중대한 영향을 미칠 우려가 있는 경우로서 대통령령으로 정하는 경우에는 약관의 제정 또는 변경 전에 미리 금융위원회에 신고하여야 한다.",
+    "easyExplanation": "금융투자업자가 약관을 만들거나 바꾸면 바꾼 뒤 7일 안에 협회에 보고해요. 하지만 투자자의 권리나 의무에 큰 영향이 있다면 시행예정일 10영업일 전까지 미리 신고해야 해요. 중요한 변경은 먼저 알리라는 뜻이에요."
   },
   {
     "id": 560,
@@ -8083,7 +8704,8 @@ window.OX_QUIZ_DATA = [
     "answer": "자본불변의 원칙",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 79.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "자본불변의 원칙은 회사 자본금을 마음대로 줄이지 못하게 하는 원칙이에요. 줄이려면 주주총회 특별결의와 채권자 보호 절차를 거쳐야 해요. 돈을 빌려준 사람들이 믿는 담보를 지키기 위한 거예요."
   },
   {
     "id": 561,
@@ -8096,7 +8718,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 79.jpg",
-    "explanation": "주주는 유한책임이므로 정관이나 주주총회의 결의로도 그 이상 가중할 수 없다."
+    "explanation": "주주는 유한책임이므로 정관이나 주주총회의 결의로도 그 이상 가중할 수 없다.",
+    "easyExplanation": "주주는 자기가 낸 주식 인수가액까지만 책임지는 유한책임을 져요. 정관이나 주주총회 결의로도 이 책임을 더 늘릴 수 없어요. 투자한 돈 이상으로 빚을 떠안지 않으니 틀린 문장이에요."
   },
   {
     "id": 562,
@@ -8109,7 +8732,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 79.jpg",
-    "explanation": "회사는 정관으로 정하는 바에 따라 발행된 액면주식을 무액면주식으로 전환하거나 무액면주식을 액면주식으로 전환할 수 있다."
+    "explanation": "회사는 정관으로 정하는 바에 따라 발행된 액면주식을 무액면주식으로 전환하거나 무액면주식을 액면주식으로 전환할 수 있다.",
+    "easyExplanation": "회사는 정관에 정해 두면 이미 발행한 액면주식을 무액면주식으로, 무액면주식을 액면주식으로 바꿀 수 있어요. 전환이 불가능하다고 한 문장은 틀렸어요."
   },
   {
     "id": 563,
@@ -8122,7 +8746,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 79.jpg",
-    "explanation": "상환은 이익소각이므로 회사의 자본에는 영향을 주지 않는다."
+    "explanation": "상환은 이익소각이므로 회사의 자본에는 영향을 주지 않는다.",
+    "easyExplanation": "상환주식은 회사가 배당할 수 있는 이익으로 사들여 없애는 주식이에요. 이익으로 갚기 때문에 주식 수는 줄어도 자본금은 그대로예요. 그래서 자본금이 감소한다는 문장은 틀렸어요."
   },
   {
     "id": 564,
@@ -8135,7 +8760,8 @@ window.OX_QUIZ_DATA = [
     "answer": "단독주주권, 소수주주권",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 79.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "신주발행유지청구권은 주식을 하나만 가진 주주도 쓸 수 있는 단독주주권이에요. 이사의 위법행위를 멈추라고 요구하는 위법행위유지청구권은 남용을 막기 위해 일정 비율 이상 가진 주주만 쓰는 소수주주권이에요."
   },
   {
     "id": 565,
@@ -8148,7 +8774,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3개월",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 79.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주주명부 폐쇄는 배당 등을 받을 주주를 정하려고 잠시 명부 변경을 멈추는 거예요. 너무 오래 멈추면 주식 거래가 불편해지니 폐쇄기간은 3개월을 넘을 수 없어요."
   },
   {
     "id": 566,
@@ -8161,7 +8788,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 79.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주주명부 폐쇄기간에도 전환사채를 주식으로 바꾸는 전환권은 쓸 수 있어요. 다만 그 기간에 새로 생긴 주식으로는 해당 주주총회에서 의결권을 쓸 수 없어서 맞는 문장이에요."
   },
   {
     "id": 1301,
@@ -8174,7 +8802,8 @@ window.OX_QUIZ_DATA = [
     "answer": "기준일",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 79.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "기준일은 명부를 닫는 대신 특정한 날을 정해서, 그날 주주명부에 있는 사람을 권리자로 정하는 방법이에요. 출석부를 특정 날짜 기준으로 확정하는 것과 비슷해요."
   },
   {
     "id": 1302,
@@ -8187,7 +8816,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 79.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "예탁결제원에 맡긴 주식은 실제 주인 정보가 실질주주명부에 기록돼요. 이 기록은 회사 주주명부에 적힌 것과 똑같은 효력을 가져서 맞는 문장이에요."
   },
   {
     "id": 568,
@@ -8200,7 +8830,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 80.jpg",
-    "explanation": "회사성립 전 즉 주식성립 이전의 주식인수인 권리를 권리주라고 하며, 권리주의 양도는 효력이 없다(- 회사설립 시의 투기행위 조장을 방지"
+    "explanation": "회사성립 전 즉 주식성립 이전의 주식인수인 권리를 권리주라고 하며, 권리주의 양도는 효력이 없다(회사설립 시의 투기행위 조장을 방지하는 차원). 이와 관련하여 '주권발행 전의 양도'란 회사성립 후 또는 신주발행의 효력 후라도 주권이 발행되기 전에 하는 양도를 말하는데, 이는 절차적인 문제(주권발행 전이므로 대항효력이 없음)로 효력이 없다. 다만, 회사가 발행의무를 해태할 수도 있으므로 회사성립 후 6개월 후에는 주권발행 전의 양도라도 효력이 인정된다.",
+    "easyExplanation": "권리주는 회사가 세워지기 전, 주식을 받기로 한 권리예요. 이를 사고팔면 설립 단계에서 투기가 생길 수 있어서 회사에 대해서는 효력이 없어요. 그래서 맞는 문장이에요."
   },
   {
     "id": 569,
@@ -8213,7 +8844,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 80.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "회사가 가진 자기주식은 의결권이 없고, 배당 같은 자익권이나 경영 참여 같은 공익권도 인정되지 않아요. 회사가 자기 자신에게 권리를 행사하는 것은 이상하기 때문에 맞는 문장이에요."
   },
   {
     "id": 570,
@@ -8226,7 +8858,8 @@ window.OX_QUIZ_DATA = [
     "answer": "주식의 분할, 주주총회, 특별결의, 100(원)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 80.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주식의 분할은 회사 재산은 그대로 두고 한 주를 여러 주로 쪼개는 거예요. 피자 한 판을 더 잘게 자르는 것과 같아요. 주주총회 특별결의가 필요하고, 한 주의 최저 액면가는 100원이에요."
   },
   {
     "id": 571,
@@ -8239,7 +8872,8 @@ window.OX_QUIZ_DATA = [
     "answer": "교환",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 80.jpg",
-    "explanation": "포괄적 주식교환은 기존 회사를 완전모회사로 만든다."
+    "explanation": "포괄적 주식교환은 기존 회사를 완전모회사로 만든다.",
+    "easyExplanation": "포괄적 주식교환은 이미 있는 회사가 다른 회사 주주들의 주식을 모두 받고 자기 주식을 내줘서 그 회사를 100% 자회사로 만드는 방법이에요. 기존 회사가 모회사가 되니 답은 교환이에요."
   },
   {
     "id": 572,
@@ -8252,7 +8886,8 @@ window.OX_QUIZ_DATA = [
     "answer": "이전",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 80.jpg",
-    "explanation": "포괄적 주식이전은 새 완전모회사를 설립한다."
+    "explanation": "포괄적 주식이전은 새 완전모회사를 설립한다.",
+    "easyExplanation": "포괄적 주식이전은 새 회사를 만들고, 기존 회사 주식을 모두 그 새 회사로 옮겨서 새 회사가 모회사가 되는 방법이에요. 지주회사를 새로 세울 때 많이 써서 답은 이전이에요."
   },
   {
     "id": 573,
@@ -8265,7 +8900,8 @@ window.OX_QUIZ_DATA = [
     "answer": "95(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 80.jpg",
-    "explanation": "지배주주의 매도청구권이다. 회사의 발행주식총수의 95% 이상을 보유하고 있는 주주(\"지배주주라 한다)는 회사의 경영상 목적을 달성하"
+    "explanation": "지배주주의 매도청구권이다. 회사의 발행주식총수의 95% 이상을 보유하고 있는 주주(\"지배주주\"라 한다)는 회사의 경영상 목적을 달성하기 위하여 필요한 경우에는 회사의 다른 주주(\"소수주주\")에게 그 보유하는 주식의 매도를 청구할 수 있다. 지배주주가 매도청구를 할 때에는 미리 주주총회의 승인을 받아야 한다.",
+    "easyExplanation": "회사 주식의 95% 이상을 가진 지배주주는 경영상 필요하면 나머지 소수주주에게 주식을 팔라고 요구할 수 있어요. 거의 다 가진 주주가 회사를 효율적으로 운영하도록 돕는 제도예요."
   },
   {
     "id": 574,
@@ -8278,7 +8914,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 80.jpg",
-    "explanation": "소수주주의 매수청구권이다."
+    "explanation": "소수주주의 매수청구권이다.",
+    "easyExplanation": "지배주주가 있으면 소수주주도 언제든지 자기 주식을 사달라고 요구할 수 있어요. 지배주주는 2개월 안에 사야 하고 가격은 서로 협의해요. 소수주주가 갇히지 않게 해주는 보호장치라서 맞는 문장이에요."
   },
   {
     "id": 575,
@@ -8291,7 +8928,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 80.jpg",
-    "explanation": "양도는 불가하나 상속은 가능하다(권리자의 상속인이 권리행사한다)."
+    "explanation": "양도는 불가하나 상속은 가능하다(권리자의 상속인이 권리행사한다).",
+    "easyExplanation": "주식매수선택권(스톡옵션)은 회사에 공헌한 사람에게 주는 권리라서 남에게 팔 수는 없어요. 하지만 본인이 사망하면 상속인이 물려받아 행사할 수 있어서 틀린 문장이에요."
   },
   {
     "id": 576,
@@ -8304,7 +8942,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 80.jpg",
-    "explanation": "액면주식과는 달리 무액면주식을 소각할 경우 자본금의 감소가 없으므로 자본감소절차가 적용되지 않는다."
+    "explanation": "액면주식과는 달리 무액면주식을 소각할 경우 자본금의 감소가 없으므로 자본감소절차가 적용되지 않는다.",
+    "easyExplanation": "무액면주식은 자본금이 주식 수와 직접 연결되어 있지 않아요. 그래서 무액면주식을 소각해도 주식 수만 줄고 자본금은 줄지 않아요. 자본금도 감소한다는 문장은 틀렸어요."
   },
   {
     "id": 1312,
@@ -8317,7 +8956,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 81.jpg",
-    "explanation": "예시 중 유한회사로의 조직변경은 총주주의 동의를 요하는 특수결의사항이다."
+    "explanation": "예시 중 유한회사로의 조직변경은 총주주의 동의를 요하는 특수결의사항이다.",
+    "easyExplanation": "주식의 포괄적 교환, 정관 변경, 이사·감사 해임은 특별결의 사항이 맞아요. 하지만 유한회사로 조직을 바꾸는 것은 모든 주주가 동의해야 하는 특수결의 사항이라서 틀린 문장이에요."
   },
   {
     "id": 1313,
@@ -8330,7 +8970,8 @@ window.OX_QUIZ_DATA = [
     "answer": "특수, 없다",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 81.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주주총회 결의는 보통결의, 특별결의, 그리고 모든 주주 동의 같은 특수결의로 나뉘어요. 주주총회의 권한은 회사의 주인인 주주가 직접 행사해야 하므로 다른 기관이나 제3자에게 맡길 수 없어요."
   },
   {
     "id": 578,
@@ -8343,7 +8984,8 @@ window.OX_QUIZ_DATA = [
     "answer": "제외한, 3",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 81.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주주제안권은 의결권 없는 주식을 뺀 발행주식의 3% 이상을 가진 주주가, 주주총회 6주 전에 안건을 내자고 제안하는 권리예요. 회의 전에 이야기할 주제를 올리는 것과 비슷해요."
   },
   {
     "id": 579,
@@ -8356,7 +8998,8 @@ window.OX_QUIZ_DATA = [
     "answer": "있다",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 81.jpg",
-    "explanation": "불통일행사 시 주주총회일의 3일 전 회사에 대하여 서면 또는 전자문서로 그 뜻과 이유를 통지하여야 한다. 주주가 주식의 신탁을 인수하였"
+    "explanation": "불통일행사 시 주주총회일의 3일 전 회사에 대하여 서면 또는 전자문서로 그 뜻과 이유를 통지하여야 한다. 주주가 주식의 신탁을 인수하였거나 기타 타인을 위하여 주식을 가지고 있는 경우 외에는 회사는 주주의 의결권의 불통일행사를 거부할 수 있다.",
+    "easyExplanation": "여러 주식을 가진 주주는 의결권을 일부는 찬성, 일부는 반대로 나눠서 행사할 수 있어요. 이를 불통일행사라고 하고, 총회 3일 전까지 회사에 미리 알려야 해요."
   },
   {
     "id": 580,
@@ -8369,7 +9012,8 @@ window.OX_QUIZ_DATA = [
     "answer": "3(인)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 81.jpg",
-    "explanation": "원칙적으로 이사는 3인 이상이나 자본금 10억원 미만 회사는 1인 이사도 가능하다."
+    "explanation": "원칙적으로 이사는 3인 이상이나 자본금 10억원 미만 회사는 1인 이사도 가능하다.",
+    "easyExplanation": "상법상 주식회사 이사는 원칙적으로 3명 이상이어야 해요. 다만 자본금 10억원 미만인 작은 회사는 부담을 줄여주려고 1명이나 2명의 이사만 둘 수 있게 했어요."
   },
   {
     "id": 581,
@@ -8382,7 +9026,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 81.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "주식회사 이사는 원칙적으로 사람만 될 수 있지만, 자본시장법상 투자회사는 예외로 법인이사를 둬요. 이사는 주주총회 보통결의로 뽑고 특별결의로 해임해서 맞는 문장이에요."
   },
   {
     "id": 582,
@@ -8395,7 +9040,8 @@ window.OX_QUIZ_DATA = [
     "answer": "무한책임사원",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 81.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "이사는 이사회 허락 없이 회사와 겹치는 장사를 하거나, 같은 종류 사업을 하는 다른 회사의 무한책임사원이나 이사가 될 수 없어요. 회사와 경쟁하면 회사가 손해를 볼 수 있기 때문이에요."
   },
   {
     "id": 583,
@@ -8408,7 +9054,8 @@ window.OX_QUIZ_DATA = [
     "answer": "전원(의 동의)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 81.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "이사의 잘못으로 회사가 손해를 봤을 때 그 책임을 면제하려면 주주 전원의 동의가 필요해요. 일부 주주만 동의해서 넘어가면 다른 주주가 피해를 보기 때문이에요."
   },
   {
     "id": 584,
@@ -8421,7 +9068,8 @@ window.OX_QUIZ_DATA = [
     "answer": "대표이사",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 81.jpg",
-    "explanation": "집행임원을 둔 회사는 대표이사를 두지 못한다."
+    "explanation": "집행임원을 둔 회사는 대표이사를 두지 못한다.",
+    "easyExplanation": "집행임원은 회사 업무를 실제로 집행하는 사람이에요. 집행임원을 두면 대표집행임원이 대표이사 역할을 하므로, 역할이 겹치지 않게 대표이사를 따로 두지 못해요."
   },
   {
     "id": 585,
@@ -8434,7 +9082,8 @@ window.OX_QUIZ_DATA = [
     "answer": "회계",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 81.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "상법은 이사회가 업무를 감독하게 하면서, 감사에게도 회계감독권과 업무감독권을 주었어요. 감사는 돈 관리가 바른지와 업무 처리가 바른지 둘 다 살펴보는 감시자 역할이에요."
   },
   {
     "id": 1322,
@@ -8447,7 +9096,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 82.jpg",
-    "explanation": "자산규모 2조원 이상 상장회사는 감사위원회를 설치하여야 한다.)"
+    "explanation": "자산규모 2조원 이상 상장회사는 감사위원회를 설치하여야 한다.",
+    "easyExplanation": "자산 1천억원 이상 상장회사는 상근감사를 1명 이상 둬야 하지만, 감사위원회가 있으면 예외예요. 자산 2조원 이상 대형 상장회사와 금융투자회사는 감사위원회가 의무라서 감사를 따로 둘 수 없어 맞는 문장이에요."
   },
   {
     "id": 1323,
@@ -8460,7 +9110,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 82.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "감사는 언제든 이사에게 영업 보고를 요구하고 회사 업무와 재산을 조사할 수 있어요. 모회사 감사는 자회사에 보고를 요구하고, 보고가 없거나 확인이 필요하면 자회사까지 조사할 수 있어 맞는 문장이에요."
   },
   {
     "id": 587,
@@ -8473,7 +9124,8 @@ window.OX_QUIZ_DATA = [
     "answer": "자본충실의 원칙",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 82.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "자본충실의 원칙은 회사가 자본금만큼의 재산을 실제로 갖고 있어야 한다는 원칙이에요. 현물출자처럼 재산이 부풀려질 수 있는 변태설립 사항을 정관에 적고 엄격히 조사하게 하는 이유예요."
   },
   {
     "id": 588,
@@ -8486,7 +9138,8 @@ window.OX_QUIZ_DATA = [
     "answer": "자본확정의 원칙",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 82.jpg",
-    "explanation": "발기인이 회사의 설립 시에 발행하는 주식의 총수를 인수한 때에는 지체 없이 각 주식에 대하여 그 인수가액의 전액을 납입하"
+    "explanation": "발기인이 회사의 설립 시에 발행하는 주식의 총수를 인수한 때에는 지체 없이 각 주식에 대하여 그 인수가액의 전액을 납입하여야 한다(자본확정의 원칙).",
+    "easyExplanation": "자본확정의 원칙은 회사를 세울 때 발행할 주식 수와 자본을 미리 확실히 정해 두는 원칙이에요. 그래서 설립 시 발행하는 주식의 총수를 정관의 절대적 기재사항으로 정해요."
   },
   {
     "id": 589,
@@ -8499,7 +9152,8 @@ window.OX_QUIZ_DATA = [
     "answer": "완화",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 82.jpg",
-    "explanation": "우리나라 어음법과 수표법은 그 법적 요식성이 매우 엄격하다."
+    "explanation": "우리나라 어음법과 수표법은 그 법적 요식성이 매우 엄격하다.",
+    "easyExplanation": "어음이나 수표는 정해진 형식을 아주 엄격하게 지켜야 효력이 있어요. 반면 주권은 필요한 내용만 갖추면 형식이 조금 달라도 괜찮아서 요식성이 완화되어 있어요."
   },
   {
     "id": 590,
@@ -8512,7 +9166,8 @@ window.OX_QUIZ_DATA = [
     "answer": "종류",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 82.jpg",
-    "explanation": "회시는 이익의 배당, 잔여재산의 분배. 주주총회에서의 의결권 행사. 상환 및 전환 등에 관하어 내용이 다른 종류의 주식(*종류주식'이라"
+    "explanation": "회사는 이익의 배당, 잔여재산의 분배, 주주총회에서의 의결권 행사, 상환 및 전환 등에 관하여 내용이 다른 종류의 주식(\"종류주식\"이라 한다)을 발행할 수 있다.",
+    "easyExplanation": "회사는 배당, 잔여재산 분배, 의결권, 상환, 전환 등에 대해 내용이 다른 종류주식을 발행할 수 있어요. 예를 들어 의결권은 없지만 배당을 더 받는 우선주가 대표적이라 빈칸은 종류예요."
   },
   {
     "id": 591,
@@ -8525,7 +9180,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 82.jpg",
-    "explanation": "질권설정은 채권적 권리에만 해당하므로 공익권은 주주가 행사 가능하다."
+    "explanation": "질권설정은 채권적 권리에만 해당하므로 공익권은 주주가 행사 가능하다.",
+    "easyExplanation": "주식에 질권을 설정해도 담보로 잡힌 것은 돈과 관련된 권리예요. 의결권 같은 공익권은 여전히 주주가 행사할 수 있어서 행사할 수 없다는 문장은 틀렸어요."
   },
   {
     "id": 1329,
@@ -8538,7 +9194,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 82.jpg",
-    "explanation": "대차대조표에 계상되지 않은 감추어진 적립금 또는 이익잉여금으로서 기업의 순 재산의 과소 표시나, 과대한 감가상각에 의한 자산의 과소"
+    "explanation": "대차대조표에 계상되지 않은 감추어진 적립금 또는 이익잉여금으로서 기업의 순 재산의 과소 표시나, 과대한 감가상각에 의한 자산의 과소 표시 따위로 생긴다.",
+    "easyExplanation": "비밀준비금은 장부에 드러나지 않게 숨어 있는 적립금이에요. 재산을 낮게 적거나 감가상각을 많이 해서 생기는 것으로, 법으로 쌓도록 정한 법정준비금이 아니라서 틀린 문장이에요."
   },
   {
     "id": 1330,
@@ -8551,7 +9208,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 82.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "상법상 회사는 주주총회 결의로 돈 대신 새 주식으로 배당할 수 있어요. 다만 주식배당은 이익배당총액의 절반을 넘을 수 없어서 맞는 문장이에요. 상장회사는 주가가 액면 이상이면 전액까지 가능해요."
   },
   {
     "id": 593,
@@ -8564,7 +9222,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 83.jpg",
-    "explanation": "회계장부 열람의 남용방지를 위한 회계장부열람권은 소수주주권이다. 이와 다르게 주주의 재무제표열람권의 경우, 이사는 정기총회일의 1주"
+    "explanation": "회계장부 열람의 남용방지를 위한 회계장부열람권은 소수주주권이다. 이와 다르게 주주의 재무제표열람권의 경우, 이사는 정기총회일의 1주간 전부터 재무제표와 영업보고서, 감사보고서를 본점에 5년간, 그 등본을 지점에 3년간 비치하여야 한다.",
+    "easyExplanation": "회계장부는 회사의 비밀이 많이 담겨 있어서 아무나 볼 수 없어요. 발행주식의 3% 이상을 가진 주주가 이유를 적은 서면으로 요청해야 열람이나 복사를 할 수 있어서 맞는 문장이에요."
   },
   {
     "id": 594,
@@ -8577,7 +9236,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 83.jpg",
-    "explanation": "회사의 결손을 이익준비금과 자본준비금으로 충당할 때 그 충당순위는 없다. 또한 회사는 이사회의 결의에 의하여 준비금의 전부 또는 일부를"
+    "explanation": "회사의 결손을 이익준비금과 자본준비금으로 충당할 때 그 충당순위는 없다. 또한 회사는 이사회의 결의에 의하여 준비금의 전부 또는 일부를 자본금에 전입할 수 있다.",
+    "easyExplanation": "회사의 손실을 메울 때 이익준비금과 자본준비금 중 무엇을 먼저 쓸지 정해진 순서는 없어요. 예전에는 순서가 있었지만 법이 바뀌어 지금은 자유롭게 쓸 수 있어서 틀린 문장이에요."
   },
   {
     "id": 595,
@@ -8590,7 +9250,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 83.jpg",
-    "explanation": "사채권은 전액납입이든 분할납입이든 납입이 완료된 후에만 발행할 수 있으므로 매출발행은 불가하다(그러나 특수은행의 특수채(산업금융채"
+    "explanation": "사채권은 전액납입이든 분할납입이든 납입이 완료된 후에만 발행할 수 있으므로 매출발행은 불가하다(그러나 특수은행의 특수채(산업금융채권 등)는 매출발행도 가능함).",
+    "easyExplanation": "상법상 회사 채권은 사채 금액이 모두 납입된 뒤에야 발행할 수 있어요. 그래서 채권을 먼저 만들어 팔면서 돈을 받는 매출발행은 불가능해서 맞는 문장이에요. 특수은행 채권만 예외예요."
   },
   {
     "id": 596,
@@ -8603,7 +9264,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 83.jpg",
-    "explanation": "주주명부 폐쇄기간에도 전환이 가능하나 단, 그 기간에는 의결권 행사가 불가하다."
+    "explanation": "주주명부 폐쇄기간에도 전환이 가능하나 단, 그 기간에는 의결권 행사가 불가하다.",
+    "easyExplanation": "전환사채는 주주명부 폐쇄기간에도 주식으로 바꿀 수 있어요. 다만 그 기간에 바꾼 주식으로는 그 주주총회에서 의결권을 쓸 수 없어요. 전환이 불가하다는 문장은 틀렸어요."
   },
   {
     "id": 597,
@@ -8616,7 +9278,8 @@ window.OX_QUIZ_DATA = [
     "answer": "채무증권",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 83.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "담보부사채는 담보부사채신탁법에 따라 발행되는 채무증권이에요. 회사가 빌린 돈을 갚지 못할 때를 대비해 질권이나 저당권 같은 담보를 붙인 채권이라서 답은 채무증권이에요."
   },
   {
     "id": 598,
@@ -8629,7 +9292,8 @@ window.OX_QUIZ_DATA = [
     "answer": "전환사채, 신주인수권부사채",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 83.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "전환사채는 회사에 전환을 청구한 순간 주식으로 바뀌는 효력이 생겨요. 신주인수권부사채는 권리를 행사하고 새 주식 값 전액을 낸 때 효력이 생겨요. 돈을 내야 하는지가 차이예요."
   },
   {
     "id": 599,
@@ -8642,7 +9306,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 83.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "합병으로 사라지는 회사의 재산과 빚은 남는 회사나 새 회사가 통째로 넘겨받아요. 따로 재산을 정리해 나눠주는 청산절차가 필요 없어서 맞는 문장이에요. 두 가게가 합쳐 하나가 되는 것과 같아요."
   },
   {
     "id": 600,
@@ -8655,7 +9320,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 83.jpg",
-    "explanation": "합병 후 존속한 회사 또는 합병으로 인하여 설립된 회시는 합병으로 인하여 소멸된 회사의 권리의무를 승계한다."
+    "explanation": "합병 후 존속한 회사 또는 합병으로 인하여 설립된 회사는 합병으로 인하여 소멸된 회사의 권리의무를 승계한다.",
+    "easyExplanation": "합병 후 남는 회사나 새로 생긴 회사는 사라진 회사의 권리와 의무를 하나하나 따로 옮기지 않고 한꺼번에 넘겨받아요. 이를 포괄적 승계라고 해서 맞는 문장이에요."
   },
   {
     "id": 601,
@@ -8668,7 +9334,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 83.jpg",
-    "explanation": "회사는 분할에 의하여 1개 또는 수개의 존립 중의 회사와 합병(분함합병)할 수 있다(흡수분할합병). 또한 회사는 분할에 의하여 1개 또는"
+    "explanation": "회사는 분할에 의하여 1개 또는 수개의 존립 중의 회사와 합병(분할합병)할 수 있다(흡수분할합병). 또한 회사는 분할에 의하여 1개 또는 수개의 회사를 설립함과 동시에 분할합병할 수 있다(신설분할합병).",
+    "easyExplanation": "분할합병은 회사 일부를 떼어 다른 회사와 합치는 거예요. 떼어낸 부분이 기존 회사에 흡수되면 흡수분할합병, 기존 회사와 합쳐 새 회사를 만들면 신설분할합병이라서 맞는 문장이에요."
   },
   {
     "id": 602,
@@ -8681,7 +9348,8 @@ window.OX_QUIZ_DATA = [
     "answer": "누진세",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 84.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "세율 구조에 따라 세금은 두 가지로 나뉘어요. 소득이 많든 적든 같은 비율을 매기는 비례세와, 많이 벌수록 더 높은 비율을 매기는 누진세예요. 그래서 빈칸은 누진세예요."
   },
   {
     "id": 603,
@@ -8694,7 +9362,8 @@ window.OX_QUIZ_DATA = [
     "answer": "국세, 목적세",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 84.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "교육세는 나라가 걷는 국세이고, 교육 재정이라는 특정한 목적에만 쓰려고 걷는 목적세예요. 쓰임새가 정해진 용돈과 비슷하다고 생각하면 쉬워요. 그래서 답은 국세와 목적세예요."
   },
   {
     "id": 604,
@@ -8707,6 +9376,7 @@ window.OX_QUIZ_DATA = [
     "answer": "기간, 기한",
     "oxAnswer": null,
     "explanation": null,
+    "easyExplanation": "기간은 어느 시점부터 어느 시점까지 이어지는 시간의 길이예요. 기한은 효력이 생기거나 의무를 다해야 하는 특정한 날짜예요. 방학 기간과 숙제 제출 기한의 차이와 같아요.",
     "image": "증투 OX 퀴즈 - 84.jpg"
   },
   {
@@ -8720,7 +9390,8 @@ window.OX_QUIZ_DATA = [
     "answer": "전자송달",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 84.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "세금 서류는 보통 우편으로 보내요. 전자송달은 이메일 같은 전자 방식으로 보내는 것인데, 받는 사람이 신청한 경우에만 할 수 있어요. 그래서 답은 전자송달이에요."
   },
   {
     "id": 606,
@@ -8733,7 +9404,8 @@ window.OX_QUIZ_DATA = [
     "answer": "성립",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 84.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "증여세는 증여로 재산을 받는 순간 세금을 낼 의무가 생겨요. 이렇게 조건이 갖춰져 의무가 생기는 것을 성립이라고 하고, 금액이 정해지는 확정은 그 뒤 단계예요."
   },
   {
     "id": 607,
@@ -8746,7 +9418,8 @@ window.OX_QUIZ_DATA = [
     "answer": "자동확정",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 84.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "생긴 세금 의무를 실제 금액으로 정하는 방법은 세 가지예요. 납세자가 신고해 정하는 신고확정, 세무서가 정하는 부과확정, 그리고 별도 절차 없이 자동으로 정해지는 자동확정이에요."
   },
   {
     "id": 608,
@@ -8759,7 +9432,8 @@ window.OX_QUIZ_DATA = [
     "answer": "자동확정, 성립",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 84.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "인지세나 원천징수하는 세금처럼 계산이 간단한 세금은 납세의무가 성립하는 순간 특별한 절차 없이 바로 금액이 정해져요. 이를 자동확정이라고 해요."
   },
   {
     "id": 609,
@@ -8772,7 +9446,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 84.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "세금을 냈거나 환급금으로 상계했을 때, 부과가 취소됐을 때, 부과할 수 있는 기간이 끝났을 때, 징수 시효가 지났을 때 세금 의무가 사라져요. 모두 맞는 소멸 사유라서 맞는 문장이에요."
   },
   {
     "id": 610,
@@ -8785,7 +9460,8 @@ window.OX_QUIZ_DATA = [
     "answer": "제척(기간)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 84.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "제척기간은 나라가 세금을 매길 수 있는 법정 기간이에요. 이 기간이 지나면 더 이상 세금을 부과할 수 없어서 납세의무도 사라져요. 유통기한이 지난 쿠폰처럼 효력이 끝나는 거예요."
   },
   {
     "id": 611,
@@ -8798,7 +9474,8 @@ window.OX_QUIZ_DATA = [
     "answer": "중단",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 84.jpg",
-    "explanation": "소멸시효의 중단과 정지는 다르다."
+    "explanation": "소멸시효의 중단과 정지는 다르다.",
+    "easyExplanation": "소멸시효 중단은 지나간 시효 기간이 없던 일이 되고 처음부터 다시 세는 거예요. 납세고지, 독촉, 교부청구, 압류가 있으면 중단돼요. 정지는 잠시 멈췄다가 이어서 세는 것이라 달라요."
   },
   {
     "id": 1610,
@@ -8811,6 +9488,7 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "explanation": "상속세·증여세의 부과제척기간은 10년이지만 납세자가 부정행위로 상속세·증여세를 포탈하거나 환급·공제받은 경우, 신고서를 제출하지 아니한 경우와 거짓 신고 또는 누락 신고를 한 경우에는 부과할 수 있는 날부터 15년간으로 한다. 또한 일정한 요건의 경우에는 일반적인 제척기간이 지났더라도 그 사유가 발생했거나 그 사실을 안 날로부터 기산하여 1년 내에는 과세할 수 있다.",
+    "easyExplanation": "상속세와 증여세는 보통 10년, 부정행위면 15년 안에 매길 수 있어요. 그런데 50억원이 넘는 재산을 숨긴 경우처럼 특별한 때는 기간이 지나도 세무당국이 안 날부터 1년 안에 과세할 수 있어서 맞는 문장이에요.",
     "image": "증투 OX 퀴즈 - 85.jpg"
   },
   {
@@ -8824,6 +9502,7 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "explanation": null,
+    "easyExplanation": "사업을 넘겨받은 사람은 양도일 전에 확정된 그 사업 관련 세금을 원래 사업자가 못 내면 대신 낼 수 있는 2차 납세의무를 져요. 사업만 넘기고 세금을 피하는 것을 막으려는 규칙이라 맞는 문장이에요.",
     "image": "증투 OX 퀴즈 - 85.jpg"
   },
   {
@@ -8837,7 +9516,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 85.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "소득세는 기본적으로 개인이 내는 세금이에요. 동창회나 종중처럼 법인으로 보지 않는 단체도 세법에서는 개인으로 보고 소득세를 내야 해서 맞는 문장이에요."
   },
   {
     "id": 613,
@@ -8850,7 +9530,8 @@ window.OX_QUIZ_DATA = [
     "answer": "연금소득, 종합(소득), 분류(과세)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 85.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "이자, 배당, 사업, 근로, 연금, 기타소득은 한 해 동안 합쳐서 종합소득으로 과세해요. 퇴직소득과 양도소득은 오랜 기간에 걸쳐 생긴 소득이라 따로 떼어 분류과세해요."
   },
   {
     "id": 614,
@@ -8863,7 +9544,8 @@ window.OX_QUIZ_DATA = [
     "answer": "분리과세",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 85.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "분리과세는 원천징수로 세금을 떼고 끝내서 다른 소득과 합치지 않는 방식이에요. 일정 금액 이하의 이자나 배당소득 등이 해당해요. 따로 계산하고 끝나는 영수증 같은 방식이라 답은 분리과세예요."
   },
   {
     "id": 615,
@@ -8876,7 +9558,8 @@ window.OX_QUIZ_DATA = [
     "answer": "종합과세",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 85.jpg",
-    "explanation": "국내사업장이나 부동산임대소득 등이 없는 비거주자는 국내원천소득을 분리과세한다."
+    "explanation": "국내사업장이나 부동산임대소득 등이 없는 비거주자는 국내원천소득을 분리과세한다.",
+    "easyExplanation": "국내에 사업장이나 부동산임대소득이 있는 비거주자는 국내에서 번 돈을 합쳐 종합과세해요. 이런 근거가 없는 비거주자는 소득별로 떼어 분리과세해요. 그래서 답은 종합과세예요."
   },
   {
     "id": 616,
@@ -8889,6 +9572,7 @@ window.OX_QUIZ_DATA = [
     "answer": "5(월)",
     "oxAnswer": null,
     "explanation": null,
+    "easyExplanation": "소득세는 납세자가 스스로 신고해서 확정돼요. 지난해 소득은 다음 해 5월 1일부터 31일까지 주소지 세무서에 신고하고 내야 해요. 그래서 빈칸은 5월이에요.",
     "image": "증투 OX 퀴즈 - 85.jpg"
   },
   {
@@ -8902,6 +9586,7 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "explanation": "퇴직소득과 양도소득은 분류과세로서 종합소득세 신고대상이 아니다.",
+    "easyExplanation": "퇴직소득과 양도소득은 종합소득과 합치지 않고 따로 과세하는 분류과세 대상이에요. 그래서 퇴직소득만 있는 사람은 종합소득세를 신고하지 않아도 돼서 틀린 문장이에요.",
     "image": "증투 OX 퀴즈 - 85.jpg"
   },
   {
@@ -8915,6 +9600,7 @@ window.OX_QUIZ_DATA = [
     "answer": "상속인",
     "oxAnswer": null,
     "explanation": "피상속인의 유산총액을 기준하여 과세하는 유산세 방식과 상속인 각 인이 취득하는 상속재산을 기준하여 과세하는 유산취득세 방식이 있는데, 우리나라는 유산세 방식을 원칙으로 한다.",
+    "easyExplanation": "상속세는 돌아가신 분의 재산을 물려받는 사람에게 매기는 세금이에요. 재산을 남긴 피상속인은 이미 세상을 떠났으니, 세금을 내는 사람은 재산을 받은 상속인이라서 답은 상속인이에요.",
     "image": "증투 OX 퀴즈 - 85.jpg"
   },
   {
@@ -8928,6 +9614,7 @@ window.OX_QUIZ_DATA = [
     "answer": "유산세 방식",
     "oxAnswer": null,
     "explanation": null,
+    "easyExplanation": "우리나라는 돌아가신 분이 남긴 재산 전체를 기준으로 상속세를 계산하는 유산세 방식을 원칙으로 해요. 각 상속인이 받은 몫을 기준으로 하는 유산취득세 방식과 달라요.",
     "image": "증투 OX 퀴즈 - 86.jpg"
   },
   {
@@ -8941,6 +9628,7 @@ window.OX_QUIZ_DATA = [
     "answer": "퇴직금",
     "oxAnswer": null,
     "explanation": null,
+    "easyExplanation": "상속재산에는 원래 물려받은 재산 말고도 사망으로 받게 되는 보험금, 신탁재산, 퇴직금도 포함돼요. 법이 상속재산으로 보는 의제상속재산이라서 빈칸은 퇴직금이에요.",
     "image": "증투 OX 퀴즈 - 86.jpg"
   },
   {
@@ -8954,6 +9642,7 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "explanation": null,
+    "easyExplanation": "상속세를 계산할 때 공과금, 장례비용, 채무는 빼줘요. 장례비용은 500만원을 기본으로 1천만원까지, 봉안시설 비용은 500만원까지 더 빼줄 수 있어서 맞는 문장이에요.",
     "image": "증투 OX 퀴즈 - 86.jpg"
   },
   {
@@ -8967,7 +9656,8 @@ window.OX_QUIZ_DATA = [
     "answer": "비과세, 과세가액불산입",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 86.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "상속세 신고기한 안에 나라나 지방자치단체 등에 증여한 재산은 아예 세금을 매기지 않는 비과세예요. 공익법인에 출연한 재산은 과세가액에 넣지 않는 과세가액불산입이에요."
   },
   {
     "id": 618,
@@ -8980,7 +9670,8 @@ window.OX_QUIZ_DATA = [
     "answer": "수증자",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 86.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "증여세는 재산을 받은 수증자가 내는 세금이에요. 상속세가 사망 후 넘어가는 재산에 매긴다면, 증여세는 살아 있을 때 넘어가는 재산에 매긴다는 차이가 있어요."
   },
   {
     "id": 619,
@@ -8993,7 +9684,8 @@ window.OX_QUIZ_DATA = [
     "answer": "6개월, 3개월",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 86.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "상속세는 상속이 시작된 달의 말일부터 6개월 안에 신고하고 내요. 외국에 살면 9개월이에요. 증여세는 증여받은 달의 말일부터 3개월 안에 신고하고 내야 해요."
   },
   {
     "id": 620,
@@ -9006,7 +9698,8 @@ window.OX_QUIZ_DATA = [
     "answer": "X",
     "oxAnswer": "X",
     "image": "증투 OX 퀴즈 - 86.jpg",
-    "explanation": "증여세의 경우 2016년부터 물납이 허용되지 않는다."
+    "explanation": "증여세의 경우 2016년부터 물납이 허용되지 않는다.",
+    "easyExplanation": "상속세는 돈 대신 부동산이나 주식 같은 재산으로 내는 물납이 가능해요. 하지만 증여세는 2016년부터 물납이 허용되지 않아서 둘 다 된다는 문장은 틀렸어요."
   },
   {
     "id": 621,
@@ -9019,7 +9712,8 @@ window.OX_QUIZ_DATA = [
     "answer": "1천만(원), 납부기한 경과일, 2개월",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 86.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "세금이 1천만원에서 2천만원 사이라면 1천만원을 넘는 부분을 나눠 낼 수 있어요. 납부기한이 지난 날부터 2개월 안에 내면 되고, 연부연납 허가를 받았다면 분납은 할 수 없어요."
   },
   {
     "id": 622,
@@ -9032,7 +9726,8 @@ window.OX_QUIZ_DATA = [
     "answer": "50(%), 납부기한 경과일",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 86.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "세금이 2천만원을 넘으면 그 세금의 50% 이하를 납부기한이 지난 날부터 2개월 안에 나눠 낼 수 있어요. 한꺼번에 큰돈을 내기 어려운 사람의 부담을 덜어주는 제도예요."
   },
   {
     "id": 623,
@@ -9045,6 +9740,7 @@ window.OX_QUIZ_DATA = [
     "answer": "세무서",
     "oxAnswer": null,
     "explanation": null,
+    "easyExplanation": "상속세나 증여세가 2천만원을 넘으면 세무서의 허가를 받아 여러 해에 걸쳐 나눠 내는 연부연납을 할 수 있어요. 큰 세금을 할부처럼 낼 수 있게 해주는 거예요.",
     "image": "증투 OX 퀴즈 - 86.jpg"
   },
   {
@@ -9058,6 +9754,7 @@ window.OX_QUIZ_DATA = [
     "answer": "이자소득세",
     "oxAnswer": null,
     "explanation": null,
+    "easyExplanation": "환매조건부채권(RP)의 매매차익과 저축성보험의 보험차익은 돈을 맡기고 일정 기간 뒤 더 받는 구조라서 돈을 빌려준 대가와 비슷해요. 그래서 배당소득세가 아니라 이자소득세로 과세해요.",
     "image": "증투 OX 퀴즈 - 86.jpg"
   },
   {
@@ -9071,6 +9768,7 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "explanation": "직장공제회 초과반환금의 설명이다.",
+    "easyExplanation": "직장공제회는 같은 직장 사람들이 돈을 모아 서로 돕는 단체예요. 퇴직하거나 탈퇴할 때 낸 돈보다 더 받는 직장공제회 초과반환금은 이자소득으로 과세해서 맞는 문장이에요.",
     "image": "증투 OX 퀴즈 - 87.jpg"
   },
   {
@@ -9084,7 +9782,8 @@ window.OX_QUIZ_DATA = [
     "answer": "금융(소득), 2천만(원)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 87.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "이자소득과 배당소득을 합쳐 금융소득이라고 해요. 1년 금융소득이 2천만원 이하면 원천징수로 세금이 끝나고, 넘으면 넘는 부분을 다른 소득과 합쳐 누진세율로 과세해요."
   },
   {
     "id": 1363,
@@ -9097,7 +9796,8 @@ window.OX_QUIZ_DATA = [
     "answer": "의제(배당), 인정(배당)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 87.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "의제배당은 겉모양은 배당이 아니어도 실제로 회사 이익이 주주에게 간 경우 배당으로 보는 거예요. 인정배당은 법인세법에서 배당으로 처리된 금액이에요. 둘 다 배당소득으로 과세돼요."
   },
   {
     "id": 1364,
@@ -9110,7 +9810,8 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "image": "증투 OX 퀴즈 - 87.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "소득세법상 집합투자기구로 인정받으려면 자본시장법상 집합투자기구이고, 매년 1회 이상 결산해 분배하며, 돈으로 받아 돈으로 돌려줘야 해요. 세 요건을 모두 갖춰야 해서 맞는 문장이에요."
   },
   {
     "id": 626,
@@ -9120,10 +9821,11 @@ window.OX_QUIZ_DATA = [
     "chapter": "제3장 세제 및 세무실무",
     "type": "BLANK",
     "question": "집합투자기구로부터의 이익의 배당소득 수입시기는 그 이익을 지급받은 날 또는 ( )에 전입된 날이다.",
-    "answer": "원 본",
+    "answer": "원본",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 87.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "펀드에서 생긴 이익은 실제로 받은 날이나, 받지 않고 다시 투자금(원본)에 더해진 날에 배당소득이 생긴 것으로 봐요. 이자를 원금에 붙여 다시 굴리는 것과 같아서 빈칸은 원본이에요."
   },
   {
     "id": 627,
@@ -9136,7 +9838,8 @@ window.OX_QUIZ_DATA = [
     "answer": "10(%)",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 87.jpg",
-    "explanation": "배당소득에 대한 법인세와 개인 소득세의 이중과세를 조정하는 배당가산율이다."
+    "explanation": "배당소득에 대한 법인세와 개인 소득세의 이중과세를 조정하는 배당가산율이다.",
+    "easyExplanation": "회사는 이익에 법인세를 내고, 주주는 그 이익에서 받은 배당에 또 소득세를 내니 세금이 두 번 걸려요. 이를 조정하려고 배당소득에 10%를 더해 계산한 뒤 그만큼 세금을 빼줘요."
   },
   {
     "id": 628,
@@ -9149,7 +9852,8 @@ window.OX_QUIZ_DATA = [
     "answer": "인정배당",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 87.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "인정배당은 배당이라는 이름으로 준 돈은 아니지만, 법인세법에 따라 배당으로 처리된 금액이에요. 그래서 배당소득으로 과세돼요. 겉모습보다 실제 성격을 보는 거예요."
   },
   {
     "id": 629,
@@ -9162,7 +9866,8 @@ window.OX_QUIZ_DATA = [
     "answer": "2,000,000 X 14% + 500,000 x 25% = 405,000원",
     "oxAnswer": null,
     "image": "증투 OX 퀴즈 - 87.jpg",
-    "explanation": null
+    "explanation": null,
+    "easyExplanation": "일반 배당은 14%, 개인끼리 빌려준 돈의 이자인 비영업대금이익은 25%로 원천징수해요. 200만원의 14%인 28만원과 50만원의 25%인 12만5천원을 더하면 40만5천원이에요."
   },
   {
     "id": 1639,
@@ -9175,6 +9880,7 @@ window.OX_QUIZ_DATA = [
     "answer": "O",
     "oxAnswer": "O",
     "explanation": null,
+    "easyExplanation": "주식을 팔면 증권거래세가 붙어요. 증권회사와 예탁결제원은 고객 대신 한 달 동안 걷은 세금을 모아서 다음 달 10일까지 신고하고 내야 해서 맞는 문장이에요.",
     "image": "증투 OX 퀴즈 - 87.jpg"
   },
   {
@@ -9188,6 +9894,7 @@ window.OX_QUIZ_DATA = [
     "answer": "A, 8월 31일",
     "oxAnswer": null,
     "explanation": "양도인A가 양도일이 속하는 반기말로부터 2개월 이내에 신고납부한다.",
+    "easyExplanation": "증권회사를 거치지 않고 개인끼리 주식을 넘기면 판 사람이 직접 증권거래세를 신고해야 해요. 3월 20일에 팔았으면 상반기 말인 6월 30일부터 2개월 뒤인 8월 31일까지 내야 해요.",
     "image": "증투 OX 퀴즈 - 87.jpg"
   }
 ];
