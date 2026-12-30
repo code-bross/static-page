@@ -107,6 +107,32 @@ csia-figure { display: block; }
 .fx-chart .ar { fill: var(--primary); }
 .fx-chart .arl { stroke: var(--primary); stroke-width: 2; fill: none; }
 
+/* candlestick atlas */
+.fx-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: .82rem; color: var(--text-secondary); margin-bottom: 14px; }
+.fx-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.fx-legend .sw { width: 10px; height: 14px; border-radius: 2px; background: var(--danger); }
+.fx-legend .sw.dn { background: var(--primary); }
+.fx-legend .ln { width: 22px; border-top: 2px solid var(--text-muted); }
+.fx-legend .ln.dash { border-top-style: dashed; border-color: var(--text-secondary); }
+.fx-legend .ln.ref { border-color: var(--accent); }
+.fx-candle-group { margin-bottom: 16px; }
+.fx-candle-group > .fx-h { padding-bottom: 6px; border-bottom: 1px solid var(--border-color); margin-bottom: 10px; }
+.fx-candles { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+.fx-candle { background: var(--bg-tertiary, var(--bg-secondary)); border: 1px solid var(--border-color); border-radius: var(--radius-md, 12px); padding: 8px 8px 10px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.fx-candle-plot { width: 100%; height: 132px; overflow: hidden; }
+.fx .fx-candle-plot svg.fx-chart { display: block; width: 100%; height: 132px; max-width: none; margin: 0; }
+.fx-candle b { font-size: .9rem; color: var(--text-primary); }
+.fx-tag { font-size: .7rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; color: var(--fx-tone); background: var(--fx-tone-bg); }
+.fx-tag[data-tone=muted] { color: var(--text-secondary); background: var(--bg-secondary); }
+.fx-chart .cd-tr { fill: none; stroke: var(--text-muted); stroke-width: 2; stroke-linejoin: round; }
+.fx-chart line.cd-up, .fx-chart line.cd-dn, .fx-chart line.cd-dj { stroke-width: 2; }
+.fx-chart line.cd-up { stroke: var(--danger); } .fx-chart rect.cd-up { fill: var(--danger); }
+.fx-chart line.cd-dn { stroke: var(--primary); } .fx-chart rect.cd-dn { fill: var(--primary); }
+.fx-chart line.cd-dj { stroke: var(--text-primary); stroke-width: 2.5; }
+.fx-chart .cd-ref { stroke: var(--accent); stroke-width: 2; stroke-dasharray: 4 3; }
+.fx-chart .cd-af { fill: none; stroke-width: 2; stroke-dasharray: 4 3; stroke-linejoin: round; }
+.fx-chart .cd-af.up { stroke: var(--danger); } .fx-chart .cd-af.dn { stroke: var(--primary); }
+
 @media (max-width: 560px) {
   .fx-hsteps { flex-direction: column; gap: 22px; }
   .fx-hsteps > li + li::before { content: "↓"; left: 50%; top: -21px; transform: translateX(-50%); }

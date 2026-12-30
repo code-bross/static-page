@@ -22,6 +22,41 @@
     return '<div class="fx-rows">' + list.map(function (r) { return '<div class="fx-row" data-tone="' + r[0] + '"><b>' + r[1] + '</b><span>' + r[2] + '</span></div>'; }).join('') + '</div>';
   };
 
+
+  // [open, close, high, low] in price units (higher = up); trend/after: 'up' | 'down' | 'both'
+  function candles(trend, cs, after, ref) {
+    var Y = function (v) { return Math.max(6, Math.min(124, 120 - v)); };
+    var x0 = 60, step = 22, f = cs[0], o = '';
+    var top = Y(Math.max(f[0], f[1])) - 4, bot = Y(Math.min(f[0], f[1])) + 4;
+    var a = trend === 'down' ? [Math.max(8, top - 42), top] : [Math.min(122, bot + 42), bot];
+    var m = (a[1] - a[0]) / 4;
+    o += '<polyline class="cd-tr" points="8,' + a[0] + ' 18,' + (a[0] + m * 1.6) + ' 26,' + (a[0] + m * 1.1) + ' 36,' + (a[0] + m * 2.8) + ' 46,' + a[1] + '"/>';
+    if (ref != null) o += '<line class="cd-ref" x1="' + (x0 - 12) + '" x2="' + (x0 + step * (cs.length - 1) + 12) + '" y1="' + Y(ref) + '" y2="' + Y(ref) + '"/>';
+    cs.forEach(function (c, i) {
+      var x = x0 + step * i, k = c[1] > c[0] ? 'cd-up' : c[1] < c[0] ? 'cd-dn' : 'cd-dj';
+      var y1 = Y(Math.max(c[0], c[1])), y2 = Y(Math.min(c[0], c[1]));
+      o += '<line class="' + k + '" x1="' + x + '" x2="' + x + '" y1="' + Y(c[2]) + '" y2="' + Y(c[3]) + '"/>';
+      o += k === 'cd-dj' ? '<line class="cd-dj" x1="' + (x - 9) + '" x2="' + (x + 9) + '" y1="' + y1 + '" y2="' + y1 + '"/>'
+        : '<rect class="' + k + '" x="' + (x - 6) + '" y="' + y1 + '" width="12" height="' + Math.max(3, y2 - y1) + '" rx="1.5"/>';
+    });
+    var l = cs[cs.length - 1], sx = x0 + step * (cs.length - 1) + 12, sy = Y(l[1]);
+    var path = function (d, cls) {
+      var e = Math.max(6, Math.min(124, sy + d * 40));
+      return '<polyline class="' + cls + '" points="' + sx + ',' + sy + ' ' + (sx + 12) + ',' + (sy + (e - sy) * .45) + ' ' + (sx + 18) + ',' + (sy + (e - sy) * .3) + ' ' + (sx + 30) + ',' + e + '"/>';
+    };
+    if (after !== 'down') o += path(-1, 'cd-af up');
+    if (after !== 'up') o += path(1, 'cd-af dn');
+    return '<svg class="fx-chart" viewBox="0 0 ' + (sx + 36) + ' 130" aria-hidden="true">' + o + '</svg>';
+  }
+  function candleCard(name, dir, chart) {
+    var t = { up: ['상승전환', 'danger'], down: ['하락전환', 'primary'], both: ['방향 미확정', 'muted'] }[dir];
+    return '<div class="fx-candle"><div class="fx-candle-plot">' + chart + '</div><b>' + name + '</b><span class="fx-tag" data-tone="' + t[1] + '">' + t[0] + '</span></div>';
+  }
+  function candleGroup(title, items) {
+    return '<div class="fx-candle-group"><div class="fx-h">' + title + '</div><div class="fx-candles">' +
+      items.map(function (p) { return candleCard(p[0], p[1], candles(p[2], p[3], p[1], p[4])); }).join('') + '</div></div>';
+  }
+
   var F = {
     'fisher-tobin': head('Economics · Fisher & Tobin', '돈의 흐름과 기업의 투자 유인') +
       '<div class="fx-block"><div class="fx-h"><small>01</small>피셔의 교환방정식</div>' +
@@ -199,6 +234,39 @@
         return '<li><div class="fx-tile" data-tone="' + c[0] + '"><div class="fx-h"><span class="fx-num">' + (i + 1) + '</span>' + c[1] + '</div><p class="sub">' + c[2] + '</p></div></li>';
       }).join('') + '</ol>' +
       rows([['warning', '기억할 구분', '세금의 성립·확정·소멸 ≠ 회사의 결의·집행·감독']]),
+
+    'candle-atlas': head('Technical Analysis · Candlestick Pattern Atlas', '앞선 추세 → 봉차트 패턴 → 이후 흐름') +
+      '<div class="fx-legend"><span><i class="sw up"></i>양봉·상승</span><span><i class="sw dn"></i>음봉·하락</span><span><i class="ln"></i>앞선 추세</span><span><i class="ln dash"></i>이후 흐름 예시</span><span><i class="ln dash ref"></i>몸통 중간·종가 기준</span></div>' +
+      candleGroup('한 개봉', [
+        ['해머형', 'up', 'down', [[28, 36, 37, 4]]],
+        ['교수형', 'down', 'up', [[96, 86, 97, 58]]],
+        ['역전된 해머형', 'up', 'down', [[22, 30, 64, 21]]],
+        ['유성형', 'down', 'up', [[74, 66, 104, 65]]],
+        ['상승샅바형', 'up', 'down', [[14, 62, 68, 14]]],
+        ['하락샅바형', 'down', 'up', [[100, 52, 100, 46]]],
+        ['십자형', 'both', 'down', [[50, 50, 66, 34]]],
+        ['장족십자형', 'both', 'down', [[55, 55, 92, 18]]],
+        ['비석십자형', 'both', 'up', [[40, 40, 100, 40]]]
+      ]) +
+      candleGroup('두 개봉', [
+        ['상승장악형', 'up', 'down', [[55, 40, 62, 32], [36, 66, 74, 30]]],
+        ['하락장악형', 'down', 'up', [[70, 86, 94, 62], [92, 54, 100, 48]]],
+        ['상승잉태형', 'up', 'down', [[70, 34, 74, 28], [46, 56, 60, 42]]],
+        ['하락잉태형', 'down', 'up', [[54, 88, 94, 48], [80, 70, 84, 64]]],
+        ['관통형', 'up', 'down', [[72, 42, 77, 36], [30, 64, 70, 24]], 57],
+        ['먹구름형', 'down', 'up', [[54, 82, 88, 48], [94, 64, 100, 58]], 68],
+        ['상승반격형', 'up', 'down', [[68, 42, 72, 38], [26, 42, 44, 20]], 42],
+        ['하락반격형', 'down', 'up', [[58, 82, 86, 52], [104, 82, 110, 80]], 82]
+      ]) +
+      candleGroup('세 개봉', [
+        ['샛별형', 'up', 'down', [[76, 46, 80, 40], [30, 34, 37, 26], [42, 68, 74, 40]], 61],
+        ['석별형', 'down', 'up', [[62, 90, 94, 58], [102, 105, 108, 100], [92, 64, 96, 60]], 76],
+        ['까마귀형', 'down', 'up', [[46, 76, 80, 42], [90, 96, 99, 88], [100, 66, 104, 62]]]
+      ]) +
+      '<div class="fx-block"><div class="fx-h">그림 읽는 순서</div><ol class="fx-list"><li>먼저 상승·하락 <b>추세</b> 확인</li><li>몸통의 <b>길이·포함 관계</b> 확인</li><li>보라 점선: 몸통 중간·종가 기준</li><li>점선: 이후 전환 흐름의 예시</li></ol>' +
+      '<p class="fx-note" style="margin:8px 0 0">십자형은 시가와 종가가 유사해 그 자체로 전환 방향을 확정하지는 않습니다.</p></div>' +
+      rows([['warning', '핵심', '같은 봉 모양도 <b>추세 위치</b>에 따라 이름과 해석이 달라집니다.']]) +
+      '<p class="fx-warn">점선은 확정 예측이 아닙니다. 이후 봉·거래량으로 재확인하며 패턴만으로 수익을 보장하지 않습니다.</p>',
 
     'elliott-dow': head('Technical Analysis · Wave &amp; Trend', '추세와 조정의 순서를 읽습니다', '엘리어트 기본형: 상승 5파 + 조정 3파') +
       '<div class="fx-block"><svg class="fx-chart" viewBox="0 0 640 250" role="img" aria-label="엘리어트 파동 기본형: 1에서 5까지 상승 5파, a b c 하강 3파, 총 8개 파동">' +

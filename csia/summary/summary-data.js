@@ -170,6 +170,7 @@ window.SUMMARY_DATA = [
         "id": "candle-chart",
         "title": "봉차트 패턴 전체 비교: 한 개봉·두 개봉·세 개봉과 추세 전환 형태",
         "src": "images/candle_chart_analysis.svg",
+        "figure": "candle-atlas",
         "path": "images/candle_chart_analysis.svg",
         "alt": "한 개봉·두 개봉·세 개봉 패턴의 앞뒤 흐름 비교. 앞선 추세는 회색 실선, 이후 상승·하락 전환 예시는 점선으로 표시한다. 십자형은 이후 양방향 가능성을 표시하며 확정 예측이 아니다.",
         "caption": "📊 [그림 1-3A] 앞선 추세 → 봉차트 패턴 → 이후 전환 흐름 예시 (점선)",
