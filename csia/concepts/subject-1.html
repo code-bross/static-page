@@ -1,0 +1,1338 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script src="../js/csia-theme.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1과목 증권분석·증권시장 그림 개념서 | CSIA</title>
+<meta name="description" content="증권투자권유자문인력 1과목(증권분석 및 증권시장, 35문항)의 경기분석·기본적 분석·기술적 분석·유가증권시장·코스닥·채권·기타 증권시장 개념을 그림과 쉬운 말로 한 번에 정리한 개념서입니다.">
+<link rel="stylesheet" href="concepts.css">
+<link rel="stylesheet" href="../css/csia-theme.css">
+</head>
+<body>
+<header class="c-top"><div class="wrap">
+  <a class="brand" href="../library/index.html">📚 CSIA 자료실</a>
+  <a href="subject-1.html" aria-current="page">1과목</a>
+  <a href="subject-2.html">2과목</a>
+  <a href="subject-3.html">3과목</a>
+  <a href="../index.html">모의고사</a>
+</div></header>
+<section class="c-hero"><div class="wrap">
+  <span class="eyebrow">핵심자료 · 그림 개념서</span>
+  <h1>1과목 증권분석·증권시장</h1>
+  <p>경제의 큰 흐름(경기)에서 출발해 회사의 가치, 차트, 주식·채권이 거래되는 시장의 규칙까지, 여기저기 흩어져 있던 1과목 개념을 그림 한 장씩 곁들여 한 페이지에 모았어요.</p>
+  <div class="meta"><span class="chip primary">35문항</span><span class="chip">과락: 18문항 미만(정답률 50% 미만)</span><span class="chip">7개 영역</span><span class="chip">계산: 디플레이터·EC·고든·듀레이션</span></div>
+  <div class="c-progress"><div class="bar"><i></i></div><span data-count>0 / 7 영역 완료</span></div>
+</div></section>
+<main class="wrap">
+  <nav class="c-toc" aria-label="영역 목차"><a href="#macro">① 경기분석</a><a href="#fundamental">② 기본적 분석</a><a href="#technical">③ 기술적 분석</a><a href="#kospi">④ 유가증권시장</a><a href="#kosdaq">⑤ 코스닥시장</a><a href="#bond">⑥ 채권시장</a><a href="#other-market">⑦ 기타 증권시장</a></nav>
+
+  <!-- ===================== 1. 경기분석 ===================== -->
+  <section class="area" id="macro">
+    <div class="area-head">
+      <div class="area-num">1</div>
+      <div><h2>경기분석</h2><p class="sub">6문항 · 경기순환, GDP·물가·통화·금리, 학파와 정책, 경기지표(DI·CI·BSI)를 구분하는지 봐요</p></div>
+      <label class="done-toggle"><input type="checkbox"> 다 봤어요</label>
+    </div>
+
+    <article class="topic" id="macro-cycle">
+      <h3><span class="emoji">🎢</span>경기와 경기순환</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 경기(景氣)는 나라 경제의 “컨디션”이에요. 생산·소비 같은 실물, 돈이 도는 금융, 수출입 같은 해외 부문을 모두 합친 <b>총체적인 활동 수준</b>이죠. 이 컨디션은 롤러코스터처럼 오르락내리락하면서도 길게 보면 조금씩 올라가는 <b>장기 성장추세</b> 주변을 맴돌아요. 이 오르내림이 <b>경기순환</b>이에요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 330" role="img" aria-label="경기순환 곡선: 장기 성장추세 주변을 오르내리며 정점과 저점, 회복·호황·후퇴·불황 4국면, 확장과 수축, 순환주기와 진폭을 표시">
+          <defs><marker id="macro-a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arrow-head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+          <line class="grid" x1="40" y1="250" x2="730" y2="250"/>
+          <line class="line dash" x1="40" y1="200" x2="730" y2="130"/>
+          <text class="t-small t-muted" x="45" y="243">점선 = 장기 성장추세</text>
+          <path class="line-primary" d="M40,215 C100,215 130,110 190,110 S330,215 390,215 S530,85 590,85 S690,170 730,170"/>
+          <circle class="f-danger" cx="190" cy="110" r="6"/><text class="t-bold t-danger" x="170" y="96">정점</text>
+          <circle class="f-primary" cx="390" cy="215" r="6"/><text class="t-bold t-primary" x="372" y="240">저점</text>
+          <circle class="f-danger" cx="590" cy="85" r="6"/><text class="t-bold t-danger" x="570" y="71">정점</text>
+          <line class="line" x1="190" y1="40" x2="590" y2="40" marker-start="url(#macro-a1)" marker-end="url(#macro-a1)"/>
+          <text class="t-small" x="300" y="32">순환주기 (정점 → 다음 정점)</text>
+          <line class="grid" x1="390" y1="215" x2="675" y2="215"/>
+          <line class="grid" x1="590" y1="85" x2="675" y2="85"/>
+          <line class="line" x1="670" y1="88" x2="670" y2="212" marker-start="url(#macro-a1)" marker-end="url(#macro-a1)"/>
+          <text class="t-small" x="682" y="200">진폭</text><text class="t-small" x="682" y="232">(순환심도)</text>
+          <text class="t-small t-danger" x="225" y="275">후퇴</text><text class="t-small t-danger" x="320" y="275">불황</text>
+          <text class="t-small t-success" x="425" y="275">회복</text><text class="t-small t-success" x="530" y="275">호황</text>
+          <rect class="f-danger-soft" x="190" y="290" width="200" height="28" rx="6"/><text class="t-small t-bold" x="230" y="309">수축 (정점 → 저점)</text>
+          <rect class="f-success-soft" x="390" y="290" width="200" height="28" rx="6"/><text class="t-small t-bold" x="430" y="309">확장 (저점 → 정점)</text>
+        </svg>
+        <figcaption>4분법(회복→호황→후퇴→불황)과 2분법(확장·수축), 순환주기와 진폭을 한 번에 보기</figcaption>
+      </figure>
+      <div class="cards">
+        <div class="card primary"><div class="ico">📈</div><h4>추세변동</h4><p>인구·기술 등으로 생기는 장기적인 방향</p></div>
+        <div class="card primary"><div class="ico">🔁</div><h4>순환변동</h4><p>추세 주변의 오르내림 = 경기순환</p></div>
+        <div class="card"><div class="ico">🌸</div><h4>계절변동</h4><p>명절·날씨처럼 해마다 반복 → 제거</p></div>
+        <div class="card"><div class="ico">🎲</div><h4>불규칙변동</h4><p>파업·재난 같은 우연 → 제거</p></div>
+      </div>
+      <p>경제 시계열(시간 순서로 늘어선 통계)은 위 <b>4가지 변동</b>이 섞여 있어요. 경기를 볼 때는 계절·불규칙 변동을 빼고 <b>추세+순환</b>을 봐요. 성장률이 높은 나라는 추세까지 빼고 <b>순환변동만</b> 보기도 해요.</p>
+      <ul>
+        <li><b>기준순환일</b>: 정점·저점이 생긴 날짜. 통계청이 <b>사후적으로</b> 정해요.</li>
+        <li><b>순환주기</b>: 저점→다음 저점(또는 정점→다음 정점)까지 걸린 기간. <b>진폭(순환심도)</b>: 정점과 저점의 높이 차이.</li>
+        <li><b>경기변동 3가지 특징</b>: <b>지속성</b>(한 방향으로 한동안 감), <b>변동성</b>(오르내림), <b>공행성</b>(여러 지표가 함께 움직임, 전환점·시차 분석으로 확인).</li>
+        <li><b>지속성이 생기는 이유</b>: 유발투자, 가격·임금의 경직성, 자본재 건설기간.</li>
+        <li><b>우리나라 경기순환 특징</b>: 확장기가 수축기보다 길어 <b>비대칭</b>, 가장 큰 영향은 <b>건설투자</b>, 해외 부문의 영향이 크고, 통화정책은 대체로 경기 안정화 역할, 농업 비중은 계속 감소.</li>
+      </ul>
+      <div class="memo">회·호·후·불(회호후불)로 한 바퀴! 확장 = 저점에서 출발, 수축 = 정점에서 출발.</div>
+    </article>
+
+    <article class="topic" id="macro-gdp">
+      <h3><span class="emoji">🧺</span>GDP와 물가지수</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> GDP(국내총생산)는 1년(또는 한 분기) 동안 나라 안에서 새로 만든 물건·서비스의 값을 모두 더한 “나라의 성적표”예요. <b>명목</b>은 올해 가격표로, <b>실질</b>은 기준연도 가격표로 계산해요. 두 개를 나누면 “가격이 얼마나 올랐나”(디플레이터)가 나와요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 210" role="img" aria-label="지출 측면 GDP 구성: 소비 약 50%, 투자 약 30%, 정부지출 약 20%, 순수출 약 0%">
+          <text class="t-bold" x="30" y="30">지출 측면 GDP = C + I + G + NX</text>
+          <rect class="f-primary" x="30" y="50" width="350" height="60" rx="6"/><text class="t-white t-bold" x="150" y="78">소비 C</text><text class="t-white t-small" x="160" y="98">약 50%</text>
+          <rect class="f-success" x="380" y="50" width="210" height="60" rx="6"/><text class="t-white t-bold" x="445" y="78">투자 I</text><text class="t-white t-small" x="455" y="98">약 30%</text>
+          <rect class="f-warning" x="590" y="50" width="140" height="60" rx="6"/><text class="t-white t-bold" x="610" y="78">정부지출 G</text><text class="t-white t-small" x="635" y="98">약 20%</text>
+          <line class="line" x1="730" y1="40" x2="730" y2="120"/>
+          <text class="t-small t-muted" x="590" y="138">순수출 NX(수출−수입) ≈ 0</text>
+          <rect class="soft" x="30" y="150" width="700" height="44" rx="8"/>
+          <text x="50" y="177">3면 등가: 생산 = 분배 = 지출 · 한국은행이 <tspan class="t-bold">분기·연간</tspan>으로 발표 (월간 아님)</text>
+        </svg>
+        <figcaption>GDP는 쓰는 쪽(지출)에서 보면 소비가 가장 크다</figcaption>
+      </figure>
+      <ul>
+        <li><b>GDP는 한국은행</b>이 분기·연간으로 만들어요. 월별로는 통계청의 <b>산업활동동향</b> 같은 지표로 보완해요.</li>
+        <li><b>명목 GDP</b> = 그해 가격 × 그해 생산량, <b>실질 GDP</b> = 기준연도 가격 × 그해 생산량.</li>
+      </ul>
+      <div class="formula">GDP 디플레이터 = 명목 GDP ÷ 실질 GDP × 100
+        <small>예) 명목 2,500 · 실질 1,500 → 166.7 / 명목 500 · 실질 400 → 125. 파셰 방식이고, 가장 포괄적인 물가지수이며 따로 표본조사가 필요 없어요.</small></div>
+      <div class="formula">(1 + 명목성장률) = (1 + 실질성장률) × (1 + 물가상승률) → 명목성장률 ≈ 실질성장률 + 물가상승률</div>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>구분</th><th>소비자물가지수(CPI)</th><th>생산자물가지수(PPI)</th><th>GDP 디플레이터</th></tr></thead>
+        <tbody>
+          <tr><td>무엇을 재나</td><td>도시가계의 생계비·구매력</td><td>생산자 출하가격, 수급 동향</td><td>GDP 전체 가격 수준</td></tr>
+          <tr><td>계산 방식</td><td>라스파이레스</td><td>—</td><td>파셰</td></tr>
+          <tr><td>특징</td><td>임금 결정에 많이 쓰임, 경기 민감도 낮음</td><td>CPI보다 <b>먼저</b> 움직임(선행)</td><td>가장 포괄적, 표본조사 불필요</td></tr>
+        </tbody></table></div>
+      <div class="trap">“GDP는 통계청이 월별로 발표한다” ✗ → 한국은행, 분기·연간이에요.</div>
+    </article>
+
+    <article class="topic" id="macro-money">
+      <h3><span class="emoji">💵</span>통화량·유통속도·금리</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 통화지표는 “얼마나 빨리 현금으로 바꿀 수 있나”에 따라 돈을 동그라미로 감싼 거예요. 안쪽일수록 현금에 가깝고, 바깥으로 갈수록 범위가 넓어져요(앞 단계를 모두 포함하는 <b>누적</b> 구조).</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 300" role="img" aria-label="통화지표 포함관계: M1은 M2 안에, M2는 Lf 안에, Lf는 L 안에 포함">
+          <rect class="soft" x="20" y="20" width="720" height="265" rx="14"/>
+          <text class="t-bold" x="40" y="46">L (광의유동성)</text><text class="t-small t-muted" x="190" y="46">= Lf + 정부·기업이 발행한 국채·회사채·CP 등</text>
+          <rect class="f-warning-soft" x="40" y="60" width="680" height="210" rx="12"/>
+          <text class="t-bold" x="60" y="86">Lf (금융기관유동성)</text><text class="t-small t-muted" x="230" y="86">= M2 + 만기 2년 이상 예적금, 증권금융예수금, 보험 등</text>
+          <rect class="f-success-soft" x="60" y="100" width="640" height="155" rx="10"/>
+          <text class="t-bold" x="80" y="126">M2 (광의통화) ★한은 핵심지표</text>
+          <text class="t-small t-muted" x="80" y="146">= M1 + 만기 2년 미만 정기예적금, CD·RP·CMA·MMF 등</text>
+          <rect class="f-primary-soft" x="80" y="160" width="600" height="80" rx="10"/>
+          <text class="t-bold" x="100" y="188">M1 (협의통화)</text>
+          <text class="t-small" x="100" y="212">= 현금 + 요구불예금 + 수시입출식 저축성예금(MMDA 등)</text>
+        </svg>
+        <figcaption>M1 ⊂ M2 ⊂ Lf ⊂ L — 바깥으로 갈수록 범위가 넓어진다</figcaption>
+      </figure>
+      <ul>
+        <li>통화량이 늘면 <b>단기</b>에는 생산 같은 실물에, <b>장기</b>에는 <b>물가</b>에 영향을 줘요.</li>
+        <li><b>유통속도(V)</b> = 명목GDP ÷ 통화량. 돈 한 장이 1년에 몇 번 주인을 바꾸는지예요. 사후적으로 계산되어 예측에 쓰기 어렵고, 우리나라는 <b>장기적으로 하락</b> 추세예요.</li>
+      </ul>
+      <div class="formula">피셔 교환방정식 MV = PY → EC방식: 통화증가율(M) = 물가상승률(P) + 실질성장률(Y) − 유통속도 변화율(V)
+        <small>예) 물가 3% · 실질성장 2% · V 1% <b>하락</b> → 3 + 2 − (−1) = 6%. 예) 4% + 5% − (−2%) = 11%. V가 떨어지면 통화를 <b>더</b> 늘려야 해요.</small></div>
+      <div class="trap">“유통속도가 2% 하락”을 +2로 넣으면 틀려요. 하락은 −2 → −(−2) = +2. 부호가 문제의 전부예요.</div>
+      <p><b>금리</b>는 돈을 빌린 대가이자 <b>자본의 한계수익률</b>이에요. 경기가 좋으면 돈을 빌리려는 수요가 늘어 금리도 올라요(경기와 같은 방향). 대표 시장금리는 콜금리, CD 유통수익률, 국고채 수익률이에요. 낮은 금리 통화로 빌려 높은 금리 자산에 투자하는 것을 <b>캐리 트레이드</b>라고 해요. 선진국은 실질금리가 장기적으로 낮아지는 경향이 있어요.</p>
+      <div class="formula">피셔효과: 명목금리 ≈ 실질금리 + 기대인플레이션 <small>기대인플레이션이 오르면 명목금리도 올라요.</small></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 200" role="img" aria-label="통화량 증가가 주가에 주는 효과: 단기 유동성효과로 금리 하락 주가 상승, 이후 소득효과와 피셔효과로 금리 상승 주가 부담">
+          <defs><marker id="macro-a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arrow-head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+          <rect class="f-primary" x="20" y="70" width="150" height="56" rx="10"/><text class="t-white t-bold" x="48" y="104">통화량 증가</text>
+          <line class="line" x1="170" y1="90" x2="250" y2="50" marker-end="url(#macro-a2)"/>
+          <line class="line" x1="170" y1="108" x2="250" y2="150" marker-end="url(#macro-a2)"/>
+          <rect class="f-success-soft" x="255" y="20" width="250" height="56" rx="10"/><text class="t-bold" x="270" y="44">① 유동성효과 (단기)</text><text class="t-small" x="270" y="64">돈이 넘쳐 금리 ↓</text>
+          <rect class="f-danger-soft" x="255" y="122" width="250" height="56" rx="10"/><text class="t-bold" x="270" y="146">② 소득효과·피셔효과 (이후)</text><text class="t-small" x="270" y="166">소득·물가 기대 ↑ → 금리 ↑</text>
+          <line class="line" x1="505" y1="48" x2="560" y2="48" marker-end="url(#macro-a2)"/>
+          <line class="line" x1="505" y1="150" x2="560" y2="150" marker-end="url(#macro-a2)"/>
+          <text class="t-bold t-success" x="570" y="53">주가에 + (호재)</text>
+          <text class="t-bold t-danger" x="570" y="155">주가에 − 가능</text>
+        </svg>
+        <figcaption>같은 “돈 풀기”라도 시간이 지나면 금리 방향이 바뀔 수 있다</figcaption>
+      </figure>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>경제변수</th><th>변화</th><th>주가</th><th>한 줄 이유</th></tr></thead>
+        <tbody>
+          <tr><td>금리</td><td>상승</td><td>↓</td><td>할인율↑, 예금 매력↑</td></tr>
+          <tr><td>물가</td><td>완만한 상승 / 급등·스태그플레이션</td><td>+ / −</td><td>적당한 물가는 기업 매출↑, 급등은 비용 부담</td></tr>
+          <tr><td>환율</td><td>상승(원화 절하)</td><td>수출기업 ↑</td><td>수출 가격경쟁력↑ (외국인은 주가와 환율을 함께 봄)</td></tr>
+          <tr><td>원자재 가격</td><td>상승</td><td>↓</td><td>생산비용↑</td></tr>
+        </tbody></table></div>
+    </article>
+
+    <article class="topic" id="macro-theory">
+      <h3><span class="emoji">🧑‍🏫</span>경기변동 이론(학파)과 경제정책</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> “경기가 왜 출렁일까?”에 대한 선생님들의 답이 서로 달라요. 수요가 문제라는 쪽, 돈을 마음대로 푼 게 문제라는 쪽, 기술 충격이 원인이라는 쪽이 있어요. 원인을 다르게 보니 처방(정책)도 달라져요.</div></div>
+      <div class="cards">
+        <div class="card primary"><div class="ico">🏗️</div><h4>케인즈학파</h4><p><b>수요충격</b>, 투자의 불안정(야성적 충동), 승수·가속도 원리, 가격 경직성 → <b>재량적 재정정책</b></p></div>
+        <div class="card"><div class="ico">🖨️</div><h4>통화주의 (프리드먼)</h4><p>자의적인 통화공급이 원인 → 일정 비율로 늘리는 <b>k% 준칙</b></p></div>
+        <div class="card"><div class="ico">🔮</div><h4>새고전학파</h4><p>합리적 기대·시장청산. 루카스의 <b>화폐적 경기변동</b>(예상 못한 통화 → 오인), <b>실물적 경기변동(RBC)</b>은 기술충격으로 지속성 설명, <b>루카스 비판</b></p></div>
+        <div class="card"><div class="ico">🍽️</div><h4>새케인즈학파</h4><p><b>메뉴비용</b> 등으로 가격 경직성을 미시적으로 설명 → 정책이 효과 있음</p></div>
+        <div class="card"><div class="ico">💡</div><h4>슘페터</h4><p><b>기술혁신</b>(새로운 결합)이 경기를 움직이는 공급 측 원동력</p></div>
+      </div>
+      <figure class="fig">
+        <img src="../special/images/visual-schools.svg" alt="경기변동 학파별 원인과 정책 비교 그림" loading="lazy">
+        <figcaption>학파별 “원인 → 처방” 한눈에 보기</figcaption>
+      </figure>
+      <ul>
+        <li><b>루카스 비판</b>: 정책이 바뀌면 사람들의 기대와 행동도 바뀌므로, 과거 자료로 만든 계수를 고정해 정책 효과를 예측하면 틀린다는 주장이에요. RBC 이론은 키들랜드·프레스콧이 대표 학자예요.</li>
+      </ul>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>구분</th><th>재정정책 (정부 지출·세금)</th><th>통화정책 (한국은행 금리·통화량)</th></tr></thead>
+        <tbody>
+          <tr><td>내부시차 (결정까지)</td><td><b>길다</b> (국회 의결 등)</td><td>짧다</td></tr>
+          <tr><td>외부시차 (효과까지)</td><td>짧다</td><td><b>길다</b></td></tr>
+          <tr><td>유동성함정일 때</td><td>효과 있음</td><td>효과 없음</td></tr>
+          <tr><td>약점</td><td>구축효과(정부가 돈을 빌려 민간투자를 밀어냄)가 크면 효과 ↓</td><td>—</td></tr>
+        </tbody></table></div>
+      <p><b>통화정책 파급경로</b>: 금리 경로, 자산가격 경로(부의 효과, 토빈 q), 환율 경로, 신용 경로, 기대 경로.</p>
+      <figure class="fig">
+        <img src="../summary/images/formula_fisher_tobin_q.svg" alt="피셔 방정식과 토빈의 q 공식 그림" loading="lazy">
+        <figcaption>토빈 q = 기업의 시장가치 ÷ 자본의 대체원가</figcaption>
+      </figure>
+      <div class="memo">토빈 q &gt; 1이면 공장을 새로 짓는 게 이득(신규투자), q &lt; 1이면 이미 있는 회사를 사는 게 이득(M&amp;A).</div>
+    </article>
+
+    <article class="topic" id="macro-index">
+      <h3><span class="emoji">🌦️</span>경기예측: 경기지표와 설문지수</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 선행지표는 “내일 비 온다”는 일기예보, 동행지표는 지금 창밖 날씨, 후행지표는 “어제 비가 왔다”는 신문 기사예요. 경기예측 방법은 크게 ① 경기지표(DI·CI) ② 설문조사(BSI·CSI) ③ 경제모형 세 가지예요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 270" role="img" aria-label="선행 동행 후행 지표의 정점 시차: 선행지표가 먼저 꺾이고 동행, 후행 순서로 꺾임">
+          <line class="grid" x1="130" y1="240" x2="740" y2="240"/>
+          <text class="t-small t-muted" x="680" y="260">시간 →</text>
+          <text class="t-bold t-primary" x="20" y="65">선행</text>
+          <path class="line-primary" d="M130,90 C200,90 230,40 280,40 S370,90 420,90"/>
+          <circle class="f-primary" cx="280" cy="40" r="5"/>
+          <text class="t-bold t-success" x="20" y="135">동행</text>
+          <path class="line-success" d="M260,160 C330,160 360,110 410,110 S500,160 550,160"/>
+          <circle class="f-success" cx="410" cy="110" r="5"/>
+          <text class="t-bold t-danger" x="20" y="205">후행</text>
+          <path class="line-danger" d="M390,230 C460,230 490,180 540,180 S630,230 680,230"/>
+          <circle class="f-danger" cx="540" cy="180" r="5"/>
+          <line class="grid dash" x1="280" y1="40" x2="280" y2="240"/>
+          <line class="grid dash" x1="410" y1="110" x2="410" y2="240"/>
+          <line class="grid dash" x1="540" y1="180" x2="540" y2="240"/>
+          <text class="t-small" x="252" y="256">먼저 정점</text><text class="t-small" x="385" y="256">같이</text><text class="t-small" x="515" y="256">나중</text>
+        </svg>
+        <figcaption>선행 → 동행 → 후행 순서로 정점(꼭대기)이 나타난다</figcaption>
+      </figure>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>CI 구성</th><th>대표 지표</th></tr></thead>
+        <tbody>
+          <tr><td><b>선행</b> (미래 예고)</td><td>코스피(KOSPI), 장단기금리차, 경제심리지수(ESI)·소비자기대지수, 건설수주액, 재고순환지표, 구인구직비율</td></tr>
+          <tr><td><b>동행</b> (지금)</td><td>광공업생산지수, 서비스업생산지수, 소매판매액지수, 내수출하지수, 건설기성액, 실질 수입액</td></tr>
+          <tr><td><b>후행</b> (나중 확인)</td><td>소비자물가지수 변화율, <b>CP유통수익률</b>, 생산자제품재고지수, 취업자수, 소비재수입액, 회사채 유통수익률</td></tr>
+        </tbody></table></div>
+      <div class="trap"><b>CP유통수익률 = 후행</b>(경기가 꺾인 뒤 금리가 따라 움직임)은 모든 자료가 같아요. <b>취업자수</b>는 2026 이패스 강의에선 후행 목록에 있지만, 오답노트의 모의고사 해설은 “지금 일자리 = 동행”으로 채점했어요. 어느 쪽이든 <b>선행은 아니에요</b>. 보기에서 확실히 틀린 문장을 먼저 찾으세요.</div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 210" role="img" aria-label="DI는 0에서 100 사이 50이 기준, BSI는 0에서 200 사이 100이 기준인 수직선">
+          <text class="t-bold" x="20" y="42">DI</text>
+          <rect class="f-danger-soft" x="80" y="25" width="300" height="26" rx="4"/>
+          <rect class="f-success-soft" x="380" y="25" width="300" height="26" rx="4"/>
+          <text class="t-small" x="200" y="43">수축</text><text class="t-small" x="510" y="43">확장</text>
+          <line class="line-primary" x1="380" y1="15" x2="380" y2="62"/>
+          <text class="t-small" x="74" y="78">0</text><text class="t-bold t-primary" x="370" y="78">50</text><text class="t-small" x="668" y="78">100</text>
+          <text class="t-bold" x="20" y="137">BSI</text>
+          <rect class="f-danger-soft" x="80" y="120" width="300" height="26" rx="4"/>
+          <rect class="f-success-soft" x="380" y="120" width="300" height="26" rx="4"/>
+          <text class="t-small" x="185" y="138">부정이 많음</text><text class="t-small" x="495" y="138">긍정이 많음</text>
+          <line class="line-primary" x1="380" y1="110" x2="380" y2="157"/>
+          <text class="t-small" x="74" y="173">0</text><text class="t-bold t-primary" x="365" y="173">100</text><text class="t-small" x="668" y="173">200</text>
+          <text class="t-small t-muted" x="250" y="200">기준선(전환점) = DI 50, BSI·CSI·ESI 100</text>
+        </svg>
+        <figcaption>DI는 50, BSI는 100이 경기 판단의 기준선</figcaption>
+      </figure>
+      <div class="formula">BSI = (긍정 응답 업체 수 − 부정 응답 업체 수) ÷ 전체 응답 업체 수 × 100 + 100
+        <small>예) 100곳 중 긍정 40, 부정 30 → (40 − 30) ÷ 100 × 100 + 100 = 110. 마지막 +100을 빼먹지 마세요.</small></div>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>지수</th><th>무엇을 보나</th><th>기준</th><th>국면(방향) 판단</th><th>크기·속도 판단</th></tr></thead>
+        <tbody>
+          <tr><td>DI (확산지수)</td><td>구성지표 중 증가한 지표의 비율</td><td>50</td><td>O</td><td>X</td></tr>
+          <tr><td>CI (경기종합지수)</td><td>방향 + 변화의 크기(속도)</td><td>기준연도 100</td><td>O</td><td>O</td></tr>
+          <tr><td>BSI (기업경기실사지수)</td><td>기업가 설문</td><td>100</td><td>O</td><td>X</td></tr>
+          <tr><td>CSI (소비자동향지수)</td><td>소비자 설문</td><td>100</td><td>O</td><td>X</td></tr>
+          <tr><td>ESI (경제심리지수)</td><td>한국은행이 BSI와 CSI를 합성</td><td>100</td><td>O</td><td>X</td></tr>
+        </tbody></table></div>
+      <div class="memo">DI는 방향만, CI는 속도까지, BSI는 +100, ESI는 한은 합성.</div>
+    </article>
+
+    <div class="check">
+      <h4>✅ 셀프 체크</h4>
+      <details><summary>명목GDP 500, 실질GDP 400이면 GDP 디플레이터는?</summary><div><b>정답: 125</b> 500 ÷ 400 × 100 = 125. 가격 수준이 기준연도보다 25% 높다는 뜻이에요.</div></details>
+      <details><summary>물가 4%, 실질성장 3%, 유통속도 2% 하락일 때 EC방식 통화증가율은?</summary><div><b>정답: 9%</b> 4 + 3 − (−2) = 9%. 유통속도 하락은 −2로 넣어요.</div></details>
+      <details><summary>DI가 50을 넘으면 경기가 빠르게 좋아진다고 말할 수 있나요?</summary><div><b>정답: 아니요</b> DI는 확장 “방향”만 알려 줘요. 크기·속도는 CI로 봐요.</div></details>
+      <details><summary>CP유통수익률과 건설수주액은 각각 어떤 지표?</summary><div><b>정답: CP유통수익률 후행, 건설수주액 선행</b> 주문(수주)이 먼저 들어와야 공사를 하니 선행, 금리는 경기가 바뀐 뒤 따라오니 후행이에요.</div></details>
+      <details><summary>유동성함정에서 효과가 있는 정책은?</summary><div><b>정답: 재정정책</b> 금리가 더 내려가지 않아 통화정책은 효과가 없어요.</div></details>
+    </div>
+    <p class="merged"><a href="../syllabus/index.html">출제기준</a> · <a href="../lecture/2026-epass/1과목-경기분석.html">2026 이패스 경기분석 강의</a> · <a href="../summary/index.html">요약노트</a> · <a href="../one-week/index.html">1주 완성</a> · <a href="../checkpoint/index.html">체크포인트</a> · <a href="../lecture/hackers/index.html">해커스 강의노트</a> · <a href="../special/index.html">특강</a> · <a href="../incorrect/index.html">오답노트</a></p>
+  </section>
+
+  <!-- ===================== 2. 기본적 분석 ===================== -->
+  <section class="area" id="fundamental">
+    <div class="area-head">
+      <div class="area-num">2</div>
+      <div><h2>기본적 분석</h2><p class="sub">5문항 · 재무제표·재무비율, PER·PBR 같은 상대가치, 배당할인(고든)모형 계산을 봐요</p></div>
+      <label class="done-toggle"><input type="checkbox"> 다 봤어요</label>
+    </div>
+
+    <article class="topic" id="fund-approach">
+      <h3><span class="emoji">🔍</span>기본적 분석 vs 기술적 분석, 하향식 분석</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 중고차를 살 때 엔진·주행거리를 뜯어보며 “진짜 값어치”를 따지는 게 <b>기본적 분석</b>, 최근 시세 그래프만 보고 “지금 살 때인가”를 보는 게 <b>기술적 분석</b>이에요.</div></div>
+      <figure class="fig">
+        <img src="../special/images/visual-stock.svg" alt="기본적 분석(경제→산업→기업, 내재가치)과 기술적 분석(가격·거래량, 추세·심리) 비교 그림" loading="lazy">
+        <figcaption>가치를 볼까, 흐름을 볼까?</figcaption>
+      </figure>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>구분</th><th>기본적 분석</th><th>기술적 분석</th></tr></thead>
+        <tbody>
+          <tr><td>보는 것</td><td>기업의 <b>내재가치</b>(진짜 값어치)</td><td>과거 <b>가격·거래량</b>의 흐름</td></tr>
+          <tr><td>주로 정하는 것</td><td>어떤 종목을 살까(<b>종목 선정</b>)</td><td>언제 살까(<b>매매 시점</b>)</td></tr>
+          <tr><td>원인</td><td>가격 변동의 원인을 분석</td><td>원인은 묻지 않음</td></tr>
+          <tr><td>공통 전제</td><td colspan="2">시장이 <b>비효율적</b>이라 가격이 가치와 어긋날 때가 있다</td></tr>
+        </tbody></table></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 230" role="img" aria-label="하향식 분석: 경제분석에서 산업분석, 기업분석 순서로 좁혀 가는 깔때기. 상향식은 반대 방향">
+          <defs><marker id="fund-a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arrow-head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+          <path class="f-primary-soft" d="M120,20 L520,20 L470,80 L170,80 Z"/><text class="t-bold" x="235" y="56">① 경제분석 (경기·금리·환율)</text>
+          <path class="f-success-soft" d="M175,88 L465,88 L415,148 L225,148 Z"/><text class="t-bold" x="240" y="124">② 산업분석 (PLC·경쟁)</text>
+          <path class="f-warning-soft" d="M230,156 L410,156 L370,216 L270,216 Z"/><text class="t-bold" x="282" y="192">③ 기업분석</text>
+          <line class="line" x1="560" y1="30" x2="560" y2="200" marker-end="url(#fund-a1)"/>
+          <text class="t-bold t-primary" x="575" y="110">하향식(Top-down)</text>
+          <line class="line dash" x1="700" y1="200" x2="700" y2="30" marker-end="url(#fund-a1)"/>
+          <text class="t-small t-muted" x="575" y="135">상향식은 반대 ↑</text>
+        </svg>
+        <figcaption>넓은 경제에서 시작해 개별 기업으로 좁혀 가는 하향식 분석</figcaption>
+      </figure>
+      <p>기업 이익에 영향을 주는 요인은 <b>거시경제 요인</b>, <b>산업 요인</b>(제품수명주기 PLC, 경쟁구조), <b>기업 요인</b>으로 나눠요.</p>
+    </article>
+
+    <article class="topic" id="fund-statements">
+      <h3><span class="emoji">📒</span>재무제표 읽기</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> <b>재무상태표</b>는 “오늘 이 순간 내 가방 속 사진”(한 시점), <b>손익계산서</b>는 “한 달 용돈 기입장”(일정 기간)이에요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 240" role="img" aria-label="재무상태표: 왼쪽 자산(유동자산, 비유동자산)과 오른쪽 부채와 자본이 같은 높이로 균형">
+          <rect class="f-primary-soft" x="80" y="30" width="280" height="180" rx="8"/>
+          <text class="t-big t-primary" x="185" y="60">자산</text>
+          <rect class="box" x="100" y="75" width="240" height="55" rx="6"/><text x="120" y="108">유동자산 (1년 안 현금화)</text>
+          <rect class="box" x="100" y="140" width="240" height="55" rx="6"/><text x="160" y="173">비유동자산</text>
+          <text class="t-big" x="370" y="128">=</text>
+          <rect class="f-danger-soft" x="400" y="30" width="280" height="95" rx="8"/>
+          <text class="t-big t-danger" x="455" y="70">부채 (남의 돈)</text><text class="t-small" x="455" y="96">유동부채 · 비유동부채</text>
+          <rect class="f-success-soft" x="400" y="130" width="280" height="80" rx="8"/>
+          <text class="t-big t-success" x="455" y="168">자본 (내 돈)</text><text class="t-small" x="455" y="192">= 자기자본</text>
+          <text class="t-small t-muted" x="190" y="232">한 시점의 사진 · 유동성배열(1년 기준) · 총액주의(상계 금지)</text>
+        </svg>
+        <figcaption>자산 = 부채 + 자본, 저울처럼 언제나 양쪽이 같다</figcaption>
+      </figure>
+      <ul>
+        <li><b>유동성배열</b>: 현금화가 빠른 것부터 위에 적어요(1년 기준으로 유동/비유동 구분).</li>
+        <li><b>총액주의</b>: 자산과 부채를 서로 빼서(상계) 적지 않아요.</li>
+        <li><b>발생주의</b>: 돈이 오갈 때가 아니라 거래가 생길 때 기록해요. 미수수익·선급비용은 <b>자산</b>, 미지급비용·선수수익은 <b>부채</b>.</li>
+        <li><b>재무비율의 한계</b>: 과거 자료, 회사마다 결산기가 다름, 유량(기간)과 저량(시점) 자료를 섞어 씀, 회계기준 차이.</li>
+      </ul>
+    </article>
+
+    <article class="topic" id="fund-ratios">
+      <h3><span class="emoji">🧮</span>재무비율과 듀퐁 분석</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 재무비율은 회사의 건강검진 수치예요. 얼마나 잘 버나(수익성), 튼튼한가(안정성), 부지런한가(활동성), 쑥쑥 크나(성장성)를 봐요.</div></div>
+      <div class="cards">
+        <div class="card primary"><div class="ico">💰</div><h4>수익성 (~이익률)</h4><p>ROE, ROI(ROA), 매출액순이익률</p></div>
+        <div class="card"><div class="ico">🛡️</div><h4>안정성 (~비율)</h4><p>유동비율, 부채비율, 비유동비율, 이자보상비율</p></div>
+        <div class="card"><div class="ico">🏃</div><h4>활동성 (~회전율)</h4><p>분자는 언제나 <b>매출액</b> (총자산회전율 등)</p></div>
+        <div class="card"><div class="ico">🌱</div><h4>성장성 (~증가율)</h4><p>매출액·이익 증가율</p></div>
+      </div>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>비율</th><th>공식</th><th>함정 포인트</th></tr></thead>
+        <tbody>
+          <tr><td>유동비율</td><td>유동자산 ÷ 유동부채</td><td>단기 지급능력</td></tr>
+          <tr><td>부채비율</td><td>부채 ÷ <b>자기자본</b></td><td>총자산으로 나누지 않음</td></tr>
+          <tr><td>비유동비율</td><td>비유동자산 ÷ 자기자본</td><td>—</td></tr>
+          <tr><td>이자보상비율</td><td><b>영업이익</b> ÷ 이자비용</td><td>당기순이익 ✗ (이자는 세금보다 먼저 나가요)</td></tr>
+          <tr><td>ROI(총자본이익률)</td><td>순이익 ÷ 총자본 = 매출액순이익률 × 총자본회전율</td><td>—</td></tr>
+          <tr><td>ROE(자기자본이익률)</td><td>순이익 ÷ 자기자본</td><td>아래 듀퐁 분해</td></tr>
+        </tbody></table></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 170" role="img" aria-label="듀퐁 분석: ROE는 매출액순이익률 곱하기 총자산회전율 곱하기 레버리지(총자산/자기자본). 예 10% 곱하기 0.5 곱하기 4는 20%">
+          <rect class="f-primary" x="20" y="40" width="110" height="60" rx="10"/><text class="t-white t-big" x="47" y="77">ROE</text>
+          <text class="t-big" x="140" y="77">=</text>
+          <rect class="f-primary-soft" x="165" y="30" width="160" height="80" rx="10"/><text class="t-bold" x="190" y="62">매출액순이익률</text><text class="t-small" x="190" y="85">순이익 ÷ 매출액</text>
+          <text class="t-big" x="335" y="77">×</text>
+          <rect class="f-success-soft" x="360" y="30" width="160" height="80" rx="10"/><text class="t-bold" x="390" y="62">총자산회전율</text><text class="t-small" x="385" y="85">매출액 ÷ 총자산</text>
+          <text class="t-big" x="530" y="77">×</text>
+          <rect class="f-warning-soft" x="555" y="30" width="185" height="80" rx="10"/><text class="t-bold" x="570" y="62">레버리지(부채 효과)</text><text class="t-small" x="570" y="85">총자산 ÷ 자기자본</text>
+          <text class="t-bold t-accent" x="165" y="145">예) 10% × 0.5 × 4 = 20%</text>
+          <text class="t-small t-muted" x="400" y="145">앞의 두 칸만 곱하면 ROI(ROA)</text>
+        </svg>
+        <figcaption>듀퐁 분석: ROE가 왜 높은지(마진·회전·빚)를 쪼개 본다</figcaption>
+      </figure>
+      <figure class="fig">
+        <img src="../summary/images/formula_dupont_roe.svg" alt="듀퐁 분석으로 ROE를 순이익률, 총자산회전율, 레버리지로 분해한 요약 그림" loading="lazy">
+        <figcaption>요약노트의 듀퐁 그림(같은 내용, 다른 시각)</figcaption>
+      </figure>
+      <div class="trap">이자보상비율의 분자를 당기순이익으로, 부채비율의 분모를 총자산으로 바꿔 놓은 보기가 단골이에요.</div>
+    </article>
+
+    <article class="topic" id="fund-multiples">
+      <h3><span class="emoji">🏷️</span>상대가치평가: PER·PBR·PSR·EV/EBITDA</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> “이 주식, 버는 돈(이익)에 비해 몇 배 가격인가?”를 보는 가격표 비교예요. 배수가 낮으면 상대적으로 싸다(가치주)고 봐요.</div></div>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>지표</th><th>공식</th><th>언제 쓰나 / 특징</th></tr></thead>
+        <tbody>
+          <tr><td>PER</td><td>주가 ÷ 주당순이익(EPS)</td><td>적자 기업에는 쓸 수 없음</td></tr>
+          <tr><td>PBR</td><td>주가 ÷ 주당순자산(BPS)</td><td>PBR = ROE × PER</td></tr>
+          <tr><td>PCR</td><td>주가 ÷ 주당현금흐름</td><td>—</td></tr>
+          <tr><td>PSR</td><td>주가 ÷ 주당매출액</td><td>적자·초기 기업도 가능</td></tr>
+          <tr><td>EV/EBITDA</td><td>기업가치 ÷ 영업현금이익</td><td>EV = 시가총액 + 순차입금</td></tr>
+          <tr><td>PEGR(PEG)</td><td>PER ÷ EPS 성장률</td><td>낮을수록 성장 대비 저평가</td></tr>
+        </tbody></table></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 180" role="img" aria-label="PBR은 ROE 곱하기 PER. 예 ROE 12%와 PER 10이면 PBR 1.2">
+          <rect class="f-warning-soft" x="40" y="40" width="150" height="70" rx="10"/><text class="t-big" x="88" y="82">PBR</text>
+          <text class="t-big" x="205" y="82">=</text>
+          <rect class="f-success-soft" x="235" y="40" width="150" height="70" rx="10"/><text class="t-big" x="285" y="82">ROE</text>
+          <text class="t-big" x="400" y="82">×</text>
+          <rect class="f-primary-soft" x="430" y="40" width="150" height="70" rx="10"/><text class="t-big" x="483" y="82">PER</text>
+          <text class="t-small t-muted" x="40" y="140">P/B = (순이익/자기자본) × (P/순이익) → 순이익이 약분돼요</text>
+          <text class="t-bold t-accent" x="40" y="166">예) ROE 12% × PER 10 = PBR 1.2</text>
+        </svg>
+        <figcaption>PBR·ROE·PER 삼각관계</figcaption>
+      </figure>
+      <div class="formula">기대 PER = 기대 배당성향 ÷ (k − g)
+        <small>배당성향↑, 성장률 g↑, 요구수익률 k↓ → PER↑. 저PER·저PBR 주식을 가치주로 봐요.</small></div>
+      <ul>
+        <li><b>배당수익률</b> = 주당배당금 ÷ <b>주가</b>, <b>배당률</b> = 주당배당금 ÷ <b>액면가</b>, <b>유보율</b> = 1 − 배당성향.</li>
+      </ul>
+    </article>
+
+    <article class="topic" id="fund-ddm">
+      <h3><span class="emoji">🌳</span>배당할인모형과 고든(정률성장)모형</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 사과나무 값은 “앞으로 열릴 사과(배당)”를 오늘 가치로 바꿔 더한 값이에요. 작년에 따 먹은 사과(D0)는 이미 지나간 것이니, 계산에는 <b>내년 사과 D1</b>을 넣어요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 210" role="img" aria-label="고든모형 계산 흐름: 작년 배당 D0에 1+g를 곱해 D1을 만들고, k-g로 나눠 주가 P0를 구함. 예 D0 1000원, g 5%, k 10%이면 21,000원">
+          <defs><marker id="fund-a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arrow-head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+          <rect class="box" x="20" y="40" width="160" height="70" rx="10"/><text class="t-bold" x="40" y="70">작년 배당 D0</text><text class="t-small t-muted" x="40" y="92">1,000원</text>
+          <line class="line" x1="180" y1="75" x2="250" y2="75" marker-end="url(#fund-a2)"/><text class="t-small" x="188" y="64">×(1+g)</text>
+          <rect class="f-primary-soft" x="255" y="40" width="160" height="70" rx="10"/><text class="t-bold" x="275" y="70">내년 배당 D1</text><text class="t-small" x="275" y="92">1,000 × 1.05 = 1,050</text>
+          <line class="line" x1="415" y1="75" x2="485" y2="75" marker-end="url(#fund-a2)"/><text class="t-small" x="423" y="64">÷(k−g)</text>
+          <rect class="f-success-soft" x="490" y="40" width="240" height="70" rx="10"/><text class="t-bold" x="510" y="70">주가 P0</text><text class="t-small" x="510" y="92">1,050 ÷ (0.10 − 0.05) = 21,000원</text>
+          <rect class="f-warning-soft" x="20" y="140" width="710" height="50" rx="10"/>
+          <text x="40" y="170">g = 유보율 × ROE · 기대수익률 k = D1/P0 + g · 조건: k &gt; g, 유보율 일정, 내부자금만 사용</text>
+        </svg>
+        <figcaption>D0 → D1 → P0, 한 단계씩</figcaption>
+      </figure>
+      <div class="formula">제로성장: P0 = D ÷ k · 정률성장(고든): P0 = D1 ÷ (k − g), D1 = D0 × (1 + g)
+        <small>예) D1 1,000원 · k 8% · g 3% → 20,000원 / D0 1,000원 · g 3% · k 8% → D1 1,030 → 20,600원</small></div>
+      <figure class="fig">
+        <img src="../summary/images/formula_gordon_model.svg" alt="고든의 배당할인모형 공식 P = D1 ÷ (k − g) 요약 그림" loading="lazy">
+        <figcaption>요약노트의 고든모형 그림</figcaption>
+      </figure>
+      <div class="formula">CAPM(증권시장선): k = 무위험수익률 + β × (시장수익률 − 무위험수익률)
+        <small>예) 3% + 0.5 × (8% − 3%) = 5.5%. β는 시장수익률 전체가 아니라 <b>위험프리미엄</b>에 곱해요.</small></div>
+      <div class="trap">3회 연속 오답 1순위: 문제에 “작년(올해 지급한) 배당”이 나오면 반드시 (1+g)부터 곱하세요. D0 100원, 유보율 40%, ROE 10%, k 9%라면 g = 4%, D1 = 104원, P0 = 104 ÷ 0.05 = 2,080원(D0를 넣은 2,000원은 오답).</div>
+    </article>
+
+    <div class="check">
+      <h4>✅ 셀프 체크</h4>
+      <details><summary>순이익률 10%, 총자산회전율 0.5회, 총자산/자기자본 4배일 때 ROE는?</summary><div><b>정답: 20%</b> 10% × 0.5 × 4 = 20%.</div></details>
+      <details><summary>ROE 12%, PER 10배인 회사의 PBR은?</summary><div><b>정답: 1.2배</b> PBR = ROE × PER = 0.12 × 10.</div></details>
+      <details><summary>D0 1,000원, g 5%, k 10%일 때 고든모형 주가는?</summary><div><b>정답: 21,000원</b> D1 = 1,050원, 1,050 ÷ 0.05.</div></details>
+      <details><summary>이자보상비율의 분자는?</summary><div><b>정답: 영업이익</b> 당기순이익이 아니에요.</div></details>
+      <details><summary>적자 기업에 PER 대신 쓸 수 있는 지표는?</summary><div><b>정답: PSR(주가매출액비율) 등</b> 이익이 마이너스면 PER을 계산할 수 없어요.</div></details>
+    </div>
+    <p class="merged"><a href="../syllabus/index.html">출제기준</a> · <a href="../summary/index.html">요약노트</a> · <a href="../one-week/index.html">1주 완성</a> · <a href="../simple/extra/index.html">빈출 숫자 80선</a> · <a href="../checkpoint/index.html">체크포인트</a> · <a href="../lecture/hackers/index.html">해커스 강의노트</a> · <a href="../special/index.html">특강</a> · <a href="../incorrect/index.html">오답노트</a></p>
+  </section>
+
+  <!-- ===================== 3. 기술적 분석 ===================== -->
+  <section class="area" id="technical">
+    <div class="area-head">
+      <div class="area-num">3</div>
+      <div><h2>기술적 분석</h2><p class="sub">4문항 · 캔들 이름, 다우·엘리어트 규칙, 이동평균 교차, 패턴과 보조지표를 구분해요</p></div>
+      <label class="done-toggle"><input type="checkbox"> 다 봤어요</label>
+    </div>
+
+    <article class="topic" id="tech-candle">
+      <h3><span class="emoji">🕯️</span>캔들(봉) 차트</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 캔들 하나는 하루 주가의 “요약 일기”예요. 몸통은 시작(시가)과 끝(종가), 위아래로 삐죽 나온 꼬리는 그날 가장 높았던 값(고가)과 낮았던 값(저가)이에요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 260" role="img" aria-label="캔들 구조: 양봉은 종가가 시가보다 높고 음봉은 종가가 시가보다 낮음. 몸통은 시가와 종가, 꼬리는 고가와 저가">
+          <line class="line" x1="200" y1="30" x2="200" y2="230"/>
+          <rect class="f-danger" x="170" y="70" width="60" height="110" rx="3"/>
+          <text class="t-bold t-danger" x="165" y="252">양봉</text>
+          <text class="t-small" x="240" y="35">고가</text><text class="t-small" x="240" y="75">종가 (끝)</text><text class="t-small" x="240" y="185">시가 (시작)</text><text class="t-small" x="240" y="232">저가</text>
+          <line class="line" x1="520" y1="30" x2="520" y2="230"/>
+          <rect class="f-primary" x="490" y="70" width="60" height="110" rx="3"/>
+          <text class="t-bold t-primary" x="485" y="252">음봉</text>
+          <text class="t-small" x="560" y="35">고가</text><text class="t-small" x="560" y="75">시가 (시작)</text><text class="t-small" x="560" y="185">종가 (끝)</text><text class="t-small" x="560" y="232">저가</text>
+          <text class="t-small t-muted" x="20" y="130">윗꼬리 ↑</text><text class="t-small t-muted" x="20" y="150">몸통 ▮</text><text class="t-small t-muted" x="20" y="170">아랫꼬리 ↓</text>
+        </svg>
+        <figcaption>양봉 = 종가 &gt; 시가 (전날 종가와 비교하는 게 아니에요)</figcaption>
+      </figure>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>개수</th><th>상승전환 신호</th><th>하락전환 신호</th><th>기타</th></tr></thead>
+        <tbody>
+          <tr><td>1개</td><td>해머형(하락 뒤 긴 아랫꼬리), 역전된 해머형</td><td>교수형(상승 뒤 같은 모양), 유성형</td><td>샅바형, 십자형(도지)</td></tr>
+          <tr><td>2개</td><td>상승장악형, 관통형</td><td>하락장악형, 먹구름형</td><td>잉태형, 반격형</td></tr>
+          <tr><td>3개</td><td>샛별형</td><td>석별형, 까마귀형</td><td>—</td></tr>
+        </tbody></table></div>
+      <figure class="fig">
+        <img src="../summary/images/candle_chart_analysis.svg" alt="한 개봉, 두 개봉, 세 개봉 캔들 패턴의 상승전환과 하락전환 예시 모음" loading="lazy">
+        <figcaption>캔들 패턴 도감: 앞선 추세 → 패턴 → 이후 흐름</figcaption>
+      </figure>
+      <div class="memo">해머와 교수형은 <b>같은 모양</b>! 하락 끝에 나오면 해머(망치로 바닥 다지기), 상승 끝에 나오면 교수형. 모양보다 “앞의 추세”가 이름을 정해요.</div>
+      <p><b>사께다 5법</b>(캔들 모양 분석): <b>삼산</b>(봉우리 3개 → 천장, 하락), <b>삼천</b>(골짜기 3개 → 바닥, 상승), <b>삼병</b>(적삼병 = 양봉 3개 상승 / 흑삼병 = 음봉 3개 하락), <b>삼공</b>(갭 3번 → 과열, 반전 주의), <b>삼법</b>(쉬었다가 같은 방향 계속).</p>
+      <div class="trap">삼산(山, 위)은 천장, 삼천(川, 아래)은 바닥. 방향을 바꾼 보기, “사께다 5법은 이동평균선을 쓴다” 모두 ✗.</div>
+    </article>
+
+    <article class="topic" id="tech-dow-elliott">
+      <h3><span class="emoji">🌊</span>다우 이론과 엘리어트 파동</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 주가에도 밀물·썰물 같은 큰 흐름(주추세), 파도(중기), 물결(단기)이 있다는 게 다우 이론이에요. 엘리어트는 그 파도가 “올라갈 땐 5번, 내려올 땐 3번” 리듬을 탄다고 봤어요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 270" role="img" aria-label="다우 이론 6국면: 강세시장 매집, 상승, 과열 국면과 약세시장 분산, 공포, 침체 국면">
+          <polyline class="line-primary" points="30,240 130,215 250,120 370,50 470,70 590,190 730,230"/>
+          <line class="grid dash" x1="130" y1="30" x2="130" y2="250"/><line class="grid dash" x1="250" y1="30" x2="250" y2="250"/><line class="grid dash" x1="370" y1="30" x2="370" y2="250"/><line class="grid dash" x1="470" y1="30" x2="470" y2="250"/><line class="grid dash" x1="590" y1="30" x2="590" y2="250"/>
+          <text class="t-small t-bold t-success" x="50" y="200">매집</text>
+          <text class="t-small t-bold t-success" x="170" y="200">상승</text>
+          <text class="t-small t-bold t-success" x="285" y="140">과열</text>
+          <text class="t-small t-bold t-danger" x="400" y="140">분산</text>
+          <text class="t-small t-bold t-danger" x="545" y="120">공포</text>
+          <text class="t-small t-bold t-danger" x="640" y="180">침체</text>
+          <text class="t-small t-muted" x="140" y="262">기술적 분석가 수익 최대</text>
+          <text class="t-small t-muted" x="265" y="30">초보자 진입</text>
+          <text class="t-small t-muted" x="380" y="30">전문가 처분</text>
+          <rect class="f-success-soft" x="30" y="4" width="200" height="18" rx="4"/><text class="t-small" x="80" y="18">강세시장</text>
+          <rect class="f-danger-soft" x="530" y="4" width="200" height="18" rx="4"/><text class="t-small" x="600" y="18">약세시장</text>
+        </svg>
+        <figcaption>다우 이론: 강세 3국면(매집→상승→과열), 약세 3국면(분산→공포→침체)</figcaption>
+      </figure>
+      <ul>
+        <li><b>매집</b>: 전문가가 조용히 사 모으며 거래량이 조금씩 늘어요. <b>분산</b>: 고점 부근에서 전문가가 팔고 빠져나가요(이미 떨어진 뒤의 <b>침체</b>와 구분!).</li>
+      </ul>
+      <figure class="fig">
+        <svg viewBox="0 0 760 300" role="img" aria-label="엘리어트 파동: 상승 1~5파와 하락 a, b, c파 총 8파. 2파는 1파 시작점 아래로 가지 않고 4파는 1파와 겹치지 않음">
+          <line class="grid dash" x1="30" y1="260" x2="740" y2="260"/><text class="t-small t-muted" x="600" y="254">1파 시작점</text>
+          <line class="grid dash" x1="130" y1="170" x2="420" y2="170"/><text class="t-small t-muted" x="430" y="174">1파 고점</text>
+          <polyline class="line-primary" points="40,260 130,170 180,215 320,70 380,130 470,40"/>
+          <polyline class="line-danger" points="470,40 540,130 590,90 700,200"/>
+          <text class="t-bold" x="78" y="205">1</text><text class="t-bold" x="160" y="232">2</text><text class="t-bold" x="240" y="140">3</text><text class="t-bold" x="378" y="150">4</text><text class="t-bold" x="415" y="70">5</text>
+          <text class="t-bold t-danger" x="510" y="80">a</text><text class="t-bold t-danger" x="572" y="128">b</text><text class="t-bold t-danger" x="655" y="135">c</text>
+          <rect class="f-success-soft" x="30" y="275" width="330" height="22" rx="4"/><text class="t-small" x="45" y="291">상승 5파 (충격 1·3·5 / 조정 2·4)</text>
+          <rect class="f-danger-soft" x="470" y="275" width="260" height="22" rx="4"/><text class="t-small" x="485" y="291">하락 3파 (a·c 충격 / b 조정)</text>
+        </svg>
+        <figcaption>상승 5파 + 하락 3파 = 8파 한 세트</figcaption>
+      </figure>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>절대 규칙</th><th>내용</th></tr></thead>
+        <tbody>
+          <tr><td>2파</td><td>1파의 <b>시작점 아래로</b> 내려가지 않는다(1파를 100% 되돌리지 않음)</td></tr>
+          <tr><td>3파</td><td>1·3·5파 중 <b>가장 짧지 않다</b>(보통 가장 강하고 길며, 1파의 1.618배가 흔함. 다만 “항상 가장 길다”는 아님)</td></tr>
+          <tr><td>4파</td><td>1파의 가격대와 <b>겹치지 않는다</b></td></tr>
+          <tr><td>비율</td><td>피보나치 38.2%, 61.8%, 161.8%</td></tr>
+        </tbody></table></div>
+      <figure class="fig">
+        <img src="../summary/images/elliot_wave_dow_theory.svg" alt="엘리어트 파동 기본형(상승 5파, 하강 3파)과 다우 이론 추세 정리 그림" loading="lazy">
+        <figcaption>요약노트의 파동·추세 그림</figcaption>
+      </figure>
+      <div class="trap">“3파는 가장 짧다”, “2파는 1파를 완전히 되돌릴 수 있다”, “상승 3파·하락 5파” 모두 ✗.</div>
+    </article>
+
+    <article class="topic" id="tech-trend-ma">
+      <h3><span class="emoji">✂️</span>추세선과 이동평균선</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 이동평균선은 최근 며칠 주가의 평균을 이은 선이에요. 단기선은 “요즘 컨디션”, 장기선은 “평소 실력”. 요즘 컨디션이 평소 실력을 위로 앞지르면 좋은 신호예요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 260" role="img" aria-label="이동평균선 교차: 단기선이 장기선을 아래에서 위로 뚫으면 골든크로스 매수, 위에서 아래로 뚫으면 데드크로스 매도">
+          <line class="line dash" x1="40" y1="180" x2="720" y2="130"/>
+          <polyline class="line-primary" points="40,230 200,220 330,100 480,70 600,200 720,230"/>
+          <circle class="f-success" cx="261" cy="164" r="8"/><circle class="f-danger" cx="547" cy="143" r="8"/>
+          <text class="t-bold t-success" x="160" y="140">골든크로스 → 매수</text>
+          <text class="t-bold t-danger" x="565" y="110">데드크로스 → 매도</text>
+          <text class="t-small t-primary" x="60" y="250">— 단기 이동평균선</text>
+          <text class="t-small t-muted" x="250" y="250">- - 장기 이동평균선</text>
+        </svg>
+        <figcaption>교차는 “선과 선”(단기 이평 vs 장기 이평)으로 판단</figcaption>
+      </figure>
+      <ul>
+        <li><b>정배열</b>: 주가 &gt; 단기 &gt; 중기 &gt; 장기 → 상승추세. <b>역배열</b>은 반대 → 하락추세.</li>
+        <li>이동평균선은 과거 평균이라 신호가 늦게 나오는 <b>후행</b> 지표예요. 기간이 길수록 매끈하고 더 늦어요. 주가와 이평선의 간격(이격)이 너무 벌어지면 다시 <b>수렴</b>(가까워짐)을 기대해요.</li>
+        <li><b>추세선</b>: 저점끼리 이으면 <b>지지선</b>, 고점끼리 이으면 <b>저항선</b>. 지지선이 깨지면 이후 저항선 역할을 해요.</li>
+      </ul>
+      <div class="trap">“골든크로스는 매도 신호”, “이동평균선은 선행지표” ✗.</div>
+    </article>
+
+    <article class="topic" id="tech-patterns">
+      <h3><span class="emoji">🧩</span>차트 패턴과 보조지표</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 패턴은 “방향이 바뀔 때 생기는 모양(반전형)”과 “잠깐 쉬었다가 가던 길 가는 모양(지속형)”으로 나뉘어요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 210" role="img" aria-label="반전형 패턴 헤드앤숄더와 이중바닥, 지속형 패턴 삼각형과 깃발형 그림">
+          <rect class="f-danger-soft" x="10" y="10" width="365" height="24" rx="4"/><text class="t-small t-bold" x="140" y="27">반전형 (방향 바뀜)</text>
+          <rect class="f-success-soft" x="385" y="10" width="365" height="24" rx="4"/><text class="t-small t-bold" x="510" y="27">지속형 (가던 길)</text>
+          <polyline class="line-primary" points="20,170 50,110 75,140 105,60 135,140 160,110 190,170"/>
+          <line class="grid dash" x1="60" y1="140" x2="170" y2="140"/>
+          <text class="t-small" x="40" y="195">헤드앤숄더(삼봉)</text>
+          <polyline class="line-primary" points="200,70 235,165 265,105 295,165 345,60"/>
+          <text class="t-small" x="235" y="195">이중바닥</text>
+          <polyline class="line-primary" points="395,60 420,160 450,80 475,145 500,95 520,130 540,110 570,50"/>
+          <line class="grid dash" x1="395" y1="60" x2="545" y2="113"/><line class="grid dash" x1="420" y1="160" x2="545" y2="113"/>
+          <text class="t-small" x="440" y="195">삼각형</text>
+          <polyline class="line-primary" points="590,170 620,70 640,85 655,80 670,95 685,90 740,40"/>
+          <text class="t-small" x="630" y="195">깃발형</text>
+        </svg>
+        <figcaption>삼각형은 지속형! 반전형으로 착각하기 쉬운 단골 함정</figcaption>
+      </figure>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>반전형</th><th>지속형</th></tr></thead>
+        <tbody><tr><td>헤드앤숄더(삼봉형, 왼쪽 어깨 거래량이 큼), 이중천장·이중바닥, 원형(원형천장에선 가격과 거래량이 반대로 움직임), V자형, 확대형</td><td>삼각형, 깃발형·페넌트, 쐐기형, 직사각형(거래량 적음)</td></tr></tbody></table></div>
+      <div class="cards">
+        <div class="card primary"><div class="ico">🌡️</div><h4>RSI</h4><p>상승폭 평균 ÷ (상승폭+하락폭 평균) × 100. 70 이상 과매수, 30 이하 과매도</p></div>
+        <div class="card"><div class="ico">📊</div><h4>OBV</h4><p>오른 날 거래량 +, 내린 날 − 누적. 바닥권 판단에 유용</p></div>
+        <div class="card"><div class="ico">⚖️</div><h4>VR</h4><p>거래량 비율. 150% 보통, 450% 이상 과열</p></div>
+        <div class="card"><div class="ico">🧮</div><h4>ADL · ADR</h4><p>ADL = (상승종목수 − 하락종목수) 누적. ADR은 등락비율(종목 수 기준)</p></div>
+        <div class="card"><div class="ico">💭</div><h4>투자심리도</h4><p>최근 상승일 비율로 과열·침체 판단</p></div>
+        <div class="card"><div class="ico">🎯</div><h4>엔벨로프·볼린저·스토캐스틱</h4><p>이평선 주변 밴드로 과열 판단, 스토캐스틱은 %K·%D 선</p></div>
+      </div>
+      <p><b>트라이던트</b>는 추세와 되돌림을 이용한 추세추종 전략이에요. <b>기술적 분석의 한계</b>: 과거 패턴이 반복된다고 가정하고, 가격이 왜 움직였는지 원인은 설명하지 못해요.</p>
+      <div class="trap">거래량을 누적하면 OBV, 종목 수를 누적하면 ADL. 둘을 바꾼 보기 ✗.</div>
+    </article>
+
+    <div class="check">
+      <h4>✅ 셀프 체크</h4>
+      <details><summary>시가 10,000원, 종가 9,800원, 전날 종가 9,500원이면 양봉? 음봉?</summary><div><b>정답: 음봉</b> 그날 시가보다 종가가 낮아요. 전날 종가와는 비교하지 않아요.</div></details>
+      <details><summary>엘리어트 파동에서 4파가 1파 고점 아래로 내려왔다면?</summary><div><b>정답: 규칙 위반(파동을 잘못 센 것)</b> 4파는 1파 가격대와 겹치지 않아요.</div></details>
+      <details><summary>삼각형 패턴은 반전형? 지속형?</summary><div><b>정답: 지속형</b> 쉬었다가 원래 추세로 이어지는 모양이에요.</div></details>
+      <details><summary>단기 이동평균선이 장기선을 위에서 아래로 뚫었다면?</summary><div><b>정답: 데드크로스, 매도 신호</b></div></details>
+      <details><summary>다우 이론에서 전문가가 고점에서 물량을 넘기는 국면은?</summary><div><b>정답: 분산국면</b> 약세시장의 첫 단계예요(침체 아님).</div></details>
+    </div>
+    <p class="merged"><a href="../syllabus/index.html">출제기준</a> · <a href="../summary/index.html">요약노트</a> · <a href="../one-week/index.html">1주 완성</a> · <a href="../checkpoint/index.html">체크포인트</a> · <a href="../lecture/hackers/index.html">해커스 강의노트</a> · <a href="../special/index.html">특강</a> · <a href="../incorrect/index.html">오답노트</a></p>
+  </section>
+
+  <!-- ===================== 4. 유가증권시장 ===================== -->
+  <section class="area" id="kospi">
+    <div class="area-head">
+      <div class="area-num">4</div>
+      <div><h2>유가증권시장</h2><p class="sub">8문항 · 발행·상장·공시 제도와 매매시간·호가·체결원칙·시장안정장치 숫자를 정확히 아는지 봐요</p></div>
+      <label class="done-toggle"><input type="checkbox"> 다 봤어요</label>
+    </div>
+
+    <article class="topic" id="kospi-issue">
+      <h3><span class="emoji">🏭</span>발행시장: 모집·매출과 인수방식</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> <b>발행시장</b>(1차 시장)은 빵집에서 갓 구운 빵(새 증권)을 처음 파는 곳, <b>유통시장</b>(2차 시장)은 이미 산 빵을 사람들끼리 사고파는 중고장터예요. 두 시장은 서로 돕는 보완 관계이고, 증권시장은 은행을 거치지 않는 <b>직접금융</b>이에요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 250" role="img" aria-label="증권시장 구조: 발행시장(모집, 매출, 사모)과 유통시장(장내, 장외)">
+          <defs><marker id="kospi-a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arrow-head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+          <rect class="f-primary" x="290" y="10" width="180" height="44" rx="10"/><text class="t-white t-bold" x="335" y="38">증권시장</text>
+          <line class="line" x1="330" y1="54" x2="190" y2="88" marker-end="url(#kospi-a1)"/>
+          <line class="line" x1="430" y1="54" x2="570" y2="88" marker-end="url(#kospi-a1)"/>
+          <rect class="f-primary-soft" x="70" y="92" width="240" height="44" rx="10"/><text class="t-bold" x="95" y="120">발행시장 (1차, 새 증권)</text>
+          <rect class="f-success-soft" x="450" y="92" width="240" height="44" rx="10"/><text class="t-bold" x="470" y="120">유통시장 (2차, 기존 증권)</text>
+          <rect class="box" x="10" y="160" width="115" height="80" rx="8"/><text class="t-bold" x="45" y="186">모집</text><text class="t-small" x="20" y="208">50인↑ · 새 증권</text><text class="t-small t-muted" x="20" y="228">발행인이 판다</text>
+          <rect class="box" x="132" y="160" width="115" height="80" rx="8"/><text class="t-bold" x="167" y="186">매출</text><text class="t-small" x="142" y="208">50인↑ · 기존 증권</text><text class="t-small t-muted" x="142" y="228">보유자가 판다</text>
+          <rect class="box" x="254" y="160" width="115" height="80" rx="8"/><text class="t-bold" x="289" y="186">사모</text><text class="t-small" x="264" y="208">50인 미만</text><text class="t-small t-muted" x="264" y="228">소수에게</text>
+          <rect class="box" x="450" y="160" width="115" height="80" rx="8"/><text class="t-bold" x="485" y="186">장내</text><text class="t-small" x="460" y="208">거래소 시장</text><text class="t-small t-muted" x="460" y="228">경쟁매매</text>
+          <rect class="box" x="575" y="160" width="115" height="80" rx="8"/><text class="t-bold" x="610" y="186">장외</text><text class="t-small" x="585" y="208">거래소 밖</text><text class="t-small t-muted" x="585" y="228">상대매매</text>
+        </svg>
+        <figcaption>모집과 매출은 “새 증권이냐, 이미 있던 증권이냐”로 갈린다</figcaption>
+      </figure>
+      <p><b>50인 산정 제외</b>: 전문투자자와 연고자(최대주주·임원·우리사주조합 등)는 50명을 셀 때 빼요. 변호사·회계사도 자격증만으로 빠지는 게 아니라 발행인과 <b>법정 용역관계</b>가 있어야 빠져요.</p>
+      <figure class="fig">
+        <svg viewBox="0 0 760 230" role="img" aria-label="인수방식별 인수인의 위험 부담: 모집주선은 사무만, 잔액인수는 팔고 남은 물량, 총액인수는 전부 매입. 수수료도 같은 순서로 증가">
+          <text class="t-bold" x="20" y="28">간접발행: 인수인(증권사)이 떠안는 위험</text>
+          <text x="20" y="72">모집주선</text><rect class="f-success" x="130" y="52" width="120" height="30" rx="6"/><text class="t-small" x="265" y="72">발행 사무만 대행, 남은 물량은 발행회사 몫</text>
+          <text x="20" y="122">잔액인수</text><rect class="f-warning" x="130" y="102" width="300" height="30" rx="6"/><text class="t-small" x="445" y="122">팔고 남은 물량만 인수</text>
+          <text x="20" y="172">총액인수</text><rect class="f-danger" x="130" y="152" width="560" height="30" rx="6"/><text class="t-small t-white t-bold" x="145" y="172">전부 사들인 뒤 투자자에게 되판다 (우리나라 대부분)</text>
+          <text class="t-small t-muted" x="130" y="215">위험 부담 · 수수료: 모집주선 &lt; 잔액인수 &lt; 총액인수 →</text>
+        </svg>
+        <figcaption>막대가 길수록 인수인의 위험과 수수료가 크다</figcaption>
+      </figure>
+      <figure class="fig">
+        <img src="../summary/images/underwriting-flow.svg" alt="발행 준비, 수요예측, 청약, 배정·납입 절차와 미매각 물량 부담 주체 비교 그림" loading="lazy">
+        <figcaption>요약노트의 인수 절차 그림</figcaption>
+      </figure>
+      <ul>
+        <li><b>직접발행</b>: 발행회사가 직접 투자자에게 팔아요. <b>간접발행</b>: 위처럼 증권사(인수인)를 거쳐요.</li>
+        <li><b>발행시장 공시 3종</b>: 증권신고서 → 투자설명서(예비·간이 포함) → 발행실적보고서. 증권신고서 <b>효력발생기간 15일</b>. 예비투자설명서는 신고서 효력 발생 <b>전</b>, 투자설명서는 효력 발생 <b>후</b>에 써요.</li>
+        <li><b>초과배정옵션</b>: 상장 후 <b>30일</b> 안에, 공모주식의 <b>15%</b> 이내, 공모가의 <b>90%</b> 이상 가격으로 추가 배정·매입할 수 있는 권리.</li>
+      </ul>
+    </article>
+
+    <article class="topic" id="kospi-listing">
+      <h3><span class="emoji">🎫</span>상장 절차·종류·요건·혜택</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 상장은 학교 입학처럼 회사가 <b>지원서를 내고 심사받는</b> 절차예요(신청상장주의). 거래소가 억지로 올리는 게 아니에요. 이름을 바꾸면 학생증 정보 변경(변경상장), 새 주식을 더 내면 인원 추가(추가상장)예요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 210" role="img" aria-label="상장 추진 절차: 상장예비심사 청구, 심사결과 통지, 증권신고서 제출, 신규상장 신청, 수요예측·청약·납입, 상장 승인과 매매개시">
+          <defs><marker id="kospi-a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arrow-head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+          <rect class="soft" x="10" y="10" width="740" height="40" rx="8"/>
+          <text class="t-small" x="25" y="35">준비: 외부감사인 지정 · 명의개서대행 계약 · 정관 정비(이사회·주주총회) → 주관사 선정</text>
+          <rect class="f-primary-soft" x="10" y="75" width="130" height="56" rx="8"/><text class="t-small t-bold" x="22" y="99">① 예비심사</text><text class="t-small" x="22" y="118">청구 → 결과</text>
+          <line class="line" x1="140" y1="103" x2="160" y2="103" marker-end="url(#kospi-a2)"/>
+          <rect class="f-primary-soft" x="162" y="75" width="130" height="56" rx="8"/><text class="t-small t-bold" x="174" y="99">② 증권신고서</text><text class="t-small" x="174" y="118">금융위 제출</text>
+          <line class="line" x1="292" y1="103" x2="312" y2="103" marker-end="url(#kospi-a2)"/>
+          <rect class="f-primary-soft" x="314" y="75" width="130" height="56" rx="8"/><text class="t-small t-bold" x="326" y="99">③ 수요예측</text><text class="t-small" x="326" y="118">공모가 결정</text>
+          <line class="line" x1="444" y1="103" x2="464" y2="103" marker-end="url(#kospi-a2)"/>
+          <rect class="f-primary-soft" x="466" y="75" width="130" height="56" rx="8"/><text class="t-small t-bold" x="478" y="99">④ 청약·납입</text><text class="t-small" x="478" y="118">투자자 배정</text>
+          <line class="line" x1="596" y1="103" x2="616" y2="103" marker-end="url(#kospi-a2)"/>
+          <rect class="f-success" x="618" y="75" width="132" height="56" rx="8"/><text class="t-small t-white t-bold" x="630" y="99">⑤ 신규상장</text><text class="t-small t-white" x="630" y="118">승인 → 매매개시</text>
+          <text class="t-small t-muted" x="10" y="165">신규상장 첫날 최초가격: 공모가의 60% ~ 400% 범위에서 결정</text>
+          <text class="t-small t-muted" x="10" y="190">상장예비심사는 재상장도 생략할 수 없어요</text>
+        </svg>
+        <figcaption>상장은 “예비심사 → 신고서 → 공모 → 상장” 순서</figcaption>
+      </figure>
+      <figure class="fig">
+        <img src="../special/images/visual-market.svg" alt="상장 신청, 심사·공시, 공모·배정으로 이어지는 상장 경로 그림" loading="lazy">
+        <figcaption>특강 그림: 시장에 들어오는 길은 순서가 있다</figcaption>
+      </figure>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>상장 종류</th><th>언제</th><th>예</th></tr></thead>
+        <tbody>
+          <tr><td>신규상장</td><td>처음 상장</td><td>IPO</td></tr>
+          <tr><td>추가상장</td><td>이미 상장된 회사가 새 주식 발행</td><td>유상·무상증자, 주식배당</td></tr>
+          <tr><td>변경상장</td><td>종목 내용이 바뀜</td><td>상호 변경, 액면분할</td></tr>
+          <tr><td>재상장</td><td>상장폐지 후 <b>5년</b> 안에 다시, 또는 분할·분할합병 신설법인</td><td>분할합병 신설회사</td></tr>
+          <tr><td>우회상장</td><td>비상장사가 상장사와 합병 등으로 상장 효과</td><td>SPAC(기업인수목적회사) 합병</td></tr>
+        </tbody></table></div>
+      <ul>
+        <li><b>유가증권시장 신규상장 주요 요건</b>: 자기자본 <b>300억원</b> 이상, 상장주식수 <b>100만주</b> 이상, 영업활동 기간 <b>3년</b> 이상, 감사의견 적정 등.</li>
+        <li><b>상장법인 혜택</b>: 우리사주조합에 공모주식 <b>20%</b> 우선배정(유가증권시장 의무), 의결권 없는 주식은 발행주식총수의 <b>1/2</b>까지, 주총 특별결의만으로 액면미달발행, 이사회 결의로 분기배당, 이익배당 총액까지 주식배당, 장내 양도 시 양도세 비과세(대주주 제외).</li>
+      </ul>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>유상증자 배정방식</th><th>누구에게</th><th>발행가 하한</th></tr></thead>
+        <tbody>
+          <tr><td>주주배정</td><td>기존 주주(가장 일반적)</td><td>—</td></tr>
+          <tr><td>주주우선공모</td><td>주주 먼저, 남으면 일반 공모</td><td>—</td></tr>
+          <tr><td>제3자배정</td><td>특정인(연고자 등)</td><td>기준주가의 <b>90%</b> 이상</td></tr>
+          <tr><td>일반공모</td><td>불특정 다수</td><td>기준주가의 <b>70%</b> 이상</td></tr>
+        </tbody></table></div>
+      <div class="trap">“상장은 거래소 직권으로 한다” ✗(신청상장주의). 분할합병 신설법인은 추가상장이 아니라 <b>재상장</b>.</div>
+    </article>
+
+    <article class="topic" id="kospi-disclosure">
+      <h3><span class="emoji">📢</span>공시제도와 상장폐지</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 공시는 회사가 투자자에게 “우리 회사 소식” 단톡방 공지를 올리는 거예요. 특정 친구에게만 몰래 먼저 말하면 불공평하니, 그 전에 모두에게 먼저 알리는 게 <b>공정공시</b>예요.</div></div>
+      <div class="cards">
+        <div class="card primary"><div class="ico">📅</div><h4>정기공시</h4><p>사업보고서·반기보고서·분기보고서</p></div>
+        <div class="card"><div class="ico">⚡</div><h4>수시공시</h4><p>주요사항 발생 시 바로. 지분 5% 보고(5% 룰)</p></div>
+        <div class="card"><div class="ico">❓</div><h4>조회공시</h4><p>거래소가 풍문 확인 요구. 오전 요구 → 당일 오후까지, 오후 요구 → 다음 날 오전까지</p></div>
+        <div class="card"><div class="ico">🤝</div><h4>공정공시</h4><p>특정인 선별 제공 <b>전에</b> 전체 공시. 언론·비밀유지 의무자·신용평가사 제공은 예외</p></div>
+        <div class="card"><div class="ico">🙋</div><h4>자율공시</h4><p>의무는 아니지만 회사가 스스로</p></div>
+      </div>
+      <ul>
+        <li><b>불성실공시 3유형</b>: 공시불이행, 공시번복, 공시변경. 거래소가 벌점·제재를 매기고, <b>1년 누계 벌점 15점</b> 이상이면 관리종목. 지정됐다고 자동으로 “7일 거래정지”가 되는 건 아니에요.</li>
+        <li><b>관리종목</b>이 되면: 신용거래 불가, 대용증권으로 못 씀, 지정 시 1일 매매거래정지.</li>
+      </ul>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>유가증권시장 주요 상장폐지 사유</th><th>기준</th></tr></thead>
+        <tbody>
+          <tr><td>매출액</td><td>2년 연속 <b>50억원</b> 미만</td></tr>
+          <tr><td>자본잠식</td><td>50% 이상 잠식 2년 연속, 또는 완전자본잠식(100%)</td></tr>
+          <tr><td>감사의견</td><td>감사의견 한정 2년 연속</td></tr>
+          <tr><td>주식분산</td><td>일반주주 200인 미만 2년 연속</td></tr>
+          <tr><td>거래량</td><td>거래량 1% 미달 반기 연속</td></tr>
+          <tr><td>정기보고서</td><td>2회 미제출</td></tr>
+        </tbody></table></div>
+      <p><b>정리매매</b>: 상장폐지가 정해진 종목을 마지막으로 팔 기회. <b>7일</b>(영업일) 동안, <b>30분 단위 단일가</b>매매, <b>가격제한폭 없음</b>. 상장폐지는 거래소 직권 또는 회사 신청(자진)으로 이뤄져요.</p>
+    </article>
+
+    <article class="topic" id="kospi-hours">
+      <h3><span class="emoji">⏰</span>한국거래소와 매매시간</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 거래소는 정해진 시간에 문을 여는 큰 시장이에요. 문 열기 전 30분 동안 주문을 모아 첫 가격을 한 번에 정하고(시가 단일가), 낮에는 주문이 들어오는 대로 바로바로 짝지어요(접속매매), 마감 10분 전에 다시 모아 종가를 정해요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 280" role="img" aria-label="하루 매매시간: 08:30~09:00 시가 단일가, 09:00~15:20 접속매매, 15:20~15:30 종가 단일가, 장전 시간외 08:30~08:40, 장후 시간외 15:40~16:00, 시간외 단일가 16:00~18:00">
+          <line class="grid" x1="40" y1="120" x2="740" y2="120"/>
+          <rect class="f-warning" x="75" y="80" width="35" height="40"/>
+          <rect class="f-primary" x="110" y="80" width="443" height="40"/>
+          <text class="t-white t-bold" x="235" y="106">접속매매 (정규시장)</text>
+          <rect class="f-warning" x="553" y="80" width="12" height="40"/>
+          <rect class="f-success" x="600" y="80" width="140" height="40"/>
+          <text class="t-white t-bold t-small" x="615" y="105">시간외 단일가</text>
+          <rect class="f-primary-soft" x="75" y="130" width="12" height="20"/>
+          <rect class="f-primary-soft" x="577" y="130" width="23" height="20"/>
+          <text class="t-small" x="58" y="70">08:30</text><text class="t-small" x="98" y="54">09:00</text>
+          <text class="t-small" x="520" y="54">15:20</text><text class="t-small" x="558" y="70">15:30</text>
+          <text class="t-small" x="590" y="54">16:00</text><text class="t-small" x="712" y="70">18:00</text>
+          <line class="grid" x1="75" y1="72" x2="75" y2="80"/><line class="grid" x1="110" y1="58" x2="110" y2="80"/><line class="grid" x1="553" y1="58" x2="553" y2="80"/><line class="grid" x1="565" y1="72" x2="565" y2="80"/><line class="grid" x1="600" y1="58" x2="600" y2="80"/>
+          <line class="grid" x1="92" y1="120" x2="92" y2="180"/><text class="t-small t-bold t-warning" x="20" y="196">시가 단일가 08:30~09:00</text>
+          <line class="grid" x1="81" y1="150" x2="81" y2="220"/><text class="t-small t-primary" x="20" y="236">장전 시간외종가 08:30~08:40 (전일 종가)</text>
+          <line class="grid" x1="559" y1="120" x2="559" y2="180"/><text class="t-small t-bold t-warning" x="420" y="196">종가 단일가 15:20~15:30</text>
+          <line class="grid" x1="588" y1="150" x2="588" y2="220"/><text class="t-small t-primary" x="420" y="236">장후 시간외종가 15:40~16:00 (당일 종가)</text>
+          <text class="t-small t-muted" x="20" y="268">시간외 단일가: 10분 단위 체결, 당일 종가 ±10% · 휴장: 토요일·공휴일·근로자의 날(5/1)·연말(12/31)</text>
+        </svg>
+        <figcaption>하루 시간표: 단일가(모아서 한 번에)와 접속매매(바로바로)</figcaption>
+      </figure>
+      <ul>
+        <li><b>한국거래소</b>: 상법상 주식회사, <b>허가주의</b>. 거래소 <b>회원</b>(증권사)만 직접 매매할 수 있어요. 유가증권·코스닥·코넥스·파생상품 <b>4개 시장</b>을 운영하고, 불공정거래는 <b>시장감시위원회</b>가 감시해요.</li>
+        <li>시간외종가매매는 그날 정해진 종가 하나로만 거래하므로 <b>시간우선</b> 원칙만 적용돼요.</li>
+        <li><b>배당락</b>: 12/31은 휴장이라 배당기준일은 12/30이고, 결제가 T+2이므로 <b>12/28까지</b> 사야 배당을 받아요. 배당락 때 기준가격 조정은 <b>주식배당</b>에만 해요.</li>
+      </ul>
+    </article>
+
+    <article class="topic" id="kospi-orders">
+      <h3><span class="emoji">🔨</span>호가·체결원칙·가격제한폭·결제</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 경매를 떠올리세요. 살 때는 <b>가장 비싸게</b> 사겠다는 사람이, 팔 때는 <b>가장 싸게</b> 팔겠다는 사람이 먼저 거래돼요(상대방에게 유리한 쪽 먼저). 값이 같으면 줄 선 순서(먼저 낸 주문)예요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 270" role="img" aria-label="호가창 예시: 매도호가는 낮은 가격부터, 매수호가는 높은 가격부터 먼저 체결되는 가격우선 원칙">
+          <text class="t-bold t-primary" x="60" y="30">매도 주문 (팔자)</text>
+          <text class="t-bold" x="330" y="30">가격</text>
+          <text class="t-bold t-danger" x="540" y="30">매수 주문 (사자)</text>
+          <rect class="f-primary-soft" x="40" y="45" width="220" height="34" rx="4"/><text x="70" y="67">300주</text><text class="t-bold" x="320" y="67">10,200</text>
+          <rect class="f-primary-soft" x="40" y="83" width="220" height="34" rx="4"/><text x="70" y="105">500주</text><text class="t-bold" x="320" y="105">10,150</text>
+          <rect class="f-primary" x="40" y="121" width="220" height="34" rx="4"/><text class="t-white t-bold" x="70" y="143">200주 ← 가장 싼 매도 1순위</text><text class="t-bold t-primary" x="320" y="143">10,100</text>
+          <rect class="f-danger" x="500" y="159" width="220" height="34" rx="4"/><text class="t-bold t-danger" x="320" y="181">10,050</text><text class="t-white t-bold" x="510" y="181">가장 비싼 매수 1순위 → 400주</text>
+          <rect class="f-danger-soft" x="500" y="197" width="220" height="34" rx="4"/><text class="t-bold" x="320" y="219">10,000</text><text x="640" y="219">600주</text>
+          <text class="t-small t-muted" x="40" y="258">체결 순서: ① 가격우선 → ② 시간우선 (단일가매매에선 위탁자·수량·접수 우선도 적용)</text>
+        </svg>
+        <figcaption>호가창: 매도 1순위는 가장 낮은 값, 매수 1순위는 가장 높은 값</figcaption>
+      </figure>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>호가 종류</th><th>뜻</th></tr></thead>
+        <tbody>
+          <tr><td>지정가</td><td>“이 가격(또는 더 유리한 값)에만 사고팔겠다”</td></tr>
+          <tr><td>시장가</td><td>가격 상관없이 지금 바로 체결</td></tr>
+          <tr><td>조건부지정가</td><td>장중엔 지정가, 체결 안 되면 <b>15:20 종가 단일가 때 시장가로 전환</b></td></tr>
+          <tr><td>최유리지정가</td><td><b>상대편</b> 최우선 가격으로 지정(매수자는 가장 낮은 매도호가)</td></tr>
+          <tr><td>최우선지정가</td><td><b>내 편</b> 최우선 가격으로 지정(매수자는 가장 높은 매수호가)</td></tr>
+          <tr><td>조건: IOC / FOK</td><td>IOC는 되는 만큼 체결 후 나머지 취소, FOK는 전량 체결 아니면 전량 취소</td></tr>
+        </tbody></table></div>
+      <ul>
+        <li><b>동시호가</b>(시간우선을 무시하고 같은 가격 주문을 동시에 접수한 것으로 봄): 시가가 상·하한가로 정해질 때, VI 발동 후, 매매 재개 시. <b>종가 결정 때는 적용 안 해요.</b></li>
+        <li><b>단일가매매 시간</b>: 시가 30분 · 종가 10분 · 매매 재개/CB 재개 10분 · 정리매매·단기과열종목은 30분 단위.</li>
+        <li><b>호가단위</b>: 2023년 개정으로 유가증권·코스닥·코넥스 모두 <b>7단계로 통일</b>(2천원 미만 1원 ~ 50만원 이상 1,000원). <b>매매수량단위</b>: 1주(ELW는 10증권).</li>
+        <li><b>가격제한폭 ±30%</b>(전일 종가 기준). 적용 안 하는 것: 정리매매, ELW, 신주인수권증서·신주인수권증권. 레버리지 ETF는 배율만큼 확대.</li>
+        <li>호가는 가격·종류 정정이 가능하지만 <b>수량을 늘리려면 신규호가</b>를 내야 해요.</li>
+        <li><b>장중 대량매매</b>: 매매수량단위의 5,000배 이상 또는 1억원 이상. <b>호가 공개</b>: 접속매매 중 매도·매수 각 10단계, 단일가매매 중엔 예상체결가 등 3단계.</li>
+      </ul>
+      <div class="cards">
+        <div class="card primary"><div class="ico">💳</div><h4>위탁증거금 100% 징수</h4><p>상장주식수 5만주 미만 종목 매도, 투자경고·위험 종목 매수, 미수동결계좌(매수대금 미납 30일 / 매도증권 미납 90일 동안)</p></div>
+        <div class="card"><div class="ico">🧾</div><h4>결제 T+2</h4><p>거래일 포함 3일째(2영업일 뒤) 돈과 주식을 주고받아요. 대용증권은 현금 대신 증거금으로 쓰는 증권</p></div>
+        <div class="card"><div class="ico">🤝</div><h4>공매도·자기주식</h4><p>무차입 공매도 금지, 차입 공매도 허용. 자기주식 매매는 공시 후 3개월 안에</p></div>
+      </div>
+      <div class="trap">“매도는 높은 가격부터 체결” ✗. 최유리(상대편)와 최우선(내 편)을 바꾼 보기도 단골이에요.</div>
+    </article>
+
+    <article class="topic" id="kospi-stability">
+      <h3><span class="emoji">🚦</span>시장안정장치: 서킷브레이커·사이드카·VI·시장경보</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 주가가 갑자기 미끄러질 때 잠깐 “일시정지” 버튼을 누르는 안전장치예요. 시장 전체를 멈추면 <b>서킷브레이커</b>, 프로그램매매만 멈추면 <b>사이드카</b>, 한 종목만 잠깐 식히면 <b>VI</b>예요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 300" role="img" aria-label="서킷브레이커, 사이드카, 변동성완화장치 비교">
+          <rect class="f-danger-soft" x="10" y="10" width="240" height="280" rx="12"/>
+          <text class="t-big t-danger" x="30" y="42">서킷브레이커(CB)</text>
+          <text class="t-small t-bold" x="30" y="72">대상: 시장 전체 매매</text>
+          <text class="t-small" x="30" y="98">지수가 전일 대비</text>
+          <text class="t-small t-bold" x="30" y="118">8% · 15% · 20% 하락</text>
+          <text class="t-small" x="30" y="138">상태가 1분 지속</text>
+          <text class="t-small" x="30" y="166">1·2단계: 20분 정지</text>
+          <text class="t-small" x="30" y="186">→ 10분 단일가로 재개</text>
+          <text class="t-small" x="30" y="206">3단계: 당일 장 종료</text>
+          <text class="t-small t-muted" x="30" y="236">단계별 1일 1회 · 하락만</text>
+          <text class="t-small t-muted" x="30" y="256">14:50 이후 발동 안 함</text>
+          <rect class="f-warning-soft" x="260" y="10" width="240" height="280" rx="12"/>
+          <text class="t-big t-warning" x="280" y="42">사이드카</text>
+          <text class="t-small t-bold" x="280" y="72">대상: 프로그램매매 호가</text>
+          <text class="t-small" x="280" y="98">KOSPI200 선물가격</text>
+          <text class="t-small t-bold" x="280" y="118">±5% 변동, 1분 지속</text>
+          <text class="t-small" x="280" y="146">코스닥: 코스닥150 선물 6%</text>
+          <text class="t-small" x="280" y="166">+ 코스닥150 지수 3%</text>
+          <text class="t-small t-bold" x="280" y="194">→ 프로그램 호가 5분 정지</text>
+          <text class="t-small t-muted" x="280" y="236">1일 1회 · 상승·하락 모두</text>
+          <text class="t-small t-muted" x="280" y="256">장 종료 40분 전 이후 X</text>
+          <rect class="f-primary-soft" x="510" y="10" width="240" height="280" rx="12"/>
+          <text class="t-big t-primary" x="530" y="42">VI (변동성완화)</text>
+          <text class="t-small t-bold" x="530" y="72">대상: 개별 종목</text>
+          <text class="t-small" x="530" y="98">동적 VI: 직전 체결가</text>
+          <text class="t-small" x="530" y="118">대비 순간 급변</text>
+          <text class="t-small" x="530" y="146">정적 VI: 직전 단일가</text>
+          <text class="t-small" x="530" y="166">대비 누적 급변</text>
+          <text class="t-small t-bold" x="530" y="194">→ 2분 단일가매매</text>
+          <text class="t-small t-muted" x="530" y="236">사이드카 5분과 혼동 금지</text>
+        </svg>
+        <figcaption>멈추는 대상과 시간(20분·5분·2분)을 짝지어 외우기</figcaption>
+      </figure>
+      <figure class="fig">
+        <svg viewBox="0 0 760 190" role="img" aria-label="시장경보 단계: 투자주의, 투자경고, 투자위험. 경고와 위험 단계부터 신용거래 금지, 대용증권 불가, 위탁증거금 100%">
+          <defs><marker id="kospi-a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arrow-head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+          <rect class="f-warning-soft" x="20" y="30" width="200" height="90" rx="10"/><text class="t-big" x="65" y="65">투자주의</text><text class="t-small" x="40" y="92">하루 지정 · 신용 가능</text>
+          <line class="line" x1="220" y1="75" x2="270" y2="75" marker-end="url(#kospi-a3)"/>
+          <rect class="f-danger-soft" x="275" y="30" width="200" height="90" rx="10"/><text class="t-big" x="320" y="65">투자경고</text><text class="t-small" x="295" y="92">신용 ✗ · 대용 ✗</text>
+          <line class="line" x1="475" y1="75" x2="525" y2="75" marker-end="url(#kospi-a3)"/>
+          <rect class="f-danger" x="530" y="30" width="200" height="90" rx="10"/><text class="t-big t-white" x="575" y="65">투자위험</text><text class="t-small t-white" x="550" y="92">신용 ✗ · 대용 ✗</text>
+          <text class="t-small t-muted" x="20" y="155">경고·위험 종목 매수 시 위탁증거금 100% · 관리종목도 신용거래 금지</text>
+          <text class="t-small t-muted" x="20" y="178">단기과열종목: 3일간 30분 단위 단일가매매</text>
+        </svg>
+        <figcaption>주의는 노란불(아직 신용 가능), 경고·위험은 빨간불</figcaption>
+      </figure>
+      <div class="trap">“투자주의종목은 신용거래 금지” ✗. VI를 5분으로, 서킷브레이커를 상승에도 발동한다고 쓴 보기도 ✗.</div>
+    </article>
+
+    <article class="topic" id="kospi-clearing">
+      <h3><span class="emoji">🏦</span>청산·결제와 분쟁조정</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 수많은 사람이 서로 사고팔면 누가 누구에게 줄지 복잡하죠. 거래소가 가운데서 모든 거래의 상대방이 되어(<b>CCP</b>, 중앙청산소) 주고받을 것을 정리하고 결제를 보증해요.</div></div>
+      <ul>
+        <li><b>결제방식</b>: 실물결제, 차감결제(주고받을 것을 상계해 차액만), 집중결제. 증권 결제에 <b>차금결제는 없어요</b>(파생상품 방식).</li>
+        <li><b>결제 안정장치</b>: 손해배상공동기금, 결제적립금, 회원보증금, 거래증거금.</li>
+        <li><b>거래증거금</b> = 순위험증거금 + 변동증거금. <b>회원(증권사) → 거래소</b>에 내요(상장주식·ELW·ETF·ETN 대상). <b>위탁증거금</b>은 <b>고객 → 증권사</b>에 내는 돈이에요.</li>
+      </ul>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>분쟁조정</th><th>거래소</th><th>금융감독원</th></tr></thead>
+        <tbody>
+          <tr><td>처리 기간</td><td>30일 (+30일 연장 가능)</td><td>60일</td></tr>
+          <tr><td>수락 기간</td><td>15일</td><td>—</td></tr>
+          <tr><td>성립 효력</td><td>민법상 화해</td><td>재판상 화해</td></tr>
+        </tbody></table></div>
+    </article>
+
+    <div class="check">
+      <h4>✅ 셀프 체크</h4>
+      <details><summary>이미 발행된 증권을 50인 이상에게 파는 것은?</summary><div><b>정답: 매출</b> 새 증권이면 모집, 50인 미만이면 사모예요.</div></details>
+      <details><summary>인수인의 위험이 가장 큰 인수방식은?</summary><div><b>정답: 총액인수</b> 전부 사들인 뒤 되팔아요. 모집주선 &lt; 잔액인수 &lt; 총액인수.</div></details>
+      <details><summary>조건부지정가 호가는 언제 시장가로 바뀌나요?</summary><div><b>정답: 15:20 종가 단일가매매 때</b></div></details>
+      <details><summary>VI가 발동되면 몇 분간 단일가매매를 하나요?</summary><div><b>정답: 2분</b> 사이드카는 프로그램매매 5분 정지, 서킷브레이커 1·2단계는 20분 정지예요.</div></details>
+      <details><summary>정리매매 기간과 매매방식은?</summary><div><b>정답: 7일, 30분 단위 단일가매매, 가격제한폭 없음</b></div></details>
+    </div>
+    <p class="merged"><a href="../syllabus/index.html">출제기준</a> · <a href="../summary/index.html">요약노트</a> · <a href="../one-week/index.html">1주 완성</a> · <a href="../simple/extra/index.html">빈출 숫자 80선</a> · <a href="../checkpoint/index.html">체크포인트</a> · <a href="../lecture/hackers/index.html">해커스 강의노트</a> · <a href="../special/index.html">특강</a> · <a href="../incorrect/index.html">오답노트</a></p>
+  </section>
+
+  <!-- ===================== 5. 코스닥시장 ===================== -->
+  <section class="area" id="kosdaq">
+    <div class="area-head">
+      <div class="area-num">5</div>
+      <div><h2>코스닥시장</h2><p class="sub">3문항 · 유가증권시장과 같은 점·다른 점(상장 특례, 퇴출 기준, 사이드카)을 구분해요</p></div>
+      <label class="done-toggle"><input type="checkbox"> 다 봤어요</label>
+    </div>
+
+    <article class="topic" id="kosdaq-identity">
+      <h3><span class="emoji">🚀</span>코스닥시장의 성격과 상장</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 유가증권시장이 이미 큰 회사들의 “대형 마트”라면, 코스닥은 성장 중인 중소·벤처기업의 “청년 창업 장터”예요. 지금 이익이 적어도 기술이나 성장성이 있으면 들어올 길(특례)을 열어 뒀어요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 240" role="img" aria-label="유가증권시장과 코스닥시장 비교: 상장폐지 매출 기준 50억원 대 30억원, 우리사주 배정 의무 대 자율, 사이드카 기준">
+          <text class="t-bold" x="20" y="30">같은 것: 매매시간 · 호가단위(7단계) · 가격제한폭 ±30% · 결제 T+2 · 수량단위 1주</text>
+          <rect class="f-primary-soft" x="20" y="50" width="350" height="175" rx="12"/>
+          <text class="t-big t-primary" x="130" y="80">유가증권시장</text>
+          <text class="t-small" x="40" y="110">매출 퇴출: 2년 연속 50억원 미만</text>
+          <text class="t-small" x="40" y="135">우리사주 20% 배정: 의무</text>
+          <text class="t-small" x="40" y="160">사이드카: KOSPI200 선물 ±5%</text>
+          <text class="t-small" x="40" y="185">영업활동 기간 3년 이상 요건</text>
+          <text class="t-small t-muted" x="40" y="210">대기업·우량기업 중심</text>
+          <rect class="f-success-soft" x="390" y="50" width="350" height="175" rx="12"/>
+          <text class="t-big t-success" x="510" y="80">코스닥시장</text>
+          <text class="t-small" x="410" y="110">매출 퇴출: 2년 연속 30억원 미만</text>
+          <text class="t-small" x="410" y="135">우리사주 배정: 자율</text>
+          <text class="t-small" x="410" y="160">사이드카: 선물 6% + 지수 3%</text>
+          <text class="t-small" x="410" y="185">기술특례·성장성 추천 상장</text>
+          <text class="t-small t-muted" x="410" y="210">중소·벤처 성장기업 중심</text>
+        </svg>
+        <figcaption>코스닥은 “성장 가능성”에 문을 넓힌 대신 퇴출 숫자가 다르다</figcaption>
+      </figure>
+      <ul>
+        <li><b>코스닥시장위원회</b>가 상장·퇴출 등 시장 운영을 맡아요.</li>
+        <li><b>기술성장기업 특례</b>: 전문평가기관의 기술평가를 받거나(기술특례), 상장주선인이 성장성을 추천(성장성 추천)하면 이익 요건 없이도 상장할 수 있어요. 유가증권시장 같은 3년 영업활동 요건이 없어요.</li>
+        <li>보호예수: 최대주주 등이 상장 직후 주식을 일정 기간 팔지 못하게 묶어 두는 제도예요.</li>
+      </ul>
+    </article>
+
+    <article class="topic" id="kosdaq-exit">
+      <h3><span class="emoji">🚪</span>코스닥 퇴출·재상장과 사이드카</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 들어오는 문이 넓은 만큼, 계속 적자를 내거나 자본이 바닥나면 나가는 문도 있어요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 200" role="img" aria-label="코스닥 사이드카 발동 조건: 코스닥150 선물 6% 변동과 코스닥150 지수 3% 변동이 동시에 1분 지속되면 프로그램매매 호가 5분 정지">
+          <defs><marker id="kosdaq-a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arrow-head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+          <rect class="f-warning-soft" x="20" y="25" width="220" height="60" rx="10"/><text class="t-bold" x="40" y="52">코스닥150 선물</text><text class="t-small" x="40" y="72">±6% 변동</text>
+          <text class="t-big" x="250" y="90">+</text>
+          <rect class="f-warning-soft" x="20" y="105" width="220" height="60" rx="10"/><text class="t-bold" x="40" y="132">코스닥150 지수</text><text class="t-small" x="40" y="152">±3% 변동</text>
+          <path class="line" d="M240,55 L300,55 L300,135 L240,135"/>
+          <line class="line" x1="300" y1="95" x2="380" y2="95" marker-end="url(#kosdaq-a1)"/><text class="t-small" x="306" y="86">동시에 1분</text>
+          <rect class="f-danger" x="385" y="62" width="350" height="66" rx="10"/><text class="t-white t-bold" x="405" y="92">프로그램매매 호가 5분 정지</text><text class="t-white t-small" x="405" y="114">1일 1회 · 장 종료 40분 전 이후 발동 안 함</text>
+        </svg>
+        <figcaption>코스닥 사이드카는 두 조건이 <b>함께</b> 충족돼야 발동</figcaption>
+      </figure>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>항목</th><th>유가증권시장</th><th>코스닥시장</th></tr></thead>
+        <tbody>
+          <tr><td>매출액 미달</td><td>2년 연속 50억원 미만</td><td>2년 연속 30억원 미만</td></tr>
+          <tr><td>영업손실</td><td>—</td><td>5년 연속 영업손실 (코스닥에만 있는 기준)</td></tr>
+          <tr><td>자본잠식</td><td colspan="2">완전자본잠식은 양쪽 모두 상장폐지 사유</td></tr>
+          <tr><td>재상장</td><td>상장폐지 후 5년 이내 등</td><td>합병·분할(분할신설법인)로만</td></tr>
+          <tr><td>정리매매</td><td colspan="2">7영업일, 30분 단위 단일가, 가격제한폭 없음</td></tr>
+        </tbody></table></div>
+      <div class="trap">호가단위가 “코스닥은 5단계”라는 옛 설명 ✗ → 2023년부터 세 시장 모두 7단계. 다만 재상장 범위는 시장마다 달라요.</div>
+    </article>
+
+    <div class="check">
+      <h4>✅ 셀프 체크</h4>
+      <details><summary>코스닥 상장법인의 매출액 퇴출 기준은?</summary><div><b>정답: 2년 연속 30억원 미만</b> 유가증권시장은 50억원이에요.</div></details>
+      <details><summary>코스닥 사이드카는 선물 6%만 움직여도 발동되나요?</summary><div><b>정답: 아니요</b> 코스닥150 선물 6%와 코스닥150 지수 3%가 함께 1분 지속돼야 해요.</div></details>
+      <details><summary>이익이 없지만 기술평가를 받은 기업이 코스닥에 상장할 수 있는 길은?</summary><div><b>정답: 기술성장기업 특례(기술특례 상장)</b></div></details>
+      <details><summary>코스닥의 가격제한폭과 결제일은?</summary><div><b>정답: ±30%, T+2</b> 유가증권시장과 같아요.</div></details>
+    </div>
+    <p class="merged"><a href="../syllabus/index.html">출제기준</a> · <a href="../summary/index.html">요약노트</a> · <a href="../one-week/index.html">1주 완성</a> · <a href="../simple/extra/index.html">빈출 숫자 80선</a> · <a href="../checkpoint/index.html">체크포인트</a> · <a href="../lecture/hackers/index.html">해커스 강의노트</a> · <a href="../incorrect/index.html">오답노트</a></p>
+  </section>
+
+  <!-- ===================== 6. 채권시장 ===================== -->
+  <section class="area" id="bond">
+    <div class="area-head">
+      <div class="area-num">6</div>
+      <div><h2>채권시장</h2><p class="sub">7문항 · 채권 가격과 금리의 시소, 말킬 정리, 듀레이션·볼록성 계산, 채권 운용전략, CB·BW·EB를 봐요</p></div>
+      <label class="done-toggle"><input type="checkbox"> 다 봤어요</label>
+    </div>
+
+    <article class="topic" id="bond-basic">
+      <h3><span class="emoji">📜</span>채권의 기본 구조와 종류</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 채권은 정부나 회사가 돈을 빌리면서 써 주는 <b>차용증</b>이에요. “언제까지(만기), 얼마를(액면), 이자는 얼마씩(표면이율) 주겠다”가 적혀 있고, 이 차용증을 다른 사람에게 팔 수도 있어요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 230" role="img" aria-label="채권 차용증 그림: 발행자, 액면 10,000원, 표면이율, 만기, 그리고 시장에서 정해지는 만기수익률">
+          <rect class="f-warning-soft" x="20" y="15" width="440" height="200" rx="14"/>
+          <rect class="grid" x="34" y="29" width="412" height="172" rx="10"/>
+          <text class="t-big" x="170" y="60">채 권 (차용증)</text>
+          <text x="55" y="95">발행자: 정부 · 지자체 · 특수법인 · 금융회사 · 회사</text>
+          <text x="55" y="122"><tspan class="t-bold">액면금액</tspan> 10,000원 (따로 말이 없으면)</text>
+          <text x="55" y="149"><tspan class="t-bold">표면이율</tspan> 연 ○% — 발행 때 고정</text>
+          <text x="55" y="176"><tspan class="t-bold">만기</tspan> ○년 뒤 원금 상환</text>
+          <rect class="f-primary-soft" x="490" y="40" width="250" height="150" rx="12"/>
+          <text class="t-bold t-primary" x="510" y="70">시장에서 매일 바뀌는 것</text>
+          <text class="t-small" x="510" y="98">만기수익률(YTM)</text>
+          <text class="t-small" x="510" y="118">= 유통수익률 = 시장수익률</text>
+          <text class="t-small" x="510" y="146">→ 이걸로 할인한 값이</text>
+          <text class="t-small" x="510" y="166">채권 가격(단가)</text>
+        </svg>
+        <figcaption>표면이율은 고정(변동금리부채권 FRN 제외), 수익률과 가격은 시장에서 매일 변한다</figcaption>
+      </figure>
+      <ul>
+        <li><b>채권의 특성</b>: 발행자격이 법으로 제한, 이자 지급이 약속됨, 만기가 정해짐, 장기 증권.</li>
+        <li><b>만기수익률(YTM)</b>: 앞으로 받을 돈의 현재가치를 지금 가격과 같게 만드는 할인율이에요.</li>
+      </ul>
+      <div class="cards">
+        <div class="card primary"><div class="ico">🎟️</div><h4>이표채</h4><p>중간중간 이자를 받는 채권. 듀레이션 &lt; 만기</p></div>
+        <div class="card"><div class="ico">🏷️</div><h4>할인채</h4><p>이자 대신 싸게 사서 만기에 액면 받음. 살 때 가장 쌈, 듀레이션 = 만기</p></div>
+        <div class="card"><div class="ico">🐷</div><h4>복리채</h4><p>이자를 재투자해 만기에 한꺼번에. 만기 상환액이 가장 큼, 듀레이션 = 만기</p></div>
+      </div>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>발행 주체</th><th>채권</th><th>메모</th></tr></thead>
+        <tbody>
+          <tr><td>정부</td><td>국채(국고채 등)</td><td>—</td></tr>
+          <tr><td>한국은행</td><td>통화안정증권</td><td><b>국채 아님!</b> 시중 통화량 조절용</td></tr>
+          <tr><td>지방자치단체</td><td>지방채</td><td>—</td></tr>
+          <tr><td>특별법 법인</td><td>특수채</td><td>—</td></tr>
+          <tr><td>금융회사</td><td>금융채</td><td>—</td></tr>
+          <tr><td>일반 회사</td><td>회사채</td><td>무보증 회사채는 신용평가 2곳 이상, ABS는 1곳 이상. BBB− 이상이 투자등급</td></tr>
+          <tr><td>비거주자(외국인)</td><td>아리랑본드 / 김치본드</td><td>국내에서 <b>원화</b> 발행 = 아리랑, 국내에서 <b>외화</b> 발행 = 김치</td></tr>
+        </tbody></table></div>
+      <ul>
+        <li><b>신용스프레드</b> = 회사채 수익률 − 국고채 수익률(신용위험의 값). <b>기간스프레드</b> = 장기 − 단기 수익률. 1%p = <b>100bp</b>.</li>
+      </ul>
+    </article>
+
+    <article class="topic" id="bond-price">
+      <h3><span class="emoji">⚖️</span>채권 가격과 수익률의 시소</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 내 차용증 이자는 고정인데 새로 나오는 채권 이자(시장금리)가 오르면, 내 채권은 덜 매력적이라 싸게 팔 수밖에 없어요. 그래서 <b>금리↑ = 채권 가격↓</b>, 시소처럼 반대로 움직여요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 220" role="img" aria-label="시소 그림: 금리가 올라가면 채권 가격은 내려간다">
+          <polygon class="f-primary" points="380,170 350,210 410,210"/>
+          <line class="line-primary" x1="140" y1="200" x2="620" y2="120"/>
+          <rect class="f-danger" x="560" y="70" width="120" height="50" rx="10"/><text class="t-white t-bold" x="580" y="101">금리 ↑</text>
+          <rect class="f-success" x="80" y="150" width="140" height="50" rx="10"/><text class="t-white t-bold" x="95" y="181">채권 가격 ↓</text>
+          <text class="t-small t-muted" x="230" y="40">1년 뒤 110,000원을 받는 채권 (예시)</text>
+          <text class="t-small" x="460" y="190">금리 5% → 110 ÷ 1.05 ≈ 104.76</text>
+          <text class="t-small" x="460" y="210">금리 10% → 110 ÷ 1.10 = 100</text>
+        </svg>
+        <figcaption>같은 돈을 더 높은 금리로 할인하면 오늘 가치(가격)는 작아진다</figcaption>
+      </figure>
+      <figure class="fig">
+        <img src="../special/images/visual-bond.svg" alt="시장금리가 오르면 새 상품 수익률이 높아져 기존 채권 가격이 하락한다는 흐름 그림" loading="lazy">
+        <figcaption>특강 그림: 금리가 오르면 기존 채권 가격은?</figcaption>
+      </figure>
+      <div class="formula">채권 가격 = 미래에 받을 돈 ÷ (1 + 수익률)<sup>기간</sup>
+        <small>예) 105,000원에 사서 1년 뒤 110,000원을 받으면 수익률 = 110,000 ÷ 105,000 − 1 ≈ 4.76%. 액면보다 비싸게 산 채권(할증채)은 YTM &lt; 표면이율.</small></div>
+      <div class="formula">잔존기간 1년 미만 할인채는 <b>단리</b>로 할인: 가격 = 상환액 ÷ (1 + 수익률 × 잔존일수/365)
+        <small>예) 액면 10,000원 · 수익률 4% · 잔존 73일 → 10,000 ÷ (1 + 0.04 × 73/365) = 9,920.63… → 원 미만 절사 9,920원</small></div>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>수익률 종류</th><th>뜻</th></tr></thead>
+        <tbody>
+          <tr><td>만기수익률(YTM)</td><td>현재가치를 가격과 같게 하는 할인율(내부수익률, IRR)</td></tr>
+          <tr><td>실효수익률</td><td>복리로 계산한 연평균 실제 수익률: ⁿ√(1 + 총수익률) − 1 (예: 2년 21% → 10%)</td></tr>
+          <tr><td>연평균수익률</td><td>총수익률 ÷ 연수, 단순 평균 (예: 2년 21% → 10.5%)</td></tr>
+        </tbody></table></div>
+      <p><b>채권의 위험</b>: 이자율 위험(가격 위험 + 재투자 위험), 신용(채무불이행) 위험, 유동성 위험, 인플레이션 위험.</p>
+    </article>
+
+    <article class="topic" id="bond-malkiel">
+      <h3><span class="emoji">📐</span>말킬의 채권가격 정리와 볼록성</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 금리와 가격의 관계는 곧은 직선이 아니라 아래로 <b>볼록하게 휜 곡선</b>이에요. 그래서 금리가 똑같이 1%p 움직여도, 내릴 때 버는 돈이 오를 때 잃는 돈보다 커요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 290" role="img" aria-label="채권 가격과 수익률의 볼록한 곡선과 듀레이션 접선. 수익률이 같은 폭으로 하락할 때 가격 상승폭이 상승할 때 가격 하락폭보다 큼">
+          <line class="line" x1="60" y1="20" x2="60" y2="260"/><line class="line" x1="60" y1="260" x2="730" y2="260"/>
+          <text class="t-small t-muted" x="66" y="30">가격</text><text class="t-small t-muted" x="680" y="280">수익률 →</text>
+          <polyline class="line-primary" points="80,64 106,76 132,87 158,97 183,107 209,117 235,126 261,134 287,142 312,150 338,157 364,164 390,171 416,177 442,183 468,189 493,194 519,199 545,204 571,209 597,213 622,218 648,222 674,225 700,229"/>
+          <line class="line dash" x1="132" y1="107" x2="648" y2="235"/>
+          <circle class="f-primary" cx="390" cy="171" r="6"/>
+          <line class="grid dash" x1="235" y1="126" x2="235" y2="260"/><line class="grid dash" x1="545" y1="204" x2="545" y2="260"/>
+          <line class="grid dash" x1="235" y1="171" x2="545" y2="171"/>
+          <line class="line-success" x1="235" y1="171" x2="235" y2="126"/>
+          <line class="line-danger" x1="545" y1="171" x2="545" y2="204"/>
+          <text class="t-small t-bold t-success" x="110" y="150">하락 시 상승폭 큼</text>
+          <text class="t-small t-bold t-danger" x="555" y="190">상승 시 하락폭 작음</text>
+          <text class="t-small t-muted" x="470" y="250">점선 = 듀레이션(직선) 추정</text>
+          <text class="t-small t-primary" x="300" y="60">실제 가격 곡선 (볼록)</text>
+        </svg>
+        <figcaption>곡선이 접선보다 항상 위에 있다 → 볼록성 보정은 언제나 +</figcaption>
+      </figure>
+      <ol>
+        <li>채권 가격과 수익률은 <b>반대</b>로 움직인다.</li>
+        <li>만기가 <b>길수록</b> 같은 수익률 변화에 가격 변동폭이 크다.</li>
+        <li>다만 만기가 길어질수록 변동폭이 커지는 정도는 <b>점점 줄어든다</b>(체감).</li>
+        <li>같은 폭이면 수익률 <b>하락</b> 때 가격 상승폭 &gt; 수익률 <b>상승</b> 때 가격 하락폭(볼록성).</li>
+        <li>표면이율이 <b>낮을수록</b> 가격 변동률이 크다.</li>
+      </ol>
+      <div class="trap">“표면이율이 높을수록 가격 변동이 크다” ✗ → 쿠폰이 낮을수록 더 민감해요.</div>
+    </article>
+
+    <article class="topic" id="bond-duration">
+      <h3><span class="emoji">🎯</span>듀레이션과 볼록성 계산</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 듀레이션은 “내 돈을 평균 몇 년 만에 돌려받나”(가중평균 회수기간)예요. 받을 돈들을 시간 막대 위에 올려놓았을 때 <b>균형이 맞는 받침점</b>이라고 생각하면 돼요. 받침점이 멀수록(듀레이션이 길수록) 금리에 더 크게 흔들려요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 250" role="img" aria-label="듀레이션은 현금흐름의 무게중심. 5년 이표채에서 매년 작은 이자와 마지막 해 큰 원금이 막대 위에 있고 받침점은 만기보다 앞에 위치">
+          <line class="line-primary" x1="80" y1="170" x2="680" y2="170"/>
+          <rect class="f-success" x="125" y="140" width="30" height="30"/><rect class="f-success" x="245" y="140" width="30" height="30"/><rect class="f-success" x="365" y="140" width="30" height="30"/><rect class="f-success" x="485" y="140" width="30" height="30"/>
+          <rect class="f-primary" x="605" y="40" width="30" height="130"/>
+          <text class="t-small" x="120" y="130">이자</text><text class="t-small" x="240" y="130">이자</text><text class="t-small" x="360" y="130">이자</text><text class="t-small" x="480" y="130">이자</text><text class="t-small t-bold" x="580" y="32">원금+이자</text>
+          <polygon class="f-danger" points="536,172 516,210 556,210"/>
+          <text class="t-bold t-danger" x="470" y="232">듀레이션(받침점)</text>
+          <text class="t-small t-muted" x="130" y="195">1년</text><text class="t-small t-muted" x="250" y="195">2년</text><text class="t-small t-muted" x="370" y="195">3년</text><text class="t-small t-muted" x="490" y="195">4년</text><text class="t-small t-muted" x="610" y="195">5년(만기)</text>
+          <text class="t-small t-muted" x="80" y="232">이표채: 듀레이션 &lt; 만기</text>
+        </svg>
+        <figcaption>할인채·복리채는 마지막에 한 번만 받으니 받침점 = 만기</figcaption>
+      </figure>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>요인이 커지면</th><th>듀레이션</th><th>볼록성</th></tr></thead>
+        <tbody>
+          <tr><td>잔존만기 ↑</td><td>↑ 길어짐</td><td>↑</td></tr>
+          <tr><td>표면이율 ↑</td><td>↓ 짧아짐</td><td>↓</td></tr>
+          <tr><td>만기수익률 ↑</td><td>↓ 짧아짐</td><td>↓</td></tr>
+          <tr><td>이자 지급 빈도 ↑</td><td>↓ 짧아짐</td><td>—</td></tr>
+        </tbody></table></div>
+      <div class="formula">수정듀레이션 MD = D ÷ (1 + r) · 가격변화율 ≈ −MD × Δy + ½ × 볼록성 × (Δy)²
+        <small>예) MD 4, 볼록성 20, 금리 +1%p → −4 × 0.01 = −4%, 볼록성 보정 +½ × 20 × 0.0001 = +0.1% → 약 −3.9%. 볼록성 항은 제곱이라 금리가 오르든 내리든 언제나 +.</small></div>
+      <div class="memo">듀레이션이 길어지는 건 “만기만 +”, 나머지(쿠폰·수익률·빈도)는 모두 −.</div>
+    </article>
+
+    <article class="topic" id="bond-curve">
+      <h3><span class="emoji">〰️</span>수익률곡선과 기간구조 이론</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 같은 날, 만기만 다른 채권들의 수익률을 줄 세워 이은 선이 수익률곡선이에요. 보통은 오래 빌려줄수록 이자를 더 받으니 오른쪽으로 올라가요.</div></div>
+      <figure class="fig">
+        <img src="../summary/images/yield_curve.svg" alt="수익률곡선 네 가지 모양: 우상향, 우하향, 평탄형, 낙타형" loading="lazy">
+        <figcaption>우상향·우하향·평탄형·낙타형</figcaption>
+      </figure>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>이론</th><th>핵심 생각</th><th>장단기 채권 관계</th></tr></thead>
+        <tbody>
+          <tr><td>불편기대이론</td><td>장기금리 = 앞으로 예상되는 단기금리들의 평균</td><td>완전 대체</td></tr>
+          <tr><td>유동성프리미엄(선호)이론</td><td>오래 묶이는 대가(프리미엄)를 더 줘야 함 → 대체로 우상향</td><td>불완전 대체</td></tr>
+          <tr><td>시장분할이론</td><td>만기별로 시장이 따로 있음</td><td>대체 안 됨</td></tr>
+        </tbody></table></div>
+    </article>
+
+    <article class="topic" id="bond-market">
+      <h3><span class="emoji">🏪</span>채권의 발행시장과 유통시장</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 채권은 대부분 거래소가 아니라 증권사 창구(장외)에서 기관끼리 크게 거래돼요. 주식과 반대 풍경이에요.</div></div>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>발행 방법</th><th>내용</th></tr></thead>
+        <tbody>
+          <tr><td>직접 · 매출발행</td><td>미리 조건을 정해 개별적으로 판매</td></tr>
+          <tr><td>직접 · 공모입찰</td><td>복수가격(컨벤셔널, 각자 써낸 값), 단일가격(더치, 하나의 값), 차등가격(국고채)</td></tr>
+          <tr><td>간접발행</td><td>위탁, 잔액인수, 총액인수(회사채 대부분)</td></tr>
+        </tbody></table></div>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>유통시장</th><th>장내 (거래소)</th><th>장외</th></tr></thead>
+        <tbody>
+          <tr><td>대상</td><td>상장채권만</td><td>상장 + 비상장 채권</td></tr>
+          <tr><td>매매방식</td><td>경쟁매매</td><td>상대매매(1:1 협상)</td></tr>
+          <tr><td>시장</td><td>국채전문유통시장(IDM, 국고채 매매단위 10억원), 일반채권시장</td><td>증권사 창구, 브로커 간 중개(IDB)</td></tr>
+          <tr><td>비중</td><td colspan="2">채권 거래는 대부분 <b>장외</b>, 주로 <b>기관투자자</b>가 참여</td></tr>
+        </tbody></table></div>
+    </article>
+
+    <article class="topic" id="bond-strategy">
+      <h3><span class="emoji">♟️</span>채권 운용전략</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 금리를 맞혀서 초과수익을 노리면 <b>적극적</b> 전략(시장이 비효율적이라고 봄), 금리를 맞히려 하지 않고 위험을 관리하면 <b>소극적</b> 전략(시장이 효율적이라고 봄)이에요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 300" role="img" aria-label="채권 운용전략 지도: 적극적 전략은 수익률 예측, 채권 교체, 수익률곡선 타기, 나비형과 역나비형. 소극적 전략은 만기보유, 인덱스, 현금흐름일치, 사다리형, 면역전략">
+          <rect class="f-danger-soft" x="10" y="10" width="365" height="280" rx="12"/>
+          <text class="t-big t-danger" x="30" y="42">적극적 (초과수익 추구)</text>
+          <text class="t-small t-bold" x="30" y="75">수익률 예측</text>
+          <text class="t-small" x="30" y="95">금리↓ 예상 → 듀레이션↑ (장기·저쿠폰·할인채)</text>
+          <text class="t-small" x="30" y="115">금리↑ 예상 → 단기채·고쿠폰·FRN</text>
+          <text class="t-small t-bold" x="30" y="148">채권 교체(스왑)</text>
+          <text class="t-small t-bold" x="30" y="180">수익률곡선 타기</text>
+          <text class="t-small" x="30" y="200">우상향 곡선, 잔존 &gt; 투자기간</text>
+          <text class="t-small" x="30" y="220">롤링(장기) · 숄더(단기) 효과</text>
+          <text class="t-small t-bold" x="30" y="253">나비형(바벨) / 역나비형(불릿)</text>
+          <text class="t-small" x="30" y="273">단기+장기만 / 중기 집중</text>
+          <rect class="f-success-soft" x="385" y="10" width="365" height="280" rx="12"/>
+          <text class="t-big t-success" x="405" y="42">소극적 (위험 관리)</text>
+          <text class="t-small t-bold" x="405" y="75">만기보유</text>
+          <text class="t-small t-bold" x="405" y="105">인덱스</text>
+          <text class="t-small" x="405" y="125">편입 종목이 적을수록 추적오차↑</text>
+          <text class="t-small t-bold" x="405" y="155">현금흐름일치</text>
+          <text class="t-small t-bold" x="405" y="185">사다리형: 만기별로 똑같이 나눠 투자</text>
+          <text class="t-small t-bold" x="405" y="218">면역전략</text>
+          <text class="t-small" x="405" y="238">듀레이션 = 투자기간(목표기간)</text>
+          <text class="t-small" x="405" y="258">가격위험 ↔ 재투자위험 상쇄</text>
+        </svg>
+        <figcaption>적극적 = 금리 맞히기, 소극적 = 금리 안 맞히고 지키기</figcaption>
+      </figure>
+      <div class="trap">면역전략은 듀레이션을 <b>잔존만기</b>가 아니라 <b>투자기간</b>에 맞춰요. 사다리형은 금리 예측 전략이 아니에요. 바벨형(나비형)은 적극적·소극적 양쪽에서 쓰일 수 있어요. 나비형과 수익률곡선 타기는 다른 전략이에요.</div>
+    </article>
+
+    <article class="topic" id="bond-special">
+      <h3><span class="emoji">🔁</span>주식 관련 사채와 특수채권</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 채권에 “주식으로 바꿀 수 있는 쿠폰”을 붙인 것들이에요. 투자자가 주식으로 바꿀 권리를 받는 대신 이자는 보통 낮아요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 290" role="img" aria-label="CB는 채권이 발행회사 신주로 바뀌고 채권 소멸, BW는 돈을 추가 납입해 신주를 받고 채권은 남음, EB는 발행회사가 보유한 다른 주식으로 교환되고 채권 소멸">
+          <defs><marker id="bond-a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arrow-head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+          <rect class="f-primary-soft" x="10" y="10" width="240" height="270" rx="12"/>
+          <text class="t-big t-primary" x="30" y="42">CB 전환사채</text>
+          <rect class="box" x="30" y="62" width="200" height="40" rx="8"/><text x="95" y="87">채권</text>
+          <line class="line" x1="130" y1="102" x2="130" y2="140" marker-end="url(#bond-a1)"/><text class="t-small" x="140" y="126">전환</text>
+          <rect class="f-primary" x="30" y="144" width="200" height="40" rx="8"/><text class="t-white" x="55" y="169">발행회사 신주</text>
+          <text class="t-small" x="30" y="212">채권 소멸 · 추가 납입 없음</text>
+          <text class="t-small" x="30" y="234">표면이율 낮음</text>
+          <text class="t-small t-muted" x="30" y="256">패리티 = 주가 ÷ 전환가격</text>
+          <rect class="f-success-soft" x="260" y="10" width="240" height="270" rx="12"/>
+          <text class="t-big t-success" x="280" y="42">BW 신주인수권부</text>
+          <rect class="box" x="280" y="62" width="200" height="40" rx="8"/><text x="320" y="87">채권 + 돈 납입</text>
+          <line class="line" x1="380" y1="102" x2="380" y2="140" marker-end="url(#bond-a1)"/><text class="t-small" x="390" y="126">인수권 행사</text>
+          <rect class="f-success" x="280" y="144" width="200" height="40" rx="8"/><text class="t-white" x="305" y="169">신주 + 채권 유지</text>
+          <text class="t-small" x="280" y="212">채권 존속 · 추가 자금 유입</text>
+          <text class="t-small" x="280" y="234">분리형 / 비분리형</text>
+          <rect class="f-warning-soft" x="510" y="10" width="240" height="270" rx="12"/>
+          <text class="t-big t-warning" x="530" y="42">EB 교환사채</text>
+          <rect class="box" x="530" y="62" width="200" height="40" rx="8"/><text x="595" y="87">채권</text>
+          <line class="line" x1="630" y1="102" x2="630" y2="140" marker-end="url(#bond-a1)"/><text class="t-small" x="640" y="126">교환</text>
+          <rect class="f-warning" x="530" y="144" width="200" height="40" rx="8"/><text class="t-white" x="545" y="169">발행회사 보유 주식</text>
+          <text class="t-small" x="530" y="212">채권 소멸 · 추가 납입 없음</text>
+          <text class="t-small" x="530" y="234">발행회사 자산·부채 동시 ↓</text>
+        </svg>
+        <figcaption>CB는 “새 주식으로 변신”, BW는 “돈 내고 새 주식 추가”, EB는 “회사가 가진 주식과 맞바꿈”</figcaption>
+      </figure>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>채권</th><th>핵심</th></tr></thead>
+        <tbody>
+          <tr><td>수의상환채권(콜)</td><td><b>발행자</b>가 만기 전에 갚을 권리 → 가치 = 일반채권 − 콜옵션</td></tr>
+          <tr><td>수의상환청구채권(풋)</td><td><b>투자자</b>가 만기 전 상환을 요구할 권리 → 가치 = 일반채권 + 풋옵션</td></tr>
+          <tr><td>코코본드(조건부자본증권)</td><td>정해진 조건이 되면 주식 전환 또는 상각. 바젤Ⅲ 자본으로 인정, 금리 높음, 후순위채와 다름(신종자본증권)</td></tr>
+          <tr><td>자산유동화증권(ABS)</td><td>유동화전문회사(SPC)가 자산을 넘겨받아 발행, 대개 패스스루. MBS는 주택저당 기반</td></tr>
+          <tr><td>커버드본드</td><td>담보자산이 발행기관 장부에 남는 on-balance 구조, <b>이중상환청구권</b></td></tr>
+          <tr><td>전자단기사채</td><td>전자 방식으로 발행하는 단기 자금조달 채권</td></tr>
+        </tbody></table></div>
+      <div class="trap">수의상환(콜)을 투자자 권리로 쓰면 ✗. 전환·교환·신주인수 권리는 <b>투자자</b>, 수의상환은 <b>발행자</b>. BW만 채권이 남아요.</div>
+    </article>
+
+    <div class="check">
+      <h4>✅ 셀프 체크</h4>
+      <details><summary>수정듀레이션 4인 채권의 금리가 1%p 오르면 가격은 대략?</summary><div><b>정답: 약 4% 하락</b> −4 × 0.01. 볼록성까지 넣으면 하락폭이 조금 줄어요.</div></details>
+      <details><summary>표면이율이 높을수록 듀레이션은?</summary><div><b>정답: 짧아짐</b> 이자를 일찍 많이 받으니 회수가 빨라요.</div></details>
+      <details><summary>통화안정증권은 국채인가요?</summary><div><b>정답: 아니요</b> 한국은행이 발행해요.</div></details>
+      <details><summary>금리 하락이 예상될 때 적극적 전략은?</summary><div><b>정답: 듀레이션을 늘림(장기채·저쿠폰·할인채)</b></div></details>
+      <details><summary>권리 행사 후에도 채권이 남는 주식 관련 사채는?</summary><div><b>정답: BW(신주인수권부사채)</b> 돈을 따로 내고 신주를 받아요.</div></details>
+    </div>
+    <p class="merged"><a href="../syllabus/index.html">출제기준</a> · <a href="../summary/index.html">요약노트</a> · <a href="../one-week/index.html">1주 완성</a> · <a href="../simple/extra/index.html">빈출 숫자 80선</a> · <a href="../checkpoint/index.html">체크포인트</a> · <a href="../lecture/hackers/index.html">해커스 강의노트</a> · <a href="../special/index.html">특강</a> · <a href="../incorrect/index.html">오답노트</a></p>
+  </section>
+
+  <!-- ===================== 7. 기타 증권시장 ===================== -->
+  <section class="area" id="other-market">
+    <div class="area-head">
+      <div class="area-num">7</div>
+      <div><h2>기타 증권시장</h2><p class="sub">2문항 · 코넥스와 K-OTC의 운영 주체·요건·매매제도 차이를 봐요</p></div>
+      <label class="done-toggle"><input type="checkbox"> 다 봤어요</label>
+    </div>
+
+    <article class="topic" id="other-map">
+      <h3><span class="emoji">🗺️</span>시장 지도: 누가 운영하나</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 한국거래소는 문지기가 있는 정식 경기장(장내), 금융투자협회의 K-OTC는 동네 운동장(장외)이에요. 코넥스는 이름이 낯설어도 <b>거래소</b> 안에 있는 작은 경기장이에요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 250" role="img" aria-label="시장 지도: 한국거래소가 운영하는 유가증권시장, 코스닥시장, 코넥스시장, 파생상품시장(장내)과 금융투자협회가 운영하는 K-OTC(장외)">
+          <defs><marker id="other-a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arrow-head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+          <rect class="f-primary-soft" x="10" y="10" width="520" height="230" rx="14"/>
+          <text class="t-big t-primary" x="30" y="42">한국거래소 (장내 · 4개 시장)</text>
+          <rect class="box" x="30" y="62" width="230" height="70" rx="10"/><text class="t-bold" x="45" y="92">유가증권시장</text><text class="t-small t-muted" x="45" y="116">대형·우량기업</text>
+          <rect class="box" x="280" y="62" width="230" height="70" rx="10"/><text class="t-bold" x="295" y="92">코스닥시장</text><text class="t-small t-muted" x="295" y="116">성장 중소·벤처</text>
+          <rect class="f-success-soft" x="30" y="150" width="230" height="70" rx="10"/><text class="t-bold" x="45" y="180">코넥스시장</text><text class="t-small" x="45" y="204">초기 중소기업 · 전문투자자 중심</text>
+          <rect class="box" x="280" y="150" width="230" height="70" rx="10"/><text class="t-bold" x="295" y="180">파생상품시장</text><text class="t-small t-muted" x="295" y="204">선물·옵션</text>
+          <rect class="f-warning-soft" x="550" y="10" width="200" height="230" rx="14"/>
+          <text class="t-big t-warning" x="568" y="42">금융투자협회</text>
+          <text class="t-small t-muted" x="568" y="64">(장외)</text>
+          <rect class="box" x="565" y="100" width="170" height="80" rx="10"/><text class="t-bold" x="610" y="133">K-OTC</text><text class="t-small" x="580" y="158">비상장주식 거래</text>
+          <text class="t-small t-muted" x="565" y="215">장외는 신용위험 있음</text>
+        </svg>
+        <figcaption>코넥스 = 거래소(장내), K-OTC = 금융투자협회(장외)</figcaption>
+      </figure>
+    </article>
+
+    <article class="topic" id="other-konex">
+      <h3><span class="emoji">🌱</span>코넥스시장</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 코스닥에 가기엔 아직 어린 <b>새싹 중소기업</b>이 자금을 모으는 화분이에요. 위험이 큰 만큼 주로 전문투자자가 참여하고, <b>지정자문인</b>(증권사)이 보호자처럼 붙어서 상장을 돕고 거래도 받쳐 줘요.</div></div>
+      <figure class="fig">
+        <svg viewBox="0 0 760 200" role="img" aria-label="코넥스 상장 흐름: 중소기업이 지정자문인 증권사와 계약해 코넥스에 상장하고, 6개월 뒤 코스닥 이전상장 가능. 특례상장은 자문인 없이 상장 후 1년 안에 선임">
+          <defs><marker id="other-a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arrow-head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+          <rect class="box" x="10" y="40" width="150" height="60" rx="10"/><text class="t-bold" x="40" y="76">중소기업</text>
+          <line class="line" x1="160" y1="70" x2="200" y2="70" marker-end="url(#other-a2)"/>
+          <rect class="f-primary-soft" x="204" y="40" width="190" height="60" rx="10"/><text class="t-bold" x="220" y="66">지정자문인(증권사)</text><text class="t-small" x="220" y="88">상장 적격성 판단 · 유동성 공급</text>
+          <line class="line" x1="394" y1="70" x2="434" y2="70" marker-end="url(#other-a2)"/>
+          <rect class="f-success" x="438" y="40" width="130" height="60" rx="10"/><text class="t-white t-bold" x="458" y="76">코넥스 상장</text>
+          <line class="line" x1="568" y1="70" x2="608" y2="70" marker-end="url(#other-a2)"/><text class="t-small" x="588" y="32" text-anchor="middle">6개월 뒤</text>
+          <rect class="f-primary" x="612" y="40" width="138" height="60" rx="10"/><text class="t-white t-bold" x="625" y="76">코스닥 이전</text>
+          <rect class="f-warning-soft" x="10" y="125" width="740" height="60" rx="10"/>
+          <text class="t-small t-bold" x="25" y="150">특례상장(기술평가·크라우드펀딩 기업)</text>
+          <text class="t-small" x="25" y="172">지정자문인 없이도 상장 가능 → 상장 후 1년 안에 지정자문인 선임해야 함</text>
+        </svg>
+        <figcaption>지정자문인이 코넥스의 핵심 장치</figcaption>
+      </figure>
+      <ul>
+        <li><b>상장 요건</b>: 중소기업만, 액면주식만(무액면 ✗, 액면 100·200·500·1,000·2,500·5,000원), 감사의견 적정, 주식 양도 제한 없음. K-IFRS 적용 면제, 주식분산 요건 없음.</li>
+        <li><b>지정기관투자자</b>: 상장 전 6개월 이상 투자했고 투자금 30억원 이상 또는 지분 10% 이상인 기관.</li>
+        <li><b>매매</b>: 호가는 <b>지정가·시장가만</b>, 가격제한폭 <b>±15%</b>(시간외 대량매매는 ±30%), 접속매매, 매도인 1명이 다수 매수인과 거래하는 <b>경매매</b>, 동시호가 제도. 대용증권 인정 안 함.</li>
+        <li><b>기본예탁금(3천만원)·소액투자자전용계좌는 2022년 폐지</b>되었어요.</li>
+        <li><b>공시</b>: 정기·수시·조회·자율공시와 기업설명회(IR) 의무. 거래정지가 수반된 조회공시는 <b>당일</b> 답변. IR을 반기 2회 연속 또는 3년 내 4회 이상 안 하면 상장폐지 사유.</li>
+        <li><b>불성실공시</b>는 공시불이행·공시번복만(공시변경은 적용 안 함). 자본잠식 50%는 퇴출 사유가 아니고 <b>완전자본잠식</b>은 사유예요.</li>
+      </ul>
+      <div class="trap">“코넥스는 금융투자협회가 운영한다”, “코넥스 주식을 사려면 기본예탁금 3천만원이 필요하다” 모두 ✗(옛 제도).</div>
+    </article>
+
+    <article class="topic" id="other-kotc">
+      <h3><span class="emoji">🤝</span>K-OTC 시장</h3>
+      <div class="easy"><div><b>쉽게 말하면</b> 상장하지 않은 회사의 주식을 안전하게 사고팔 수 있도록 금융투자협회가 만든 장외 장터예요. 회사가 직접 신청해 들어오면 <b>등록</b>, 협회가 골라서 넣으면 <b>지정</b>이에요.</div></div>
+      <div class="table-scroll"><table class="compare">
+        <thead><tr><th>구분</th><th>코넥스</th><th>K-OTC</th></tr></thead>
+        <tbody>
+          <tr><td>운영</td><td>한국거래소 (장내)</td><td>금융투자협회 (장외)</td></tr>
+          <tr><td>들어오는 길</td><td>상장 (지정자문인)</td><td>등록(기업 신청) / 지정(협회 직권)</td></tr>
+          <tr><td>매매방식</td><td>경쟁(접속)매매 + 경매매</td><td><b>상대매매</b>(가격 일치 시 시간우선)</td></tr>
+          <tr><td>호가</td><td>지정가·시장가</td><td>지정가만</td></tr>
+          <tr><td>가격제한폭</td><td>±15%</td><td>±30%</td></tr>
+          <tr><td>위탁증거금 / 신용·대용</td><td>대용 불가</td><td>위탁증거금 100%, 신용·대용 불가</td></tr>
+          <tr><td>결제 · 호가단위</td><td>T+2 · 7단계</td><td>T+2 · 7단계</td></tr>
+          <tr><td>불성실공시</td><td>불이행·번복</td><td>불이행·번복 (공정공시는 적용 안 함)</td></tr>
+        </tbody></table></div>
+      <ul>
+        <li><b>등록 요건</b>: 완전자본잠식이 아닐 것(50% 잠식은 가능), 매출액 5억원 이상(크라우드펀딩 기업 3억원), 감사의견 적정, 명의개서대행 계약, 주식 양도 제한 없음. <b>지정</b>은 여기에 사업보고서 제출, 공모 실적 또는 동의 등이 더해져요.</li>
+        <li><b>신규 등록·지정 종목의 첫 호가 범위</b>: 기준가의 30%~500%.</li>
+        <li><b>투자유의사항 공시</b>: 매출액 5억원 미만, 최근 2년간 불성실공시 4회 이상, 주식분산 미달 등.</li>
+        <li><b>세금</b>: 양도소득세 과세가 원칙(벤처기업 소액주주 등은 예외). 증권거래세는 매매를 <b>중개한 금융투자업자</b>가 징수·납부해요.</li>
+        <li><b>지정해제</b>(거래소의 상장폐지에 해당): 정리매매는 가격제한폭을 적용하고 10영업일 동안 해요.</li>
+      </ul>
+      <div class="memo">코넥스 15%, K-OTC 30%. 코넥스는 “경매”도 되는 장내, K-OTC는 “1:1 흥정(상대매매)” 장외.</div>
+    </article>
+
+    <div class="check">
+      <h4>✅ 셀프 체크</h4>
+      <details><summary>코넥스시장의 운영 주체는?</summary><div><b>정답: 한국거래소</b> K-OTC가 금융투자협회예요.</div></details>
+      <details><summary>코넥스의 가격제한폭은?</summary><div><b>정답: ±15%</b> (시간외 대량매매 ±30%)</div></details>
+      <details><summary>K-OTC의 매매방식은?</summary><div><b>정답: 상대매매</b> 매도·매수 가격이 일치하면 시간 순서로 체결돼요.</div></details>
+      <details><summary>K-OTC 등록 요건에서 자본잠식 50%인 회사는 등록할 수 있나요?</summary><div><b>정답: 가능</b> 완전자본잠식만 아니면 돼요.</div></details>
+    </div>
+    <p class="merged"><a href="../syllabus/index.html">출제기준</a> · <a href="../summary/index.html">요약노트</a> · <a href="../one-week/index.html">1주 완성</a> · <a href="../simple/extra/index.html">빈출 숫자 80선</a> · <a href="../checkpoint/index.html">체크포인트</a> · <a href="../lecture/hackers/index.html">해커스 강의노트</a> · <a href="../incorrect/index.html">오답노트</a></p>
+  </section>
+
+  <nav class="c-next"><a href="../library/index.html"><small>← 돌아가기</small>CSIA 자료실</a><a href="subject-2.html"><small>다음 과목 →</small>2과목 금융상품·직무윤리</a></nav>
+</main>
+<script src="concepts.js"></script>
+</body>
+</html>

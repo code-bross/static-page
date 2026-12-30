@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script src="../js/csia-theme.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSIA 자료실 · 강의·핵심자료·OX·모의고사 한눈에 | 증권투자권유자문인력</title>
+<meta name="description" content="흩어져 있던 증권투자권유자문인력 학습 자료를 핵심자료·강의·OX/퀴즈·모의고사로 분류하고, 겹치는 개념은 과목별 그림 개념서 3권으로 합쳤습니다.">
+<link rel="stylesheet" href="../concepts/concepts.css">
+<link rel="stylesheet" href="../css/csia-theme.css">
+<style>
+  .cat { margin: 40px 0; scroll-margin-top: 76px; }
+  .cat-head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+  .cat-head .ico { width: 48px; height: 48px; display: grid; place-items: center; font-size: 1.5rem; border-radius: var(--radius-lg); background: var(--primary-light); }
+  .cat-head h2 { margin: 0; font-size: 1.5rem; letter-spacing: -.02em; }
+  .cat-head p { margin: 2px 0 0; color: var(--text-secondary); font-size: .92rem; }
+  .res { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+  .res a { display: flex; flex-direction: column; gap: 6px; text-decoration: none; color: var(--text-primary); background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 16px 18px; box-shadow: var(--shadow-sm); transition: border-color .15s ease, transform .15s ease; }
+  .res a:hover { border-color: var(--primary); transform: translateY(-2px); }
+  .res a.featured { border: 2px solid var(--primary); background: var(--csia-hero-bg); }
+  .res .t { font-weight: 800; font-size: 1.02rem; }
+  .res .d { color: var(--text-secondary); font-size: .88rem; line-height: 1.6; }
+  .res .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 4px; }
+  .res .tag { font-size: .75rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-full); background: var(--csia-soft); color: var(--text-secondary); }
+  .res .tag.new { background: var(--primary); color: var(--text-inverse); }
+  .archive .res a { box-shadow: none; background: var(--csia-soft); }
+  .merge-map td a { white-space: nowrap; }
+</style>
+</head>
+<body>
+<header class="c-top"><div class="wrap">
+  <a class="brand" href="index.html" aria-current="page">📚 CSIA 자료실</a>
+  <a href="#core">핵심자료</a>
+  <a href="#lecture">강의</a>
+  <a href="#quiz">OX·퀴즈</a>
+  <a href="#exam">모의고사</a>
+  <a href="#archive">보관함</a>
+</div></header>
+
+<section class="c-hero"><div class="wrap">
+  <span class="eyebrow">STUDY LIBRARY · 증권투자권유자문인력</span>
+  <h1>이리저리 찾지 말고,<br>여기서 순서대로 보세요.</h1>
+  <p>흩어져 있던 자료 20여 개를 <b>핵심자료 · 강의 · OX/퀴즈 · 모의고사</b> 네 갈래로 나눴어요. 여러 페이지에 겹쳐 있던 개념은 과목별 <b>그림 개념서 3권</b>으로 하나씩만 남겼습니다.</p>
+  <div class="meta">
+    <span class="chip primary">3과목 · 14영역 · 100문항</span>
+    <span class="chip">120분</span>
+    <span class="chip">그림 개념서 3권 NEW</span>
+  </div>
+</div></section>
+
+<main class="wrap">
+  <figure class="fig" style="margin-top:28px">
+    <svg viewBox="0 0 900 150" role="img" aria-label="추천 학습 순서: 그림 개념서, 강의 복습, OX와 퀴즈, 모의고사, 오답노트 순서로 돌아가며 공부합니다.">
+      <defs><marker id="lib-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="arrow-head" d="M0 0L10 5L0 10z"/></marker></defs>
+      <g>
+        <rect class="f-primary-soft" x="10" y="35" width="150" height="70" rx="14"/>
+        <text x="85" y="66" text-anchor="middle" class="t-bold">① 그림 개념서</text>
+        <text x="85" y="88" text-anchor="middle" class="t-small t-muted">개념을 그림으로 이해</text>
+        <rect class="box" x="195" y="35" width="150" height="70" rx="14"/>
+        <text x="270" y="66" text-anchor="middle" class="t-bold">② 강의 복습</text>
+        <text x="270" y="88" text-anchor="middle" class="t-small t-muted">헷갈린 부분만 깊게</text>
+        <rect class="box" x="380" y="35" width="150" height="70" rx="14"/>
+        <text x="455" y="66" text-anchor="middle" class="t-bold">③ OX·퀴즈</text>
+        <text x="455" y="88" text-anchor="middle" class="t-small t-muted">숫자·함정 빠르게 확인</text>
+        <rect class="box" x="565" y="35" width="150" height="70" rx="14"/>
+        <text x="640" y="66" text-anchor="middle" class="t-bold">④ 모의고사</text>
+        <text x="640" y="88" text-anchor="middle" class="t-small t-muted">100문항 120분 실전</text>
+        <rect class="f-danger-soft" x="750" y="35" width="140" height="70" rx="14"/>
+        <text x="820" y="66" text-anchor="middle" class="t-bold">⑤ 오답노트</text>
+        <text x="820" y="88" text-anchor="middle" class="t-small t-muted">틀린 개념 다시</text>
+        <path class="line" d="M160 70H190" marker-end="url(#lib-arr)"/>
+        <path class="line" d="M345 70H375" marker-end="url(#lib-arr)"/>
+        <path class="line" d="M530 70H560" marker-end="url(#lib-arr)"/>
+        <path class="line" d="M715 70H745" marker-end="url(#lib-arr)"/>
+        <path class="line dash" d="M820 105V130H85V110" marker-end="url(#lib-arr)"/>
+        <text x="452" y="145" text-anchor="middle" class="t-small t-muted">틀린 개념은 다시 ①번 그림 개념서로 돌아가 확인</text>
+      </g>
+    </svg>
+    <figcaption>추천 학습 순서 — 개념을 먼저 그림으로 잡고, 문제로 확인한 뒤, 틀린 것만 다시 봅니다.</figcaption>
+  </figure>
+
+  <section class="cat" id="core">
+    <div class="cat-head"><div class="ico">🧠</div><div><h2>핵심자료</h2><p>먼저 볼 것. 겹치던 요약·노트를 과목별로 합친 그림 개념서입니다.</p></div></div>
+    <div class="res">
+      <a class="featured" href="../concepts/subject-1.html"><span class="t">1과목 증권분석·증권시장</span><span class="d">경기분석 · 기본적/기술적 분석 · 유가증권/코스닥 · 채권 · 기타시장 (7영역)</span><span class="tags"><span class="tag new">NEW</span><span class="tag">35문항</span><span class="tag">그림 개념서</span></span></a>
+      <a class="featured" href="../concepts/subject-2.html"><span class="t">2과목 금융상품·직무윤리</span><span class="d">금융상품·투자전략 · 투자권유·고객관리 · 직무윤리·분쟁예방 (3영역)</span><span class="tags"><span class="tag new">NEW</span><span class="tag">30문항</span><span class="tag">그림 개념서</span></span></a>
+      <a class="featured" href="../concepts/subject-3.html"><span class="t">3과목 법규·세제</span><span class="d">자본시장법·금소법 · 협회규정 · 회사법 · 증권세제 (4영역)</span><span class="tags"><span class="tag new">NEW</span><span class="tag">35문항</span><span class="tag">그림 개념서</span></span></a>
+      <a href="../simple/extra/index.html"><span class="t">빈출 숫자 80선</span><span class="d">시험 직전 숫자·기간·비율만 모아 보는 암기 노트</span><span class="tags"><span class="tag">암기</span><span class="tag">직전 정리</span></span></a>
+      <a href="../mindmap/index.html"><span class="t">개념 마인드맵</span><span class="d">전 과목 개념 지도를 펼쳤다 접었다 하며 위치 확인</span><span class="tags"><span class="tag">전체 구조</span></span></a>
+    </div>
+  </section>
+
+  <section class="cat" id="lecture">
+    <div class="cat-head"><div class="ico">🎓</div><div><h2>강의</h2><p>개념서로 부족한 부분을 강의 노트로 깊게 봅니다.</p></div></div>
+    <div class="res">
+      <a href="../lecture/index.html"><span class="t">강의 포털</span><span class="d">해커스 37강과 2026 이패스 과목별 노트를 고르는 시작 페이지</span><span class="tags"><span class="tag">안내</span></span></a>
+      <a href="../lecture/hackers/index.html"><span class="t">해커스금융 37강 핵심자료</span><span class="d">강의별 요약·암기표, 시장 단원별 정리</span><span class="tags"><span class="tag">37강</span><span class="tag">전 과목</span></span></a>
+      <a href="../lecture/2026-epass/index.html"><span class="t">2026 이패스 과목별 강의노트</span><span class="d">1과목 경기분석 · 2과목 금융상품분석 · 3과목 법규 심화 노트</span><span class="tags"><span class="tag">3과목</span><span class="tag">심화</span></span></a>
+      <a href="../special/index.html"><span class="t">마무리 특강 1~8차시</span><span class="d">시험 직전 특강의 핵심 개념, 계산 예시, 확인 질문</span><span class="tags"><span class="tag">8차시</span><span class="tag">직전 정리</span></span></a>
+      <a href="../basic/index.html"><span class="t">30일 기초 학습</span><span class="d">처음 공부하는 사람을 위한 하루 한 걸음 입문 과정</span><span class="tags"><span class="tag">입문</span><span class="tag">30일</span></span></a>
+    </div>
+  </section>
+
+  <section class="cat" id="quiz">
+    <div class="cat-head"><div class="ico">⚡</div><div><h2>OX · 퀴즈</h2><p>짧은 문제로 개념·숫자·함정을 빠르게 확인합니다.</p></div></div>
+    <div class="res">
+      <a href="../ox/index.html"><span class="t">핵심 OX · 단답형 퀴즈</span><span class="d">과목·단원별 OX와 빈칸 단답형, 진행 위치 저장</span><span class="tags"><span class="tag">OX</span><span class="tag">빈칸</span></span></a>
+      <a href="../summary/exam/index.html"><span class="t">전 과목 핵심 요약 퀴즈</span><span class="d">과목별·범위별로 골라 푸는 요약 확인 퀴즈</span><span class="tags"><span class="tag">객관식</span></span></a>
+      <a href="../simple/extra/exam/index.html"><span class="t">빈출 숫자 80선 퀴즈</span><span class="d">80선 노트의 숫자만 골라 묻는 암기 확인</span><span class="tags"><span class="tag">숫자</span></span></a>
+    </div>
+  </section>
+
+  <section class="cat" id="exam">
+    <div class="cat-head"><div class="ico">📝</div><div><h2>모의고사 · 오답</h2><p>실전처럼 100문항 120분을 풀고, 틀린 개념만 다시 정리합니다.</p></div></div>
+    <div class="res">
+      <a class="featured" href="../index.html"><span class="t">실전 모의고사 CBT</span><span class="d">회차별 100문항 120분 온라인 응시, 채점·해설</span><span class="tags"><span class="tag">CBT</span><span class="tag">실전</span></span></a>
+      <a href="../tomato/index.html"><span class="t">홀인원 적중모의고사 300문항</span><span class="d">1~3회 300문항을 텍스트로 읽고 해설까지 확인</span><span class="tags"><span class="tag">300문항</span><span class="tag">해설</span></span></a>
+      <a href="../incorrect/index.html"><span class="t">오답노트 약점 개념정리</span><span class="d">자주 틀린 문제를 개념별로 묶어 다시 이해</span><span class="tags"><span class="tag">오답</span><span class="tag">약점</span></span></a>
+    </div>
+  </section>
+
+  <section class="cat archive" id="archive">
+    <div class="cat-head"><div class="ico">📦</div><div><h2>보관함</h2><p>그림 개념서로 내용이 합쳐진 이전 자료입니다. 원문 표현이나 원본 그림을 확인할 때만 여세요.</p></div></div>
+    <div class="table-scroll">
+      <table class="compare merge-map">
+        <thead><tr><th>이전 자료</th><th>성격</th><th>합쳐진 곳</th></tr></thead>
+        <tbody>
+          <tr><th><a href="../summary/index.html">전과목 요약집</a></th><td>14개 장 요약·그림</td><td>그림 개념서 1·2·3과목</td></tr>
+          <tr><th><a href="../syllabus/index.html">출제범위 14영역 학습노트</a></th><td>영역별 개념·공식·함정</td><td>그림 개념서 (영역 구성 기준)</td></tr>
+          <tr><th><a href="../one-week/index.html">1주 완성 개념정리</a></th><td>7일 학습 플랜</td><td>그림 개념서 1·2·3과목</td></tr>
+          <tr><th><a href="../checkpoint/index.html">핵심 체크포인트</a></th><td>PDF 23쪽 비교표·수식</td><td>그림 개념서 1·2·3과목</td></tr>
+          <tr><th><a href="../incorrect/phase1/index.html">오답노트 1단계</a></th><td>오답노트의 앞부분</td><td>오답노트 약점 개념정리</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <nav class="c-next"><a href="../index.html"><small>← 메인</small>모의고사 CBT 홈</a><a href="../concepts/subject-1.html"><small>지금 시작 →</small>1과목 그림 개념서</a></nav>
+</main>
+</body>
+</html>
