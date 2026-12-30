@@ -199,10 +199,7 @@
     } else if (button.id === 'continue') {
       selectDay(course.find(day => !state.days[day.day]?.completed)?.day || 30);
     } else if (button.id === 'theme') {
-      const dark = matchMedia('(prefers-color-scheme: dark)').matches;
-      state.theme = (state.theme || (dark ? 'dark' : 'light')) === 'dark' ? 'light' : 'dark';
-      document.documentElement.dataset.theme = state.theme;
-      save();
+      document.documentElement.dataset.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
     } else if (button.id === 'reset') {
       if (!confirm('이 30일 과정의 진도·답안·오답을 모두 지울까요? 다른 학습 페이지의 기록은 지우지 않습니다.')) return;
       try {
@@ -280,7 +277,6 @@
       announce(`${queue.length}개 중 ${correct}개 복습 정답.`);
     }
   });
-  if (state.theme) document.documentElement.dataset.theme = state.theme;
   render();
   document.documentElement.dataset.enhanced = 'true';
 })();
