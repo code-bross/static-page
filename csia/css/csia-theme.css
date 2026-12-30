@@ -173,3 +173,15 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 }
 .csia-theme-fab:hover { transform: translateY(-2px); }
 @media print { .csia-theme-fab { display: none; } }
+
+/* Phone readability: rem-based pages scale from 16px to 17.5px while keeping
+   the user's browser font setting; px-based pages tune their own mobile rules. */
+@media (max-width: 768px) {
+  html {
+    font-size: 109.375%;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  body { overflow-wrap: break-word; }
+  .filter-bar, .search-box, .category-pills { min-width: 0; max-width: 100%; }
+}

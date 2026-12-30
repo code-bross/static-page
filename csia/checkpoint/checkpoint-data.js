@@ -11,6 +11,7 @@ window.CHECKPOINT_CHAPTERS = [
 <h4>물가지수</h4><ul><li>소비자물가지수: 구매력 변동 측정수단. 재화 + 서비스, 임금 비중 ↑, 지수 변동 ↓.</li><li>생산자물가지수: 상품의 수급동향.</li><li>GDP 디플레이터(GDP deflator): 물가상승 압력지표로 활용.</li></ul>
 <p class="formula">GDP 디플레이터 = (명목 GDP / 실질 GDP) × 100</p>
 <h4>통화량</h4><ol><li>협의통화(M1): 거래적 수단.<p class="formula">M1 = 현금통화 + 요구불예금 + 수시입출식 저축성예금</p></li><li>광의통화(M2): 거래적 수단 + 가치 저장수단.<p class="formula">M2 = M1 + 만기 2년 미만 기간물 예·적금 + CD, CMA, MMF 등</p></li><li>금융기관유동성 = M2 + 증권금융예수금 등.</li><li>광의유동성 = 금융기관유동성 + 회사채 등.</li></ol>
+<aside class="callout"><strong>통화지표 한눈에 보기 (M1 ⊂ M2 ⊂ Lf ⊂ L):</strong><ul><li><strong>M1 협의통화:</strong> 현금통화 + 요구불예금(보통·당좌예금) + 수시입출식 저축성예금(MMDA 등). 바로 꺼내 쓸 수 있는 돈.</li><li><strong>M2 광의통화:</strong> M1 + 만기 2년 미만 정기예·적금 + 시장형상품(CD·RP·표지어음) + 실적배당형상품(금전신탁·수익증권·MMF·CMA) + 만기 2년 미만 금융채 등. 조금 기다리면 현금이 되는 돈.</li><li><strong>Lf 금융기관유동성:</strong> M2 + 만기 2년 이상 정기예·적금·금융채 + 증권금융 예수금 + 생명보험 계약준비금 등. 금융기관에 맡긴 돈 전체.</li><li><strong>L 광의유동성:</strong> Lf + 정부·기업 등이 발행한 유동성 시장상품(국채·지방채·회사채·기업어음(CP)·자산유동화증권 등). 나라 전체의 유동성.</li></ul></aside>
 <h4>통화유통속도</h4><p class="formula">통화유통속도 = 명목 GDP / 통화량</p><p>경기변화 예측 활용은 미흡. → EC 방정식: 통화량 변화율.</p>
 <aside class="callout"><strong>편집 주:</strong> 원문은 ‘EC 방정식: 통화량 변화율’까지만 제시하며, 별도 방정식은 싣지 않는다.</aside>`
       },

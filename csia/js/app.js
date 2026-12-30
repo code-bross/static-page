@@ -409,6 +409,11 @@ document.addEventListener('DOMContentLoaded', () => {
         <details class="explanation-section source-caution" open>
           <summary>원문·정답 확인 메모</summary>
           <div class="explanation-section-body">${escapeHtml(q.answerNote)}</div>
+        </details>` : ''}
+      ${q.referenceNote ? `
+        <details class="explanation-section reference-note" open>
+          <summary>${escapeHtml(q.referenceNote.title)}</summary>
+          <div class="explanation-section-body"><ul>${q.referenceNote.items.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul></div>
         </details>` : ''}`;
   }
 

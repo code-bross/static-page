@@ -222,6 +222,12 @@ document.addEventListener('DOMContentLoaded', () => {
     render();
   }
 
+  function referenceNoteHtml(q) {
+    const note = q.referenceNote;
+    if (!note) return '';
+    return `<div class="ans-explanation ans-reference"><strong>${escapeHtml(note.title)}</strong><ul>${note.items.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul></div>`;
+  }
+
   function escapeHtml(value) {
     return String(value).replace(/[&<>"']/g, character => ({
       '&': '&amp;',
@@ -490,6 +496,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="ans-body">${q.answer}</div>
           ${q.explanation ? `<div class="ans-explanation">${q.explanation}</div>` : ''}
           ${q.easyExplanation ? `<div class="ans-explanation ans-easy"><strong>쉽게 이해하기</strong> ${q.easyExplanation}</div>` : ''}
+          ${referenceNoteHtml(q)}
           <button class="img-preview-btn" id="imgBtn">
             📷 원본 교재 스캔 이미지 보기 (p.${q.page})
           </button>
@@ -642,6 +649,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <div class="ans-body" style="font-size: 14px;">${q.answer}</div>
             ${q.explanation ? `<div class="ans-explanation">${q.explanation}</div>` : ''}
           ${q.easyExplanation ? `<div class="ans-explanation ans-easy"><strong>쉽게 이해하기</strong> ${q.easyExplanation}</div>` : ''}
+          ${referenceNoteHtml(q)}
           </div>
         </div>
       `;

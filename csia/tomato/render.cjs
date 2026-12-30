@@ -77,7 +77,7 @@ th { background: var(--bg-input); }
   .table-scroll { overflow: visible; }
 }
 </style>
-<link rel="stylesheet" href="../css/csia-theme.css">
+<link rel="stylesheet" href="../css/csia-theme.css?v=mobile-20261230">
 </head>
 <body>
 <a class="skip" href="#questions">문제로 바로 가기</a>

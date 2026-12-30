@@ -669,6 +669,16 @@ body {
 
 .ans-easy strong { color: var(--primary); }
 
+.ans-reference {
+  padding: 8px 10px;
+  border-left: 3px solid #22c55e;
+  background: rgba(34, 197, 94, 0.08);
+  border-radius: 6px;
+}
+
+.ans-reference strong { color: #16a34a; }
+.ans-reference ul { margin: 6px 0 0; padding-left: 1.2em; display: grid; gap: 4px; }
+
 .img-preview-btn {
   margin-top: 12px;
   display: inline-flex;
@@ -816,10 +826,28 @@ body {
     font-size: 17px;
   }
   .question-text {
-    font-size: 15px;
+    font-size: 17px;
+    line-height: 1.7;
   }
   .ox-btn {
     height: 56px;
     font-size: 24px;
   }
+}
+
+/* Phone readability: keep reading text >= 15-16px and labels >= 13px */
+@media (max-width: 768px) {
+  .back-btn, .custom-select, .reveal-ans-btn, .nav-btn { font-size: 15px; }
+  .mode-btn, .stats-bar, .qnum-badge, .context-label, .ans-title, .choice-status-banner { font-size: 14px; }
+  .chapter-badge, .reset-btn, .choice-retry-btn, .img-preview-btn { font-size: 13px; }
+  .choice-btn, .order-book-table { font-size: 15px; }
+  .ans-body { font-size: 16px; }
+  .ans-explanation { font-size: 15.5px; line-height: 1.75; }
+  .list-item-card .question-text { font-size: 16px !important; }
+  .answer-drawer .ans-body { font-size: 16px !important; }
+  .img-preview-btn, .reveal-ans-btn, .nav-btn, .mode-btn { min-height: 40px; }
+  .app-header { flex-wrap: wrap; gap: 10px; }
+  .app-title { order: -1; flex: 1 1 auto; }
+  .app-header > div { order: 1; flex: 1 1 100%; }
+  .back-btn { white-space: nowrap; font-size: 14px; }
 }
