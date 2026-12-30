@@ -71,7 +71,7 @@ const reader = fs.readFileSync(path.join(__dirname, 'index.html'), 'utf8');
 assert.equal((reader.match(/<article class="question"/g) || []).length, 300);
 assert.equal((reader.match(/<li><span>/g) || []).length, 1200);
 assert.equal((reader.match(/<details class="solution"/g) || []).length, 300);
-assert.doesNotMatch(reader, /<img\b|<script\b/);
+assert.doesNotMatch(reader.replace('<script src="../js/csia-theme.js"></script>', ''), /<img\b|<script\b/);
 const timer = new context.window.ExamTimer({ onExpire() { expired++; } });
 timer.remainingSeconds = 1;
 timer.start();

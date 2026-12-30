@@ -21,8 +21,8 @@
       --line: #e2e8f0;
       --line-strong: #cbd5e1;
       --nav: #0f172a;
-      --nav-text: #f8fafc;
-      --nav-border: #1e293b;
+      --nav-text: var(--text-primary);
+      --nav-border: var(--border-color);
       --brand: #2563eb;
       --brand-hover: #1d4ed8;
       --brand-soft: #eff6ff;
@@ -56,8 +56,8 @@
         --line: #263346;
         --line-strong: #33445c;
         --nav: #080d14;
-        --nav-text: #f8fafc;
-        --nav-border: #1b2536;
+        --nav-text: var(--text-primary);
+        --nav-border: var(--border-color);
         --brand: #3b82f6;
         --brand-hover: #60a5fa;
         --brand-soft: #172554;
@@ -97,12 +97,12 @@
       position: sticky;
       top: 0;
       z-index: 30;
-      background: rgba(15, 23, 42, 0.94);
+      background: var(--glass-bg);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       color: var(--nav-text);
       border-bottom: 1px solid var(--nav-border);
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+      box-shadow: var(--shadow-sm);
     }
     .topbar-inner {
       max-width: 1200px;
@@ -114,9 +114,9 @@
       align-items: center;
     }
     .home-btn {
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      background: rgba(255, 255, 255, 0.1);
-      color: #fff;
+      border: 1px solid var(--border-color);
+      background: var(--bg-surface);
+      color: var(--text-primary);
       display: none;
       padding: 7px 14px;
       border-radius: var(--radius-sm);
@@ -128,8 +128,8 @@
       gap: 6px;
     }
     .home-btn:hover {
-      background: rgba(255, 255, 255, 0.22);
-      border-color: rgba(255, 255, 255, 0.35);
+      background: var(--bg-surface-hover);
+      border-color: var(--primary);
     }
     .home-btn.visible { display: inline-flex; }
     .search {
@@ -139,20 +139,20 @@
     }
     .search input {
       width: 100%;
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      background: rgba(255, 255, 255, 0.08);
-      color: #fff;
+      border: 1px solid var(--border-color);
+      background: var(--bg-input);
+      color: var(--text-primary);
       border-radius: var(--radius-md);
       padding: 9px 14px 9px 38px;
       outline: none;
       font-size: 0.9rem;
       transition: all 0.2s ease;
     }
-    .search input::placeholder { color: #94a3b8; }
+    .search input::placeholder { color: var(--text-muted); }
     .search input:focus {
-      border-color: #60a5fa;
-      background: rgba(255, 255, 255, 0.14);
-      box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.25);
+      border-color: var(--primary);
+      background: var(--bg-input);
+      box-shadow: 0 0 0 3px var(--primary-glow);
     }
     .search svg {
       position: absolute;
@@ -162,7 +162,7 @@
     }
     .status {
       font-size: 0.84rem;
-      color: #94a3b8;
+      color: var(--text-muted);
       white-space: nowrap;
       font-weight: 500;
     }
@@ -908,7 +908,7 @@
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <a href="../index.html" style="color:#94a3b8; font-size:0.84rem; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:4px; padding:6px 10px; border-radius:6px; border:1px solid rgba(255,255,255,0.15); transition:all 0.15s ease;" onmouseover="this.style.color='#fff';this.style.borderColor='rgba(255,255,255,0.35)'" onmouseout="this.style.color='#94a3b8';this.style.borderColor='rgba(255,255,255,0.15)'">← 강의 포털</a>
+      <a href="../index.html" style="color:var(--text-muted); font-size:0.84rem; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:4px; padding:6px 10px; border-radius:6px; border:1px solid rgba(255,255,255,0.15); transition:all 0.15s ease;" onmouseover="this.style.color='#fff';this.style.borderColor='rgba(255,255,255,0.35)'" onmouseout="this.style.color='#94a3b8';this.style.borderColor='rgba(255,255,255,0.15)'">← 강의 포털</a>
       <button id="homeBtn" class="home-btn" type="button" aria-label="해커스 목록으로">목록으로</button>
       <div class="search" id="searchBox">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">

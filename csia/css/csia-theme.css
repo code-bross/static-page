@@ -12,11 +12,15 @@
   color-scheme: light;
   --csia-line-strong: #cbd5e1;
   --csia-soft: #f1f5f9;
+  --csia-hero-bg: linear-gradient(135deg, rgba(37, 99, 235, 0.12), rgba(168, 85, 247, 0.10));
+  --csia-hero-border: rgba(37, 99, 235, 0.22);
 }
 [data-theme="dark"] {
   color-scheme: dark;
   --csia-line-strong: #475569;
   --csia-soft: #1a2436;
+  --csia-hero-bg: linear-gradient(135deg, rgba(96, 165, 250, 0.16), rgba(167, 139, 250, 0.12));
+  --csia-hero-border: rgba(96, 165, 250, 0.28);
 }
 
 /* Page-local token aliases. The :not(#csia) raises specificity above page rules
@@ -43,7 +47,7 @@
   --ink: var(--text-primary);
   --text-main: var(--text-primary);
   --nav-text: var(--text-primary);
-  --navy: var(--text-primary);
+  --navy: var(--primary);
   --ink-soft: var(--text-secondary);
   --ink-secondary: var(--text-secondary);
   --text-sub: var(--text-secondary);
