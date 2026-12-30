@@ -331,6 +331,9 @@
       border-radius: var(--radius-sm);
     }
 
+    .diagram-component { padding: 1.25rem; }
+    .diagram-component .fx { border: 0; padding: 0; background: transparent; }
+
     .diagram-explanation-box {
       padding: 1.1rem 1.25rem;
       background-color: var(--bg-surface);
@@ -588,6 +591,7 @@
     </div>
   </dialog>
 
+  <script src="../js/csia-figures.js"></script>
   <script src="./summary-data.js"></script>
   <script src="./review-data.js"></script>
   <script>
@@ -790,10 +794,15 @@
         return `<div class="diagram-inline-container">${diagrams.map(d => `
           <figure class="diagram-inline-card">
             <div class="diagram-header-bar">${escapeHtml(d.title || chapterTitle)}</div>
-            <button type="button" class="diagram-img-box" aria-label="${escapeHtml(d.title || chapterTitle)} 확대 보기">
-              <img src="${escapeHtml(d.path)}" alt="${escapeHtml(d.alt || d.title || chapterTitle)}" loading="lazy" decoding="async">
-            </button>
-            <figcaption class="diagram-caption">${escapeHtml(d.caption || d.title || chapterTitle)} · 선택하면 확대됩니다.</figcaption>
+            ${d.figure ? `
+              <div class="diagram-component"><csia-figure name="${escapeHtml(d.figure)}"></csia-figure></div>
+              <figcaption class="diagram-caption">${escapeHtml(d.caption || d.title || chapterTitle)}</figcaption>
+            ` : `
+              <button type="button" class="diagram-img-box" aria-label="${escapeHtml(d.title || chapterTitle)} 확대 보기">
+                <img src="${escapeHtml(d.path)}" alt="${escapeHtml(d.alt || d.title || chapterTitle)}" loading="lazy" decoding="async">
+              </button>
+              <figcaption class="diagram-caption">${escapeHtml(d.caption || d.title || chapterTitle)} · 선택하면 확대됩니다.</figcaption>
+            `}
             ${d.description ? `
               <div class="diagram-explanation-box">
                 <div class="diagram-exp-tag">그림 해설</div>
