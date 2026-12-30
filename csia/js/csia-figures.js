@@ -48,13 +48,50 @@
     if (after !== 'up') o += path(1, 'cd-af dn');
     return '<svg class="fx-chart" viewBox="0 0 ' + (sx + 36) + ' 130" aria-hidden="true">' + o + '</svg>';
   }
-  function candleCard(name, dir, chart) {
-    var t = { up: ['상승전환', 'danger'], down: ['하락전환', 'primary'], both: ['방향 미확정', 'muted'] }[dir];
+  function candleCard(name, dir, chart, n) {
+    var t = n ? [['한', '두', '세'][n - 1] + ' 개봉', 'muted'] : { up: ['상승전환', 'danger'], down: ['하락전환', 'primary'], both: ['방향 미확정', 'muted'] }[dir];
     return '<div class="fx-candle"><div class="fx-candle-plot">' + chart + '</div><b>' + name + '</b><span class="fx-tag" data-tone="' + t[1] + '">' + t[0] + '</span></div>';
   }
-  function candleGroup(title, items) {
+  function candleGroup(title, items, showCount) {
     return '<div class="fx-candle-group"><div class="fx-h">' + title + '</div><div class="fx-candles">' +
-      items.map(function (p) { return candleCard(p[0], p[1], candles(p[2], p[3], p[1], p[4])); }).join('') + '</div></div>';
+      items.map(function (p) { return candleCard(p[0], p[1], candles(p[2], p[3], p[1], p[4]), showCount && p[3].length); }).join('') + '</div></div>';
+  }
+
+  // [name, turn, prior trend, candles, reference line]
+  var CANDLES = [
+    ['해머형', 'up', 'down', [[28, 36, 37, 4]]],
+    ['교수형', 'down', 'up', [[96, 86, 97, 58]]],
+    ['역전된 해머형', 'up', 'down', [[22, 30, 64, 21]]],
+    ['유성형', 'down', 'up', [[74, 66, 104, 65]]],
+    ['상승샅바형', 'up', 'down', [[14, 62, 68, 14]]],
+    ['하락샅바형', 'down', 'up', [[100, 52, 100, 46]]],
+    ['십자형', 'both', 'down', [[50, 50, 66, 34]]],
+    ['장족십자형', 'both', 'down', [[55, 55, 92, 18]]],
+    ['비석십자형', 'both', 'up', [[40, 40, 100, 40]]],
+    ['상승장악형', 'up', 'down', [[55, 40, 62, 32], [36, 66, 74, 30]]],
+    ['하락장악형', 'down', 'up', [[70, 86, 94, 62], [92, 54, 100, 48]]],
+    ['상승잉태형', 'up', 'down', [[70, 34, 74, 28], [46, 56, 60, 42]]],
+    ['하락잉태형', 'down', 'up', [[54, 88, 94, 48], [80, 70, 84, 64]]],
+    ['관통형', 'up', 'down', [[72, 42, 77, 36], [30, 64, 70, 24]], 57],
+    ['먹구름형', 'down', 'up', [[54, 82, 88, 48], [94, 64, 100, 58]], 68],
+    ['상승반격형', 'up', 'down', [[68, 42, 72, 38], [26, 42, 44, 20]], 42],
+    ['하락반격형', 'down', 'up', [[58, 82, 86, 52], [104, 82, 110, 80]], 82],
+    ['샛별형', 'up', 'down', [[76, 46, 80, 40], [30, 34, 37, 26], [42, 68, 74, 40]], 61],
+    ['석별형', 'down', 'up', [[62, 90, 94, 58], [102, 105, 108, 100], [92, 64, 96, 60]], 76],
+    ['까마귀형', 'down', 'up', [[46, 76, 80, 42], [90, 96, 99, 88], [100, 66, 104, 62]]]
+  ];
+  function candleTabs() {
+    var tab = function (key, label, on) {
+      return '<button type="button" role="tab" data-tab="' + key + '" aria-selected="' + on + '" tabindex="' + (on ? 0 : -1) + '">' + label + '</button>';
+    };
+    var byCount = [1, 2, 3].map(function (n) {
+      return candleGroup(['한', '두', '세'][n - 1] + ' 개봉', CANDLES.filter(function (p) { return p[3].length === n; }));
+    }).join('');
+    var byTrend = [['up', '상승전환 · 하락 추세 끝에서'], ['down', '하락전환 · 상승 추세 끝에서'], ['both', '방향 미확정 · 십자형']].map(function (g) {
+      return candleGroup(g[1], CANDLES.filter(function (p) { return p[1] === g[0]; }), true);
+    }).join('');
+    return '<div class="fx-tabbed"><div class="fx-tabs" role="tablist" aria-label="패턴 분류 방식">' + tab('trend', '추세별', true) + tab('count', '봉 개수별', false) + '</div>' +
+      '<div role="tabpanel" data-panel="trend">' + byTrend + '</div><div role="tabpanel" data-panel="count" hidden>' + byCount + '</div></div>';
   }
 
   var F = {
@@ -237,32 +274,7 @@
 
     'candle-atlas': head('Technical Analysis · Candlestick Pattern Atlas', '앞선 추세 → 봉차트 패턴 → 이후 흐름') +
       '<div class="fx-legend"><span><i class="sw up"></i>양봉·상승</span><span><i class="sw dn"></i>음봉·하락</span><span><i class="ln"></i>앞선 추세</span><span><i class="ln dash"></i>이후 흐름 예시</span><span><i class="ln dash ref"></i>몸통 중간·종가 기준</span></div>' +
-      candleGroup('한 개봉', [
-        ['해머형', 'up', 'down', [[28, 36, 37, 4]]],
-        ['교수형', 'down', 'up', [[96, 86, 97, 58]]],
-        ['역전된 해머형', 'up', 'down', [[22, 30, 64, 21]]],
-        ['유성형', 'down', 'up', [[74, 66, 104, 65]]],
-        ['상승샅바형', 'up', 'down', [[14, 62, 68, 14]]],
-        ['하락샅바형', 'down', 'up', [[100, 52, 100, 46]]],
-        ['십자형', 'both', 'down', [[50, 50, 66, 34]]],
-        ['장족십자형', 'both', 'down', [[55, 55, 92, 18]]],
-        ['비석십자형', 'both', 'up', [[40, 40, 100, 40]]]
-      ]) +
-      candleGroup('두 개봉', [
-        ['상승장악형', 'up', 'down', [[55, 40, 62, 32], [36, 66, 74, 30]]],
-        ['하락장악형', 'down', 'up', [[70, 86, 94, 62], [92, 54, 100, 48]]],
-        ['상승잉태형', 'up', 'down', [[70, 34, 74, 28], [46, 56, 60, 42]]],
-        ['하락잉태형', 'down', 'up', [[54, 88, 94, 48], [80, 70, 84, 64]]],
-        ['관통형', 'up', 'down', [[72, 42, 77, 36], [30, 64, 70, 24]], 57],
-        ['먹구름형', 'down', 'up', [[54, 82, 88, 48], [94, 64, 100, 58]], 68],
-        ['상승반격형', 'up', 'down', [[68, 42, 72, 38], [26, 42, 44, 20]], 42],
-        ['하락반격형', 'down', 'up', [[58, 82, 86, 52], [104, 82, 110, 80]], 82]
-      ]) +
-      candleGroup('세 개봉', [
-        ['샛별형', 'up', 'down', [[76, 46, 80, 40], [30, 34, 37, 26], [42, 68, 74, 40]], 61],
-        ['석별형', 'down', 'up', [[62, 90, 94, 58], [102, 105, 108, 100], [92, 64, 96, 60]], 76],
-        ['까마귀형', 'down', 'up', [[46, 76, 80, 42], [90, 96, 99, 88], [100, 66, 104, 62]]]
-      ]) +
+      candleTabs() +
       '<div class="fx-block"><div class="fx-h">그림 읽는 순서</div><ol class="fx-list"><li>먼저 상승·하락 <b>추세</b> 확인</li><li>몸통의 <b>길이·포함 관계</b> 확인</li><li>보라 점선: 몸통 중간·종가 기준</li><li>점선: 이후 전환 흐름의 예시</li></ol>' +
       '<p class="fx-note" style="margin:8px 0 0">십자형은 시가와 종가가 유사해 그 자체로 전환 방향을 확정하지는 않습니다.</p></div>' +
       rows([['warning', '핵심', '같은 봉 모양도 <b>추세 위치</b>에 따라 이름과 해석이 달라집니다.']]) +
@@ -292,12 +304,38 @@
       '<p class="fx-warn">우상향만으로 미래 금리 상승이나 경기 확장을 확정할 수 없습니다.</p>'
   };
 
+  var seq = 0;
   customElements.define('csia-figure', class extends HTMLElement {
     connectedCallback() {
       var name = this.getAttribute('name');
       if (!F[name] || this.dataset.rendered === name) return;
       this.innerHTML = '<div class="fx">' + F[name] + '</div>';
       this.dataset.rendered = name;
+      var uid = 'fx' + (++seq);
+      this.querySelectorAll('.fx-tabbed').forEach(function (box, b) {
+        var tabs = [].slice.call(box.querySelectorAll('[role=tab]'));
+        var select = function (t) {
+          tabs.forEach(function (x) {
+            var on = x === t;
+            x.setAttribute('aria-selected', on);
+            x.tabIndex = on ? 0 : -1;
+            box.querySelector('[data-panel="' + x.dataset.tab + '"]').hidden = !on;
+          });
+        };
+        tabs.forEach(function (t, i) {
+          var panel = box.querySelector('[data-panel="' + t.dataset.tab + '"]');
+          t.id = uid + '-' + b + '-t' + i; panel.id = uid + '-' + b + '-p' + i;
+          t.setAttribute('aria-controls', panel.id); panel.setAttribute('aria-labelledby', t.id);
+          t.addEventListener('click', function () { select(t); });
+          t.addEventListener('keydown', function (e) {
+            var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+            if (!d) return;
+            e.preventDefault();
+            var n = tabs[(i + d + tabs.length) % tabs.length];
+            select(n); n.focus();
+          });
+        });
+      });
     }
   });
   window.CSIA_FIGURES = Object.keys(F);

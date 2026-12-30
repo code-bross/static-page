@@ -115,6 +115,11 @@ csia-figure { display: block; }
 .fx-legend .ln { width: 22px; border-top: 2px solid var(--text-muted); }
 .fx-legend .ln.dash { border-top-style: dashed; border-color: var(--text-secondary); }
 .fx-legend .ln.ref { border-color: var(--accent); }
+.fx-tabs { display: inline-flex; gap: 4px; padding: 4px; margin-bottom: 14px; background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 999px; }
+.fx-tabs [role=tab] { border: 0; background: transparent; color: var(--text-secondary); font: inherit; font-size: .88rem; font-weight: 700; padding: 6px 16px; border-radius: 999px; cursor: pointer; }
+.fx-tabs [role=tab]:hover { color: var(--text-primary); }
+.fx-tabs [role=tab][aria-selected=true] { background: var(--primary); color: var(--text-inverse); }
+.fx-tabs [role=tab]:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
 .fx-candle-group { margin-bottom: 16px; }
 .fx-candle-group > .fx-h { padding-bottom: 6px; border-bottom: 1px solid var(--border-color); margin-bottom: 10px; }
 .fx-candles { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
