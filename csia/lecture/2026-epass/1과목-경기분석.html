@@ -2,13 +2,11 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
+<script src="../../js/csia-theme.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
   <link rel="icon" href="data:," />
   <title>증권투자권유자문인력 경기분석 핵심자료</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Nanum+Myeongjo:wght@700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       color-scheme: light dark;
@@ -30,8 +28,8 @@
       --bad: #bd3e35;
       --shadow: 0 18px 48px rgba(20, 54, 61, .09);
     }
-    @media (prefers-color-scheme: dark) {
-      :root {
+    
+      :root[data-theme="dark"] {
         --bg: #0d1719;
         --paper: #142226;
         --paper-soft: #1b2c30;
@@ -50,7 +48,7 @@
         --bad: #ff9387;
         --shadow: 0 18px 48px rgba(0, 0, 0, .25);
       }
-    }
+    
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
@@ -73,9 +71,9 @@
       color: var(--bg);
       isolation: isolate;
     }
-    @media (prefers-color-scheme: dark) {
-      .hero { background: #0e3439; color: #f5fbfa; }
-    }
+    
+      [data-theme="dark"] .hero { background: #0e3439; color: #f5fbfa; }
+    
     .hero::before {
       content: "";
       position: absolute;
@@ -191,7 +189,7 @@
     .flow { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 9px; margin-top: 18px; color: var(--muted); }
     .flow b { color: var(--ink); background: var(--paper-soft); padding: 9px 12px; }
     .calculator { margin-top: 20px; background: var(--navy); color: var(--bg); display: grid; grid-template-columns: 1fr 1fr; gap: 30px; padding: 28px; }
-    @media (prefers-color-scheme: dark) { .calculator { background: #0e3439; color: #f5fbfa; } }
+     [data-theme="dark"] .calculator { background: #0e3439; color: #f5fbfa; } 
     .calculator h3 { margin: 0 0 8px; font-size: 23px; }
     .calculator p { margin: 0; color: #cededd; }
     .calc-fields { display: grid; grid-template-columns: 1fr auto 1fr auto; gap: 8px; align-items: end; }
@@ -318,6 +316,7 @@
       .explanation { display: block; }
     }
   </style>
+<link rel="stylesheet" href="../../css/csia-theme.css">
 </head>
 <body>
   <header class="hero">

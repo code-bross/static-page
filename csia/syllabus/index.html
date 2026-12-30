@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script src="../js/csia-theme.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>출제범위 14영역 학습노트 | 증권투자권유자문인력 CSIA</title>
+<meta name="description" content="증권투자권유자문인력 공개 출제범위 3과목 14영역을 문항수 순서로 정리한 핵심 개념·공식·함정·셀프체크 학습 페이지">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--bg:#f5f7f6;--paper:#fff;--soft:#eef3f1;--ink:#14231f;--muted:#566862;--line:#d3dfdb;--brand:#0f766e;--brand-soft:#d9f0ec;--warn:#b45309;--warn-soft:#fbeedb;--good:#15803d;--bad:#b91c1c;--s1:#0f766e;--s2:#4338ca;--s3:#b45309;--shadow:0 10px 30px rgba(15,60,50,.08)}
+:root[data-theme="dark"] {--bg:#0d1513;--paper:#14201d;--soft:#1a2a26;--ink:#e9f3f0;--muted:#a8bbb5;--line:#2c403b;--brand:#5eead4;--brand-soft:#123b36;--warn:#fbbf24;--warn-soft:#3b2f14;--good:#4ade80;--bad:#f87171;--s1:#5eead4;--s2:#a5b4fc;--s3:#fbbf24;--shadow:0 10px 30px rgba(0,0,0,.3)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;line-height:1.7;word-break:keep-all}
+a{color:var(--brand)}
+.wrap{max-width:1080px;margin:0 auto;padding:24px 18px 80px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.top a{text-decoration:none;font-weight:700;font-size:.9rem}
+header.hero{margin:28px 0 22px}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.08em;color:var(--brand)}
+h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.25;margin:.3em 0}
+.lead{color:var(--muted);max-width:720px}
+.notice{background:var(--warn-soft);border-left:4px solid var(--warn);padding:10px 14px;border-radius:8px;font-size:.88rem;margin:16px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.stat b{display:block;font-size:1.3rem}
+.stat span{font-size:.82rem;color:var(--muted)}
+.bar{height:8px;background:var(--soft);border-radius:99px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.toolbar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.toolbar button{border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:7px 13px;border-radius:99px;font:inherit;font-size:.85rem;font-weight:700;cursor:pointer}
+.toolbar button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:var(--paper)}
+.toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px;margin:18px 0 26px}
+.toc a{display:flex;justify-content:space-between;gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;color:var(--ink);font-size:.88rem}
+.toc a.done{opacity:.55}
+.toc a.done::before{content:"✓ ";color:var(--good);font-weight:800}
+.toc em{font-style:normal;color:var(--muted);font-size:.8rem;white-space:nowrap}
+.subject-head{margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--c)}
+.subject-head h2{margin:0;font-size:1.35rem}
+.subject-head p{margin:2px 0 0;color:var(--muted);font-size:.88rem}
+article.area{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:14px 0;box-shadow:var(--shadow);scroll-margin-top:64px}
+.area-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.area-head h3{margin:0;font-size:1.18rem}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font-size:.75rem;font-weight:800;padding:3px 8px;border-radius:6px;background:var(--brand-soft);color:var(--brand)}
+.chip.w{background:var(--warn-soft);color:var(--warn)}
+.summary{color:var(--muted);margin:8px 0 12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:760px){.grid2{grid-template-columns:1fr}}
+.box{background:var(--soft);border-radius:12px;padding:12px 14px}
+.box + .box{margin-top:12px}
+.box h4{margin:0 0 6px;font-size:.9rem}
+.box ul{margin:0;padding-left:1.1em}
+.box li{margin:3px 0;font-size:.9rem}
+.formula li{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.84rem}
+.trap{border:1px dashed var(--warn);background:transparent}
+.trap h4{color:var(--warn)}
+details.quiz{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+details.quiz summary{cursor:pointer;font-weight:800}
+.q{margin:12px 0}
+.q p{margin:0 0 6px;font-weight:600}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opts button{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:8px;padding:6px 12px;font:inherit;font-size:.86rem;cursor:pointer;text-align:left}
+.opts button.ok{border-color:var(--good);background:color-mix(in srgb,var(--good) 14%,transparent)}
+.opts button.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,transparent)}
+.exp{font-size:.86rem;color:var(--muted);margin-top:6px}
+.area-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+.links{display:flex;gap:10px;flex-wrap:wrap;font-size:.84rem}
+label.check{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:.88rem;cursor:pointer}
+label.check input{width:18px;height:18px;accent-color:var(--brand)}
+footer{margin-top:40px;color:var(--muted);font-size:.82rem;text-align:center}
+</style>
+<link rel="stylesheet" href="../css/csia-theme.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="상단">
+    <a href="../index.html">← CSIA 모의고사 홈</a>
+    <a href="../lecture/index.html">강의 포털 →</a>
+  </nav>
+
+  <header class="hero">
+    <div class="eyebrow">OFFICIAL SCOPE · 3과목 14영역</div>
+    <h1>출제범위 14영역<br>핵심 학습노트</h1>
+    <p class="lead">공개된 시험 출제범위(과목·세부영역·문항수)를 기준으로, 영역마다 꼭 알아야 할 개념·공식·함정과 셀프체크 문제를 정리했습니다. 문항수가 많은 영역부터 공략하세요.</p>
+    <div class="notice">법규·세제의 수치(세율·기한·한도 등)는 개정될 수 있습니다. 응시 회차 기준 기본서와 금융투자협회 공지를 최종 확인하세요.</div>
+    <div class="stats">
+      <div class="stat"><b>100문항 · 120분</b><span>객관식 4지선다</span></div>
+      <div class="stat"><b>70문항 이상</b><span>전체 70% 이상 + 과목별 50% 이상</span></div>
+      <div class="stat"><b id="doneCount">0 / 14</b><span>학습 완료 영역</span><div class="bar"><i id="doneBar"></i></div></div>
+      <div class="stat"><b id="doneQ">0 / 100</b><span>완료 영역이 차지하는 문항</span></div>
+    </div>
+  </header>
+
+  <div class="toolbar" role="toolbar" aria-label="과목 필터">
+    <button data-f="all" aria-pressed="true">전체</button>
+    <button data-f="1" aria-pressed="false">1과목 증권분석·증권시장</button>
+    <button data-f="2" aria-pressed="false">2과목 금융상품·직무윤리</button>
+    <button data-f="3" aria-pressed="false">3과목 법규·세제</button>
+    <button data-f="todo" aria-pressed="false">미완료만</button>
+    <button data-f="weight" aria-pressed="false">문항수 순</button>
+  </div>
+
+  <nav class="toc" id="toc" aria-label="영역 목차"></nav>
+  <main id="content"></main>
+
+  <footer>
+    출제범위·문항수: 증권투자권유자문인력 공개 시험안내 기준 · 해설은 학습용으로 새로 작성한 요약입니다.<br>
+    <a href="../summary/index.html">전 과목 요약집</a> · <a href="../ox/index.html">OX 퀴즈</a> · <a href="../mindmap/index.html">개념 마인드맵</a> · <a href="../index.html">실전 모의고사</a>
+  </footer>
+</div>
+
+<script>
+const SUBJECTS = {
+  1: { name: '1과목 · 증권분석 및 증권시장', total: 35, cut: 18, color: 'var(--s1)' },
+  2: { name: '2과목 · 금융상품 및 직무윤리', total: 30, cut: 15, color: 'var(--s2)' },
+  3: { name: '3과목 · 법규 및 세제', total: 35, cut: 18, color: 'var(--s3)' }
+};
+
+const AREAS = [
+  {
+    id: 'macro', s: 1, title: '경기분석', q: 6,
+    summary: '국민소득 지표 → 경기순환 → 경기지표 → 통화·재정정책 효과의 흐름으로 출제됩니다.',
+    points: [
+      '경기순환 4국면: 회복 → 호황(확장) → 후퇴 → 불황(수축). 2분법은 확장·수축',
+      '기준순환일(정점·저점)은 통계청이 사후적으로 설정',
+      '경기종합지수(CI): 선행·동행·후행지수로 구분, 변동 방향과 크기를 함께 표시',
+      '경기확산지수(DI): 방향만 표시, 50 초과면 확장 국면',
+      'BSI·CSI: 100 초과면 긍정 응답이 더 많음(낙관)',
+      '통화정책 파급경로: 금리·자산가격·환율·신용·기대 경로'
+    ],
+    formulas: [
+      'GDP 디플레이터 = 명목GDP ÷ 실질GDP × 100',
+      'BSI = (긍정 − 부정) ÷ 전체 × 100 + 100  (0~200)',
+      '교환방정식: M × V = P × Y',
+      '토빈의 q = 기업 시장가치 ÷ 자본 대체비용 (q > 1 → 투자 증가)'
+    ],
+    traps: [
+      'DI는 "얼마나"가 아니라 "몇 개 지표가 상승했나"(방향)만 보여줌',
+      '유동성함정에서는 통화정책이 무력, 재정정책이 효과적',
+      '구축효과가 클수록 재정정책 효과는 작아짐'
+    ],
+    quiz: [
+      { q: '경기확산지수(DI)가 50을 넘으면 경기는 확장 국면으로 본다.', o: ['O', 'X'], a: 0, e: 'DI는 0~100 범위이며 50이 기준선입니다.' },
+      { q: '명목GDP 110, 실질GDP 100일 때 GDP 디플레이터는?', o: ['90', '100', '110', '121'], a: 2, e: '110 ÷ 100 × 100 = 110' }
+    ],
+    links: [['../summary/index.html', '요약집'], ['../lecture/2026-epass/1과목-경기분석.html', '경기분석 강의노트']]
+  },
+  {
+    id: 'fundamental', s: 1, title: '기본적 분석', q: 5,
+    summary: '재무비율과 주가배수(PER·PBR), 배당할인모형 계산 문제가 핵심입니다.',
+    points: [
+      'Top-down: 경제 → 산업 → 기업 순으로 분석 / Bottom-up은 기업부터',
+      '수익성(ROE·ROA), 안정성(부채비율·유동비율), 활동성(회전율), 성장성 비율 구분',
+      '듀퐁 분석: ROE를 수익성·활동성·레버리지로 분해',
+      '상대가치: PER, PBR, PSR, EV/EBITDA',
+      '정률성장 배당할인모형은 k > g 일 때만 성립'
+    ],
+    formulas: [
+      'ROE = 순이익률 × 총자산회전율 × (총자산 ÷ 자기자본)',
+      'PBR = PER × ROE',
+      'P₀ = D₁ ÷ (k − g),  D₁ = D₀ × (1 + g)',
+      'g = 유보율(b) × ROE,  유보율 = 1 − 배당성향'
+    ],
+    traps: [
+      'D₀(올해 배당)를 그대로 넣지 말고 D₁(내년 배당)으로 바꿔야 함',
+      '부채비율 = 부채 ÷ 자기자본 (총자산으로 나누지 않음)',
+      '이자보상비율 = 영업이익 ÷ 이자비용'
+    ],
+    quiz: [
+      { q: 'D₀ = 1,000원, g = 5%, k = 10%일 때 적정주가는?', o: ['20,000원', '21,000원', '10,000원', '10,500원'], a: 1, e: 'D₁ = 1,050원, 1,050 ÷ (0.10 − 0.05) = 21,000원' },
+      { q: 'PER 10배, ROE 12%인 기업의 PBR은?', o: ['0.83배', '1.2배', '12배', '120배'], a: 1, e: 'PBR = PER × ROE = 10 × 0.12 = 1.2' }
+    ],
+    links: [['../summary/index.html', '요약집'], ['../special/index.html', '마무리 특강']]
+  },
+  {
+    id: 'technical', s: 1, title: '기술적 분석', q: 4,
+    summary: '이론(다우·엘리어트), 패턴(반전형·지속형), 지표(이동평균·RSI) 구분 문제가 주로 나옵니다.',
+    points: [
+      '다우이론: 주추세·중기추세·단기추세 / 강세시장 3국면: 매집 → 상승 → 과열',
+      '엘리어트 파동: 상승 5파 + 하락 3파 = 1사이클 8파',
+      '반전형 패턴: 헤드앤드숄더, 이중천장·바닥, 원형',
+      '지속형 패턴: 삼각형, 깃발형, 쐐기형, 직사각형',
+      '골든크로스(단기선이 장기선 상향 돌파) = 매수 신호, 데드크로스 = 매도 신호',
+      'RSI 70 이상 과매수, 30 이하 과매도'
+    ],
+    formulas: [
+      'RSI = 상승폭 평균 ÷ (상승폭 평균 + 하락폭 평균) × 100',
+      'OBV: 상승일 거래량 +, 하락일 거래량 − 누적'
+    ],
+    traps: [
+      '엘리어트: 2파는 1파 시작점 아래로 내려가지 않고, 3파는 가장 짧은 파동이 될 수 없음',
+      '기술적 분석은 과거 가격이 반복된다는 가정 → 시장 변화 원인은 설명 못함'
+    ],
+    quiz: [
+      { q: '삼각형 패턴은 대표적인 반전형 패턴이다.', o: ['O', 'X'], a: 1, e: '삼각형은 지속형(추세 진행 중 쉬는 구간)입니다.' },
+      { q: '엘리어트 파동이론에서 하나의 완전한 사이클은 몇 개의 파동으로 구성되는가?', o: ['3개', '5개', '8개', '13개'], a: 2, e: '상승 5파 + 하락 3파 = 8파' }
+    ],
+    links: [['../summary/index.html', '요약집'], ['../ox/index.html', 'OX 퀴즈']]
+  },
+  {
+    id: 'kospi', s: 1, title: '유가증권시장', q: 8,
+    summary: '발행시장 개념과 유통시장 매매제도(호가·체결·가격제한·시장안정장치)가 1과목 최대 출제 영역입니다.',
+    points: [
+      '발행시장(1차) vs 유통시장(2차) / 공모 = 50인 이상에게 청약 권유',
+      '정규시장 09:00~15:30, 시가 단일가 08:30~09:00, 종가 단일가 15:20~15:30',
+      '체결 원칙: 가격 우선 → 시간 우선 (단일가 매매는 위탁자 우선 등 추가 적용)',
+      '호가 종류: 지정가, 시장가, 조건부지정가, 최유리지정가, 최우선지정가 / 조건: IOC, FOK',
+      '가격제한폭 기준가 대비 ±30%, 결제는 T+2',
+      '변동성완화장치(VI): 동적 VI·정적 VI → 2분 단일가 매매',
+      '서킷브레이커: 지수 8%·15%·20% 하락 단계별 발동 / 사이드카: 프로그램매매 호가 5분 정지'
+    ],
+    formulas: [
+      '결제일 = 매매일(T) + 2영업일',
+      '서킷브레이커 1·2단계: 20분 매매 중단 후 10분 단일가 / 3단계: 당일 매매 종료'
+    ],
+    traps: [
+      '시장가호가는 가격을 지정하지 않으므로 체결 가능성↑, 가격 불확실성↑',
+      'FOK = 전량 체결 아니면 전량 취소, IOC = 가능 수량만 체결 후 잔량 취소',
+      '사이드카는 프로그램매매만 정지, 서킷브레이커는 시장 전체 정지'
+    ],
+    quiz: [
+      { q: '주문 수량 중 즉시 체결 가능한 부분만 체결하고 잔량은 취소하는 조건은?', o: ['FOK', 'IOC', 'GTC', '최유리'], a: 1, e: 'IOC(Immediate Or Cancel). FOK는 전량 체결이 안 되면 전량 취소.' },
+      { q: '유가증권시장 주식 매매의 결제일은?', o: ['T일', 'T+1', 'T+2', 'T+3'], a: 2, e: '매매일로부터 2영업일 후 결제합니다.' }
+    ],
+    links: [['../incorrect/index.html#c40', '발행·상장 오답 정리'], ['../summary/index.html', '요약집']]
+  },
+  {
+    id: 'kosdaq', s: 1, title: '코스닥시장', q: 3,
+    summary: '유가증권시장과 다른 점(상장 특례·시장 운영 주체·안정장치 기준) 위주로 출제됩니다.',
+    points: [
+      '성장형 중소·벤처기업 중심의 시장, 코스닥시장위원회가 상장·퇴출 심의',
+      '기술성장기업 상장특례(기술특례·성장성 추천) 존재',
+      '매매시간·호가·가격제한폭(±30%)·결제(T+2)는 유가증권시장과 대체로 동일',
+      '사이드카: 코스닥150 선물·현물 지수 기준으로 발동'
+    ],
+    formulas: ['코스닥 사이드카: 코스닥150선물 ±6% & 코스닥150지수 ±3% 동시 1분 지속'],
+    traps: [
+      '"코스닥은 가격제한폭이 다르다" 식의 보기는 오답 유도',
+      '유가증권시장 사이드카 기준(5%)과 혼동 주의'
+    ],
+    quiz: [
+      { q: '코스닥시장의 일일 가격제한폭은 유가증권시장과 같은 ±30%이다.', o: ['O', 'X'], a: 0, e: '두 시장 모두 기준가 대비 ±30%입니다.' }
+    ],
+    links: [['../lecture/hackers/index.html', '해커스 강의노트(시장제도)']]
+  },
+  {
+    id: 'bond', s: 1, title: '채권시장', q: 7,
+    summary: '채권 가격-수익률 관계, 듀레이션·볼록성, 채권 종류와 운용전략이 출제 핵심입니다.',
+    points: [
+      '채권 가격과 수익률은 역(−)의 관계',
+      '말킬의 정리: 만기 길수록·표면이율 낮을수록 가격 변동폭 큼, 같은 폭이면 수익률 하락 시 상승폭 > 상승 시 하락폭',
+      '듀레이션: 현금흐름의 가중평균 회수기간 / 할인채의 듀레이션 = 만기',
+      '이표채·할인채·복리채 / 국채·지방채·특수채·회사채',
+      '신용등급 BBB− 이상 투자적격',
+      '전환사채(CB)·신주인수권부사채(BW)·교환사채(EB) 구분',
+      '수익률곡선 이론: 불편기대·유동성프리미엄·시장분할(선호서식지)'
+    ],
+    formulas: [
+      '수정듀레이션 = 맥컬리 듀레이션 ÷ (1 + r)',
+      '가격변동률 ≈ −수정듀레이션 × Δr + ½ × 볼록성 × (Δr)²'
+    ],
+    traps: [
+      'BW는 권리 행사 후에도 사채가 남지만, CB는 사채가 주식으로 바뀌어 소멸',
+      'EB는 발행회사가 보유한 "다른 회사" 주식으로 교환',
+      '면역전략·사다리형·만기보유 = 소극적 / 수익률곡선타기·나비형 = 적극적'
+    ],
+    quiz: [
+      { q: '수정듀레이션 4, 금리가 1%p 상승하면 채권가격 변동률(근사)은?', o: ['+4%', '−4%', '−1%', '−0.25%'], a: 1, e: '−4 × 0.01 = −4% (볼록성 무시)' },
+      { q: '권리 행사 후에도 사채가 존속하는 것은?', o: ['CB', 'BW(분리형 포함)', 'EB', '할인채'], a: 1, e: 'BW는 신주 대금을 별도 납입하므로 사채가 남습니다.' }
+    ],
+    links: [['../incorrect/index.html', '채권 오답 정리'], ['../special/index.html', '마무리 특강']]
+  },
+  {
+    id: 'other-market', s: 1, title: '기타 증권시장', q: 2,
+    summary: '코넥스와 K-OTC의 대상·운영주체·매매방식 차이를 묻습니다.',
+    points: [
+      '코넥스: 초기 중소·벤처기업 전용 시장, 지정자문인 제도',
+      'K-OTC: 금융투자협회가 운영하는 비상장주식 장외시장',
+      'K-OTC는 상대매매 방식(매수·매도 호가 일치 시 체결)'
+    ],
+    formulas: [],
+    traps: ['K-OTC 운영주체는 한국거래소가 아니라 금융투자협회'],
+    quiz: [
+      { q: 'K-OTC 시장은 한국거래소가 개설·운영한다.', o: ['O', 'X'], a: 1, e: '금융투자협회가 운영합니다.' }
+    ],
+    links: [['../lecture/hackers/index.html', '해커스 강의노트(코넥스·K-OTC)']]
+  },
+  {
+    id: 'product', s: 2, title: '금융상품분석·투자전략', q: 13,
+    summary: '2과목 최대 영역. 상품 구조(집합투자·파생결합증권·랩·ISA)와 포트폴리오·성과평가 지표가 함께 나옵니다.',
+    points: [
+      '집합투자기구 5종: 증권 · 부동산 · 특별자산 · 혼합자산 · 단기금융(MMF)',
+      '법적 형태: 투자신탁(신탁계약) vs 투자회사(주식회사) 등',
+      'ETF: 상장·실시간 거래 인덱스 펀드 / ETN: 증권사 발행 채무증권',
+      'ELS(파생결합증권, 원금손실 가능) vs ELD(예금, 원금보장·예금자보호)',
+      '랩어카운트: 자문형·일임형 / ISA: 다양한 상품을 한 계좌에 담는 절세 계좌',
+      '자산배분: 전략적(장기 기준 비중) vs 전술적(단기 시장 판단으로 조정)',
+      '포뮬러 플랜: 정액법·정률법·평균투자법(분할매수) - 역발상 투자'
+    ],
+    formulas: [
+      '샤프지수 = (Rp − Rf) ÷ σp  (총위험 1단위당 초과수익)',
+      '트레이너지수 = (Rp − Rf) ÷ βp  (체계적 위험 기준)',
+      '젠센의 α = Rp − [Rf + βp(Rm − Rf)]',
+      '정보비율 = 초과수익 ÷ 추적오차'
+    ],
+    traps: [
+      '충분히 분산된 포트폴리오는 트레이너, 분산 안 된 경우 샤프가 적합',
+      'ELD만 예금자보호 대상, ELS·DLS는 아님',
+      'MMF는 단기금융집합투자기구(별도 유형)'
+    ],
+    quiz: [
+      { q: 'Rp 12%, Rf 2%, 표준편차 20%일 때 샤프지수는?', o: ['0.5', '0.6', '0.1', '5'], a: 0, e: '(12 − 2) ÷ 20 = 0.5' },
+      { q: '예금자보호 대상인 상품은?', o: ['ELS', 'ELD', 'DLS', 'ELW'], a: 1, e: 'ELD는 은행 예금 상품입니다.' }
+    ],
+    links: [['../lecture/2026-epass/2과목-금융상품분석.html', '금융상품분석 강의노트'], ['../incorrect/index.html', '오답 정리']]
+  },
+  {
+    id: 'advice', s: 2, title: '투자권유 및 고객관리', q: 5,
+    summary: '투자권유 절차(KYC → 적합성 → 설명)와 고객관리(CRM)·상담 프로세스를 묻습니다.',
+    points: [
+      'KYC(Know Your Customer): 투자목적·재산상황·투자경험 파악 후 투자자정보 확인',
+      '적합성 원칙: 투자권유 시 고객 정보에 맞는 상품만 권유',
+      '적정성 원칙: 권유 없이 고객이 스스로 원해도 파생상품 등은 적정성 확인',
+      '설명의무: 일반투자자가 이해할 수 있도록 중요사항 설명, 이해 여부 확인',
+      '상담 프로세스: 관계 형성 → 니즈 탐구 → 설득·제안 → 동의 확보 → 클로징',
+      'CRM: 신규 고객보다 기존 고객 유지·평생가치 중시'
+    ],
+    formulas: [],
+    traps: [
+      '고객이 투자자정보 제공을 거부하면 투자권유 불가 (적정성 대상 상품은 거래 제한)',
+      '적합성 = "권유할 때", 적정성 = "권유하지 않아도"'
+    ],
+    quiz: [
+      { q: '투자권유를 하지 않은 경우에도 파생상품 등 거래 시 적용되는 원칙은?', o: ['적합성 원칙', '적정성 원칙', '설명의무', '신의성실 원칙'], a: 1, e: '적정성 원칙은 권유 없이도 적용됩니다.' }
+    ],
+    links: [['../summary/index.html', '요약집']]
+  },
+  {
+    id: 'ethics', s: 2, title: '직무윤리·투자자분쟁예방', q: 12,
+    summary: '직무윤리 원칙, 금융소비자보호법의 6대 판매원칙·권리, 내부통제·분쟁조정·자금세탁방지까지 범위가 넓습니다.',
+    points: [
+      '직무윤리 기본원칙: 고객우선 원칙, 신의성실 원칙',
+      '이해상충 방지: 파악 → 고지 → 저감 → 거래 중단 순서',
+      '금소법 6대 판매원칙: 적합성 · 적정성 · 설명의무 · 불공정영업행위 금지 · 부당권유 금지 · 허위·과장광고 금지',
+      '금융소비자 권리: 청약철회권, 위법계약해지권, 자료열람요구권',
+      '내부통제: 준법감시인이 내부통제기준 준수 여부 점검',
+      '분쟁조정: 금융감독원 금융분쟁조정위원회, 금융투자협회 등',
+      '자금세탁방지: CDD·EDD(고객확인), STR(의심거래보고), CTR(고액현금거래보고)'
+    ],
+    formulas: ['CTR: 1거래일 동일인 원화 현금 1,000만원 이상'],
+    traps: [
+      '적합성·적정성 위반은 과징금 대상이 아님 (설명의무·불공정·부당권유·광고 위반이 과징금 대상)',
+      '설명의무 위반 손해배상은 금융회사가 고의·과실 없음을 입증 (입증책임 전환)',
+      '이해상충을 저감할 수 없으면 거래를 하지 않아야 함'
+    ],
+    quiz: [
+      { q: '금소법상 적합성 원칙 위반은 과징금 부과 대상이다.', o: ['O', 'X'], a: 1, e: '과징금 대상은 설명의무, 불공정영업행위, 부당권유, 허위·과장광고 위반입니다.' },
+      { q: '고액현금거래보고(CTR) 기준 금액은?', o: ['500만원', '1,000만원', '2,000만원', '5,000만원'], a: 1, e: '1거래일 동일인 기준 1,000만원 이상 현금거래' }
+    ],
+    links: [['../incorrect/index.html#c27', '금소법 오답 정리'], ['../incorrect/phase1/index.html', '약점 개념 1단계']]
+  },
+  {
+    id: 'capital-law', s: 3, title: '자본시장 관련 법규 (금소법 포함)', q: 20,
+    summary: '시험 전체 최대 영역(20문항). 금융투자상품·업 구분, 투자자 구분, 영업행위 규제, 공시·불공정거래 규제가 핵심입니다.',
+    points: [
+      '금융투자상품 = 원본손실 가능성(투자성) 있는 상품 → 증권 vs 파생상품',
+      '증권 6종: 채무 · 지분 · 수익 · 투자계약 · 파생결합 · 증권예탁증권',
+      '원본 초과 손실 가능하면 파생상품 (장내·장외 / 선도·옵션·스왑)',
+      '금융투자업 6종: 투자매매 · 투자중개 · 집합투자 · 투자자문 · 투자일임 · 신탁',
+      '투자자 구분: 전문투자자(절대적·상대적) vs 일반투자자',
+      '불공정거래: 미공개정보 이용, 시세조종, 부정거래, 시장질서 교란행위',
+      '공개매수: 6개월 내 10인 이상으로부터 장외 매수하여 5% 이상 보유 시 의무'
+    ],
+    formulas: [
+      '대량보유(5%) 보고: 5% 이상 보유·1% 이상 변동 시 5일 이내',
+      '단기매매차익 반환: 내부자가 6개월 이내 매매하여 얻은 이익',
+      '증권신고서: 모집·매출 총액 10억원 이상'
+    ],
+    traps: [
+      '상대적 전문투자자는 일반투자자로 대우받겠다고 선택 가능, 절대적은 불가 (국가·한국은행 등)',
+      '투자자문 = 조언, 투자일임 = 판단을 위임받아 직접 운용',
+      '시장질서 교란행위는 과징금 부과 (형사벌 아닌 행정제재)'
+    ],
+    quiz: [
+      { q: '다음 중 자본시장법상 증권의 종류가 아닌 것은?', o: ['투자계약증권', '증권예탁증권', '파생결합증권', '선물계약'], a: 3, e: '선물은 파생상품입니다.' },
+      { q: '고객의 투자판단을 위임받아 자산을 운용하는 금융투자업은?', o: ['투자자문업', '투자일임업', '투자중개업', '집합투자업'], a: 1, e: '투자일임업은 판단을 위임받아 운용합니다.' }
+    ],
+    links: [['../lecture/2026-epass/3과목-법규.html', '법규 강의노트'], ['../incorrect/index.html', '자본시장법 오답 정리']]
+  },
+  {
+    id: 'kofia-rule', s: 3, title: '한국금융투자협회규정', q: 4,
+    summary: '투자권유·광고·조사분석자료·재산상 이익 제공·계좌 관리 등 영업 현장 규정이 나옵니다.',
+    points: [
+      '투자권유 시 투자권유준칙 준수, 투자자정보 확인서 활용',
+      '조사분석자료: 공표 전 이해관계 고지, 일정 기간 매매 제한',
+      '재산상 이익 제공·수령: 한도·기록 보관·공시 관련 규정',
+      '투자광고: 준법감시인 사전 확인, 협회 심사 대상',
+      '신용공여: 담보 징구와 담보 부족 시 추가 담보 요구·임의 상환'
+    ],
+    formulas: [],
+    traps: ['광고는 사전에 준법감시인 확인을 거쳐야 함 — "사후 보고"는 오답 패턴'],
+    quiz: [
+      { q: '금융투자회사의 투자광고는 준법감시인의 사전 확인을 받아야 한다.', o: ['O', 'X'], a: 0, e: '사전 확인 후 협회 심사 대상 여부를 확인합니다.' }
+    ],
+    links: [['../incorrect/index.html', '협회규정 오답 정리']]
+  },
+  {
+    id: 'company-law', s: 3, title: '회사법', q: 6,
+    summary: '주식회사 기관(주주총회·이사회·감사)과 결의 요건, 주식·사채, 합병·분할이 출제됩니다.',
+    points: [
+      '주식회사 기관: 주주총회(의사결정) · 이사회(업무집행 결정) · 감사/감사위원회(감독)',
+      '특별결의 사항: 정관 변경, 합병·분할, 영업양도, 이사·감사 해임, 자본금 감소',
+      '반대주주의 주식매수청구권: 합병·영업양도 등에 반대한 주주',
+      '소수주주권: 보유 비율에 따라 주주제안·대표소송 등 행사',
+      '자기주식 취득: 배당가능이익 범위 내 원칙'
+    ],
+    formulas: [
+      '보통결의 = 출석 주식 과반수 + 발행주식 총수 1/4 이상',
+      '특별결의 = 출석 주식 2/3 이상 + 발행주식 총수 1/3 이상'
+    ],
+    traps: [
+      '이사 선임은 보통결의, 이사 해임은 특별결의',
+      '감사 선임 시 의결권 제한(3% 룰) 적용'
+    ],
+    quiz: [
+      { q: '이사의 해임은 주주총회 보통결의 사항이다.', o: ['O', 'X'], a: 1, e: '선임은 보통결의, 해임은 특별결의입니다.' },
+      { q: '특별결의 요건으로 옳은 것은?', o: ['출석 과반 + 발행 1/4', '출석 2/3 + 발행 1/3', '출석 2/3 + 발행 1/4', '총주주 동의'], a: 1, e: '출석 주식 2/3 이상 + 발행주식 총수 1/3 이상' }
+    ],
+    links: [['../incorrect/index.html', '회사법 오답 정리']]
+  },
+  {
+    id: 'tax', s: 3, title: '증권세제', q: 5,
+    summary: '금융소득(이자·배당) 과세, 증권거래세·양도소득세, 상속·증여세 기본 구조를 묻습니다.',
+    points: [
+      '금융소득(이자+배당) 연 2,000만원 이하 → 분리과세(원천징수로 종결)',
+      '2,000만원 초과 → 초과분 종합과세, 배당은 Gross-up 적용',
+      '원천징수세율: 이자·배당 14% (지방소득세 별도)',
+      '상장주식 양도차익: 대주주 등 일부만 양도소득세 과세',
+      '증권거래세: 양도가액 기준, 시장별 세율은 연도별 개정 확인',
+      '신고기한: 상속세 상속개시일 속한 달 말일부터 6개월, 증여세 3개월'
+    ],
+    formulas: [
+      '금융소득 종합과세 기준 = 연 2,000만원 초과',
+      '이자·배당 원천징수 14% + 지방소득세 1.4% = 15.4%'
+    ],
+    traps: [
+      '2,000만원 "이상"이 아니라 "초과"',
+      '증권거래세 세율은 개정이 잦음 — 응시 기준 기본서 숫자로 암기'
+    ],
+    quiz: [
+      { q: '이자·배당소득의 일반 원천징수세율(지방소득세 제외)은?', o: ['9%', '14%', '15.4%', '22%'], a: 1, e: '14%, 지방소득세 포함 시 15.4%' },
+      { q: '증여세 신고기한은 증여일이 속한 달의 말일부터 몇 개월인가?', o: ['1개월', '3개월', '6개월', '9개월'], a: 1, e: '증여 3개월, 상속 6개월' }
+    ],
+    links: [['../incorrect/index.html', '세제 오답 정리'], ['../summary/index.html', '요약집']]
+  }
+];
+
+const KEY = 'csia-syllabus-done-v1';
+const done = new Set(JSON.parse(localStorage.getItem(KEY) || '[]'));
+let filter = 'all';
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const list = items => items.length ? `<ul>${items.map(i => `<li>${esc(i)}</li>`).join('')}</ul>` : '';
+
+function areaHTML(a) {
+  const quiz = a.quiz.map((x, qi) => `
+    <div class="q" data-a="${x.a}">
+      <p>Q${qi + 1}. ${esc(x.q)}</p>
+      <div class="opts">${x.o.map((o, oi) => `<button type="button" data-i="${oi}">${esc(o)}</button>`).join('')}</div>
+      <div class="exp" hidden>${esc(x.e)}</div>
+    </div>`).join('');
+  return `
+  <article class="area" id="${a.id}">
+    <div class="area-head">
+      <h3>${esc(a.title)}</h3>
+      <div class="chips"><span class="chip">${a.q}문항</span><span class="chip w">과목 내 ${Math.round(a.q / SUBJECTS[a.s].total * 100)}%</span></div>
+    </div>
+    <p class="summary">${esc(a.summary)}</p>
+    <div class="grid2">
+      <div class="box"><h4>핵심 개념</h4>${list(a.points)}</div>
+      <div>
+        ${a.formulas.length ? `<div class="box formula"><h4>공식 · 숫자</h4>${list(a.formulas)}</div>` : ''}
+        <div class="box trap"><h4>자주 나오는 함정</h4>${list(a.traps)}</div>
+      </div>
+    </div>
+    <details class="quiz"><summary>셀프체크 ${a.quiz.length}문제</summary>${quiz}</details>
+    <div class="area-foot">
+      <div class="links">${a.links.map(([h, t]) => `<a href="${h}">${esc(t)} →</a>`).join('')}</div>
+      <label class="check"><input type="checkbox" data-done="${a.id}" ${done.has(a.id) ? 'checked' : ''}> 학습 완료</label>
+    </div>
+  </article>`;
+}
+
+function render() {
+  const content = document.getElementById('content');
+  let areas = AREAS.filter(a => filter === 'all' || filter === 'weight' || (filter === 'todo' ? !done.has(a.id) : String(a.s) === filter));
+  if (filter === 'weight') {
+    content.innerHTML = [...areas].sort((x, y) => y.q - x.q).map(areaHTML).join('');
+  } else {
+    content.innerHTML = [1, 2, 3].map(s => {
+      const group = areas.filter(a => a.s === s);
+      if (!group.length) return '';
+      const sub = SUBJECTS[s];
+      return `<section><div class="subject-head" style="--c:${sub.color}"><h2>${sub.name}</h2><p>총 ${sub.total}문항 · 과락 기준 ${sub.cut}문항 미만</p></div>${group.map(areaHTML).join('')}</section>`;
+    }).join('') || '<p>모든 영역을 완료했습니다. 실전 모의고사로 확인해 보세요.</p>';
+  }
+  document.getElementById('toc').innerHTML = AREAS.map(a =>
+    `<a href="#${a.id}" class="${done.has(a.id) ? 'done' : ''}">${a.s}과목 · ${esc(a.title)}<em>${a.q}문항</em></a>`).join('');
+  const doneQ = AREAS.filter(a => done.has(a.id)).reduce((n, a) => n + a.q, 0);
+  document.getElementById('doneCount').textContent = `${done.size} / ${AREAS.length}`;
+  document.getElementById('doneQ').textContent = `${doneQ} / 100`;
+  document.getElementById('doneBar').style.width = `${doneQ}%`;
+}
+
+document.querySelector('.toolbar').addEventListener('click', e => {
+  const b = e.target.closest('button[data-f]');
+  if (!b) return;
+  filter = b.dataset.f;
+  document.querySelectorAll('.toolbar button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  render();
+});
+
+document.getElementById('content').addEventListener('click', e => {
+  const b = e.target.closest('.opts button');
+  if (!b) return;
+  const q = b.closest('.q');
+  const ans = Number(q.dataset.a);
+  q.querySelectorAll('.opts button').forEach(x => {
+    x.classList.remove('ok', 'no');
+    if (Number(x.dataset.i) === ans) x.classList.add('ok');
+  });
+  if (Number(b.dataset.i) !== ans) b.classList.add('no');
+  q.querySelector('.exp').hidden = false;
+});
+
+document.getElementById('content').addEventListener('change', e => {
+  const id = e.target.dataset.done;
+  if (!id) return;
+  e.target.checked ? done.add(id) : done.delete(id);
+  localStorage.setItem(KEY, JSON.stringify([...done]));
+  render();
+});
+
+render();
+</script>
+</body>
+</html>

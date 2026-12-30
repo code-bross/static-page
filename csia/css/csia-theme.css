@@ -1,0 +1,171 @@
+/* ==========================================================================
+   CSIA shared tone & manner layer
+   Load LAST on every CSIA page (after page <style>) so the hub design tokens
+   in variables.css win. Page-local variable names are mapped onto hub tokens.
+   ========================================================================== */
+
+@import url("variables.css");
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
+
+/* Extra tokens the hub palette does not define */
+:root {
+  color-scheme: light;
+  --csia-line-strong: #cbd5e1;
+  --csia-soft: #f1f5f9;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --csia-line-strong: #475569;
+  --csia-soft: #1a2436;
+}
+
+/* Page-local token aliases. The :not(#csia) raises specificity above page rules
+   such as html[data-theme=dark] { --bg: ... } and @media dark :root blocks. */
+:root:not(#csia) {
+  /* Surfaces */
+  --bg: var(--bg-body);
+  --bg-dark: var(--bg-body);
+  --paper: var(--bg-card);
+  --surface: var(--bg-card);
+  --white: var(--bg-card);
+  --nav: var(--glass-bg);
+  --soft: var(--csia-soft);
+  --paper-soft: var(--csia-soft);
+  --paper-2: var(--csia-soft);
+  --paper2: var(--csia-soft);
+  --surface-2: var(--csia-soft);
+  --th-bg: var(--csia-soft);
+  --table-zebra: var(--csia-soft);
+  --paper-hover: var(--bg-surface-hover);
+  --bg-card-hover: var(--bg-surface-hover);
+
+  /* Text */
+  --ink: var(--text-primary);
+  --text-main: var(--text-primary);
+  --nav-text: var(--text-primary);
+  --navy: var(--text-primary);
+  --ink-soft: var(--text-secondary);
+  --ink-secondary: var(--text-secondary);
+  --text-sub: var(--text-secondary);
+  --muted: var(--text-secondary);
+
+  /* Lines */
+  --line: var(--border-color);
+  --table-border: var(--border-color);
+  --nav-border: var(--border-color);
+  --brand-border: var(--border-color);
+  --line-strong: var(--csia-line-strong);
+
+  /* Brand (hub blue) */
+  --brand: var(--primary);
+  --brand-hover: var(--primary-hover);
+  --teal: var(--primary);
+  --teal2: var(--primary-hover);
+  --blue: var(--primary);
+  --accent-blue: var(--primary);
+  --primary-dark: var(--primary-hover);
+  --focus: var(--border-focus);
+  --hackers-accent: var(--primary);
+  --epass-accent: var(--primary);
+  --hackers-border: var(--border-color);
+  --epass-border: var(--border-color);
+  --color-o: var(--primary);
+  --badge-ink: var(--primary);
+  --highlight-ink: var(--primary);
+  --th-ink: var(--text-primary);
+
+  --brand-bg: var(--primary-light);
+  --brand-soft: var(--primary-light);
+  --teal-soft: var(--primary-light);
+  --teal-light: var(--primary-light);
+  --teal-bg: var(--primary-light);
+  --blue-bg: var(--primary-light);
+  --navy-soft: var(--primary-light);
+  --primary-soft: var(--primary-light);
+  --hackers-soft: var(--primary-light);
+  --epass-soft: var(--primary-light);
+  --hackers-badge: var(--primary-light);
+  --epass-badge: var(--primary-light);
+  --badge-bg: var(--primary-light);
+  --highlight: var(--primary-light);
+  --color-o-bg: var(--primary-light);
+
+  /* Secondary accent (hub violet) */
+  --accent-purple: var(--accent);
+  --accent-pink: var(--accent);
+
+  /* Status */
+  --good: var(--success);
+  --green: var(--success);
+  --good-soft: var(--success-bg);
+  --green-soft: var(--success-bg);
+
+  --bad: var(--danger);
+  --red: var(--danger);
+  --coral: var(--danger);
+  --color-x: var(--danger);
+  --bad-bg: var(--danger-bg);
+  --red-bg: var(--danger-bg);
+  --red-soft: var(--danger-bg);
+  --coral-soft: var(--danger-bg);
+  --color-x-bg: var(--danger-bg);
+
+  --gold: var(--warning);
+  --orange: var(--warning);
+  --warn: var(--warning);
+  --warn-ink: var(--warning);
+  --memo-ink: var(--warning);
+  --gold-border: var(--warning);
+  --gold-soft: var(--warning-bg);
+  --warn-bg: var(--warning-bg);
+  --warn-soft: var(--warning-bg);
+  --memo-bg: var(--warning-bg);
+
+  /* Subject colors */
+  --s1: var(--cat-1-text);
+  --s2: var(--cat-2-text);
+  --s3: var(--cat-3-text);
+
+  /* Shape */
+  --shadow: var(--shadow-md);
+  --radius: var(--radius-lg);
+  --radius-card: var(--radius-lg);
+}
+
+/* Typography: one family everywhere except code and math */
+html body,
+html body *:not(code):not(pre):not(kbd):not(samp):not(.katex):not(.katex *):not(svg):not(svg *) {
+  font-family: var(--font-sans) !important;
+}
+html body {
+  background-color: var(--bg-body);
+  color: var(--text-primary);
+  word-break: keep-all;
+}
+code, pre, kbd, samp { font-family: var(--font-mono); }
+::selection { background: var(--primary-glow); }
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible {
+  outline: 2px solid var(--border-focus);
+  outline-offset: 3px;
+}
+
+/* Floating theme toggle injected by csia-theme.js on pages without their own */
+.csia-theme-fab {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 9999;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-color);
+  background: var(--glass-bg);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-md);
+  backdrop-filter: blur(12px);
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: transform var(--transition-fast);
+}
+.csia-theme-fab:hover { transform: translateY(-2px); }
+@media print { .csia-theme-fab { display: none; } }

@@ -2,6 +2,7 @@
 <html lang="ko">
   <head>
     <meta charset="utf-8" />
+<script src="../../js/csia-theme.js"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="data:," />
@@ -18,8 +19,8 @@
         --ink-soft: #43536а;
         --ink-soft: #44566b;
         --line: #d3dde5;
-        --accent: #b45309;
-        --accent-bg: #fdf0dd;
+        --brand: #b45309;
+        --brand-bg: #fdf0dd;
         --teal: #0c6b62;
         --teal-bg: #dcf2ee;
         --red: #b3352c;
@@ -31,16 +32,16 @@
         --shadow: 0 2px 10px rgba(23, 34, 44, 0.08);
         --radius-card: 18px;
       }
-      @media (prefers-color-scheme: dark) {
-        :root {
+      
+        :root[data-theme="dark"] {
           --bg: #0b1219;
           --surface: #15222e;
           --surface-2: #1c2d3d;
           --ink: #e9f0f6;
           --ink-soft: #a9bccd;
           --line: #2c4155;
-          --accent: #f0a840;
-          --accent-bg: #3a2a12;
+          --brand: #f0a840;
+          --brand-bg: #3a2a12;
           --teal: #4fd8c3;
           --teal-bg: #123630;
           --red: #ff9a8f;
@@ -51,7 +52,7 @@
           --memo-ink: #221503;
           --shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
         }
-      }
+      
       * { box-sizing: border-box; }
       html { scroll-behavior: smooth; }
       @media (prefers-reduced-motion: reduce) {
@@ -74,8 +75,8 @@
       .page-head p { margin: 0 0 8px; color: var(--ink-soft); font-size: 16px; }
       .page-head p strong { color: var(--ink); }
       .top4 {
-        background: var(--accent-bg);
-        border: 1.5px solid var(--accent);
+        background: var(--brand-bg);
+        border: 1.5px solid var(--brand);
         border-radius: var(--radius-card);
         padding: 16px 18px;
         margin: 18px 0 8px;
@@ -87,7 +88,7 @@
         display: inline-flex; align-items: center; min-height: 44px;
         padding: 8px 14px; border-radius: 999px;
         background: var(--surface); color: var(--ink);
-        border: 1.5px solid var(--accent);
+        border: 1.5px solid var(--brand);
         font-size: 15px; font-weight: 700; text-decoration: none;
       }
 
@@ -98,7 +99,7 @@
         padding: 12px 2px 10px;
       }
       .progress-label { font-size: 14.5px; font-weight: 700; margin-bottom: 6px; }
-      .progress-label span { color: var(--accent); }
+      .progress-label span { color: var(--brand); }
       .progress-track { height: 10px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
       .progress-fill { height: 100%; width: 0%; background: var(--teal); border-radius: 999px; transition: width 0.35s ease; }
       @media (prefers-reduced-motion: reduce) { .progress-fill { transition: none; } }
@@ -115,7 +116,7 @@
         font-size: 15.5px; font-weight: 700; text-decoration: none;
         box-shadow: var(--shadow);
       }
-      .toc a .n { color: var(--accent); margin-right: 7px; }
+      .toc a .n { color: var(--brand); margin-right: 7px; }
 
       /* ---------- 섹션 ---------- */
       section { margin-top: 40px; scroll-margin-top: 84px; }
@@ -125,8 +126,8 @@
         padding-bottom: 8px; margin-bottom: 6px;
       }
       .sec-head .sec-no {
-        font-size: 14px; font-weight: 800; color: var(--accent);
-        border: 1.5px solid var(--accent); border-radius: 8px; padding: 2px 9px;
+        font-size: 14px; font-weight: 800; color: var(--brand);
+        border: 1.5px solid var(--brand); border-radius: 8px; padding: 2px 9px;
       }
       .sec-head h2 { font-size: 24px; margin: 0; letter-spacing: -0.02em; }
       .sec-head .wrong { font-size: 14px; color: var(--ink-soft); font-weight: 700; }
@@ -151,7 +152,7 @@
       .chip.hot { background: var(--red-bg); color: var(--red); }
       .chip.calc { background: var(--blue-bg); color: var(--blue); }
       .card h3 { font-size: 21px; line-height: 1.35; margin: 0 0 10px; letter-spacing: -0.01em; }
-      .card h3 .no { color: var(--accent); margin-right: 6px; }
+      .card h3 .no { color: var(--brand); margin-right: 6px; }
       .one-line {
         font-size: 17.5px; font-weight: 700; line-height: 1.55;
         background: var(--teal-bg); border-radius: 12px;
@@ -162,7 +163,7 @@
         padding: 2px 9px; border-radius: 6px; margin-bottom: 6px;
       }
       .analogy { margin: 0 0 14px; }
-      .analogy .lbl { background: var(--accent-bg); color: var(--accent); }
+      .analogy .lbl { background: var(--brand-bg); color: var(--brand); }
       .analogy p { margin: 0; }
       .formula {
         background: var(--surface-2); border-radius: 12px;
@@ -175,7 +176,7 @@
         padding: 12px 14px; margin: 0 0 14px;
       }
       .trap-box .lbl { background: var(--red); color: #fff; }
-      @media (prefers-color-scheme: dark) { .trap-box .lbl { color: #2a0f0c; } }
+       [data-theme="dark"] .trap-box .lbl { color: #2a0f0c; } 
       .trap-box p { margin: 0; }
       .memo-line {
         background: var(--memo-bg); color: var(--memo-ink);
@@ -197,7 +198,7 @@
         font-size: 13.5px; font-weight: 800;
         display: flex; align-items: center; justify-content: center;
       }
-      @media (prefers-color-scheme: dark) { .steps li::before { color: #0d1c29; } }
+       [data-theme="dark"] .steps li::before { color: #0d1c29; } 
       .steps li b.hl { color: var(--blue); }
 
       /* 표 */
@@ -215,7 +216,7 @@
         padding: 16px; margin: 0 0 14px; background: var(--blue-bg);
       }
       .calc .lbl { background: var(--blue); color: #fff; }
-      @media (prefers-color-scheme: dark) { .calc .lbl { color: #0d1c29; } }
+       [data-theme="dark"] .calc .lbl { color: #0d1c29; } 
       .calc-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
       .calc-fields label { font-size: 14px; font-weight: 700; display: block; }
       .calc-fields input {
@@ -239,7 +240,7 @@
         border: 2px solid var(--teal); background: var(--surface); color: var(--teal);
       }
       .card.done .read-btn { background: var(--teal); color: #fff; }
-      @media (prefers-color-scheme: dark) { .card.done .read-btn { color: #06231e; } }
+       [data-theme="dark"] .card.done .read-btn { color: #06231e; } 
 
       /* 섹션 암기 배너 */
       .sec-memo {
@@ -257,7 +258,7 @@
         padding: 18px; margin-bottom: 16px;
       }
       .quiz-q h3 { font-size: 18px; margin: 0 0 12px; line-height: 1.5; }
-      .quiz-q h3 .qn { color: var(--accent); margin-right: 6px; }
+      .quiz-q h3 .qn { color: var(--brand); margin-right: 6px; }
       .opts { display: grid; gap: 8px; }
       .opt-btn {
         min-height: 52px; padding: 12px 14px; text-align: left;
@@ -272,7 +273,7 @@
       .quiz-feedback.show { display: block; }
       .quiz-score {
         text-align: center; font-size: 19px; font-weight: 800;
-        background: var(--accent-bg); border: 1.5px solid var(--accent);
+        background: var(--brand-bg); border: 1.5px solid var(--brand);
         border-radius: var(--radius-card); padding: 16px; margin-bottom: 18px;
       }
 
@@ -334,19 +335,20 @@
         border-color: var(--ink-soft);
       }
       .top-nav .nav-link.primary {
-        background: var(--accent-bg);
-        color: var(--accent);
-        border-color: var(--accent);
+        background: var(--brand-bg);
+        color: var(--brand);
+        border-color: var(--brand);
       }
     </style>
-  </head>
+  <link rel="stylesheet" href="../../css/csia-theme.css">
+</head>
   <body>
     <nav class="top-nav" aria-label="메인 내비게이션">
       <div class="top-nav-inner">
         <a href="../../index.html" class="brand">
           <span>📈</span>
           <span>CSIA CBT</span>
-          <span style="font-size: 12px; font-weight: 800; background: var(--accent-bg); color: var(--accent); padding: 2px 7px; border-radius: 4px;">오답 115제</span>
+          <span style="font-size: 12px; font-weight: 800; background: var(--brand-bg); color: var(--brand); padding: 2px 7px; border-radius: 4px;">오답 115제</span>
         </a>
         <div class="nav-links">
           <a href="../../index.html" class="nav-link primary">← 모의고사 CBT</a>

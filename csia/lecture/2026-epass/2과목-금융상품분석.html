@@ -2,14 +2,12 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
+<script src="../../js/csia-theme.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#f4f1e8" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#171b1f" media="(prefers-color-scheme: dark)" />
   <link rel="icon" href="data:," />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700;800&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
   <title>증권투자권유자문인력 금융상품분석 핵심자료</title>
   <style>
     :root {
@@ -32,8 +30,8 @@
       --shadow: 0 18px 50px rgba(41, 35, 24, .09);
       --radius: 10px;
     }
-    @media (prefers-color-scheme: dark) {
-      :root {
+    
+      :root[data-theme="dark"] {
         --paper: #171b1f;
         --paper-2: #20262b;
         --ink: #eef1ed;
@@ -51,7 +49,7 @@
         --white: #1d2328;
         --shadow: 0 18px 50px rgba(0, 0, 0, .22);
       }
-    }
+    
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
@@ -461,6 +459,7 @@
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   </style>
   <link rel="stylesheet" href="unified-lesson.css">
+<link rel="stylesheet" href="../../css/csia-theme.css">
 </head>
 <body>
   <main class="page">

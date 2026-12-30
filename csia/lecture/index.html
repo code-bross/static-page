@@ -2,13 +2,12 @@
 <html lang="ko" data-theme="light">
 <head>
   <meta charset="UTF-8">
+<script src="../js/csia-theme.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>증권투자권유자문인력 핵심 강의 포털 · 해커스금융 & 2026 이패스</title>
   <meta name="description" content="2026 증권투자권유자문인력 합격을 위한 강의 허브. 해커스금융 37강 실전 요약·암기표와 2026 이패스코리아 과목별 심층 강의노트를 한곳에서 만나보세요.">
   
   <link rel="icon" href="data:,">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
 
   <style>
@@ -293,10 +292,10 @@
       height: 6px;
     }
     .course-card.hackers::before {
-      background: linear-gradient(90deg, #dc2626, #ea580c);
+      background: linear-gradient(90deg, var(--primary), var(--accent));
     }
     .course-card.epass::before {
-      background: linear-gradient(90deg, #0d9488, #2563eb);
+      background: linear-gradient(90deg, var(--primary), var(--accent));
     }
 
     .card-eyebrow {
@@ -410,19 +409,19 @@
       box-shadow: var(--shadow-sm);
     }
     .course-card.hackers .btn-enter {
-      background: linear-gradient(135deg, #dc2626, #b91c1c);
+      background: var(--primary);
     }
     .course-card.hackers .btn-enter:hover {
-      background: linear-gradient(135deg, #b91c1c, #991b1b);
-      box-shadow: 0 6px 20px rgba(220, 38, 38, 0.35);
+      background: var(--primary-hover);
+      box-shadow: 0 6px 20px var(--primary-glow);
       transform: translateY(-2px);
     }
     .course-card.epass .btn-enter {
-      background: linear-gradient(135deg, #0d9488, #0f766e);
+      background: var(--primary);
     }
     .course-card.epass .btn-enter:hover {
-      background: linear-gradient(135deg, #0f766e, #115e59);
-      box-shadow: 0 6px 20px rgba(13, 148, 136, 0.35);
+      background: var(--primary-hover);
+      box-shadow: 0 6px 20px var(--primary-glow);
       transform: translateY(-2px);
     }
 
@@ -592,6 +591,7 @@
       .course-card { padding: 28px 22px; }
     }
   </style>
+<link rel="stylesheet" href="../css/csia-theme.css">
 </head>
 <body>
 
