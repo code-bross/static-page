@@ -93,7 +93,7 @@
           <h3>${escape(readable(section.title))}</h3>
           <p>${escape(readable(section.body))}</p>
           ${visuals.map(visual => `<figure class="note-visual">
-            <img src="${escape(visual.image)}" alt="${escape(visual.alt)}" loading="lazy">
+            ${visual.figure ? `<csia-figure name="${escape(visual.figure)}" aria-label="${escape(visual.alt)}"></csia-figure>` : `<img src="${escape(visual.image)}" alt="${escape(visual.alt)}" loading="lazy">`}
             <figcaption>${escape(visual.caption)}</figcaption>
           </figure>`).join('')}
           </section>`;

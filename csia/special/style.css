@@ -34,6 +34,7 @@ select { max-width: 100%; padding: 8px; background: var(--bg-card); color: var(-
 .note h3 { margin: 0 0 10px; padding-bottom: 8px; border-bottom: 1px solid var(--border-color); color: var(--text-primary); line-height: 1.5; }
 .note p, .formula p, .self-check p { margin: 0; line-height: 1.9; word-break: keep-all; }
 .note-visual { margin: 18px 0 0; padding-top: 16px; border-top: 1px solid var(--border-color); }
+.note-visual .fx { border: 0; padding: 0; background: transparent; box-shadow: none; }
 .note-visual img { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); }
 .note-visual figcaption { margin-top: 8px; color: var(--text-secondary); font-size: .88rem; text-align: center; line-height: 1.6; }
 .source { font-size: .75rem; color: var(--text-secondary); }

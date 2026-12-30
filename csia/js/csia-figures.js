@@ -132,6 +132,74 @@
       '<p class="fx-warn">양도차익 ≠ 양도가액 · 손실 매도도 거래세 가능</p>' +
       '<p class="fx-note">시장 · 상품 · 납세자 · 과세연도에 따른 과세 및 면제 요건 확인</p>',
 
+    'business-cycle': head('Business Cycle', '경기순환은 네 국면을 반복합니다') +
+      '<div class="fx-block"><svg class="fx-chart" viewBox="0 0 720 270" role="img" aria-label="불황기, 회복기, 호황기, 후퇴기가 반복되는 경기순환 곡선. 저점에서 다음 저점까지가 순환주기, 정점과 저점의 차이가 변동폭">' +
+      '<path class="grid" d="M30 60H660M30 190H660M190 40V230M340 40V230M490 40V230"/>' +
+      '<path class="cv" d="M40 190C115 190 115 60 190 60S265 190 340 190S415 60 490 60S565 190 640 190"/>' +
+      '<g><circle class="pt" cx="40" cy="190" r="5"/><circle class="pt" cx="190" cy="60" r="5"/><circle class="pt" cx="340" cy="190" r="5"/><circle class="pt" cx="490" cy="60" r="5"/><circle class="pt" cx="640" cy="190" r="5"/></g>' +
+      '<text class="lb" x="40" y="214" text-anchor="middle">① 불황기</text><text class="lb" x="340" y="214" text-anchor="middle">① 불황기</text>' +
+      '<text class="lb" x="104" y="116" text-anchor="end">② 회복기</text><text class="lb" x="404" y="116" text-anchor="end">② 회복기</text>' +
+      '<text class="lb" x="190" y="48" text-anchor="middle">③ 호황기</text><text class="lb" x="490" y="48" text-anchor="middle">③ 호황기</text>' +
+      '<text class="lb" x="276" y="116">④ 후퇴기</text><text class="lb" x="576" y="116">④ 후퇴기</text>' +
+      '<path class="arl" d="M196 24H334M346 24H484"/><path class="ar" d="M334 19L342 24L334 29ZM484 19L492 24L484 29Z"/>' +
+      '<text x="265" y="16" text-anchor="middle">수축기</text><text x="415" y="16" text-anchor="middle">확장기</text>' +
+      '<path class="arl" d="M44 250H334"/><path class="ar" d="M44 245L36 250L44 255ZM334 245L342 250L334 255Z"/><text class="lb" x="190" y="244" text-anchor="middle">순환주기</text>' +
+      '<path class="arl" d="M690 66V184"/><path class="ar" d="M685 66L690 58L695 66ZM685 184L690 192L695 184Z"/><text class="lb" x="702" y="130">변동폭</text>' +
+      '</svg></div><p class="fx-note">저점에서 다음 저점까지가 순환주기이며, 정점과 저점 사이의 차이가 변동폭입니다.</p>',
+
+    'macro-flow': head('Macro Flow', '경제가 움직이면, 숫자와 심리도 움직입니다') +
+      '<ol class="fx-hsteps"><li><div class="fx-tile solid"><div class="fx-h">경기 국면</div><p>회복 → 호황<br>후퇴 → 불황</p></div></li>' +
+      '<li>' + tile('primary', '금리·심리', '유동성<br>기대와 수요') + '</li><li>' + tile('success', '기업·주가', '이익 전망<br>할인율·가격') + '</li></ol>',
+
+    'financial-system': head('Financial System', '돈이 필요한 곳과 투자하는 곳을 연결합니다') +
+      '<div class="fx-and fx-and3"><div class="fx-tile" data-tone="primary" style="text-align:center"><div class="fx-h">자금 공급자</div><p>가계·투자자</p></div><i>→</i>' +
+      '<div class="fx-stat"><small>은행·증권·보험</small><b>금융기관</b></div><i>←</i>' +
+      '<div class="fx-tile" data-tone="success" style="text-align:center"><div class="fx-h">자금 수요자</div><p>기업·정부</p></div></div>',
+
+    'cycle-schools': head('Theories of Business Cycles', '경기변동을 보는 질문이 시대별로 달라졌습니다') +
+      '<div class="fx-timeline">' +
+      [['primary', '1930년대 이후', 'Keynesian', '케인즈학파', '총수요 · 투자심리', '승수효과 · 재정정책'],
+       ['accent', '1960~70년대', 'Monetarist', '통화주의학파', '통화량 · 화폐충격', '통화준칙 · 물가안정'],
+       ['warning', '1970년대 이후', 'New Classical', '새고전학파', '합리적 기대', '루카스 비판 · 최적화'],
+       ['success', '1980년대 이후', 'New Keynesian', '새케인즈학파', '가격·임금 경직성', '시장 불완전성 · 정책효과']].map(function (c) {
+        return '<div><span class="when">' + c[1] + '</span><div class="fx-tile" data-tone="' + c[0] + '"><span class="en">' + c[2] + '</span><div class="fx-h">' + c[3] + '</div><p>' + c[4] + '</p><p class="sub">' + c[5] + '</p></div></div>';
+      }).join('') + '</div>' +
+      '<p class="fx-note">비교 포인트: 충격의 원인 · 기대의 역할 · 가격 조정 속도 · 정책 처방</p>',
+
+    'stock-analysis': head('Stock Analysis', '가치를 볼까, 흐름을 볼까?') +
+      '<div class="fx-grid">' +
+      '<div class="fx-tile solid"><div class="fx-h">기본적 분석</div><p>경제 → 산업 → 기업</p><p>이익·위험 → <b>내재가치</b></p></div>' +
+      '<div class="fx-tile" data-tone="accent"><div class="fx-h">기술적 분석</div><svg class="fx-chart" viewBox="0 0 200 50" aria-hidden="true" style="max-width:200px;margin:4px 0"><path class="cv" style="stroke:var(--accent)" d="M5 45L55 20L95 35L150 5L195 25"/></svg><p>가격·거래량 → <b>추세·심리</b></p></div></div>',
+
+    'ddm-flow': head('Dividend Discount Model', '미래에 받을 배당을 오늘의 가치로 환산합니다') +
+      '<ol class="fx-hsteps"><li><div class="fx-tile solid"><div class="fx-h">미래 배당</div><p>D<sub>1</sub>, D<sub>2</sub>, D<sub>3</sub> …<br>받을 현금흐름</p></div></li>' +
+      '<li>' + tile('primary', '할인', '요구수익률 k<br>성장률 g와 비교') + '</li>' +
+      '<li><div class="fx-tile" data-tone="success"><div class="fx-h">현재 주가</div><p class="fx-eq" style="line-height:1.6">P<sub>0</sub> = ' + frac('D<sub>1</sub>', 'k − g') + '</p></div></li></ol>' +
+      '<p class="fx-warn">정률성장모형은 요구수익률(k)이 성장률(g)보다 커야 성립합니다.</p>',
+
+    'listing-flow': head('Listing', '시장에 들어오는 길은 순서가 있습니다') +
+      '<ol class="fx-hsteps"><li><div class="fx-tile solid"><div class="fx-h">상장 신청</div><p>발행인의 신청</p></div></li>' +
+      '<li>' + tile('primary', '심사·공시', '요건과 정보 확인') + '</li><li>' + tile('accent', '공모·배정', '투자자에게 배분') + '</li><li>' + tile('success', '거래', '시장 진입') + '</li></ol>',
+
+    'bond-rate': head('Bond Market', '금리가 오르면, 기존 채권 가격은?') +
+      '<ol class="fx-hsteps"><li>' + tile('danger', '▲ 시장금리 상승', '새 상품의 수익률이 높아짐') + '</li>' +
+      '<li>' + tile('primary', '▼ 기존 채권 가격 하락', '고정된 현금흐름의 상대 매력 감소') + '</li></ol>' +
+      '<p class="fx-lead" style="margin:0">금리와 채권 가격은 <b>시소처럼 반대로</b> 움직입니다.</p>',
+
+    'ethics-flow': head('Duty Ethics · Capital Markets Act', '고객 보호는 권유 전부터 사후관리까지 이어집니다', '고객우선 · 적합성 · 설명의무 · 이해상충 관리 · 기록 보존') +
+      '<ol class="fx-hsteps">' +
+      [['primary', '고객 확인', '목표 · 경험 · 위험감수능력'], ['primary', '상품 판단', '적합성 · 적정성<br>권유 여부 구분'], ['accent', '설명·기록', '위험 · 비용 · 계약자료 보존'], ['warning', '통제·관리', '선행매매 · 과당매매<br>정보차단 · 보고'], ['success', '사후관리', '분쟁 대응']].map(function (c, i) {
+        return '<li><div class="fx-tile" data-tone="' + c[0] + '"><div class="fx-h"><span class="fx-num">' + (i + 1) + '</span>' + c[1] + '</div><p class="sub">' + c[2] + '</p></div></li>';
+      }).join('') + '</ol>' +
+      rows([['primary', '핵심 원칙', '고객 이익 우선 · 불공정영업 금지 · 비밀정보 보호 · 위반 시 보고와 기록']]),
+
+    'tax-corp-flow': head('Securities Tax · Corporate Law', '거래와 회사 의사결정은 질문을 나눠 확인합니다', '무엇을 했는가 → 누가 결정하는가 → 어떤 요건인가 → 어떻게 기록하는가') +
+      '<ol class="fx-hsteps">' +
+      [['primary', '상황 분류', '거래 · 소득 · 자본<br>회사 의사결정'], ['primary', '기준 확인', '과세대상 · 납세자<br>자본금 · 주주권'], ['accent', '요건·절차', '신고 · 납부 · 기간<br>총회 · 이사회 · 등기'], ['success', '검토·기록', '증빙과 의사록<br>최신 법령 재확인']].map(function (c, i) {
+        return '<li><div class="fx-tile" data-tone="' + c[0] + '"><div class="fx-h"><span class="fx-num">' + (i + 1) + '</span>' + c[1] + '</div><p class="sub">' + c[2] + '</p></div></li>';
+      }).join('') + '</ol>' +
+      rows([['warning', '기억할 구분', '세금의 성립·확정·소멸 ≠ 회사의 결의·집행·감독']]),
+
     'elliott-dow': head('Technical Analysis · Wave &amp; Trend', '추세와 조정의 순서를 읽습니다', '엘리어트 기본형: 상승 5파 + 조정 3파') +
       '<div class="fx-block"><svg class="fx-chart" viewBox="0 0 640 250" role="img" aria-label="엘리어트 파동 기본형: 1에서 5까지 상승 5파, a b c 하강 3파, 총 8개 파동">' +
       '<path class="ax" d="M30 20V220H620"/>' +
